@@ -1,0 +1,1012 @@
+[
+  {
+    "id": "001",
+    "title": "Miejsca awarii w Tugettso",
+    "slug": "miejsca-awarii-w-tugettso",
+    "category": "Techniczne",
+    "doc": "docs/atlas/miejsca-awarii-w-tugettso.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Absturzstellen in Tugettso.pdf",
+    "pages": 1,
+    "images": 1
+  },
+  {
+    "id": "002",
+    "title": "Wędkowanie",
+    "slug": "wedkowanie",
+    "category": "Rozwój i rzemiosło",
+    "doc": "docs/atlas/wedkowanie.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Ambiente Angeln.pdf",
+    "pages": 9,
+    "images": 17
+  },
+  {
+    "id": "003",
+    "title": "Schematy i ulepszanie wyposażenia",
+    "slug": "schematy-i-ulepszanie-wyposazenia",
+    "category": "Przedmioty",
+    "doc": "docs/atlas/schematy-i-ulepszanie-wyposazenia.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Bauplaene.pdf",
+    "pages": 18,
+    "images": 19
+  },
+  {
+    "id": "004",
+    "title": "Przedmioty specjalne",
+    "slug": "przedmioty-specjalne",
+    "category": "Przedmioty",
+    "doc": "docs/atlas/przedmioty-specjalne.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Besondere Itmes.pdf",
+    "pages": 38,
+    "images": 144
+  },
+  {
+    "id": "005",
+    "title": "Listy, notatki i szczególne pisma",
+    "slug": "listy-notatki-i-szczegolne-pisma",
+    "category": "Przedmioty",
+    "doc": "docs/atlas/listy-notatki-i-szczegolne-pisma.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Besondere Schriftrollen, Zettel.pdf",
+    "pages": 51,
+    "images": 51
+  },
+  {
+    "id": "006",
+    "title": "Szczególne zwoje i runy",
+    "slug": "szczegolne-zwoje-i-runy",
+    "category": "Przedmioty",
+    "doc": "docs/atlas/szczegolne-zwoje-i-runy.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Besondere Spruchrollen.pdf",
+    "pages": 6,
+    "images": 17
+  },
+  {
+    "id": "007",
+    "title": "Kult Krwi",
+    "slug": "kult-krwi",
+    "category": "Zadania",
+    "doc": "docs/atlas/kult-krwi.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Blutkult.pdf",
+    "pages": 3,
+    "images": 0
+  },
+  {
+    "id": "008",
+    "title": "Przywoływacz demonów w Gelato",
+    "slug": "przywolywacz-demonow-w-gelato",
+    "category": "Zadania",
+    "doc": "docs/atlas/przywolywacz-demonow-w-gelato.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Daemonenbeschwoerer in Gelato unblutiger Kampf.pdf",
+    "pages": 5,
+    "images": 21
+  },
+  {
+    "id": "009",
+    "title": "Schagby",
+    "slug": "schagby",
+    "category": "Rozwój i rzemiosło",
+    "doc": "docs/atlas/schagby.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Das Spiel Schagby.pdf",
+    "pages": 6,
+    "images": 36
+  },
+  {
+    "id": "010",
+    "title": "Starzec z lasu",
+    "slug": "starzec-z-lasu",
+    "category": "Zadania",
+    "doc": "docs/atlas/starzec-z-lasu.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Der alte Mann des Waldes von Morgahard.pdf",
+    "pages": 13,
+    "images": 22
+  },
+  {
+    "id": "011",
+    "title": "Droga do Argeza w Jarkendarze",
+    "slug": "droga-do-argeza-w-jarkendarze",
+    "category": "Drogi i miejsca",
+    "doc": "docs/atlas/droga-do-argeza-w-jarkendarze.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Der Weg zu Argez in Jharkendar geaendert.pdf",
+    "pages": 3,
+    "images": 17
+  },
+  {
+    "id": "012",
+    "title": "Bezgłowy Nick - rozmowa z Bradem",
+    "slug": "bezglowy-nick-rozmowa-z-bradem",
+    "category": "Zadania",
+    "doc": "docs/atlas/bezglowy-nick-rozmowa-z-bradem.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Dialog Brad - Drer kopflose Nick.pdf",
+    "pages": 10,
+    "images": 20
+  },
+  {
+    "id": "013",
+    "title": "Ognisty pierścień Parlana - przebieg i obejście błędu",
+    "slug": "ognisty-pierscien-parlana-przebieg-i-obejscie-bledu",
+    "category": "Zadania",
+    "doc": "docs/atlas/ognisty-pierscien-parlana-przebieg-i-obejscie-bledu.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Dialog Quest Parlans Feuerring mit Workaround.pdf",
+    "pages": 19,
+    "images": 34
+  },
+  {
+    "id": "014",
+    "title": "Cztery ognie sygnałowe",
+    "slug": "cztery-ognie-sygnalowe",
+    "category": "Zadania",
+    "doc": "docs/atlas/cztery-ognie-sygnalowe.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Die 4 Signalfeuer.pdf",
+    "pages": 3,
+    "images": 5
+  },
+  {
+    "id": "015",
+    "title": "Zdolności handlowe - dodatkowe premie",
+    "slug": "zdolnosci-handlowe-dodatkowe-premie",
+    "category": "Rozwój i rzemiosło",
+    "doc": "docs/atlas/zdolnosci-handlowe-dodatkowe-premie.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Ergaenzungen zum Haendlergeschick.pdf",
+    "pages": 1,
+    "images": 0
+  },
+  {
+    "id": "016",
+    "title": "Cztery części ornamentu",
+    "slug": "cztery-czesci-ornamentu",
+    "category": "Drogi i miejsca",
+    "doc": "docs/atlas/cztery-czesci-ornamentu.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Fundorte der  Ornamentstuecke.pdf",
+    "pages": 3,
+    "images": 5
+  },
+  {
+    "id": "017",
+    "title": "Jaskinie pod płaskowyżem",
+    "slug": "jaskinie-pod-plaskowyzem",
+    "category": "Drogi i miejsca",
+    "doc": "docs/atlas/jaskinie-pod-plaskowyzem.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Geheimnisvolle Hoehle Plateau.pdf",
+    "pages": 3,
+    "images": 17
+  },
+  {
+    "id": "018",
+    "title": "Gelato - mapa lodowej krainy",
+    "slug": "gelato-mapa-lodowej-krainy",
+    "category": "Mapy",
+    "doc": "docs/atlas/gelato-mapa-lodowej-krainy.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Gelato Eiswelt.pdf",
+    "pages": 2,
+    "images": 11
+  },
+  {
+    "id": "019",
+    "title": "Plaga goblinów w Tugettso",
+    "slug": "plaga-goblinow-w-tugettso",
+    "category": "Zadania",
+    "doc": "docs/atlas/plaga-goblinow-w-tugettso.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Goblinplage Tugettso geaendert.pdf",
+    "pages": 25,
+    "images": 50
+  },
+  {
+    "id": "020",
+    "title": "Pasy i magiczne wyposażenie",
+    "slug": "pasy-i-magiczne-wyposazenie",
+    "category": "Przedmioty",
+    "doc": "docs/atlas/pasy-i-magiczne-wyposazenie.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Guertel und andere magische Sachen.pdf",
+    "pages": 2,
+    "images": 4
+  },
+  {
+    "id": "021",
+    "title": "Porady dla maga bojowego",
+    "slug": "porady-dla-maga-bojowego",
+    "category": "Rozwój i rzemiosło",
+    "doc": "docs/atlas/porady-dla-maga-bojowego.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Hinweise als Kampfmagier.pdf",
+    "pages": 17,
+    "images": 28
+  },
+  {
+    "id": "022",
+    "title": "Czyste pręty rudy w Starej Kopalni",
+    "slug": "czyste-prety-rudy-w-starej-kopalni",
+    "category": "Rozwój i rzemiosło",
+    "doc": "docs/atlas/czyste-prety-rudy-w-starej-kopalni.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Hochofen in der alten Mine reiner Erzrohling.pdf",
+    "pages": 3,
+    "images": 6
+  },
+  {
+    "id": "023",
+    "title": "Trimedron - wyspa ceremonii",
+    "slug": "trimedron-wyspa-ceremonii",
+    "category": "Drogi i miejsca",
+    "doc": "docs/atlas/trimedron-wyspa-ceremonii.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Insel der Zeremonie Staette - Trimedron.pdf",
+    "pages": 4,
+    "images": 21
+  },
+  {
+    "id": "024",
+    "title": "Wyspa wynalazcy",
+    "slug": "wyspa-wynalazcy",
+    "category": "Drogi i miejsca",
+    "doc": "docs/atlas/wyspa-wynalazcy.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Insel des Erfinders Cor Kolam.pdf",
+    "pages": 3,
+    "images": 13
+  },
+  {
+    "id": "025",
+    "title": "Kody przywoływania - zestaw z lutego 2021",
+    "slug": "kody-przywolywania-zestaw-z-lutego-2021",
+    "category": "Techniczne",
+    "doc": "docs/atlas/kody-przywolywania-zestaw-z-lutego-2021.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Insert Codes Xeres11022021.pdf",
+    "pages": 4,
+    "images": 0
+  },
+  {
+    "id": "026",
+    "title": "Kody przywoływania - zestaw z marca 2021",
+    "slug": "kody-przywolywania-zestaw-z-marca-2021",
+    "category": "Techniczne",
+    "doc": "docs/atlas/kody-przywolywania-zestaw-z-marca-2021.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Insert Codes Xeres25032021.pdf",
+    "pages": 4,
+    "images": 0
+  },
+  {
+    "id": "027",
+    "title": "Strażnik Stworzenia - zadanie Joego",
+    "slug": "straznik-stworzenia-zadanie-joego",
+    "category": "Zadania",
+    "doc": "docs/atlas/straznik-stworzenia-zadanie-joego.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Joes Quest - Behueter der Schoepfung.pdf",
+    "pages": 5,
+    "images": 10
+  },
+  {
+    "id": "028",
+    "title": "Jak doprowadzić do rozmowy ze Smokiem (Dragon)",
+    "slug": "jak-doprowadzic-do-rozmowy-z-dragonem",
+    "category": "Zadania",
+    "doc": "docs/atlas/jak-doprowadzic-do-rozmowy-z-dragonem.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Loesungsweg um mit Dragon zu sprechen.pdf",
+    "pages": 5,
+    "images": 9
+  },
+  {
+    "id": "029",
+    "title": "Strategia na początek gry",
+    "slug": "strategia-na-poczatek-gry",
+    "category": "Rozwój i rzemiosło",
+    "doc": "docs/atlas/strategia-na-poczatek-gry.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Meine Spiestrategie fuer den Anfang.pdf",
+    "pages": 3,
+    "images": 8
+  },
+  {
+    "id": "030",
+    "title": "Ognisty pierścień Parlana - galeria",
+    "slug": "ognisty-pierscien-parlana-galeria",
+    "category": "Zadania",
+    "doc": "docs/atlas/ognisty-pierscien-parlana-galeria.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Parlans Feuerring.pdf",
+    "pages": 18,
+    "images": 35
+  },
+  {
+    "id": "031",
+    "title": "Zadania w Patherionie",
+    "slug": "zadania-w-patherionie",
+    "category": "Zadania",
+    "doc": "docs/atlas/zadania-w-patherionie.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Patherion Quests.pdf",
+    "pages": 42,
+    "images": 258
+  },
+  {
+    "id": "032",
+    "title": "Zaklęcia runiczne - galeria zadania",
+    "slug": "zaklecia-runiczne-galeria-zadania",
+    "category": "Zadania",
+    "doc": "docs/atlas/zaklecia-runiczne-galeria-zadania.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Pennerquest - Runenzauber.pdf",
+    "pages": 42,
+    "images": 83
+  },
+  {
+    "id": "033",
+    "title": "Ojciec nędzarza - galeria zadania",
+    "slug": "ojciec-nedzarza-galeria-zadania",
+    "category": "Zadania",
+    "doc": "docs/atlas/ojciec-nedzarza-galeria-zadania.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Pennerquest - Vater.pdf",
+    "pages": 47,
+    "images": 133
+  },
+  {
+    "id": "034",
+    "title": "Nędzarz i obywatelstwo Khoraty",
+    "slug": "nedzarz-i-obywatelstwo-khoraty",
+    "category": "Zadania",
+    "doc": "docs/atlas/nedzarz-i-obywatelstwo-khoraty.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Pennerquest Buerger von Khorata.pdf",
+    "pages": 1,
+    "images": 6
+  },
+  {
+    "id": "035",
+    "title": "Zniknięcie Endresa i Juliana",
+    "slug": "znikniecie-endresa-i-juliana",
+    "category": "Zadania",
+    "doc": "docs/atlas/znikniecie-endresa-i-juliana.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Pennerquest Endres Verschwinden- Juliana.pdf",
+    "pages": 4,
+    "images": 22
+  },
+  {
+    "id": "036",
+    "title": "Rośliny w Khorinis",
+    "slug": "rosliny-w-khorinis",
+    "category": "Rośliny i znaleziska",
+    "doc": "docs/atlas/rosliny-w-khorinis.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Pflanzenstandorte in Khorinis.pdf",
+    "pages": 7,
+    "images": 32
+  },
+  {
+    "id": "037",
+    "title": "Platforma teleportacyjna w Gelato",
+    "slug": "platforma-teleportacyjna-w-gelato",
+    "category": "Drogi i miejsca",
+    "doc": "docs/atlas/platforma-teleportacyjna-w-gelato.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Plattform interner Teleporter in Gelato.pdf",
+    "pages": 10,
+    "images": 10
+  },
+  {
+    "id": "038",
+    "title": "Alchemia - ceny",
+    "slug": "alchemia-ceny",
+    "category": "Ceny",
+    "doc": "docs/atlas/alchemia-ceny.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Preise Alchemie.pdf",
+    "pages": 1,
+    "images": 0
+  },
+  {
+    "id": "039",
+    "title": "Trofea myśliwskie - ceny",
+    "slug": "trofea-mysliwskie-ceny",
+    "category": "Ceny",
+    "doc": "docs/atlas/trofea-mysliwskie-ceny.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Preise Jagdtrophaeen erw.pdf",
+    "pages": 2,
+    "images": 0
+  },
+  {
+    "id": "040",
+    "title": "Artykuły codzienne - ceny",
+    "slug": "artykuly-codzienne-ceny",
+    "category": "Ceny",
+    "doc": "docs/atlas/artykuly-codzienne-ceny.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Preise Kurz-und Alltagswaren.pdf",
+    "pages": 1,
+    "images": 0
+  },
+  {
+    "id": "041",
+    "title": "Rośliny i żywność - ceny",
+    "slug": "rosliny-i-zywnosc-ceny",
+    "category": "Ceny",
+    "doc": "docs/atlas/rosliny-i-zywnosc-ceny.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Preise Pflanzen und Nahrung.pdf",
+    "pages": 2,
+    "images": 0
+  },
+  {
+    "id": "042",
+    "title": "Materiały kowalskie - ceny",
+    "slug": "materialy-kowalskie-ceny",
+    "category": "Ceny",
+    "doc": "docs/atlas/materialy-kowalskie-ceny.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Preise Schmiede erw.pdf",
+    "pages": 2,
+    "images": 12
+  },
+  {
+    "id": "043",
+    "title": "Broń - ceny",
+    "slug": "bron-ceny",
+    "category": "Ceny",
+    "doc": "docs/atlas/bron-ceny.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Preise Waffen.pdf",
+    "pages": 11,
+    "images": 11
+  },
+  {
+    "id": "044",
+    "title": "Używanie pryzmatu",
+    "slug": "uzywanie-pryzmatu",
+    "category": "Przedmioty",
+    "doc": "docs/atlas/uzywanie-pryzmatu.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Prismabenutzung bebildert.pdf",
+    "pages": 2,
+    "images": 4
+  },
+  {
+    "id": "045",
+    "title": "Pulpity i pisma",
+    "slug": "pulpity-i-pisma",
+    "category": "Przedmioty",
+    "doc": "docs/atlas/pulpity-i-pisma.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Pulte und Schriften.pdf",
+    "pages": 106,
+    "images": 106
+  },
+  {
+    "id": "046",
+    "title": "Ważne miejsca i rośliny w Górniczej Dolinie",
+    "slug": "wazne-miejsca-i-rosliny-w-gorniczej-dolinie",
+    "category": "Rośliny i znaleziska",
+    "doc": "docs/atlas/wazne-miejsca-i-rosliny-w-gorniczej-dolinie.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Quest relevante Orte und Pflanzenstandorte im Minental.pdf",
+    "pages": 15,
+    "images": 88
+  },
+  {
+    "id": "047",
+    "title": "Ważne miejsca i rośliny w Jarkendarze",
+    "slug": "wazne-miejsca-i-rosliny-w-jarkendarze",
+    "category": "Rośliny i znaleziska",
+    "doc": "docs/atlas/wazne-miejsca-i-rosliny-w-jarkendarze.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Quest relevante Orte und Pflanzenstandorte in Jharkendar.pdf",
+    "pages": 2,
+    "images": 10
+  },
+  {
+    "id": "048",
+    "title": "Ważne miejsca i rośliny w Relendel",
+    "slug": "wazne-miejsca-i-rosliny-w-relendel",
+    "category": "Rośliny i znaleziska",
+    "doc": "docs/atlas/wazne-miejsca-i-rosliny-w-relendel.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Quest relevante Orte und Pflanzenstandorte in Relendel.pdf",
+    "pages": 11,
+    "images": 63
+  },
+  {
+    "id": "049",
+    "title": "Miejsca związane z zadaniami w Gelato",
+    "slug": "miejsca-zwiazane-z-zadaniami-w-gelato",
+    "category": "Drogi i miejsca",
+    "doc": "docs/atlas/miejsca-zwiazane-z-zadaniami-w-gelato.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Questrelevante Orte in Gelato.pdf",
+    "pages": 14,
+    "images": 59
+  },
+  {
+    "id": "050",
+    "title": "Miejsca związane z zadaniami w Khorinis",
+    "slug": "miejsca-zwiazane-z-zadaniami-w-khorinis",
+    "category": "Drogi i miejsca",
+    "doc": "docs/atlas/miejsca-zwiazane-z-zadaniami-w-khorinis.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Questrelevante Orte in Khorinis.pdf",
+    "pages": 8,
+    "images": 45
+  },
+  {
+    "id": "051",
+    "title": "Palenie u Abuyina",
+    "slug": "palenie-u-abuyina",
+    "category": "Rozwój i rzemiosło",
+    "doc": "docs/atlas/palenie-u-abuyina.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Rauchen bei Abuyin.pdf",
+    "pages": 2,
+    "images": 0
+  },
+  {
+    "id": "052",
+    "title": "Dwór w Relendel",
+    "slug": "dwor-w-relendel",
+    "category": "Drogi i miejsca",
+    "doc": "docs/atlas/dwor-w-relendel.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Relendel Der Hofstaat.pdf",
+    "pages": 6,
+    "images": 23
+  },
+  {
+    "id": "053",
+    "title": "Receptury",
+    "slug": "receptury",
+    "category": "Rozwój i rzemiosło",
+    "doc": "docs/atlas/receptury.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Rezepte.pdf",
+    "pages": 24,
+    "images": 24
+  },
+  {
+    "id": "054",
+    "title": "Pierścienie i amulety",
+    "slug": "pierscienie-i-amulety",
+    "category": "Przedmioty",
+    "doc": "docs/atlas/pierscienie-i-amulety.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Ringe und Amulette.pdf",
+    "pages": 4,
+    "images": 0
+  },
+  {
+    "id": "055",
+    "title": "Miejsca znalezienia run",
+    "slug": "miejsca-znalezienia-run",
+    "category": "Rośliny i znaleziska",
+    "doc": "docs/atlas/miejsca-znalezienia-run.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Runen Fundorte erweitert.pdf",
+    "pages": 7,
+    "images": 20
+  },
+  {
+    "id": "056",
+    "title": "Zwoje - galeria",
+    "slug": "zwoje-galeria",
+    "category": "Przedmioty",
+    "doc": "docs/atlas/zwoje-galeria.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Spruchrollen.pdf",
+    "pages": 2,
+    "images": 1
+  },
+  {
+    "id": "057",
+    "title": "Jaskinia szczurów w Relendel",
+    "slug": "jaskinia-szczurow-w-relendel",
+    "category": "Zadania",
+    "doc": "docs/atlas/jaskinia-szczurow-w-relendel.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Standort Hoehle Relendel Rattenquest.pdf",
+    "pages": 2,
+    "images": 4
+  },
+  {
+    "id": "058",
+    "title": "Jaszczury na bagnach - początek zadania",
+    "slug": "jaszczury-na-bagnach-poczatek-zadania",
+    "category": "Zadania",
+    "doc": "docs/atlas/jaszczury-na-bagnach-poczatek-zadania.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Sumpfechsen Quest Anfang bebildert.pdf",
+    "pages": 14,
+    "images": 22
+  },
+  {
+    "id": "059",
+    "title": "Tugettso - Próba",
+    "slug": "tugettso-proba",
+    "category": "Zadania",
+    "doc": "docs/atlas/tugettso-proba.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Tugettso Die Pruefung.pdf",
+    "pages": 7,
+    "images": 49
+  },
+  {
+    "id": "060",
+    "title": "Napad na Zurisa",
+    "slug": "napad-na-zurisa",
+    "category": "Zadania",
+    "doc": "docs/atlas/napad-na-zurisa.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Ueberfall auf Zuris.pdf",
+    "pages": 2,
+    "images": 3
+  },
+  {
+    "id": "061",
+    "title": "Drogi do uzdrowiciela w Khoracie",
+    "slug": "drogi-do-uzdrowiciela-w-khoracie",
+    "category": "Drogi i miejsca",
+    "doc": "docs/atlas/drogi-do-uzdrowiciela-w-khoracie.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Verschiedene Wege zum Heiler in Khorata.pdf",
+    "pages": 4,
+    "images": 8
+  },
+  {
+    "id": "062",
+    "title": "Bezgłowy Nick - ilustracje zadania",
+    "slug": "bezglowy-nick-ilustracje-zadania",
+    "category": "Zadania",
+    "doc": "docs/atlas/bezglowy-nick-ilustracje-zadania.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Verwandlungsmagier Quest Der Kopflose Nick.pdf",
+    "pages": 4,
+    "images": 11
+  },
+  {
+    "id": "063",
+    "title": "Śmierć Deana i poszukiwanie roślin",
+    "slug": "smierc-deana-i-poszukiwanie-roslin",
+    "category": "Zadania",
+    "doc": "docs/atlas/smierc-deana-i-poszukiwanie-roslin.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Verwandlungsmagier Quest Tod von Dean und Pflanzen.pdf",
+    "pages": 43,
+    "images": 270
+  },
+  {
+    "id": "064",
+    "title": "Otrucie Faice",
+    "slug": "otrucie-faice",
+    "category": "Zadania",
+    "doc": "docs/atlas/otrucie-faice.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Verwandlungsmagier Quest Vergiftung Faice.pdf",
+    "pages": 8,
+    "images": 44
+  },
+  {
+    "id": "065",
+    "title": "Zupa grzybowa i potrawka z chrząszcza",
+    "slug": "zupa-grzybowa-i-potrawka-z-chrzaszcza",
+    "category": "Rozwój i rzemiosło",
+    "doc": "docs/atlas/zupa-grzybowa-i-potrawka-z-chrzaszcza.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Verzehr von Pilzsuppen bzw. Fleischwanzenragout.pdf",
+    "pages": 8,
+    "images": 15
+  },
+  {
+    "id": "066",
+    "title": "Broń na wyspie robotów",
+    "slug": "bron-na-wyspie-robotow",
+    "category": "Broń",
+    "doc": "docs/atlas/bron-na-wyspie-robotow.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Waffen Roboterinsel.pdf",
+    "pages": 1,
+    "images": 2
+  },
+  {
+    "id": "067",
+    "title": "Broń w kopalni pod Gwardią Królewską",
+    "slug": "bron-w-kopalni-pod-gwardia-krolewska",
+    "category": "Broń",
+    "doc": "docs/atlas/bron-w-kopalni-pod-gwardia-krolewska.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Waffenfundorte im Minental, Mine unter der koeniglichen Garde.pdf",
+    "pages": 8,
+    "images": 30
+  },
+  {
+    "id": "068",
+    "title": "Broń w Górniczej Dolinie",
+    "slug": "bron-w-gorniczej-dolinie",
+    "category": "Broń",
+    "doc": "docs/atlas/bron-w-gorniczej-dolinie.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Waffenfundorte im Minental.pdf",
+    "pages": 7,
+    "images": 59
+  },
+  {
+    "id": "069",
+    "title": "Broń w Gelato",
+    "slug": "bron-w-gelato",
+    "category": "Broń",
+    "doc": "docs/atlas/bron-w-gelato.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Waffenfundorte in Gelato.pdf",
+    "pages": 3,
+    "images": 17
+  },
+  {
+    "id": "070",
+    "title": "Broń na Irdorath",
+    "slug": "bron-na-irdorath",
+    "category": "Broń",
+    "doc": "docs/atlas/bron-na-irdorath.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Waffenfundorte in Irdorath.pdf",
+    "pages": 2,
+    "images": 9
+  },
+  {
+    "id": "071",
+    "title": "Broń w Jarkendarze",
+    "slug": "bron-w-jarkendarze",
+    "category": "Broń",
+    "doc": "docs/atlas/bron-w-jarkendarze.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Waffenfundorte in Jharkendar.pdf",
+    "pages": 11,
+    "images": 65
+  },
+  {
+    "id": "072",
+    "title": "Broń w Khoracie",
+    "slug": "bron-w-khoracie",
+    "category": "Broń",
+    "doc": "docs/atlas/bron-w-khoracie.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Waffenfundorte in Khorata.pdf",
+    "pages": 3,
+    "images": 12
+  },
+  {
+    "id": "073",
+    "title": "Broń w Khorinis",
+    "slug": "bron-w-khorinis",
+    "category": "Broń",
+    "doc": "docs/atlas/bron-w-khorinis.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Waffenfundorte in Khorinis.pdf",
+    "pages": 18,
+    "images": 103
+  },
+  {
+    "id": "074",
+    "title": "Broń w Patherionie",
+    "slug": "bron-w-patherionie",
+    "category": "Broń",
+    "doc": "docs/atlas/bron-w-patherionie.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Waffenfundorte in Patherion.pdf",
+    "pages": 1,
+    "images": 3
+  },
+  {
+    "id": "075",
+    "title": "Broń w Relendel",
+    "slug": "bron-w-relendel",
+    "category": "Broń",
+    "doc": "docs/atlas/bron-w-relendel.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Waffenfundorte in Relendel.pdf",
+    "pages": 10,
+    "images": 50
+  },
+  {
+    "id": "076",
+    "title": "Broń w Tugettso",
+    "slug": "bron-w-tugettso",
+    "category": "Broń",
+    "doc": "docs/atlas/bron-w-tugettso.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Waffenfundorte in Tugettso.pdf",
+    "pages": 3,
+    "images": 6
+  },
+  {
+    "id": "077",
+    "title": "Broń w Dolinie Wodnego Smoka",
+    "slug": "bron-w-dolinie-wodnego-smoka",
+    "category": "Broń",
+    "doc": "docs/atlas/bron-w-dolinie-wodnego-smoka.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Waffenfundorte Tal des Wasserdrachen.pdf",
+    "pages": 2,
+    "images": 2
+  },
+  {
+    "id": "078",
+    "title": "Broń na Trimedronie",
+    "slug": "bron-na-trimedronie",
+    "category": "Broń",
+    "doc": "docs/atlas/bron-na-trimedronie.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Waffenfundorte Trimedron.pdf",
+    "pages": 1,
+    "images": 2
+  },
+  {
+    "id": "079",
+    "title": "Broń i rośliny na wyspie piratów",
+    "slug": "bron-i-rosliny-na-wyspie-piratow",
+    "category": "Rośliny i znaleziska",
+    "doc": "docs/atlas/bron-i-rosliny-na-wyspie-piratow.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Waffenstand- und Pflanzenstandorte Pirateninsel.pdf",
+    "pages": 3,
+    "images": 16
+  },
+  {
+    "id": "080",
+    "title": "Droga do Starego Obozu w Khorinis",
+    "slug": "droga-do-starego-obozu-w-khorinis",
+    "category": "Drogi i miejsca",
+    "doc": "docs/atlas/droga-do-starego-obozu-w-khorinis.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Weg in das alte Lager in Khorinis.pdf",
+    "pages": 3,
+    "images": 6
+  },
+  {
+    "id": "081",
+    "title": "Droga do jaj topielców w Relendel",
+    "slug": "droga-do-jaj-topielcow-w-relendel",
+    "category": "Zadania",
+    "doc": "docs/atlas/droga-do-jaj-topielcow-w-relendel.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Weg Relendel Lurkereier.pdf",
+    "pages": 6,
+    "images": 6
+  },
+  {
+    "id": "082",
+    "title": "Droga do Edgora",
+    "slug": "droga-do-edgora",
+    "category": "Drogi i miejsca",
+    "doc": "docs/atlas/droga-do-edgora.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Weg zu Edgor.pdf",
+    "pages": 2,
+    "images": 4
+  },
+  {
+    "id": "083",
+    "title": "Teleport do kapliczki Beliara w Gelato",
+    "slug": "teleport-do-kapliczki-beliara-w-gelato",
+    "category": "Drogi i miejsca",
+    "doc": "docs/atlas/teleport-do-kapliczki-beliara-w-gelato.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Weg zum Teleporter  Beliarschrein Gelato.pdf",
+    "pages": 4,
+    "images": 8
+  },
+  {
+    "id": "084",
+    "title": "Droga do portalu świątyni w Gelato",
+    "slug": "droga-do-portalu-swiatyni-w-gelato",
+    "category": "Drogi i miejsca",
+    "doc": "docs/atlas/droga-do-portalu-swiatyni-w-gelato.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Weg zum Tempelportal in Gelato.pdf",
+    "pages": 13,
+    "images": 13
+  },
+  {
+    "id": "085",
+    "title": "Droga do skrzyni nad Nowym Obozem",
+    "slug": "droga-do-skrzyni-nad-nowym-obozem",
+    "category": "Drogi i miejsca",
+    "doc": "docs/atlas/droga-do-skrzyni-nad-nowym-obozem.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Weg zur Truhe oberhalb des neuen Lagers.pdf",
+    "pages": 5,
+    "images": 10
+  },
+  {
+    "id": "086",
+    "title": "Właściwości roślin i żywności",
+    "slug": "wlasciwosci-roslin-i-zywnosci",
+    "category": "Przedmioty",
+    "doc": "docs/atlas/wlasciwosci-roslin-i-zywnosci.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Werte fuer Pflanzen und Nahrungsmittel.pdf",
+    "pages": 23,
+    "images": 91
+  },
+  {
+    "id": "087",
+    "title": "Mikstury i ich zastosowanie",
+    "slug": "mikstury-i-ich-zastosowanie",
+    "category": "Przedmioty",
+    "doc": "docs/atlas/mikstury-i-ich-zastosowanie.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Werte fuer Traenke und deren Verwendung.pdf",
+    "pages": 12,
+    "images": 44
+  },
+  {
+    "id": "088",
+    "title": "Pięść trolla i kastet",
+    "slug": "piesc-trolla-i-kastet",
+    "category": "Przedmioty",
+    "doc": "docs/atlas/piesc-trolla-i-kastet.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Werte fuer Trollfaust-Schlagring.pdf",
+    "pages": 1,
+    "images": 0
+  },
+  {
+    "id": "089",
+    "title": "Ważne miejsca w Gelato",
+    "slug": "wazne-miejsca-w-gelato",
+    "category": "Drogi i miejsca",
+    "doc": "docs/atlas/wazne-miejsca-w-gelato.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Wichtige Orte in Gelato erw.pdf",
+    "pages": 15,
+    "images": 87
+  },
+  {
+    "id": "090",
+    "title": "Ważne miejsca w Patherionie",
+    "slug": "wazne-miejsca-w-patherionie",
+    "category": "Drogi i miejsca",
+    "doc": "docs/atlas/wazne-miejsca-w-patherionie.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Wichtige Orte in Patherion.pdf",
+    "pages": 6,
+    "images": 36
+  },
+  {
+    "id": "091",
+    "title": "Asasyni - ważne postacie",
+    "slug": "asasyni-wazne-postacie",
+    "category": "Postacie",
+    "doc": "docs/atlas/asasyni-wazne-postacie.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Wichtige Personen Assassinen.pdf",
+    "pages": 1,
+    "images": 0
+  },
+  {
+    "id": "092",
+    "title": "Bandyci - ważne postacie",
+    "slug": "bandyci-wazne-postacie",
+    "category": "Postacie",
+    "doc": "docs/atlas/bandyci-wazne-postacie.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Wichtige Personen Banditen.pdf",
+    "pages": 1,
+    "images": 0
+  },
+  {
+    "id": "093",
+    "title": "Twierdza Beliara - ważne postacie",
+    "slug": "twierdza-beliara-wazne-postacie",
+    "category": "Postacie",
+    "doc": "docs/atlas/twierdza-beliara-wazne-postacie.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Wichtige Personen Beliarfestung.pdf",
+    "pages": 1,
+    "images": 0
+  },
+  {
+    "id": "094",
+    "title": "Klasztor w Khorinis - ważne postacie",
+    "slug": "klasztor-w-khorinis-wazne-postacie",
+    "category": "Postacie",
+    "doc": "docs/atlas/klasztor-w-khorinis-wazne-postacie.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Wichtige Personen im Kloster Khorinis.pdf",
+    "pages": 1,
+    "images": 0
+  },
+  {
+    "id": "095",
+    "title": "Obóz na Bagnie - ważne postacie",
+    "slug": "oboz-na-bagnie-wazne-postacie",
+    "category": "Postacie",
+    "doc": "docs/atlas/oboz-na-bagnie-wazne-postacie.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Wichtige Personen im Sumpflager mit Waypoints.pdf",
+    "pages": 5,
+    "images": 9
+  },
+  {
+    "id": "096",
+    "title": "Gelato - ważne postacie",
+    "slug": "gelato-wazne-postacie",
+    "category": "Postacie",
+    "doc": "docs/atlas/gelato-wazne-postacie.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Wichtige Personen in Gelato.pdf",
+    "pages": 1,
+    "images": 0
+  },
+  {
+    "id": "097",
+    "title": "Magowie Przemiany - ważne postacie",
+    "slug": "magowie-przemiany-wazne-postacie",
+    "category": "Postacie",
+    "doc": "docs/atlas/magowie-przemiany-wazne-postacie.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Wichtige Personen Verwandlungsmagier.pdf",
+    "pages": 1,
+    "images": 0
+  },
+  {
+    "id": "098",
+    "title": "Leśny Obóz - ważne postacie",
+    "slug": "lesny-oboz-wazne-postacie",
+    "category": "Postacie",
+    "doc": "docs/atlas/lesny-oboz-wazne-postacie.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Wichtige Personen Waldlaeufer.pdf",
+    "pages": 1,
+    "images": 0
+  },
+  {
+    "id": "099",
+    "title": "Magowie Wody - ważne postacie",
+    "slug": "magowie-wody-wazne-postacie",
+    "category": "Postacie",
+    "doc": "docs/atlas/magowie-wody-wazne-postacie.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Wichtige Personen Wassermagier.pdf",
+    "pages": 2,
+    "images": 0
+  },
+  {
+    "id": "100",
+    "title": "Stary Obóz - ogłoszenia",
+    "slug": "stary-oboz-ogloszenia",
+    "category": "Zadania",
+    "doc": "docs/atlas/stary-oboz-ogloszenia.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Zettel Nebengilde Altes Lager.pdf",
+    "pages": 10,
+    "images": 10
+  },
+  {
+    "id": "101",
+    "title": "Zadania z tablicy ogłoszeń",
+    "slug": "zadania-z-tablicy-ogloszen",
+    "category": "Zadania",
+    "doc": "docs/atlas/zadania-z-tablicy-ogloszen.md",
+    "source": "Xeres PDFs/Zusatzarbeit von New Visitor/Zettelaufgaben von der Anschlagtafel.pdf",
+    "pages": 27,
+    "images": 52
+  }
+]

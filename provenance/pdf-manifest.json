@@ -1,0 +1,512 @@
+[
+  {
+    "path": "Xeres PDFs/Komplettlösung_210803.pdf",
+    "pages": 244,
+    "sha256": "5f5de9f2aa3140f3ae79298b8b990a56eb2e4d673933510b84bd41082d960177"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Absturzstellen in Tugettso.pdf",
+    "pages": 1,
+    "sha256": "c59701148ec058bf2e0ced70006251a4e1e5e6fe7fa4860f6b1f78bcf993d1fa"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Ambiente Angeln.pdf",
+    "pages": 9,
+    "sha256": "dc266bb3aa5ec25c3cb82c680a7364fcb29a5fd958e4cf69765013dbd0ecab01"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Bauplaene.pdf",
+    "pages": 18,
+    "sha256": "1e7fd9e1e75fd8c1ec601ec636a1ac5c215a83936dc175cb849255ce6f2096a1"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Besondere Itmes.pdf",
+    "pages": 38,
+    "sha256": "5ee5ca5b4f4bbc5d1d0c32b5a179d828748128fa44280dd2b230663e034c49fe"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Besondere Schriftrollen, Zettel.pdf",
+    "pages": 51,
+    "sha256": "d9f2b2210c94a134b0c0f08e28667654fc9ea43fc8f6d55ced5d467fd4be2169"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Besondere Spruchrollen.pdf",
+    "pages": 6,
+    "sha256": "d9b24d2442a371817ba7a4d602ba38efc37f180be67454fad677bf4922560ac6"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Blutkult.pdf",
+    "pages": 3,
+    "sha256": "f8c9ea05fd3a701497eddd3017392d51fa02df15bea3ac2c84894d1c93f7cad5"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Daemonenbeschwoerer in Gelato unblutiger Kampf.pdf",
+    "pages": 5,
+    "sha256": "949cec0c1b12032c7e250a701357b141b8758b8783f3f21f90c5598bb63359d9"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Das Spiel Schagby.pdf",
+    "pages": 6,
+    "sha256": "8e4fabd3274c80a7301b010c05ee5ae498b3249b335e74b3b30340882b90ce1d"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Der alte Mann des Waldes von Morgahard.pdf",
+    "pages": 13,
+    "sha256": "eac6dedf7d6bff7131f5f4bd5fd8c1c9b4dfa79d8d8f9695f77db88e89f03425"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Der Weg zu Argez in Jharkendar geaendert.pdf",
+    "pages": 3,
+    "sha256": "4180524e6ff3f8c455d46110798e449731750dbf05bdfdf781af83a773899d0e"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Dialog Brad - Drer kopflose Nick.pdf",
+    "pages": 10,
+    "sha256": "9b5664d21f665c33407f2e36ab93693cb859d385503f85e95f09b4f3b127f2fa"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Dialog Quest Parlans Feuerring mit Workaround.pdf",
+    "pages": 19,
+    "sha256": "69c189ef85bfa54ee4099c620d73b4343093cd3f9c0c9070869b8165aa314962"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Die 4 Signalfeuer.pdf",
+    "pages": 3,
+    "sha256": "912d62dce5b1d973d6adbf18ee48549d076ecfaa2b7e21551f65032619bd7f13"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Ergaenzungen zum Haendlergeschick.pdf",
+    "pages": 1,
+    "sha256": "34d05f11ab5b5d475281d71479f353630681e6e6052c81bf94f694ca60d397e6"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Fundorte der  Ornamentstuecke.pdf",
+    "pages": 3,
+    "sha256": "585880472372628cec2e4eea2fa06fb47aa63b403e61b41997e38499378427c9"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Geheimnisvolle Hoehle Plateau.pdf",
+    "pages": 3,
+    "sha256": "e6e70313c627395f3bc20e503ed49c839d932c31e79b1511b87613917a4eed25"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Gelato Eiswelt.pdf",
+    "pages": 2,
+    "sha256": "24cea1ddca27cad2a2cd60f114a54258eebe2e0027354547fa8e04c90779ba44"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Goblinplage Tugettso geaendert.pdf",
+    "pages": 25,
+    "sha256": "9a07b9bd6516df2b240e6bbad8f896867fa2ea112180928298ea1e43e3c631c4"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Guertel und andere magische Sachen.pdf",
+    "pages": 2,
+    "sha256": "4854b4583e097d1aa34af86c22ca6894de8f42c371d078182d1ff228c5c7cc6b"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Hinweise als Kampfmagier.pdf",
+    "pages": 17,
+    "sha256": "b31ca834ecfc3b1fee72b01790feaf4ad5c6f6fa653216f1e70f08bcddb34d0e"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Hochofen in der alten Mine reiner Erzrohling.pdf",
+    "pages": 3,
+    "sha256": "2c0ed3c26ab6b90cfa33e6705b6e02c85b6174f1d32e52611a16cc21d7742f14"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Insel der Zeremonie Staette - Trimedron.pdf",
+    "pages": 4,
+    "sha256": "8ef518fd93a37bf4e50e9eda26b58284bdfe5eabdffe2daaec1ae8be82a8e121"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Insel des Erfinders Cor Kolam.pdf",
+    "pages": 3,
+    "sha256": "1a49eab3a08f3c0e85aeb58140a1fd56a4f50bd9046047aecc57dc7845af16b5"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Insert Codes Xeres11022021.pdf",
+    "pages": 4,
+    "sha256": "f953e9d401ded3e49ebad3b2497158a6a8e1a933a04db29bb46f059b0bf5d9e5"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Insert Codes Xeres25032021.pdf",
+    "pages": 4,
+    "sha256": "3356d862536d563928c7c215cde7317d972f2a6fcee92f36d4a9bf37299f25f0"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Joes Quest - Behueter der Schoepfung.pdf",
+    "pages": 5,
+    "sha256": "e56791c6d066af6460218c293ffd20d2fd0a7e77f27fd8fe6d443d674915c0af"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Loesungsweg um mit Dragon zu sprechen.pdf",
+    "pages": 5,
+    "sha256": "df29814be728ac6ae2f4a24fdc8f974d6d98b1d04cccdca01586a12b9809479e"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Meine Spiestrategie fuer den Anfang.pdf",
+    "pages": 3,
+    "sha256": "d839c5c756c897ef40e4f0205d735f1f99680fda656b31fd518b6af13f80d61d"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Parlans Feuerring.pdf",
+    "pages": 18,
+    "sha256": "b09515c33117426a5d9abb550a8f72bf66e0592289e47de5e65feb759ff48e07"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Patherion Quests.pdf",
+    "pages": 42,
+    "sha256": "37bb8325bc232cfc4a5e4881212ffa676dd6c0e7912c1411dd4a98a0e7883f95"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Pennerquest - Runenzauber.pdf",
+    "pages": 42,
+    "sha256": "cb00bb71b911cda6b0649bdbabe7df79865cf5f323b5ab48b4d84b161cd68907"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Pennerquest - Vater.pdf",
+    "pages": 47,
+    "sha256": "e0ce009a62b4ea2fffb3d243dcbf78f0b01877f6fce024009f0f1b88fb37f15f"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Pennerquest Buerger von Khorata.pdf",
+    "pages": 1,
+    "sha256": "2e894e26a2ae57a86231f3eb64ff429879dbb215032a70f331624e2997c73dba"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Pennerquest Endres Verschwinden- Juliana.pdf",
+    "pages": 4,
+    "sha256": "33bdbed1ad7c1a478f5de4c1fd589f9978fe7b10441d82f57c6c236d21c4663a"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Pflanzenstandorte in Khorinis.pdf",
+    "pages": 7,
+    "sha256": "5c905c9cc1786431c5bdb961966b69fdfc74601e042f4745b15f550c7034e844"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Plattform interner Teleporter in Gelato.pdf",
+    "pages": 10,
+    "sha256": "743034bca1dc0e4081938aafb67c957c95ff638f6df4d0520b455f00dd6af625"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Preise Alchemie.pdf",
+    "pages": 1,
+    "sha256": "8d0aa24c9de87dcbb89c266d57898022ceb4669fd5371ef869dfe105e351d6ae"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Preise Jagdtrophaeen erw.pdf",
+    "pages": 2,
+    "sha256": "f2056cd9bbdf5e799292834210e942bf1ca13669f5f1326cea5d233cab10cdf4"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Preise Kurz-und Alltagswaren.pdf",
+    "pages": 1,
+    "sha256": "e2b6d19e33b9ff4a7c56f5718394a7c0882a9a18dfc3e0961f6da63bbb481783"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Preise Pflanzen und Nahrung.pdf",
+    "pages": 2,
+    "sha256": "adb7fd5a2e7aca08b7cb82ad8d76c7dce1c69f21741edd8868bb2d615cf26b86"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Preise Schmiede erw.pdf",
+    "pages": 2,
+    "sha256": "875ae9ce0d1293e12b5e66354a88bc971179ae461bf626117442e5b9227170b2"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Preise Waffen.pdf",
+    "pages": 11,
+    "sha256": "9e30b693bb2ba09df2abceabf3494b42f439da5236a359509e69475a0898de30"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Prismabenutzung bebildert.pdf",
+    "pages": 2,
+    "sha256": "5f8ea2ab93776aa1918b40f4b2f7ac8e4b256c082ab719aedc10e4c26179266d"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Pulte und Schriften.pdf",
+    "pages": 106,
+    "sha256": "446ac60e966a97629409b493e745df6cfbdaa3fd2390d780bfd506e427a2d710"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Quest relevante Orte und Pflanzenstandorte im Minental.pdf",
+    "pages": 15,
+    "sha256": "ea752365c4323d63775960f2258f305e07c9144306fc19bc632b4b05633e7876"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Quest relevante Orte und Pflanzenstandorte in Jharkendar.pdf",
+    "pages": 2,
+    "sha256": "5e1d745e80ada048ed0ab144879c973443c1b772f80aa88a24d435c2280fa2a3"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Quest relevante Orte und Pflanzenstandorte in Relendel.pdf",
+    "pages": 11,
+    "sha256": "88eca45806e534fe627130701c5a315be1630d69a207433133dc0fb4fb838e81"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Questrelevante Orte in Gelato.pdf",
+    "pages": 14,
+    "sha256": "8d4a6531d14dab347cc719602a87ca4d95a62bac392ed50593e8d8e055aaf303"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Questrelevante Orte in Khorinis.pdf",
+    "pages": 8,
+    "sha256": "0f0682773ca0a7b3546b626645947fa98e4a8a7c81da0ccc18598e8cee73a817"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Rauchen bei Abuyin.pdf",
+    "pages": 2,
+    "sha256": "8b5429fa1fb9875545e82ebadeb0994e71e4d6ba81fa105a0a5d390eb6a04db7"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Relendel Der Hofstaat.pdf",
+    "pages": 6,
+    "sha256": "e5ae525f0e79c375c5b6a7473deac3e6319921650541a288e3e7fc42fe9651f8"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Rezepte.pdf",
+    "pages": 24,
+    "sha256": "78ffb8e2043db21bb383dbe3c98512b186d49d9dc96685c21f503a6884c1ec4a"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Ringe und Amulette.pdf",
+    "pages": 4,
+    "sha256": "68de1330f556d12b4b7aad9d601ca8e991ff19f499d970ee5bd09a77cec07475"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Runen Fundorte erweitert.pdf",
+    "pages": 7,
+    "sha256": "5c539d807de7506ff582e62234453e53896d819e9778fe37725454510c4bddd4"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Spruchrollen.pdf",
+    "pages": 2,
+    "sha256": "4a00efcf2ca1dfb1dd5c42a87ed4a7e8f6c4d93a113f71b1ceaf3fc255d45b41"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Standort Hoehle Relendel Rattenquest.pdf",
+    "pages": 2,
+    "sha256": "1d85438985c02eca2e1f1b501cbb31d614024cec5678b6b4e287dd9e2a5aae6d"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Sumpfechsen Quest Anfang bebildert.pdf",
+    "pages": 14,
+    "sha256": "e11c2ed2306514af73ab721619953e378dbe43f8981e4cc4ad50547e6cb79db2"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Tugettso Die Pruefung.pdf",
+    "pages": 7,
+    "sha256": "3a37e69e58d7e02f4a200fc416d8585460d0ed9a1f88a3e5d96e754ccd561f77"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Ueberfall auf Zuris.pdf",
+    "pages": 2,
+    "sha256": "d0371aed752d0473b5fd7e3fdbaae8e499ea3f823602e1017bc75422b50151ca"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Verschiedene Wege zum Heiler in Khorata.pdf",
+    "pages": 4,
+    "sha256": "7ada70fa12fdce51353d8ad249ba4d36b77f49ed331515cf3561e01704825e38"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Verwandlungsmagier Quest Der Kopflose Nick.pdf",
+    "pages": 4,
+    "sha256": "18dfca518a785c98e9ce82fc33c1f97dad9f202129ad704b31ffebea77ba7fa8"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Verwandlungsmagier Quest Tod von Dean und Pflanzen.pdf",
+    "pages": 43,
+    "sha256": "1cc9a24f3a476efa449415d4662b85d4ac9420ce7b93cc72f3d3d1e4fb9789c7"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Verwandlungsmagier Quest Vergiftung Faice.pdf",
+    "pages": 8,
+    "sha256": "77d4a74cd570d1feb1cbaba7503efcdaa690cabf29dc2b873e26b45ecf6e37c4"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Verzehr von Pilzsuppen bzw. Fleischwanzenragout.pdf",
+    "pages": 8,
+    "sha256": "ddf404275eab6807d111d6c9988b2b4c4448ca58b6680f6699f20af3ef2035f5"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Waffen Roboterinsel.pdf",
+    "pages": 1,
+    "sha256": "589a72702d89b7c8b73b4057e395d786d3e2a716584377efaa04075900cfaaea"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Waffenfundorte im Minental, Mine unter der koeniglichen Garde.pdf",
+    "pages": 8,
+    "sha256": "c5761c4dbdbfe9a648c55614071f3afe881ae527c5bb2b702758a460935b181b"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Waffenfundorte im Minental.pdf",
+    "pages": 7,
+    "sha256": "157c6d2fe7a85bdd7b6210b71e4c9a00d0432d7dd261d4444c25ef90dee6ef17"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Waffenfundorte in Gelato.pdf",
+    "pages": 3,
+    "sha256": "20c39bf819a6b83cc2bcd8e1345b075b1020a892e9449b3fd2c2a4a2dd9e7365"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Waffenfundorte in Irdorath.pdf",
+    "pages": 2,
+    "sha256": "7bfd6585f0f1ece3c9a62222f6d3e9adbd91d8924b438ce1b3c41f61aaa87424"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Waffenfundorte in Jharkendar.pdf",
+    "pages": 11,
+    "sha256": "830f34b2c2dfb4fffb97e763e549019240e79f46e93a5e42f7aa84f91bc1922b"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Waffenfundorte in Khorata.pdf",
+    "pages": 3,
+    "sha256": "fc0206c51774e722ce0f085869d287ad65bc8bfcc74b85e2fe17e6be9faea6e6"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Waffenfundorte in Khorinis.pdf",
+    "pages": 18,
+    "sha256": "506eac2a6ce038280c7df4033461b94fcb461044d8fdf3867368fbc8c1131b4b"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Waffenfundorte in Patherion.pdf",
+    "pages": 1,
+    "sha256": "84ce0e485ff80880af6ba04c66619b8866daaf751c5a222de6b606d5306f5fd3"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Waffenfundorte in Relendel.pdf",
+    "pages": 10,
+    "sha256": "bada0acffc69201c0dfe1f3e531ac1d05118b4fad7d7592b5536d7c2655d3230"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Waffenfundorte in Tugettso.pdf",
+    "pages": 3,
+    "sha256": "36f77b290d160bbaf8d00d03c901aeafb5b935014bd1d4186932a20c946d9a95"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Waffenfundorte Tal des Wasserdrachen.pdf",
+    "pages": 2,
+    "sha256": "d837bbd8810f5ac1b2632d4e79a9fb1793157573d80a6e7000020fbbefd34a1a"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Waffenfundorte Trimedron.pdf",
+    "pages": 1,
+    "sha256": "caa2218d3a023a4246575ec3e4b0f686499fa22c7234b84930659e400055b8fd"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Waffenstand- und Pflanzenstandorte Pirateninsel.pdf",
+    "pages": 3,
+    "sha256": "90b61ea645a3b9be263e1bf4859bbeba55959b6a29bd9abc0c9b0c4ef4caf4ec"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Weg in das alte Lager in Khorinis.pdf",
+    "pages": 3,
+    "sha256": "8bcd7ad9f297bcc9518259d93275cc48ea3b2fe6e8158d049782617d2b605637"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Weg Relendel Lurkereier.pdf",
+    "pages": 6,
+    "sha256": "0409c664edc713d2676418cbb3e049f17cd729fc6850072169bf653d7b0a2a60"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Weg zu Edgor.pdf",
+    "pages": 2,
+    "sha256": "e2484ab01184013d996257c7e90fac63ac88d28363dd9988f1b67f0157b40de1"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Weg zum Teleporter  Beliarschrein Gelato.pdf",
+    "pages": 4,
+    "sha256": "8eaf8bab0eb67da23ee7413fb68c8e720a0354a6f9d664883c98dbd506714d00"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Weg zum Tempelportal in Gelato.pdf",
+    "pages": 13,
+    "sha256": "3112913449473639183b08f5cb683cee3f1cd2e756a8b12348f5516beb8a1e34"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Weg zur Truhe oberhalb des neuen Lagers.pdf",
+    "pages": 5,
+    "sha256": "ad57b809611ca11d1a54e446a4137cefb450300a66a6224bd95832447d827741"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Werte fuer Pflanzen und Nahrungsmittel.pdf",
+    "pages": 23,
+    "sha256": "79c91ba0de41d1c16354429cda0ff3510f284f56d1fafd0f84a4200c9718fa9a"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Werte fuer Traenke und deren Verwendung.pdf",
+    "pages": 12,
+    "sha256": "4211905fc8cca101c6aebd95ebc5ddfe3d7cbcf6a0d0e02d42f67cd1ebfa094d"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Werte fuer Trollfaust-Schlagring.pdf",
+    "pages": 1,
+    "sha256": "f8537840049222f097263bf8b2dc97065b78a7a115a3b672d9c822ee440cbc9f"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Wichtige Orte in Gelato erw.pdf",
+    "pages": 15,
+    "sha256": "0e92ae2301c09ede3a6ae68ecc02c8ca50ff96448af703661577a3ee0c272ab3"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Wichtige Orte in Patherion.pdf",
+    "pages": 6,
+    "sha256": "5e7b574728165273cb358c7c637fbb0212659f0c4aa716e7be754543f67b534b"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Wichtige Personen Assassinen.pdf",
+    "pages": 1,
+    "sha256": "541ab56eb9157fd5b61ce3d8389c1082c4c5f1f348b6015abf2f6a3ba2e5c7b5"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Wichtige Personen Banditen.pdf",
+    "pages": 1,
+    "sha256": "bf1129aa24fd5a622c4f1bb490f5361cd9fc184912dda4c7d32ba8e9682d231c"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Wichtige Personen Beliarfestung.pdf",
+    "pages": 1,
+    "sha256": "cd42625445e2d8e41b632ba01b6c1cab8efd81104d48a0a90056a574a1ceda0b"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Wichtige Personen im Kloster Khorinis.pdf",
+    "pages": 1,
+    "sha256": "848ef43ab62603d3ae09a77c1222cbf2dfbe667c205a0f0958fef48896b277a5"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Wichtige Personen im Sumpflager mit Waypoints.pdf",
+    "pages": 5,
+    "sha256": "18178d41d8facef8b84915b23384ea49615f667fb78ea135c19dc46d7dc20cd1"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Wichtige Personen in Gelato.pdf",
+    "pages": 1,
+    "sha256": "1e9e1a9020518849eef5c9e2dc9309f86b1238d89346d242256f306e30a53a60"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Wichtige Personen Verwandlungsmagier.pdf",
+    "pages": 1,
+    "sha256": "4d558335f66a4b3a69c0b9ec622734e98107eec1a5c82ef5530126d884971ad5"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Wichtige Personen Waldlaeufer.pdf",
+    "pages": 1,
+    "sha256": "18efd33b9d1d7d3cff7e3ec6919b9f92591d24155f81f2ca682d1a2993862ecb"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Wichtige Personen Wassermagier.pdf",
+    "pages": 2,
+    "sha256": "59ba48d2cb3adcf2bd59ae88e8b810029c56eafeeb399444a05b0970d2958113"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Zettel Nebengilde Altes Lager.pdf",
+    "pages": 10,
+    "sha256": "8fa9d071533fb3f82280126caea1da4a4a08dfdce596ed207e5858035e7d710a"
+  },
+  {
+    "path": "Xeres PDFs/Zusatzarbeit von New Visitor/Zettelaufgaben von der Anschlagtafel.pdf",
+    "pages": 27,
+    "sha256": "48cc0218d4e5357af53fe56978bfa9668ee8af7d27fa541be638d56e18d410e8"
+  }
+]

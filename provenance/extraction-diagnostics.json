@@ -1,0 +1,652 @@
+{
+  "pl": [
+    {
+      "file": "Content/Story/B_Story/B_LogEntry.d",
+      "function": "B_LogEntry",
+      "call": "Log_AddEntry",
+      "args": [
+        "topic",
+        "entry"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_LogEntry.d",
+      "function": "B_LogEntry_More",
+      "call": "Log_AddEntry",
+      "args": [
+        "topic1",
+        "entry1"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_LogEntry.d",
+      "function": "B_LogEntry_More",
+      "call": "Log_AddEntry",
+      "args": [
+        "topic2",
+        "entry2"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_LogEntry.d",
+      "function": "B_LogEntry_NMore",
+      "call": "Log_AddEntry",
+      "args": [
+        "topic1",
+        "entry1"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_LogEntry.d",
+      "function": "B_LogEntry_NMore",
+      "call": "Log_AddEntry",
+      "args": [
+        "topic2",
+        "entry2"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_LogEntry.d",
+      "function": "B_LogEntry_NMore",
+      "call": "Log_AddEntry",
+      "args": [
+        "topic3",
+        "entry3"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_LogEntry.d",
+      "function": "B_LogEntry_NS",
+      "call": "Log_AddEntry",
+      "args": [
+        "topic",
+        "entry"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_TeachPlayerTalentForeignLanguage.d",
+      "function": "B_TeachPlayerTalentForeignLanguage",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_Language",
+        "LogText_Addon_Language_1"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_TeachPlayerTalentForeignLanguage.d",
+      "function": "B_TeachPlayerTalentForeignLanguage",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_Language",
+        "LogText_Addon_Language_2"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_TeachPlayerTalentForeignLanguage.d",
+      "function": "B_TeachPlayerTalentForeignLanguage",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_Language",
+        "LogText_Addon_Language_3"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_TeachPlayerTalentRunes.d",
+      "function": "B_TeachPlayerTalentRunes",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_TalentRunes",
+        "Log_Text_Addon_TalentRune_Whirlwind"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_TeachPlayerTalentRunes.d",
+      "function": "B_TeachPlayerTalentRunes",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_TalentRunes",
+        "Log_Text_Addon_TalentRune_Waterfist"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_TeachPlayerTalentRunes.d",
+      "function": "B_TeachPlayerTalentRunes",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_TalentRunes",
+        "Log_Text_Addon_TalentRune_Icelance"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_TeachPlayerTalentRunes.d",
+      "function": "B_TeachPlayerTalentRunes",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_TalentRunes",
+        "Log_Text_Addon_TalentRune_Geyser"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_TeachPlayerTalentRunes.d",
+      "function": "B_TeachPlayerTalentRunes",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_TalentRunes",
+        "Log_Text_Addon_TalentRune_Thunderstorm"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_TeachPlayerTalentRunes.d",
+      "function": "B_TeachPlayerTalentRunes",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_TalentRunes",
+        "Log_Text_Addon_TalentRune_Zerfleischen"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_TeachPlayerTalentWispDetector.d",
+      "function": "B_TeachPlayerTalentWispDetector",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_WispDetector",
+        "LogText_Addon_WispLearned"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_TeachPlayerTalentWispDetector.d",
+      "function": "B_TeachPlayerTalentWispDetector",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_WispDetector",
+        "LogText_Addon_WispLearned_FF"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_TeachPlayerTalentWispDetector.d",
+      "function": "B_TeachPlayerTalentWispDetector",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_WispDetector",
+        "LogText_Addon_WispLearned_NONE"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_TeachPlayerTalentWispDetector.d",
+      "function": "B_TeachPlayerTalentWispDetector",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_WispDetector",
+        "LogText_Addon_WispLearned_RUNE"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_TeachPlayerTalentWispDetector.d",
+      "function": "B_TeachPlayerTalentWispDetector",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_WispDetector",
+        "LogText_Addon_WispLearned_MAGIC"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_TeachPlayerTalentWispDetector.d",
+      "function": "B_TeachPlayerTalentWispDetector",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_WispDetector",
+        "LogText_Addon_WispLearned_FOOD"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_TeachPlayerTalentWispDetector.d",
+      "function": "B_TeachPlayerTalentWispDetector",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_WispDetector",
+        "LogText_Addon_WispLearned_POTIONS"
+      ]
+    },
+    {
+      "file": "Content/Story/Dialog_Mobsis/Anschlagtafel_Khorinis.d",
+      "function": "PC_Anschlagtafel_Khorinis_Baltram_Info",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_MOD_ANSCHLAGTAFEL",
+        "Anschlagtafel_Khorinis_Text"
+      ]
+    },
+    {
+      "file": "Content/Story/Dialog_Mobsis/Anschlagtafel_Khorinis.d",
+      "function": "PC_Anschlagtafel_Khorinis_Bosper_Info",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_MOD_ANSCHLAGTAFEL",
+        "Anschlagtafel_Khorinis_Text"
+      ]
+    },
+    {
+      "file": "Content/Story/Dialog_Mobsis/Anschlagtafel_Khorinis.d",
+      "function": "PC_Anschlagtafel_Khorinis_Constantino_Info",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_MOD_ANSCHLAGTAFEL",
+        "Anschlagtafel_Khorinis_Text"
+      ]
+    },
+    {
+      "file": "Content/Story/Dialog_Mobsis/Anschlagtafel_Khorinis.d",
+      "function": "PC_Anschlagtafel_Khorinis_Hakon_Info",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_MOD_ANSCHLAGTAFEL",
+        "Anschlagtafel_Khorinis_Text"
+      ]
+    },
+    {
+      "file": "Content/Story/Dialog_Mobsis/Anschlagtafel_Khorinis.d",
+      "function": "PC_Anschlagtafel_Khorinis_Harad_Info",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_MOD_ANSCHLAGTAFEL",
+        "Anschlagtafel_Khorinis_Text"
+      ]
+    },
+    {
+      "file": "Content/Story/Dialog_Mobsis/Anschlagtafel_Khorinis.d",
+      "function": "PC_Anschlagtafel_Khorinis_Ignaz_Info",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_MOD_ANSCHLAGTAFEL",
+        "Anschlagtafel_Khorinis_Text"
+      ]
+    },
+    {
+      "file": "Content/Story/Dialog_Mobsis/Anschlagtafel_Khorinis.d",
+      "function": "PC_Anschlagtafel_Khorinis_Jora_Info",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_MOD_ANSCHLAGTAFEL",
+        "Anschlagtafel_Khorinis_Text"
+      ]
+    },
+    {
+      "file": "Content/Story/Dialog_Mobsis/Anschlagtafel_Khorinis.d",
+      "function": "PC_Anschlagtafel_Khorinis_Lobart_Info",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_MOD_ANSCHLAGTAFEL",
+        "Anschlagtafel_Khorinis_Text"
+      ]
+    },
+    {
+      "file": "Content/Story/Dialog_Mobsis/Anschlagtafel_Khorinis.d",
+      "function": "PC_Anschlagtafel_Khorinis_Lutero_Info",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_MOD_ANSCHLAGTAFEL",
+        "Anschlagtafel_Khorinis_Text"
+      ]
+    },
+    {
+      "file": "Content/Story/Dialog_Mobsis/Anschlagtafel_Khorinis.d",
+      "function": "PC_Anschlagtafel_Khorinis_Thorben_Info",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_MOD_ANSCHLAGTAFEL",
+        "Anschlagtafel_Khorinis_Text"
+      ]
+    },
+    {
+      "file": "Content/Story/Dialog_Mobsis/Anschlagtafel_Khorinis.d",
+      "function": "PC_Anschlagtafel_Khorinis_Zuris_Info",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_MOD_ANSCHLAGTAFEL",
+        "Anschlagtafel_Khorinis_Text"
+      ]
+    }
+  ],
+  "de": [
+    {
+      "file": "Content/Story/B_Story/B_LogEntry.d",
+      "function": "B_LogEntry",
+      "call": "Log_AddEntry",
+      "args": [
+        "topic",
+        "entry"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_LogEntry.d",
+      "function": "B_LogEntry_More",
+      "call": "Log_AddEntry",
+      "args": [
+        "topic1",
+        "entry1"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_LogEntry.d",
+      "function": "B_LogEntry_More",
+      "call": "Log_AddEntry",
+      "args": [
+        "topic2",
+        "entry2"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_LogEntry.d",
+      "function": "B_LogEntry_NMore",
+      "call": "Log_AddEntry",
+      "args": [
+        "topic1",
+        "entry1"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_LogEntry.d",
+      "function": "B_LogEntry_NMore",
+      "call": "Log_AddEntry",
+      "args": [
+        "topic2",
+        "entry2"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_LogEntry.d",
+      "function": "B_LogEntry_NMore",
+      "call": "Log_AddEntry",
+      "args": [
+        "topic3",
+        "entry3"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_LogEntry.d",
+      "function": "B_LogEntry_NS",
+      "call": "Log_AddEntry",
+      "args": [
+        "topic",
+        "entry"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_TeachPlayerTalentForeignLanguage.d",
+      "function": "B_TeachPlayerTalentForeignLanguage",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_Language",
+        "LogText_Addon_Language_1"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_TeachPlayerTalentForeignLanguage.d",
+      "function": "B_TeachPlayerTalentForeignLanguage",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_Language",
+        "LogText_Addon_Language_2"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_TeachPlayerTalentForeignLanguage.d",
+      "function": "B_TeachPlayerTalentForeignLanguage",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_Language",
+        "LogText_Addon_Language_3"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_TeachPlayerTalentRunes.d",
+      "function": "B_TeachPlayerTalentRunes",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_TalentRunes",
+        "Log_Text_Addon_TalentRune_Whirlwind"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_TeachPlayerTalentRunes.d",
+      "function": "B_TeachPlayerTalentRunes",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_TalentRunes",
+        "Log_Text_Addon_TalentRune_Waterfist"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_TeachPlayerTalentRunes.d",
+      "function": "B_TeachPlayerTalentRunes",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_TalentRunes",
+        "Log_Text_Addon_TalentRune_Icelance"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_TeachPlayerTalentRunes.d",
+      "function": "B_TeachPlayerTalentRunes",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_TalentRunes",
+        "Log_Text_Addon_TalentRune_Geyser"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_TeachPlayerTalentRunes.d",
+      "function": "B_TeachPlayerTalentRunes",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_TalentRunes",
+        "Log_Text_Addon_TalentRune_Thunderstorm"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_TeachPlayerTalentRunes.d",
+      "function": "B_TeachPlayerTalentRunes",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_TalentRunes",
+        "Log_Text_Addon_TalentRune_Zerfleischen"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_TeachPlayerTalentWispDetector.d",
+      "function": "B_TeachPlayerTalentWispDetector",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_WispDetector",
+        "LogText_Addon_WispLearned"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_TeachPlayerTalentWispDetector.d",
+      "function": "B_TeachPlayerTalentWispDetector",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_WispDetector",
+        "LogText_Addon_WispLearned_FF"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_TeachPlayerTalentWispDetector.d",
+      "function": "B_TeachPlayerTalentWispDetector",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_WispDetector",
+        "LogText_Addon_WispLearned_NONE"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_TeachPlayerTalentWispDetector.d",
+      "function": "B_TeachPlayerTalentWispDetector",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_WispDetector",
+        "LogText_Addon_WispLearned_RUNE"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_TeachPlayerTalentWispDetector.d",
+      "function": "B_TeachPlayerTalentWispDetector",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_WispDetector",
+        "LogText_Addon_WispLearned_MAGIC"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_TeachPlayerTalentWispDetector.d",
+      "function": "B_TeachPlayerTalentWispDetector",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_WispDetector",
+        "LogText_Addon_WispLearned_FOOD"
+      ]
+    },
+    {
+      "file": "Content/Story/B_Story/B_TeachPlayerTalentWispDetector.d",
+      "function": "B_TeachPlayerTalentWispDetector",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_WispDetector",
+        "LogText_Addon_WispLearned_POTIONS"
+      ]
+    },
+    {
+      "file": "Content/Story/Dialog_Mobsis/Anschlagtafel_Khorinis.d",
+      "function": "PC_Anschlagtafel_Khorinis_Baltram_Info",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_MOD_ANSCHLAGTAFEL",
+        "Anschlagtafel_Khorinis_Text"
+      ]
+    },
+    {
+      "file": "Content/Story/Dialog_Mobsis/Anschlagtafel_Khorinis.d",
+      "function": "PC_Anschlagtafel_Khorinis_Bosper_Info",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_MOD_ANSCHLAGTAFEL",
+        "Anschlagtafel_Khorinis_Text"
+      ]
+    },
+    {
+      "file": "Content/Story/Dialog_Mobsis/Anschlagtafel_Khorinis.d",
+      "function": "PC_Anschlagtafel_Khorinis_Constantino_Info",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_MOD_ANSCHLAGTAFEL",
+        "Anschlagtafel_Khorinis_Text"
+      ]
+    },
+    {
+      "file": "Content/Story/Dialog_Mobsis/Anschlagtafel_Khorinis.d",
+      "function": "PC_Anschlagtafel_Khorinis_Hakon_Info",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_MOD_ANSCHLAGTAFEL",
+        "Anschlagtafel_Khorinis_Text"
+      ]
+    },
+    {
+      "file": "Content/Story/Dialog_Mobsis/Anschlagtafel_Khorinis.d",
+      "function": "PC_Anschlagtafel_Khorinis_Harad_Info",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_MOD_ANSCHLAGTAFEL",
+        "Anschlagtafel_Khorinis_Text"
+      ]
+    },
+    {
+      "file": "Content/Story/Dialog_Mobsis/Anschlagtafel_Khorinis.d",
+      "function": "PC_Anschlagtafel_Khorinis_Ignaz_Info",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_MOD_ANSCHLAGTAFEL",
+        "Anschlagtafel_Khorinis_Text"
+      ]
+    },
+    {
+      "file": "Content/Story/Dialog_Mobsis/Anschlagtafel_Khorinis.d",
+      "function": "PC_Anschlagtafel_Khorinis_Jora_Info",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_MOD_ANSCHLAGTAFEL",
+        "Anschlagtafel_Khorinis_Text"
+      ]
+    },
+    {
+      "file": "Content/Story/Dialog_Mobsis/Anschlagtafel_Khorinis.d",
+      "function": "PC_Anschlagtafel_Khorinis_Lobart_Info",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_MOD_ANSCHLAGTAFEL",
+        "Anschlagtafel_Khorinis_Text"
+      ]
+    },
+    {
+      "file": "Content/Story/Dialog_Mobsis/Anschlagtafel_Khorinis.d",
+      "function": "PC_Anschlagtafel_Khorinis_Lutero_Info",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_MOD_ANSCHLAGTAFEL",
+        "Anschlagtafel_Khorinis_Text"
+      ]
+    },
+    {
+      "file": "Content/Story/Dialog_Mobsis/Anschlagtafel_Khorinis.d",
+      "function": "PC_Anschlagtafel_Khorinis_Thorben_Info",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_MOD_ANSCHLAGTAFEL",
+        "Anschlagtafel_Khorinis_Text"
+      ]
+    },
+    {
+      "file": "Content/Story/Dialog_Mobsis/Anschlagtafel_Khorinis.d",
+      "function": "PC_Anschlagtafel_Khorinis_Zuris_Info",
+      "call": "B_LogEntry",
+      "args": [
+        "TOPIC_MOD_ANSCHLAGTAFEL",
+        "Anschlagtafel_Khorinis_Text"
+      ]
+    }
+  ],
+  "unpairedPL": [
+    "ITAT_TROLLHOEHLEFUR",
+    "ITAT_TROLLHOEHLEFUR_REIN",
+    "ITAT_TROLLHOEHLEFUR_FEUER",
+    "SNAPPERLEDERRUESTUNG",
+    "ERZRUESTUNG",
+    "ITAR_SCHATTENLAEUFER",
+    "TOPIC_MOD_FAULERJAEGER",
+    "TOPIC_MOD_LEHRER_SOLDNER",
+    "TOPIC_MOD_HAENDLER_WASSERMAGIER",
+    "TOPIC_MOD_BUERGER",
+    "TOPIC_MOD_SKIP_VORRAETE",
+    "TOPIC_MOD_SOELDNER",
+    "TOPIC_MOD_TORLOF_NEUERANWAERTER",
+    "LURKER_HOEHLE",
+    "SKELETON_ANFUEHRER"
+  ],
+  "unpairedDE": [
+    "ITAT_TROLLHÖHLEFUR",
+    "ITAT_TROLLHÖHLEFUR_REIN",
+    "ITAT_TROLLHÖHLEFUR_FEUER",
+    "SNAPPERLEDERRÜSTUNG",
+    "ERZRÜSTUNG",
+    "ITAR_SCHATTENLÄUFER",
+    "TOPIC_MOD_FAULERJÄGER",
+    "TOPIC_MOD_LEHRER_SÖLDNER",
+    "TOPIC_MOD_HÄNDLER_WASSERMAGIER",
+    "TOPIC_MOD_BÜRGER",
+    "TOPIC_MOD_SKIP_VORRÄTE",
+    "TOPIC_MOD_SÖLDNER",
+    "TOPIC_MOD_TORLOF_NEUERANWÄRTER",
+    "LURKER_HÖHLE",
+    "SKELETON_ANFÜHRER"
+  ]
+}

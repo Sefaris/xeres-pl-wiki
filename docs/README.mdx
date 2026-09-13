@@ -1,0 +1,60 @@
+---
+title: "Powrót Xeresa — polska wiki"
+description: "Polska solucja do Powrotu Xeresa: sześć rozdziałów, gildie, zadania poboczne, mapy i poradniki."
+slug: /
+id: index
+hide_title: true
+hide_table_of_contents: true
+---
+
+import {HomeHeader, QuickLinks, ChapterLinks} from '@site/src/components/Wiki';
+
+<HomeHeader title="Powrót Xeresa — solucja" />
+
+<div className="home-readme">
+
+Solucja prowadzi przez sześć rozdziałów, główne i poboczne gildie oraz zadania w Khorinis, Górniczej Dolinie, Relendel i pozostałych krainach. Zawiera spoilery, warianty wyborów i opisane w źródłach obejścia błędów.
+
+Nazwy zadań, postaci i przedmiotów sprawdzamy w niemieckich skryptach, a następnie odnajdujemy ich polskie odpowiedniki po identyfikatorach. [Słownik nazw](/slownik/) pomaga także czytać niemieckie napisy na mapach i zrzutach z gry.
+
+</div>
+
+<QuickLinks />
+
+## Rozdziały {#rozdzialy}
+
+<ChapterLinks chapters={[
+  {title: 'Rozdział I', text: 'Początek, obywatelstwo i wybór gildii', url: '/solucja/rozdzial-1/'},
+  {title: 'Rozdział II', text: 'Poszukiwania i rozwój gildii', url: '/solucja/rozdzial-2/'},
+  {title: 'Rozdział III', text: 'Nowe krainy i kolejne próby', url: '/solucja/rozdzial-3/'},
+  {title: 'Rozdział IV', text: 'Uriziel i postępy gildii', url: '/solucja/rozdzial-4/'},
+  {title: 'Rozdział V', text: 'Przygotowania do wyprawy', url: '/solucja/rozdzial-5/'},
+  {title: 'Rozdział VI', text: 'Starcie z Xeresem', url: '/solucja/rozdzial-6/'}
+]} />
+
+## Atlas i poradniki {#atlas-i-poradniki}
+
+[Atlas dodatków](/atlas/) zawiera opisy dróg, mapy, lokalizacje broni i roślin, zadania uzupełniające, zestawienia cen oraz parametry wyposażenia. Przy każdej stronie zachowano oryginalny niemiecki PDF; ilustracje można powiększać.
+
+## Autorzy {#autorzy}
+
+**Twórcy modyfikacji:** Teutonic Team.
+
+**Niemiecka solucja:** Iv0r0niC, Permagothiczocker1, IceDancer i Raziel. Autorzy dziękują za pomoc oraz zapisy gry osobom: neotrx, TentarrTharkun, New Visitor, Gregox, axon i Roland54.
+
+**Dodatki, mapy i ilustracje:** New Visitor. Polskie nazwy pochodzą z dostarczonych skryptów polskiej wersji moda.
+
+## Jak edytować wiki {#jak-edytowac-wiki}
+
+Drobne poprawki możesz zgłosić bezpośrednio w przeglądarce:
+
+1. Na podstronie wiki kliknij **Materiał źródłowy**. Otworzy się plik tej strony na GitHubie.
+2. Zaloguj się na GitHubie i kliknij **ikonę ołówka**. Jeśli GitHub poprosi o utworzenie forka, utwórz własną kopię repozytorium.
+3. Popraw treść i zapisz zmiany z krótkim opisem na osobnej gałęzi.
+4. Utwórz **Pull Request** do repozytorium wiki. Napisz, co zmieniasz i dlaczego; opiekunowie sprawdzą zgłoszenie.
+
+Zachowuj układ dokumentu i identyfikatory nagłówków, np. `{#nazwa-zadania}`, aby linki do zadań nadal działały.
+
+Błąd lub brakującą informację możesz też zgłosić na [Discordzie Sefaris](https://discord.gg/9EVFJv5Uyf).
+
+Instrukcja pracy lokalnej znajduje się w README repozytorium. Zakres materiałów i zasady porównywania wersji opisano na stronie [o wiki i źródłach](/poradnik/o-wiki/).

@@ -1,0 +1,27 @@
+{
+  "date": "2026-09-13",
+  "pnpmCheck": "passed",
+  "tocTestsPassed": 5,
+  "contentDocuments": 163,
+  "htmlPagesIncluding404": 164,
+  "localLinksChecked": 23753,
+  "externalLinkAttributesChecked": 820,
+  "githubSourceLinksChecked": 163,
+  "searchEntriesChecked": 5633,
+  "pdfCopiesWithMatchingSHA256": 102,
+  "sourcePdfPages": 1212,
+  "atlasAdditions": 101,
+  "metadataAnchorAndAdmonitionErrors": 0,
+  "browserChecks": [
+    "Desktop home, navigation and article layout",
+    "390 px mobile navigation and table horizontal scrolling without body overflow",
+    "Polish quest search and navigation to Bezgłowy Nick",
+    "German item search Gürtel der Bewährung points directly to Pas Próby, #itbe_bewaehrung",
+    "Active final table-of-contents heading at the real page bottom",
+    "Gelato map with labels, image preview, close button and Escape",
+    "PDF resource returns HTTP 200 application/pdf",
+    "No captured browser console errors in the completed checks"
+  ],
+  "publication": "Not published; prepared locally for the owner",
+  "illustrationLanguage": "Original German screenshots retained; surrounding descriptions and recipe explanations are Polish"
+}

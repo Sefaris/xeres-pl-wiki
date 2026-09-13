@@ -1,0 +1,7615 @@
+[
+  {
+    "title": "Inhaltsverzeichnis",
+    "page": 2,
+    "parents": [],
+    "top": 773.189
+  },
+  {
+    "title": "XERES RÜCKEHR (1.06) Infosammlung",
+    "page": 18,
+    "parents": [],
+    "top": 773.189
+  },
+  {
+    "title": "Allgemeine Informationen",
+    "page": 18,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung"
+    ],
+    "top": 679.589
+  },
+  {
+    "title": "Lernpunkte kosten bzw. Lernpunktesystem",
+    "page": 18,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Allgemeine Informationen"
+    ],
+    "top": 648.039
+  },
+  {
+    "title": "Krankheit und Vergiftung",
+    "page": 18,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Allgemeine Informationen"
+    ],
+    "top": 240.739
+  },
+  {
+    "title": "Gesinnung",
+    "page": 19,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Allgemeine Informationen"
+    ],
+    "top": 631.789
+  },
+  {
+    "title": "Beten",
+    "page": 19,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Allgemeine Informationen"
+    ],
+    "top": 217.489
+  },
+  {
+    "title": "Am Innosschrein:",
+    "page": 19,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Allgemeine Informationen",
+      "Beten"
+    ],
+    "top": 189.289
+  },
+  {
+    "title": "Am Adanosschrein:",
+    "page": 20,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Allgemeine Informationen",
+      "Beten"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Am Beliarschrein:",
+    "page": 20,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Allgemeine Informationen",
+      "Beten"
+    ],
+    "top": 487.839
+  },
+  {
+    "title": "Feilschen bzw. Handelsgeschick:",
+    "page": 20,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Allgemeine Informationen"
+    ],
+    "top": 418.639
+  },
+  {
+    "title": "Für den Anfang eines Spiels (bzw. später) Waffenfundorte der einzelnen Xeres Gebiete",
+    "page": 20,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Allgemeine Informationen"
+    ],
+    "top": 176.839
+  },
+  {
+    "title": "Nebengilden Bedingungen und Ansprechpartner:",
+    "page": 21,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung"
+    ],
+    "top": 569.589
+  },
+  {
+    "title": "Altes Lager",
+    "page": 21,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Nebengilden Bedingungen und Ansprechpartner:"
+    ],
+    "top": 481.389
+  },
+  {
+    "title": "Assassinen",
+    "page": 21,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Nebengilden Bedingungen und Ansprechpartner:"
+    ],
+    "top": 405.089
+  },
+  {
+    "title": "Banditen",
+    "page": 21,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Nebengilden Bedingungen und Ansprechpartner:"
+    ],
+    "top": 312.239
+  },
+  {
+    "title": "Diebe",
+    "page": 21,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Nebengilden Bedingungen und Ansprechpartner:"
+    ],
+    "top": 219.389
+  },
+  {
+    "title": "Jäger",
+    "page": 21,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Nebengilden Bedingungen und Ansprechpartner:"
+    ],
+    "top": 143.089
+  },
+  {
+    "title": "Königliche Garde",
+    "page": 22,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Nebengilden Bedingungen und Ansprechpartner:"
+    ],
+    "top": 754.639
+  },
+  {
+    "title": "Piraten",
+    "page": 22,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Nebengilden Bedingungen und Ansprechpartner:"
+    ],
+    "top": 678.339
+  },
+  {
+    "title": "Sumpflager",
+    "page": 22,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Nebengilden Bedingungen und Ansprechpartner:"
+    ],
+    "top": 602.039
+  },
+  {
+    "title": "Verwandlungsmagier",
+    "page": 22,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Nebengilden Bedingungen und Ansprechpartner:"
+    ],
+    "top": 525.739
+  },
+  {
+    "title": "Fundorte wichtiger Dinge:",
+    "page": 22,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung"
+    ],
+    "top": 446.439
+  },
+  {
+    "title": "Teleportrunen",
+    "page": 22,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Fundorte wichtiger Dinge:"
+    ],
+    "top": 414.889
+  },
+  {
+    "title": "Beliaraltäre",
+    "page": 23,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Fundorte wichtiger Dinge:"
+    ],
+    "top": 631.789
+  },
+  {
+    "title": "Die 6 Cromaninbücher",
+    "page": 23,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Fundorte wichtiger Dinge:"
+    ],
+    "top": 363.889
+  },
+  {
+    "title": "Die Plakate mit Steckbrief (Quest „Das große Schweigen“):",
+    "page": 24,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Fundorte wichtiger Dinge:"
+    ],
+    "top": 533.689
+  },
+  {
+    "title": "Händler für Trophäen für das ULU MULU:",
+    "page": 24,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Fundorte wichtiger Dinge:"
+    ],
+    "top": 381.639
+  },
+  {
+    "title": "Gildenunabhängige Lehrer:",
+    "page": 24,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung"
+    ],
+    "top": 276.239
+  },
+  {
+    "title": "Stärke:",
+    "page": 24,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Gildenunabhängige Lehrer:"
+    ],
+    "top": 244.689
+  },
+  {
+    "title": "Geschick:",
+    "page": 24,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Gildenunabhängige Lehrer:"
+    ],
+    "top": 191.939
+  },
+  {
+    "title": "Mana:",
+    "page": 24,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Gildenunabhängige Lehrer:"
+    ],
+    "top": 139.189
+  },
+  {
+    "title": "Ein- und Zweihandkampf",
+    "page": 25,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Gildenunabhängige Lehrer:"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Bogen:",
+    "page": 25,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Gildenunabhängige Lehrer:"
+    ],
+    "top": 715.889
+  },
+  {
+    "title": "Armbrust:",
+    "page": 25,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Gildenunabhängige Lehrer:"
+    ],
+    "top": 646.589
+  },
+  {
+    "title": "Jagttalente:",
+    "page": 25,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Gildenunabhängige Lehrer:"
+    ],
+    "top": 560.739
+  },
+  {
+    "title": "Diebestalente:",
+    "page": 25,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Gildenunabhängige Lehrer:"
+    ],
+    "top": 425.239
+  },
+  {
+    "title": "Alchemie:",
+    "page": 25,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Gildenunabhängige Lehrer:"
+    ],
+    "top": 273.189
+  },
+  {
+    "title": "Spezielle Talente:",
+    "page": 26,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Gildenunabhängige Lehrer:"
+    ],
+    "top": 565.339
+  },
+  {
+    "title": "Lehrer für Magiekreise und Runenherstellung",
+    "page": 27,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Gildenunabhängige Lehrer:"
+    ],
+    "top": 631.789
+  },
+  {
+    "title": "Paladin:",
+    "page": 27,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Gildenunabhängige Lehrer:",
+      "Lehrer für Magiekreise und Runenherstellung"
+    ],
+    "top": 603.589
+  },
+  {
+    "title": "Wassermagier",
+    "page": 27,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Gildenunabhängige Lehrer:",
+      "Lehrer für Magiekreise und Runenherstellung"
+    ],
+    "top": 448.189
+  },
+  {
+    "title": "Feuernovize/Magier",
+    "page": 27,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Gildenunabhängige Lehrer:",
+      "Lehrer für Magiekreise und Runenherstellung"
+    ],
+    "top": 372.989
+  },
+  {
+    "title": "Schwarzmagier:",
+    "page": 27,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Gildenunabhängige Lehrer:",
+      "Lehrer für Magiekreise und Runenherstellung"
+    ],
+    "top": 234.139
+  },
+  {
+    "title": "Verwandlungsmagier",
+    "page": 28,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Gildenunabhängige Lehrer:",
+      "Lehrer für Magiekreise und Runenherstellung"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Gelato",
+    "page": 28,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Gildenunabhängige Lehrer:",
+      "Lehrer für Magiekreise und Runenherstellung"
+    ],
+    "top": 733.539
+  },
+  {
+    "title": "Zusatzarbeit von New Visitor",
+    "page": 29,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung"
+    ],
+    "top": 775.189
+  },
+  {
+    "title": "Eigenes Teleportsystem in Gelato",
+    "page": 29,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Zusatzarbeit von New Visitor"
+    ],
+    "top": 739.189
+  },
+  {
+    "title": "Weg zum Beliarschrein in Gelato",
+    "page": 29,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Zusatzarbeit von New Visitor"
+    ],
+    "top": 686.439
+  },
+  {
+    "title": "Questrelevante Orte und Pflanzenstandorte",
+    "page": 29,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Zusatzarbeit von New Visitor"
+    ],
+    "top": 633.689
+  },
+  {
+    "title": "Questrelevante Orte",
+    "page": 29,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Zusatzarbeit von New Visitor"
+    ],
+    "top": 321.389
+  },
+  {
+    "title": "Besonderes",
+    "page": 29,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Zusatzarbeit von New Visitor"
+    ],
+    "top": 125.139
+  },
+  {
+    "title": "Preise",
+    "page": 30,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Zusatzarbeit von New Visitor"
+    ],
+    "top": 646.989
+  },
+  {
+    "title": "Besondere Hinweise zu einigen kniffligen Quests usw.",
+    "page": 30,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Zusatzarbeit von New Visitor"
+    ],
+    "top": 500.389
+  },
+  {
+    "title": "Interaktives Spiel Schagby im Spiel Xeres Rückkehr",
+    "page": 31,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Zusatzarbeit von New Visitor"
+    ],
+    "top": 681.389
+  },
+  {
+    "title": "Spezielle Ausrüstungsgegenstände:",
+    "page": 32,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Set der Ehre:",
+    "page": 32,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Spezielle Ausrüstungsgegenstände:"
+    ],
+    "top": 753.639
+  },
+  {
+    "title": "Set: Gewalt des Kämpfers:",
+    "page": 32,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Spezielle Ausrüstungsgegenstände:"
+    ],
+    "top": 441.189
+  },
+  {
+    "title": "Set: Gewandheit des Schützen:",
+    "page": 32,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Spezielle Ausrüstungsgegenstände:"
+    ],
+    "top": 228.039
+  },
+  {
+    "title": "Set: Adanos‘ Gleichgewicht:",
+    "page": 33,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Spezielle Ausrüstungsgegenstände:"
+    ],
+    "top": 714.539
+  },
+  {
+    "title": "Set: Wolfsbündnis:",
+    "page": 33,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Spezielle Ausrüstungsgegenstände:"
+    ],
+    "top": 468.289
+  },
+  {
+    "title": "Ringe und Amulette",
+    "page": 33,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Spezielle Ausrüstungsgegenstände:"
+    ],
+    "top": 238.589
+  },
+  {
+    "title": "Gürtel und andere magische Sachen",
+    "page": 33,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Spezielle Ausrüstungsgegenstände:"
+    ],
+    "top": 185.839
+  },
+  {
+    "title": "Baupläne: Verbesserte Erzschwerter",
+    "page": 34,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Spezielle Ausrüstungsgegenstände:"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Schläfermaske:",
+    "page": 34,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Spezielle Ausrüstungsgegenstände:"
+    ],
+    "top": 538.939
+  },
+  {
+    "title": "Drachensnapperbogen:",
+    "page": 34,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Spezielle Ausrüstungsgegenstände:"
+    ],
+    "top": 403.439
+  },
+  {
+    "title": "Geisterbogen:",
+    "page": 35,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Spezielle Ausrüstungsgegenstände:"
+    ],
+    "top": 738.089
+  },
+  {
+    "title": "Geisterrüstung",
+    "page": 35,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Spezielle Ausrüstungsgegenstände:"
+    ],
+    "top": 579.039
+  },
+  {
+    "title": "Runen- Fundorte:",
+    "page": 35,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung"
+    ],
+    "top": 343.789
+  },
+  {
+    "title": "Feuerball (Kreis 2):",
+    "page": 35,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Runen- Fundorte:"
+    ],
+    "top": 239.039
+  },
+  {
+    "title": "Leichte Wunden Heilen (Kreis 1):",
+    "page": 36,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Runen- Fundorte:"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Mittlere Wunden Heilen (Kreis 3):",
+    "page": 36,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Runen- Fundorte:"
+    ],
+    "top": 715.889
+  },
+  {
+    "title": "Eispfeil (Kreis 2):",
+    "page": 36,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Runen- Fundorte:"
+    ],
+    "top": 663.139
+  },
+  {
+    "title": "Feuerpfeil (Kreis 1):",
+    "page": 36,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Runen- Fundorte:"
+    ],
+    "top": 593.839
+  },
+  {
+    "title": "Wasserfaust (Kreis 4)",
+    "page": 36,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Runen- Fundorte:"
+    ],
+    "top": 507.989
+  },
+  {
+    "title": "Großer Feuerball (Kreis 4) und großer Feuersturm (Kreis 5)",
+    "page": 36,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Runen- Fundorte:"
+    ],
+    "top": 422.139
+  },
+  {
+    "title": "Untoter Sumpfhai beschwören (Kreis 2)",
+    "page": 36,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung",
+      "Runen- Fundorte:"
+    ],
+    "top": 329.289
+  },
+  {
+    "title": "Respawn:",
+    "page": 36,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung"
+    ],
+    "top": 256.989
+  },
+  {
+    "title": "Erol:",
+    "page": 37,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Der Gebrauch von Herzen, Gebrauch wie Rune oder Spruchrolle",
+    "page": 37,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung"
+    ],
+    "top": 710.539
+  },
+  {
+    "title": "Fähigkeit von Verwandlungsmagier mit Tieren reden",
+    "page": 37,
+    "parents": [
+      "XERES RÜCKEHR (1.06) Infosammlung"
+    ],
+    "top": 496.839
+  },
+  {
+    "title": "Kapitel 1",
+    "page": 38,
+    "parents": [],
+    "top": 773.189
+  },
+  {
+    "title": "Hauptaufgaben und zugehörige Nebenaufgaben",
+    "page": 38,
+    "parents": [
+      "Kapitel 1"
+    ],
+    "top": 736.239
+  },
+  {
+    "title": "SCHLÄFERTEMPEL",
+    "page": 38,
+    "parents": [
+      "Kapitel 1",
+      "Hauptaufgaben und zugehörige Nebenaufgaben"
+    ],
+    "top": 704.689
+  },
+  {
+    "title": "Der Anfang:",
+    "page": 38,
+    "parents": [
+      "Kapitel 1",
+      "Hauptaufgaben und zugehörige Nebenaufgaben",
+      "SCHLÄFERTEMPEL"
+    ],
+    "top": 676.489
+  },
+  {
+    "title": "KHORINIS",
+    "page": 38,
+    "parents": [
+      "Kapitel 1",
+      "Hauptaufgaben und zugehörige Nebenaufgaben"
+    ],
+    "top": 314.489
+  },
+  {
+    "title": "Aufnahme Hauptgilde von Xardas",
+    "page": 38,
+    "parents": [
+      "Kapitel 1",
+      "Hauptaufgaben und zugehörige Nebenaufgaben",
+      "KHORINIS"
+    ],
+    "top": 286.289
+  },
+  {
+    "title": "Der Dunkle Pilger",
+    "page": 38,
+    "parents": [
+      "Kapitel 1",
+      "Hauptaufgaben und zugehörige Nebenaufgaben",
+      "KHORINIS"
+    ],
+    "top": 161.439
+  },
+  {
+    "title": "Bürger der Stadt",
+    "page": 39,
+    "parents": [
+      "Kapitel 1",
+      "Hauptaufgaben und zugehörige Nebenaufgaben",
+      "KHORINIS"
+    ],
+    "top": 569.139
+  },
+  {
+    "title": "Felle für Bosper von Bosper",
+    "page": 39,
+    "parents": [
+      "Kapitel 1",
+      "Hauptaufgaben und zugehörige Nebenaufgaben",
+      "KHORINIS",
+      "Bürger der Stadt"
+    ],
+    "top": 420.739
+  },
+  {
+    "title": "Thorbens Statue von Thorben",
+    "page": 39,
+    "parents": [
+      "Kapitel 1",
+      "Hauptaufgaben und zugehörige Nebenaufgaben",
+      "KHORINIS",
+      "Bürger der Stadt"
+    ],
+    "top": 327.389
+  },
+  {
+    "title": "Stahl für Harad von Harad",
+    "page": 39,
+    "parents": [
+      "Kapitel 1",
+      "Hauptaufgaben und zugehörige Nebenaufgaben",
+      "KHORINIS",
+      "Bürger der Stadt"
+    ],
+    "top": 217.489
+  },
+  {
+    "title": "Zutaten für Constantino von Constantino",
+    "page": 40,
+    "parents": [
+      "Kapitel 1",
+      "Hauptaufgaben und zugehörige Nebenaufgaben",
+      "KHORINIS",
+      "Bürger der Stadt"
+    ],
+    "top": 755.639
+  },
+  {
+    "title": "Matteos Flugblätter von Matteo",
+    "page": 40,
+    "parents": [
+      "Kapitel 1",
+      "Hauptaufgaben und zugehörige Nebenaufgaben",
+      "KHORINIS",
+      "Bürger der Stadt"
+    ],
+    "top": 508.889
+  },
+  {
+    "title": "Lance",
+    "page": 40,
+    "parents": [
+      "Kapitel 1",
+      "Hauptaufgaben und zugehörige Nebenaufgaben",
+      "KHORINIS"
+    ],
+    "top": 415.539
+  },
+  {
+    "title": "Dunkle Magie von Saturas",
+    "page": 40,
+    "parents": [
+      "Kapitel 1",
+      "Hauptaufgaben und zugehörige Nebenaufgaben",
+      "KHORINIS"
+    ],
+    "top": 316.789
+  },
+  {
+    "title": "Argez von Argez",
+    "page": 40,
+    "parents": [
+      "Kapitel 1",
+      "Hauptaufgaben und zugehörige Nebenaufgaben",
+      "KHORINIS"
+    ],
+    "top": 184.939
+  },
+  {
+    "title": "Das Portal von Saturas",
+    "page": 41,
+    "parents": [
+      "Kapitel 1",
+      "Hauptaufgaben und zugehörige Nebenaufgaben",
+      "KHORINIS"
+    ],
+    "top": 609.239
+  },
+  {
+    "title": "Hauptgilden",
+    "page": 42,
+    "parents": [
+      "Kapitel 1"
+    ],
+    "top": 614.789
+  },
+  {
+    "title": "Feuermagier",
+    "page": 42,
+    "parents": [
+      "Kapitel 1",
+      "Hauptgilden"
+    ],
+    "top": 583.239
+  },
+  {
+    "title": "Aufnahmequests Feuermagier:",
+    "page": 42,
+    "parents": [
+      "Kapitel 1",
+      "Hauptgilden",
+      "Feuermagier"
+    ],
+    "top": 555.039
+  },
+  {
+    "title": "Darons Gefallen",
+    "page": 42,
+    "parents": [
+      "Kapitel 1",
+      "Hauptgilden",
+      "Feuermagier",
+      "Aufnahmequests Feuermagier:"
+    ],
+    "top": 397.089
+  },
+  {
+    "title": "Mana für Parlan",
+    "page": 42,
+    "parents": [
+      "Kapitel 1",
+      "Hauptgilden",
+      "Feuermagier",
+      "Aufnahmequests Feuermagier:"
+    ],
+    "top": 261.089
+  },
+  {
+    "title": "Neoras Trank",
+    "page": 42,
+    "parents": [
+      "Kapitel 1",
+      "Hauptgilden",
+      "Feuermagier",
+      "Aufnahmequests Feuermagier:"
+    ],
+    "top": 158.189
+  },
+  {
+    "title": "Alkohol für Gorax",
+    "page": 43,
+    "parents": [
+      "Kapitel 1",
+      "Hauptgilden",
+      "Feuermagier",
+      "Aufnahmequests Feuermagier:"
+    ],
+    "top": 642.339
+  },
+  {
+    "title": "Meisterprüfung für Marduk",
+    "page": 43,
+    "parents": [
+      "Kapitel 1",
+      "Hauptgilden",
+      "Feuermagier",
+      "Aufnahmequests Feuermagier:"
+    ],
+    "top": 522.889
+  },
+  {
+    "title": "Feuermagier Gildenquests:",
+    "page": 43,
+    "parents": [
+      "Kapitel 1",
+      "Hauptgilden",
+      "Feuermagier"
+    ],
+    "top": 280.589
+  },
+  {
+    "title": "Nachtschicht für Marduk von Marduk",
+    "page": 43,
+    "parents": [
+      "Kapitel 1",
+      "Hauptgilden",
+      "Feuermagier",
+      "Feuermagier Gildenquests:"
+    ],
+    "top": 252.489
+  },
+  {
+    "title": "Unkraut jäten von Gorax",
+    "page": 44,
+    "parents": [
+      "Kapitel 1",
+      "Hauptgilden",
+      "Feuermagier",
+      "Feuermagier Gildenquests:"
+    ],
+    "top": 715.539
+  },
+  {
+    "title": "Weindiebe von Serpentes",
+    "page": 44,
+    "parents": [
+      "Kapitel 1",
+      "Hauptgilden",
+      "Feuermagier",
+      "Feuermagier Gildenquests:"
+    ],
+    "top": 629.189
+  },
+  {
+    "title": "Mitgift für Neoras von Neoras",
+    "page": 44,
+    "parents": [
+      "Kapitel 1",
+      "Hauptgilden",
+      "Feuermagier",
+      "Feuermagier Gildenquests:"
+    ],
+    "top": 462.639
+  },
+  {
+    "title": "Parlans Feuerring",
+    "page": 44,
+    "parents": [
+      "Kapitel 1",
+      "Hauptgilden",
+      "Feuermagier",
+      "Feuermagier Gildenquests:"
+    ],
+    "top": 203.789
+  },
+  {
+    "title": "Miliz",
+    "page": 45,
+    "parents": [
+      "Kapitel 1",
+      "Hauptgilden"
+    ],
+    "top": 464.389
+  },
+  {
+    "title": "Aufnahme Miliz:",
+    "page": 45,
+    "parents": [
+      "Kapitel 1",
+      "Hauptgilden",
+      "Miliz"
+    ],
+    "top": 436.189
+  },
+  {
+    "title": "Das Turnier von Lord Andre",
+    "page": 45,
+    "parents": [
+      "Kapitel 1",
+      "Hauptgilden",
+      "Miliz"
+    ],
+    "top": 311.339
+  },
+  {
+    "title": "Kontrollgang durch die Stadt von Mortis",
+    "page": 45,
+    "parents": [
+      "Kapitel 1",
+      "Hauptgilden",
+      "Miliz"
+    ],
+    "top": 193.489
+  },
+  {
+    "title": "Schwarzmagier Gildenquests",
+    "page": 46,
+    "parents": [
+      "Kapitel 1",
+      "Hauptgilden"
+    ],
+    "top": 483.489
+  },
+  {
+    "title": "Aufnahme Schwarzmagier/ Krieger von Xardas",
+    "page": 46,
+    "parents": [
+      "Kapitel 1",
+      "Hauptgilden",
+      "Schwarzmagier Gildenquests"
+    ],
+    "top": 455.289
+  },
+  {
+    "title": "Pflanzen für Myxir von Myxir",
+    "page": 48,
+    "parents": [
+      "Kapitel 1",
+      "Hauptgilden",
+      "Schwarzmagier Gildenquests"
+    ],
+    "top": 616.239
+  },
+  {
+    "title": "Der faule Jäger von Scar",
+    "page": 48,
+    "parents": [
+      "Kapitel 1",
+      "Hauptgilden",
+      "Schwarzmagier Gildenquests"
+    ],
+    "top": 411.189
+  },
+  {
+    "title": "Viel Rauch um eine Rüstung von Bartok",
+    "page": 49,
+    "parents": [
+      "Kapitel 1",
+      "Hauptgilden",
+      "Schwarzmagier Gildenquests"
+    ],
+    "top": 755.639
+  },
+  {
+    "title": "Das merkwürdige Buch von Xardas",
+    "page": 49,
+    "parents": [
+      "Kapitel 1",
+      "Hauptgilden",
+      "Schwarzmagier Gildenquests"
+    ],
+    "top": 430.289
+  },
+  {
+    "title": "Die Axt des Untergangs und das Rätsel der Schwarzmagier und die sechs Krieger von Xardas",
+    "page": 50,
+    "parents": [
+      "Kapitel 1",
+      "Hauptgilden",
+      "Schwarzmagier Gildenquests"
+    ],
+    "top": 755.639
+  },
+  {
+    "title": "Söldner",
+    "page": 51,
+    "parents": [
+      "Kapitel 1",
+      "Hauptgilden"
+    ],
+    "top": 697.989
+  },
+  {
+    "title": "Aufnahme Söldner von Lares",
+    "page": 51,
+    "parents": [
+      "Kapitel 1",
+      "Hauptgilden",
+      "Söldner"
+    ],
+    "top": 669.789
+  },
+  {
+    "title": "Spionieren bei den Paladinen von Torlof",
+    "page": 51,
+    "parents": [
+      "Kapitel 1",
+      "Hauptgilden",
+      "Söldner"
+    ],
+    "top": 528.389
+  },
+  {
+    "title": "1. Weg",
+    "page": 51,
+    "parents": [
+      "Kapitel 1",
+      "Hauptgilden",
+      "Söldner",
+      "Spionieren bei den Paladinen von Torlof"
+    ],
+    "top": 500.289
+  },
+  {
+    "title": "2. Weg",
+    "page": 51,
+    "parents": [
+      "Kapitel 1",
+      "Hauptgilden",
+      "Söldner",
+      "Spionieren bei den Paladinen von Torlof"
+    ],
+    "top": 340.739
+  },
+  {
+    "title": "Bote des Kristalls",
+    "page": 52,
+    "parents": [
+      "Kapitel 1",
+      "Hauptgilden",
+      "Söldner"
+    ],
+    "top": 668.439
+  },
+  {
+    "title": "Wassermagier",
+    "page": 52,
+    "parents": [
+      "Kapitel 1",
+      "Hauptgilden"
+    ],
+    "top": 535.589
+  },
+  {
+    "title": "Aufnahme Wassermagier/Krieger",
+    "page": 52,
+    "parents": [
+      "Kapitel 1",
+      "Hauptgilden",
+      "Wassermagier"
+    ],
+    "top": 507.389
+  },
+  {
+    "title": "Die Vermissten von Vatras",
+    "page": 52,
+    "parents": [
+      "Kapitel 1",
+      "Hauptgilden",
+      "Wassermagier"
+    ],
+    "top": 439.189
+  },
+  {
+    "title": "Gildenunabhängige Nebenquests",
+    "page": 53,
+    "parents": [
+      "Kapitel 1"
+    ],
+    "top": 312.439
+  },
+  {
+    "title": "Lehrerlingsquests",
+    "page": 53,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests"
+    ],
+    "top": 280.889
+  },
+  {
+    "title": "Harad",
+    "page": 53,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Lehrerlingsquests"
+    ],
+    "top": 252.689
+  },
+  {
+    "title": "Schwertkunst",
+    "page": 53,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Lehrerlingsquests",
+      "Harad"
+    ],
+    "top": 224.589
+  },
+  {
+    "title": "Bosper",
+    "page": 54,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Lehrerlingsquests"
+    ],
+    "top": 739.089
+  },
+  {
+    "title": "Beinschüsse",
+    "page": 54,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Lehrerlingsquests",
+      "Bosper"
+    ],
+    "top": 710.989
+  },
+  {
+    "title": "Constantino",
+    "page": 54,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Lehrerlingsquests"
+    ],
+    "top": 414.589
+  },
+  {
+    "title": "Essentielle Einführung",
+    "page": 54,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Lehrerlingsquests",
+      "Constantino"
+    ],
+    "top": 386.489
+  },
+  {
+    "title": "THORBEN:",
+    "page": 54,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Lehrerlingsquests"
+    ],
+    "top": 163.289
+  },
+  {
+    "title": "Ein Stuhl für Coragon",
+    "page": 54,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Lehrerlingsquests",
+      "THORBEN:"
+    ],
+    "top": 135.189
+  },
+  {
+    "title": "Mattheo",
+    "page": 55,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Lehrerlingsquests"
+    ],
+    "top": 715.539
+  },
+  {
+    "title": "Die guten ins Töpfchen",
+    "page": 55,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Lehrerlingsquests",
+      "Mattheo"
+    ],
+    "top": 630.789
+  },
+  {
+    "title": "Nebenquests Khorinis:",
+    "page": 55,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests"
+    ],
+    "top": 463.239
+  },
+  {
+    "title": "Prolog",
+    "page": 55,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis:"
+    ],
+    "top": 435.039
+  },
+  {
+    "title": "Die Geheimkammer - Schläfertempel - Zettel 1 bis 3",
+    "page": 55,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis:",
+      "Prolog"
+    ],
+    "top": 383.389
+  },
+  {
+    "title": "KHORINIS",
+    "page": 55,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis:"
+    ],
+    "top": 197.739
+  },
+  {
+    "title": "Aktivierung der Beliarschreine von Xardas",
+    "page": 55,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis:",
+      "KHORINIS"
+    ],
+    "top": 169.639
+  },
+  {
+    "title": "Ein nicht gegebener Auftrag von Cavalorn",
+    "page": 56,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis:",
+      "KHORINIS"
+    ],
+    "top": 460.289
+  },
+  {
+    "title": "Finde den Schäferhund von Lobart",
+    "page": 56,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis:",
+      "KHORINIS"
+    ],
+    "top": 310.289
+  },
+  {
+    "title": "Rüben ziehen von Lobart, nachdem man Sherome gebracht hat",
+    "page": 56,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis:",
+      "KHORINIS"
+    ],
+    "top": 167.289
+  },
+  {
+    "title": "Konkurrenzkampf von Garond",
+    "page": 57,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis:",
+      "KHORINIS"
+    ],
+    "top": 698.989
+  },
+  {
+    "title": "Ausstehende Warentransporte von Baltram",
+    "page": 57,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis:",
+      "KHORINIS"
+    ],
+    "top": 572.539
+  },
+  {
+    "title": "Schafe für Balthasar über Sekob von Balthasar",
+    "page": 57,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis:",
+      "KHORINIS"
+    ],
+    "top": 429.539
+  },
+  {
+    "title": "Der Streit von Bronko - Till",
+    "page": 57,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis:",
+      "KHORINIS"
+    ],
+    "top": 286.539
+  },
+  {
+    "title": "Der betrogene Händler von Kimon",
+    "page": 57,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis:",
+      "KHORINIS"
+    ],
+    "top": 176.639
+  },
+  {
+    "title": "Liselottes Paket von Liselotte",
+    "page": 58,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis:",
+      "KHORINIS"
+    ],
+    "top": 715.539
+  },
+  {
+    "title": "Hildas Besucher von Hilda",
+    "page": 58,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis:",
+      "KHORINIS"
+    ],
+    "top": 589.089
+  },
+  {
+    "title": "Eddas Wanzenproblem von Edda",
+    "page": 58,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis:",
+      "KHORINIS"
+    ],
+    "top": 479.189
+  },
+  {
+    "title": "Marios Beförderung von Miliz Mario",
+    "page": 58,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis:",
+      "KHORINIS"
+    ],
+    "top": 392.839
+  },
+  {
+    "title": "Fluchthilfe von Mario",
+    "page": 59,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis:",
+      "KHORINIS"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Rache von Szene bei Garond",
+    "page": 59,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis:",
+      "KHORINIS"
+    ],
+    "top": 625.639
+  },
+  {
+    "title": "Der verschollene Novize von Daron - Ulf - Nagur -Akahash",
+    "page": 59,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis:",
+      "KHORINIS"
+    ],
+    "top": 376.339
+  },
+  {
+    "title": "Der ratlose Fellan von Fellan",
+    "page": 60,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis:",
+      "KHORINIS"
+    ],
+    "top": 675.439
+  },
+  {
+    "title": "Bospers Felllieferung von Bosper",
+    "page": 60,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis:",
+      "KHORINIS"
+    ],
+    "top": 548.989
+  },
+  {
+    "title": "Das Unheil auf Akils Hof von Telbor",
+    "page": 60,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis:",
+      "KHORINIS"
+    ],
+    "top": 398.989
+  },
+  {
+    "title": "Dens Problem von Milizsoldat Den",
+    "page": 61,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis:",
+      "KHORINIS"
+    ],
+    "top": 602.239
+  },
+  {
+    "title": "Der Schatz von Johannes Port von Moe",
+    "page": 61,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis:",
+      "KHORINIS"
+    ],
+    "top": 442.689
+  },
+  {
+    "title": "Kräuter für die Kräuterhexe von Sagitta",
+    "page": 62,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis:",
+      "KHORINIS"
+    ],
+    "top": 755.639
+  },
+  {
+    "title": "Canthars Geschäfte von Canthar",
+    "page": 62,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis:",
+      "KHORINIS"
+    ],
+    "top": 596.089
+  },
+  {
+    "title": "Suppenwürze von Grom",
+    "page": 62,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis:",
+      "KHORINIS"
+    ],
+    "top": 150.739
+  },
+  {
+    "title": "Das Treffen von Gorn",
+    "page": 63,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis:",
+      "KHORINIS"
+    ],
+    "top": 698.989
+  },
+  {
+    "title": "Der Kristall der Paladine von Lothar",
+    "page": 63,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis:",
+      "KHORINIS"
+    ],
+    "top": 572.539
+  },
+  {
+    "title": "Mitternachtsspuk von Fernando",
+    "page": 64,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis:",
+      "KHORINIS"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Wilfreds Geldbörse von Wirt Freibierstand",
+    "page": 64,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis:",
+      "KHORINIS"
+    ],
+    "top": 642.189
+  },
+  {
+    "title": "Fischlieferung von Halvor",
+    "page": 64,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis:",
+      "KHORINIS"
+    ],
+    "top": 253.489
+  },
+  {
+    "title": "Keine Offizielle Aufträge:",
+    "page": 65,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis:"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Erol",
+    "page": 65,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis:",
+      "Keine Offizielle Aufträge:"
+    ],
+    "top": 757.089
+  },
+  {
+    "title": "Minecrawlerrüstung von Wolf",
+    "page": 65,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis:",
+      "Keine Offizielle Aufträge:"
+    ],
+    "top": 710.839
+  },
+  {
+    "title": "Mika",
+    "page": 65,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis:",
+      "Keine Offizielle Aufträge:"
+    ],
+    "top": 511.189
+  },
+  {
+    "title": "Babo",
+    "page": 65,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis:",
+      "Keine Offizielle Aufträge:"
+    ],
+    "top": 368.189
+  },
+  {
+    "title": "Nebenaufgaben Minental:",
+    "page": 65,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests"
+    ],
+    "top": 257.289
+  },
+  {
+    "title": "Beliarfestung",
+    "page": 65,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Nebenaufgaben Minental:"
+    ],
+    "top": 229.089
+  },
+  {
+    "title": "13 mal 6 von Alax",
+    "page": 65,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Nebenaufgaben Minental:",
+      "Beliarfestung"
+    ],
+    "top": 200.989
+  },
+  {
+    "title": "Keine offiziellen Quests: Alte Mine (Zugang über Beliarfestung)",
+    "page": 66,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Nebenaufgaben Minental:"
+    ],
+    "top": 732.089
+  },
+  {
+    "title": "Tausch mit Alberto von Alberto",
+    "page": 66,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Nebenaufgaben Minental:",
+      "Keine offiziellen Quests: Alte Mine (Zugang über Beliarfestung)"
+    ],
+    "top": 703.989
+  },
+  {
+    "title": "Das Zeichen der alten Bruderschaft von Na Kosh",
+    "page": 66,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "Nebenaufgaben Minental:",
+      "Keine offiziellen Quests: Alte Mine (Zugang über Beliarfestung)"
+    ],
+    "top": 567.989
+  },
+  {
+    "title": "NEBENAUFGABEN KHORATA/RELENDEL",
+    "page": 66,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests"
+    ],
+    "top": 178.289
+  },
+  {
+    "title": "Eins auf den Deckel von Deppenhans",
+    "page": 66,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "NEBENAUFGABEN KHORATA/RELENDEL"
+    ],
+    "top": 150.089
+  },
+  {
+    "title": "Rotkäppchen von Diana",
+    "page": 67,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "NEBENAUFGABEN KHORATA/RELENDEL"
+    ],
+    "top": 665.889
+  },
+  {
+    "title": "Unfrieden stiften von Leonhard",
+    "page": 67,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "NEBENAUFGABEN KHORATA/RELENDEL"
+    ],
+    "top": 411.189
+  },
+  {
+    "title": "Hasenfuß von Dalton",
+    "page": 67,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "NEBENAUFGABEN KHORATA/RELENDEL"
+    ],
+    "top": 125.939
+  },
+  {
+    "title": "Das rebellische Schaf von Metzger",
+    "page": 68,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "NEBENAUFGABEN KHORATA/RELENDEL"
+    ],
+    "top": 665.889
+  },
+  {
+    "title": "Melvin trägt Frauenkleider! von Elvira",
+    "page": 68,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "NEBENAUFGABEN KHORATA/RELENDEL"
+    ],
+    "top": 534.039
+  },
+  {
+    "title": "Ein Wettstreit von Lukas",
+    "page": 68,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "NEBENAUFGABEN KHORATA/RELENDEL"
+    ],
+    "top": 418.939
+  },
+  {
+    "title": "Probleme im Wasserwerk von Wendel",
+    "page": 68,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "NEBENAUFGABEN KHORATA/RELENDEL"
+    ],
+    "top": 204.339
+  },
+  {
+    "title": "Bierhexen von Braumeister",
+    "page": 69,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "NEBENAUFGABEN KHORATA/RELENDEL"
+    ],
+    "top": 715.539
+  },
+  {
+    "title": "Dicke Luft von Ditmar",
+    "page": 69,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "NEBENAUFGABEN KHORATA/RELENDEL"
+    ],
+    "top": 467.839
+  },
+  {
+    "title": "Ein rätselhaftes Verschwinden von Juliana",
+    "page": 69,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "NEBENAUFGABEN KHORATA/RELENDEL"
+    ],
+    "top": 253.239
+  },
+  {
+    "title": "Der Dorn im Auge von Indrico",
+    "page": 70,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "NEBENAUFGABEN KHORATA/RELENDEL"
+    ],
+    "top": 476.839
+  },
+  {
+    "title": "Nagelnachschub von Lukas",
+    "page": 70,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "NEBENAUFGABEN KHORATA/RELENDEL"
+    ],
+    "top": 191.589
+  },
+  {
+    "title": "Bürger von Khorata von Anselm",
+    "page": 71,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "NEBENAUFGABEN KHORATA/RELENDEL"
+    ],
+    "top": 649.339
+  },
+  {
+    "title": "Schutzbedürftig von Ork Jim",
+    "page": 71,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "NEBENAUFGABEN KHORATA/RELENDEL"
+    ],
+    "top": 281.339
+  },
+  {
+    "title": "Wertvolle Dokumente von Lukas Lehrling",
+    "page": 72,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "NEBENAUFGABEN KHORATA/RELENDEL"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "MOOR:",
+    "page": 72,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "NEBENAUFGABEN KHORATA/RELENDEL"
+    ],
+    "top": 547.039
+  },
+  {
+    "title": "Beerensaft für Viran von Viran",
+    "page": 72,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "NEBENAUFGABEN KHORATA/RELENDEL",
+      "MOOR:"
+    ],
+    "top": 518.939
+  },
+  {
+    "title": "Unkraut und Äpfel von Botschek",
+    "page": 72,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "NEBENAUFGABEN KHORATA/RELENDEL",
+      "MOOR:"
+    ],
+    "top": 262.639
+  },
+  {
+    "title": "Keine Offizielle Aufträge",
+    "page": 73,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "NEBENAUFGABEN KHORATA/RELENDEL"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Hubert",
+    "page": 73,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "NEBENAUFGABEN KHORATA/RELENDEL",
+      "Keine Offizielle Aufträge"
+    ],
+    "top": 757.089
+  },
+  {
+    "title": "Rudolf",
+    "page": 73,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "NEBENAUFGABEN KHORATA/RELENDEL",
+      "Keine Offizielle Aufträge"
+    ],
+    "top": 663.739
+  },
+  {
+    "title": "Pendler",
+    "page": 73,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "NEBENAUFGABEN KHORATA/RELENDEL",
+      "Keine Offizielle Aufträge"
+    ],
+    "top": 537.289
+  },
+  {
+    "title": "Chani",
+    "page": 73,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "NEBENAUFGABEN KHORATA/RELENDEL",
+      "Keine Offizielle Aufträge"
+    ],
+    "top": 443.939
+  },
+  {
+    "title": "Alkor",
+    "page": 73,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "NEBENAUFGABEN KHORATA/RELENDEL",
+      "Keine Offizielle Aufträge"
+    ],
+    "top": 334.039
+  },
+  {
+    "title": "Lomar",
+    "page": 73,
+    "parents": [
+      "Kapitel 1",
+      "Gildenunabhängige Nebenquests",
+      "NEBENAUFGABEN KHORATA/RELENDEL",
+      "Keine Offizielle Aufträge"
+    ],
+    "top": 240.689
+  },
+  {
+    "title": "Kapitel 2",
+    "page": 74,
+    "parents": [],
+    "top": 773.189
+  },
+  {
+    "title": "Hauptaufgaben und zugehörige Nebenaufgaben",
+    "page": 74,
+    "parents": [
+      "Kapitel 2"
+    ],
+    "top": 736.239
+  },
+  {
+    "title": "JHARKENDAR",
+    "page": 74,
+    "parents": [
+      "Kapitel 2",
+      "Hauptaufgaben und zugehörige Nebenaufgaben"
+    ],
+    "top": 704.689
+  },
+  {
+    "title": "Ein ungebetener Besucher von Saturas",
+    "page": 74,
+    "parents": [
+      "Kapitel 2",
+      "Hauptaufgaben und zugehörige Nebenaufgaben",
+      "JHARKENDAR"
+    ],
+    "top": 676.489
+  },
+  {
+    "title": "Ein Prisma für Magie von Nefarius",
+    "page": 74,
+    "parents": [
+      "Kapitel 2",
+      "Hauptaufgaben und zugehörige Nebenaufgaben",
+      "JHARKENDAR"
+    ],
+    "top": 384.239
+  },
+  {
+    "title": "Eine Magische Markierung von Eremit",
+    "page": 75,
+    "parents": [
+      "Kapitel 2",
+      "Hauptaufgaben und zugehörige Nebenaufgaben",
+      "JHARKENDAR"
+    ],
+    "top": 698.989
+  },
+  {
+    "title": "Fokussuche von Saturas",
+    "page": 75,
+    "parents": [
+      "Kapitel 2",
+      "Hauptaufgaben und zugehörige Nebenaufgaben",
+      "JHARKENDAR"
+    ],
+    "top": 510.489
+  },
+  {
+    "title": "Echsenmenschen helfen",
+    "page": 77,
+    "parents": [
+      "Kapitel 2",
+      "Hauptaufgaben und zugehörige Nebenaufgaben",
+      "JHARKENDAR"
+    ],
+    "top": 368.639
+  },
+  {
+    "title": "Die Echsen im Sumpf von Albi",
+    "page": 77,
+    "parents": [
+      "Kapitel 2",
+      "Hauptaufgaben und zugehörige Nebenaufgaben",
+      "JHARKENDAR",
+      "Echsenmenschen helfen"
+    ],
+    "top": 340.539
+  },
+  {
+    "title": "Das Vertrauen der Echsen von Albi",
+    "page": 78,
+    "parents": [
+      "Kapitel 2",
+      "Hauptaufgaben und zugehörige Nebenaufgaben",
+      "JHARKENDAR",
+      "Echsenmenschen helfen"
+    ],
+    "top": 755.639
+  },
+  {
+    "title": "Entfache die Feuer von Echsenmensch",
+    "page": 78,
+    "parents": [
+      "Kapitel 2",
+      "Hauptaufgaben und zugehörige Nebenaufgaben",
+      "JHARKENDAR",
+      "Echsenmenschen helfen"
+    ],
+    "top": 596.089
+  },
+  {
+    "title": "Einen weißen Sumpfhai finden von Echsenmensch",
+    "page": 78,
+    "parents": [
+      "Kapitel 2",
+      "Hauptaufgaben und zugehörige Nebenaufgaben",
+      "JHARKENDAR",
+      "Echsenmenschen helfen"
+    ],
+    "top": 396.439
+  },
+  {
+    "title": "Fütterung der Weibchen von Echsenmensch",
+    "page": 78,
+    "parents": [
+      "Kapitel 2",
+      "Hauptaufgaben und zugehörige Nebenaufgaben",
+      "JHARKENDAR",
+      "Echsenmenschen helfen"
+    ],
+    "top": 269.989
+  },
+  {
+    "title": "KHORINIS",
+    "page": 79,
+    "parents": [
+      "Kapitel 2",
+      "Hauptaufgaben und zugehörige Nebenaufgaben"
+    ],
+    "top": 674.439
+  },
+  {
+    "title": "Das Asylantenproblem von Lord Hagen",
+    "page": 79,
+    "parents": [
+      "Kapitel 2",
+      "Hauptaufgaben und zugehörige Nebenaufgaben",
+      "KHORINIS"
+    ],
+    "top": 646.239
+  },
+  {
+    "title": "MINENTAL",
+    "page": 80,
+    "parents": [
+      "Kapitel 2",
+      "Hauptaufgaben und zugehörige Nebenaufgaben"
+    ],
+    "top": 547.139
+  },
+  {
+    "title": "Das ULUMULU von Ranad",
+    "page": 80,
+    "parents": [
+      "Kapitel 2",
+      "Hauptaufgaben und zugehörige Nebenaufgaben",
+      "MINENTAL"
+    ],
+    "top": 518.939
+  },
+  {
+    "title": "Hauptgilden",
+    "page": 81,
+    "parents": [
+      "Kapitel 2"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Feuermagier",
+    "page": 81,
+    "parents": [
+      "Kapitel 2",
+      "Hauptgilden"
+    ],
+    "top": 753.639
+  },
+  {
+    "title": "Feuer gegen Eis von Pyrokar",
+    "page": 81,
+    "parents": [
+      "Kapitel 2",
+      "Hauptgilden",
+      "Feuermagier"
+    ],
+    "top": 725.439
+  },
+  {
+    "title": "Patherion von Pyrokar",
+    "page": 81,
+    "parents": [
+      "Kapitel 2",
+      "Hauptgilden",
+      "Feuermagier"
+    ],
+    "top": 380.989
+  },
+  {
+    "title": "Ein Schwarzmagier im Kloster von Tojan",
+    "page": 81,
+    "parents": [
+      "Kapitel 2",
+      "Hauptgilden",
+      "Feuermagier"
+    ],
+    "top": 142.839
+  },
+  {
+    "title": "Verräter im Kloster von Tojan",
+    "page": 82,
+    "parents": [
+      "Kapitel 2",
+      "Hauptgilden",
+      "Feuermagier"
+    ],
+    "top": 536.039
+  },
+  {
+    "title": "Mangel an allem",
+    "page": 82,
+    "parents": [
+      "Kapitel 2",
+      "Hauptgilden",
+      "Feuermagier"
+    ],
+    "top": 132.389
+  },
+  {
+    "title": "Die 5 Foki der Schwarzmagier von Nagon",
+    "page": 83,
+    "parents": [
+      "Kapitel 2",
+      "Hauptgilden",
+      "Feuermagier"
+    ],
+    "top": 285.889
+  },
+  {
+    "title": "Gelato:",
+    "page": 84,
+    "parents": [
+      "Kapitel 2",
+      "Hauptgilden",
+      "Feuermagier"
+    ],
+    "top": 675.439
+  },
+  {
+    "title": "Feuersbrunst am See von Anglar",
+    "page": 84,
+    "parents": [
+      "Kapitel 2",
+      "Hauptgilden",
+      "Feuermagier",
+      "Gelato:"
+    ],
+    "top": 647.339
+  },
+  {
+    "title": "Miliz",
+    "page": 84,
+    "parents": [
+      "Kapitel 2",
+      "Hauptgilden"
+    ],
+    "top": 214.989
+  },
+  {
+    "title": "Der verschwundene Erfinder von Lord Andre",
+    "page": 84,
+    "parents": [
+      "Kapitel 2",
+      "Hauptgilden",
+      "Miliz"
+    ],
+    "top": 186.789
+  },
+  {
+    "title": "Die fanatischen Sektenspinner von Lord Andre",
+    "page": 85,
+    "parents": [
+      "Kapitel 2",
+      "Hauptgilden",
+      "Miliz"
+    ],
+    "top": 609.239
+  },
+  {
+    "title": "Die überfallene Mine von Lord Andre",
+    "page": 85,
+    "parents": [
+      "Kapitel 2",
+      "Hauptgilden",
+      "Miliz"
+    ],
+    "top": 357.089
+  },
+  {
+    "title": "Schwarzmagier Gildenquests",
+    "page": 85,
+    "parents": [
+      "Kapitel 2",
+      "Hauptgilden"
+    ],
+    "top": 224.239
+  },
+  {
+    "title": "Jagd mit Gomez von Gomez",
+    "page": 85,
+    "parents": [
+      "Kapitel 2",
+      "Hauptgilden",
+      "Schwarzmagier Gildenquests"
+    ],
+    "top": 196.039
+  },
+  {
+    "title": "Beschattung der Feuermagier von Karras",
+    "page": 86,
+    "parents": [
+      "Kapitel 2",
+      "Hauptgilden",
+      "Schwarzmagier Gildenquests"
+    ],
+    "top": 439.289
+  },
+  {
+    "title": "Söldner",
+    "page": 86,
+    "parents": [
+      "Kapitel 2",
+      "Hauptgilden"
+    ],
+    "top": 240.239
+  },
+  {
+    "title": "Minental",
+    "page": 86,
+    "parents": [
+      "Kapitel 2",
+      "Hauptgilden",
+      "Söldner"
+    ],
+    "top": 212.039
+  },
+  {
+    "title": "Aufnahme Orkjäger von Lee",
+    "page": 86,
+    "parents": [
+      "Kapitel 2",
+      "Hauptgilden",
+      "Söldner",
+      "Minental"
+    ],
+    "top": 183.939
+  },
+  {
+    "title": "Bauern verprügeln von Lefty",
+    "page": 87,
+    "parents": [
+      "Kapitel 2",
+      "Hauptgilden",
+      "Söldner",
+      "Minental"
+    ],
+    "top": 732.089
+  },
+  {
+    "title": "Spionieren im Alten Lager von Lee",
+    "page": 87,
+    "parents": [
+      "Kapitel 2",
+      "Hauptgilden",
+      "Söldner",
+      "Minental"
+    ],
+    "top": 622.189
+  },
+  {
+    "title": "Frauenraub von Silvio",
+    "page": 87,
+    "parents": [
+      "Kapitel 2",
+      "Hauptgilden",
+      "Söldner",
+      "Minental"
+    ],
+    "top": 226.489
+  },
+  {
+    "title": "Flüchtiger Bauer von Lefty",
+    "page": 88,
+    "parents": [
+      "Kapitel 2",
+      "Hauptgilden",
+      "Söldner",
+      "Minental"
+    ],
+    "top": 611.789
+  },
+  {
+    "title": "Jagd mit Fester von Fester",
+    "page": 88,
+    "parents": [
+      "Kapitel 2",
+      "Hauptgilden",
+      "Söldner",
+      "Minental"
+    ],
+    "top": 398.139
+  },
+  {
+    "title": "Bote für Engardo von Engardo",
+    "page": 88,
+    "parents": [
+      "Kapitel 2",
+      "Hauptgilden",
+      "Söldner",
+      "Minental"
+    ],
+    "top": 205.489
+  },
+  {
+    "title": "Training bei Patrick von Patrick",
+    "page": 89,
+    "parents": [
+      "Kapitel 2",
+      "Hauptgilden",
+      "Söldner",
+      "Minental"
+    ],
+    "top": 755.639
+  },
+  {
+    "title": "Kiste Erz für Thofeitos von Thofeitos",
+    "page": 89,
+    "parents": [
+      "Kapitel 2",
+      "Hauptgilden",
+      "Söldner",
+      "Minental"
+    ],
+    "top": 546.439
+  },
+  {
+    "title": "Wassermagier",
+    "page": 89,
+    "parents": [
+      "Kapitel 2",
+      "Hauptgilden"
+    ],
+    "top": 402.439
+  },
+  {
+    "title": "Reinigung der Böden von Saturas",
+    "page": 89,
+    "parents": [
+      "Kapitel 2",
+      "Hauptgilden",
+      "Wassermagier"
+    ],
+    "top": 374.239
+  },
+  {
+    "title": "Verfluchter Novize",
+    "page": 90,
+    "parents": [
+      "Kapitel 2",
+      "Hauptgilden",
+      "Wassermagier"
+    ],
+    "top": 755.639
+  },
+  {
+    "title": "Bewahrer der Schöpfung von Joe dem Novizen",
+    "page": 90,
+    "parents": [
+      "Kapitel 2",
+      "Hauptgilden",
+      "Wassermagier"
+    ],
+    "top": 427.739
+  },
+  {
+    "title": "Nebengilden",
+    "page": 91,
+    "parents": [
+      "Kapitel 2"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Altes Lager Minental",
+    "page": 91,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden"
+    ],
+    "top": 753.639
+  },
+  {
+    "title": "Aufnahmequest:",
+    "page": 91,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Altes Lager Minental"
+    ],
+    "top": 612.139
+  },
+  {
+    "title": "Prüfung des Vertrauens von Thorus",
+    "page": 91,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Altes Lager Minental",
+      "Aufnahmequest:"
+    ],
+    "top": 584.039
+  },
+  {
+    "title": "Gildenquests:",
+    "page": 91,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Altes Lager Minental"
+    ],
+    "top": 244.989
+  },
+  {
+    "title": "Die Arena von Thorus",
+    "page": 91,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Altes Lager Minental",
+      "Gildenquests:"
+    ],
+    "top": 216.889
+  },
+  {
+    "title": "Entführung aus dem neuen Lager von Thorus",
+    "page": 92,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Altes Lager Minental",
+      "Gildenquests:"
+    ],
+    "top": 460.289
+  },
+  {
+    "title": "Die Schmuggler von Thorus",
+    "page": 92,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Altes Lager Minental",
+      "Gildenquests:"
+    ],
+    "top": 234.539
+  },
+  {
+    "title": "Tod des Botschafters von Alisandro",
+    "page": 93,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Altes Lager Minental",
+      "Gildenquests:"
+    ],
+    "top": 486.389
+  },
+  {
+    "title": "Diebstahl von Bartholo von Alissandro",
+    "page": 94,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Altes Lager Minental",
+      "Gildenquests:"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Heimlicher Mord von Alissandro",
+    "page": 94,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Altes Lager Minental",
+      "Gildenquests:"
+    ],
+    "top": 356.389
+  },
+  {
+    "title": "Wo ist Alissandro? von Jackal",
+    "page": 95,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Altes Lager Minental",
+      "Gildenquests:"
+    ],
+    "top": 396.639
+  },
+  {
+    "title": "Eroberung des alten Lagers von Alissandro",
+    "page": 96,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Altes Lager Minental",
+      "Gildenquests:"
+    ],
+    "top": 609.239
+  },
+  {
+    "title": "Khorinis:",
+    "page": 97,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Altes Lager Minental"
+    ],
+    "top": 675.439
+  },
+  {
+    "title": "Ausbreitung nach Khorinis von Alissandro",
+    "page": 97,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Altes Lager Minental",
+      "Khorinis:"
+    ],
+    "top": 647.339
+  },
+  {
+    "title": "Morgahards Unschuld von Esteban",
+    "page": 97,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Altes Lager Minental",
+      "Khorinis:"
+    ],
+    "top": 355.389
+  },
+  {
+    "title": "Das Lagerhaus am Hafen von Morgahard/Whistler",
+    "page": 98,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Altes Lager Minental",
+      "Khorinis:"
+    ],
+    "top": 682.439
+  },
+  {
+    "title": "Assassinen",
+    "page": 98,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden"
+    ],
+    "top": 365.939
+  },
+  {
+    "title": "KHORINIS",
+    "page": 98,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Assassinen"
+    ],
+    "top": 337.739
+  },
+  {
+    "title": "Der Kelch des Assassinen von Amir",
+    "page": 98,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Assassinen",
+      "KHORINIS"
+    ],
+    "top": 309.639
+  },
+  {
+    "title": "Das Versteck der Assassinen von Amir",
+    "page": 98,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Assassinen",
+      "KHORINIS"
+    ],
+    "top": 150.089
+  },
+  {
+    "title": "Das Vertrauen der Assassinen",
+    "page": 99,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Assassinen",
+      "KHORINIS"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Mord an Mika von Yasin",
+    "page": 99,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Assassinen",
+      "KHORINIS"
+    ],
+    "top": 682.289
+  },
+  {
+    "title": "Eine Laute für Zeki von Zeki",
+    "page": 99,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Assassinen",
+      "KHORINIS"
+    ],
+    "top": 595.939
+  },
+  {
+    "title": "Jagd mit Ramsy von Ramsy",
+    "page": 99,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Assassinen",
+      "KHORINIS"
+    ],
+    "top": 443.389
+  },
+  {
+    "title": "Pakete voller Sumpfkraut von Aabid",
+    "page": 99,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Assassinen",
+      "KHORINIS"
+    ],
+    "top": 170.539
+  },
+  {
+    "title": "Shakiers Freude von Shakir",
+    "page": 100,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Assassinen",
+      "KHORINIS"
+    ],
+    "top": 691.989
+  },
+  {
+    "title": "Banditen",
+    "page": 100,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden"
+    ],
+    "top": 358.939
+  },
+  {
+    "title": "Aufnahmequests:",
+    "page": 100,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Banditen"
+    ],
+    "top": 330.739
+  },
+  {
+    "title": "Toms Freund von Tom",
+    "page": 100,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Banditen",
+      "Aufnahmequests:"
+    ],
+    "top": 302.639
+  },
+  {
+    "title": "Aufnahme Banditen von Tom",
+    "page": 100,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Banditen",
+      "Aufnahmequests:"
+    ],
+    "top": 152.639
+  },
+  {
+    "title": "Gildenquests:",
+    "page": 101,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Banditen"
+    ],
+    "top": 366.089
+  },
+  {
+    "title": "Schafe schlachten von Edgar",
+    "page": 101,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Banditen",
+      "Gildenquests:"
+    ],
+    "top": 337.989
+  },
+  {
+    "title": "Spitzelrutenlauf im Alten Lager von Logan",
+    "page": 101,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Banditen",
+      "Gildenquests:"
+    ],
+    "top": 138.339
+  },
+  {
+    "title": "Raub und Überfälle von Esteban",
+    "page": 102,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Banditen",
+      "Gildenquests:"
+    ],
+    "top": 602.239
+  },
+  {
+    "title": "Banditenalltag von Morgahard",
+    "page": 102,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Banditen",
+      "Gildenquests:"
+    ],
+    "top": 379.039
+  },
+  {
+    "title": "Diebesgilde",
+    "page": 103,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Aufnahmequests:",
+    "page": 103,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Diebesgilde"
+    ],
+    "top": 756.989
+  },
+  {
+    "title": "Sumpfkrautversteck von Meldor von Meldor",
+    "page": 103,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Diebesgilde",
+      "Aufnahmequests:"
+    ],
+    "top": 728.889
+  },
+  {
+    "title": "Sumpfkraut Meldor von Meldor",
+    "page": 103,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Diebesgilde",
+      "Aufnahmequests:"
+    ],
+    "top": 609.439
+  },
+  {
+    "title": "Gildenquests:",
+    "page": 103,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Diebesgilde"
+    ],
+    "top": 473.439
+  },
+  {
+    "title": "Flinker Dieb von Cassia",
+    "page": 103,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Diebesgilde",
+      "Gildenquests:"
+    ],
+    "top": 445.339
+  },
+  {
+    "title": "Das Große Gelingen von Cassia",
+    "page": 103,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Diebesgilde",
+      "Gildenquests:"
+    ],
+    "top": 342.439
+  },
+  {
+    "title": "Der Händler im Oberen Viertel von Gärtner",
+    "page": 104,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Diebesgilde",
+      "Gildenquests:"
+    ],
+    "top": 545.589
+  },
+  {
+    "title": "Der geheime Keller von Lord Andre",
+    "page": 104,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Diebesgilde",
+      "Gildenquests:"
+    ],
+    "top": 435.689
+  },
+  {
+    "title": "Zutritt Verboten von Rengaru",
+    "page": 104,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Diebesgilde",
+      "Gildenquests:"
+    ],
+    "top": 325.789
+  },
+  {
+    "title": "Sumpfkrautsuche von Meldor",
+    "page": 104,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Diebesgilde",
+      "Gildenquests:"
+    ],
+    "top": 199.339
+  },
+  {
+    "title": "Attilas Vertretung von Ramirez",
+    "page": 105,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Diebesgilde",
+      "Gildenquests:"
+    ],
+    "top": 698.989
+  },
+  {
+    "title": "Schlüssel zum Glück von Cassia",
+    "page": 105,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Diebesgilde",
+      "Gildenquests:"
+    ],
+    "top": 539.439
+  },
+  {
+    "title": "Königsgarde",
+    "page": 106,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Aufnahmequests: (Minental)",
+    "page": 106,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Königsgarde"
+    ],
+    "top": 756.989
+  },
+  {
+    "title": "Der Brief für die Paladine von Ole",
+    "page": 106,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Königsgarde",
+      "Aufnahmequests: (Minental)"
+    ],
+    "top": 728.889
+  },
+  {
+    "title": "Gildenquests:",
+    "page": 106,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Königsgarde"
+    ],
+    "top": 562.339
+  },
+  {
+    "title": "Vorbereitung für die Mine von Ole",
+    "page": 106,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Königsgarde",
+      "Gildenquests:"
+    ],
+    "top": 534.239
+  },
+  {
+    "title": "Nahrungsversorgung von Bramrad",
+    "page": 106,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Königsgarde",
+      "Gildenquests:"
+    ],
+    "top": 440.889
+  },
+  {
+    "title": "Holz gegen Stein von Granmar",
+    "page": 106,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Königsgarde",
+      "Gildenquests:"
+    ],
+    "top": 297.889
+  },
+  {
+    "title": "Neue Männer für die Mine von Meclador",
+    "page": 106,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Königsgarde",
+      "Gildenquests:"
+    ],
+    "top": 131.339
+  },
+  {
+    "title": "Piraten:",
+    "page": 107,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden"
+    ],
+    "top": 591.689
+  },
+  {
+    "title": "Aufnahmequests Jharkendar",
+    "page": 107,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Piraten:"
+    ],
+    "top": 563.489
+  },
+  {
+    "title": "Essen für Malcom von Malcom",
+    "page": 107,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Piraten:",
+      "Aufnahmequests Jharkendar"
+    ],
+    "top": 535.389
+  },
+  {
+    "title": "Beisserfleisch für Henry von Henry",
+    "page": 107,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Piraten:",
+      "Aufnahmequests Jharkendar"
+    ],
+    "top": 425.489
+  },
+  {
+    "title": "Gregs Schätze von Greg",
+    "page": 107,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Piraten:",
+      "Aufnahmequests Jharkendar"
+    ],
+    "top": 299.039
+  },
+  {
+    "title": "Strandwaran von Brandon",
+    "page": 107,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Piraten:",
+      "Aufnahmequests Jharkendar"
+    ],
+    "top": 189.139
+  },
+  {
+    "title": "Morgans Entertrupp von Morgan",
+    "page": 108,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Piraten:",
+      "Aufnahmequests Jharkendar"
+    ],
+    "top": 691.989
+  },
+  {
+    "title": "Francis Entertrupp von Francis",
+    "page": 108,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Piraten:",
+      "Aufnahmequests Jharkendar"
+    ],
+    "top": 565.539
+  },
+  {
+    "title": "Skip sitzt auf dem Trockenen von Skip",
+    "page": 108,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Piraten:",
+      "Aufnahmequests Jharkendar"
+    ],
+    "top": 325.789
+  },
+  {
+    "title": "Henrys Entertrupp von Henry",
+    "page": 108,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Piraten:",
+      "Aufnahmequests Jharkendar"
+    ],
+    "top": 182.789
+  },
+  {
+    "title": "Gildenquests:",
+    "page": 109,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Piraten:"
+    ],
+    "top": 698.989
+  },
+  {
+    "title": "Entertrupp von Greg",
+    "page": 109,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Piraten:",
+      "Gildenquests:"
+    ],
+    "top": 670.889
+  },
+  {
+    "title": "Bruderschaft Minental",
+    "page": 109,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden"
+    ],
+    "top": 512.889
+  },
+  {
+    "title": "Aufnahmequest:",
+    "page": 109,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Bruderschaft Minental"
+    ],
+    "top": 484.689
+  },
+  {
+    "title": "Aufnahme Bruderschaft von Lester",
+    "page": 109,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Bruderschaft Minental",
+      "Aufnahmequest:"
+    ],
+    "top": 456.589
+  },
+  {
+    "title": "Zusatzaufgabe Steinladen von/ über Karras",
+    "page": 111,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Bruderschaft Minental",
+      "Aufnahmequest:"
+    ],
+    "top": 585.689
+  },
+  {
+    "title": "Gildenquests:",
+    "page": 111,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Bruderschaft Minental"
+    ],
+    "top": 426.139
+  },
+  {
+    "title": "Leichengase von Baal Namib",
+    "page": 111,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Bruderschaft Minental",
+      "Gildenquests:"
+    ],
+    "top": 398.039
+  },
+  {
+    "title": "Das Unheimliche Heulen von Balor (nur als Guru)",
+    "page": 112,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Bruderschaft Minental",
+      "Gildenquests:"
+    ],
+    "top": 602.239
+  },
+  {
+    "title": "Hüterklinge von Cor Angar (nur als Templer)",
+    "page": 113,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Bruderschaft Minental",
+      "Gildenquests:"
+    ],
+    "top": 347.639
+  },
+  {
+    "title": "Verwandlungsmagier Minental",
+    "page": 114,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden"
+    ],
+    "top": 504.489
+  },
+  {
+    "title": "Aufnahmequests:",
+    "page": 114,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Verwandlungsmagier Minental"
+    ],
+    "top": 476.289
+  },
+  {
+    "title": "Aufnahme Verwandlungsmagier von Ferko",
+    "page": 114,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Verwandlungsmagier Minental",
+      "Aufnahmequests:"
+    ],
+    "top": 448.189
+  },
+  {
+    "title": "Verwandlung Fleischwanze von Ferko",
+    "page": 114,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Verwandlungsmagier Minental",
+      "Aufnahmequests:"
+    ],
+    "top": 314.739
+  },
+  {
+    "title": "Goblinplage von Tundril/ Ferko",
+    "page": 115,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Verwandlungsmagier Minental",
+      "Aufnahmequests:"
+    ],
+    "top": 675.439
+  },
+  {
+    "title": "Harpyien von Faice",
+    "page": 115,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Verwandlungsmagier Minental",
+      "Aufnahmequests:"
+    ],
+    "top": 296.289
+  },
+  {
+    "title": "Mud von Ferco",
+    "page": 116,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Verwandlungsmagier Minental",
+      "Aufnahmequests:"
+    ],
+    "top": 552.589
+  },
+  {
+    "title": "Aufnahme Verwandlungsmagier Fortsetzung:",
+    "page": 116,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Verwandlungsmagier Minental",
+      "Aufnahmequests:"
+    ],
+    "top": 326.839
+  },
+  {
+    "title": "Gildenquests:",
+    "page": 116,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Verwandlungsmagier Minental"
+    ],
+    "top": 207.389
+  },
+  {
+    "title": "Schnelle Heilung von Turrendril",
+    "page": 116,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Verwandlungsmagier Minental",
+      "Gildenquests:"
+    ],
+    "top": 179.289
+  },
+  {
+    "title": "Der Kopflose Nick von Anor",
+    "page": 117,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Verwandlungsmagier Minental",
+      "Gildenquests:"
+    ],
+    "top": 512.489
+  },
+  {
+    "title": "Waldläufer",
+    "page": 117,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden"
+    ],
+    "top": 231.639
+  },
+  {
+    "title": "Aufnahmequests: KHORINIS",
+    "page": 117,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Waldläufer"
+    ],
+    "top": 203.439
+  },
+  {
+    "title": "Dragomir´s Jagdgebiete von Dragomir",
+    "page": 117,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Waldläufer",
+      "Aufnahmequests: KHORINIS"
+    ],
+    "top": 175.339
+  },
+  {
+    "title": "Gildenquests:",
+    "page": 118,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Waldläufer"
+    ],
+    "top": 691.989
+  },
+  {
+    "title": "Feldräuber von Dragomir",
+    "page": 118,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Waldläufer",
+      "Gildenquests:"
+    ],
+    "top": 663.889
+  },
+  {
+    "title": "Das verbrannte Lager",
+    "page": 118,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Waldläufer",
+      "Gildenquests:"
+    ],
+    "top": 537.439
+  },
+  {
+    "title": "Waldläufer Minental",
+    "page": 118,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Waldläufer"
+    ],
+    "top": 394.439
+  },
+  {
+    "title": "Information für Torgan von Torgan",
+    "page": 118,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Waldläufer",
+      "Waldläufer Minental"
+    ],
+    "top": 366.339
+  },
+  {
+    "title": "Dem Mörder auf der Spur von Torgan",
+    "page": 118,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Waldläufer",
+      "Waldläufer Minental"
+    ],
+    "top": 256.439
+  },
+  {
+    "title": "Hilfe für Dragomir von Cyrco",
+    "page": 119,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Waldläufer",
+      "Waldläufer Minental"
+    ],
+    "top": 455.839
+  },
+  {
+    "title": "Banditenschuld von Novize",
+    "page": 119,
+    "parents": [
+      "Kapitel 2",
+      "Nebengilden",
+      "Waldläufer",
+      "Waldläufer Minental"
+    ],
+    "top": 386.039
+  },
+  {
+    "title": "Gildenunabhängige Nebenquests",
+    "page": 119,
+    "parents": [
+      "Kapitel 2"
+    ],
+    "top": 246.039
+  },
+  {
+    "title": "Lehrlingsquests",
+    "page": 119,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests"
+    ],
+    "top": 214.489
+  },
+  {
+    "title": "HARAD",
+    "page": 119,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Lehrlingsquests"
+    ],
+    "top": 186.289
+  },
+  {
+    "title": "Schwerter schmuggeln",
+    "page": 119,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Lehrlingsquests",
+      "HARAD"
+    ],
+    "top": 158.189
+  },
+  {
+    "title": "BOSPER",
+    "page": 120,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Lehrlingsquests"
+    ],
+    "top": 665.889
+  },
+  {
+    "title": "Schattenläuferfelle",
+    "page": 120,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Lehrlingsquests",
+      "BOSPER"
+    ],
+    "top": 637.789
+  },
+  {
+    "title": "CONSTANTINO",
+    "page": 120,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Lehrlingsquests"
+    ],
+    "top": 518.339
+  },
+  {
+    "title": "Geschwinde Fortführung",
+    "page": 120,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Lehrlingsquests",
+      "CONSTANTINO"
+    ],
+    "top": 490.239
+  },
+  {
+    "title": "THORBEN",
+    "page": 120,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Lehrlingsquests"
+    ],
+    "top": 330.689
+  },
+  {
+    "title": "Zwei Festtische für Mattheo",
+    "page": 120,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Lehrlingsquests",
+      "THORBEN"
+    ],
+    "top": 302.589
+  },
+  {
+    "title": "Mattheo",
+    "page": 120,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Lehrlingsquests"
+    ],
+    "top": 166.589
+  },
+  {
+    "title": "Faule Methoden",
+    "page": 120,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Lehrlingsquests",
+      "Mattheo"
+    ],
+    "top": 138.489
+  },
+  {
+    "title": "Nebenquests Khorinis",
+    "page": 121,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests"
+    ],
+    "top": 681.439
+  },
+  {
+    "title": "Valentinos Entführung von Moe",
+    "page": 121,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis"
+    ],
+    "top": 653.239
+  },
+  {
+    "title": "Randolphs Pein von Akil",
+    "page": 121,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis"
+    ],
+    "top": 408.089
+  },
+  {
+    "title": "Der Dieb von Onar",
+    "page": 121,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis"
+    ],
+    "top": 236.139
+  },
+  {
+    "title": "Es geht nur ums Geschäft von Nagur",
+    "page": 122,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis"
+    ],
+    "top": 698.989
+  },
+  {
+    "title": "Eine Boschaft für Angar von Wambo",
+    "page": 122,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis"
+    ],
+    "top": 357.089
+  },
+  {
+    "title": "Ein Etwas für die Feuermagier von Erol",
+    "page": 122,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis"
+    ],
+    "top": 142.489
+  },
+  {
+    "title": "Vertrauliche Informationen von Cornelius",
+    "page": 123,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis"
+    ],
+    "top": 559.589
+  },
+  {
+    "title": "Bromor, der Schläger von Vanja",
+    "page": 123,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis"
+    ],
+    "top": 434.739
+  },
+  {
+    "title": "Die Wanzen sind zurück von Edda",
+    "page": 123,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis"
+    ],
+    "top": 335.989
+  },
+  {
+    "title": "Wolfsplage von Maleth",
+    "page": 123,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis"
+    ],
+    "top": 147.489
+  },
+  {
+    "title": "Eine Ratte will hoch hinaus von Flora",
+    "page": 124,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis"
+    ],
+    "top": 715.539
+  },
+  {
+    "title": "Vorräte verstecken von Bronko",
+    "page": 124,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis"
+    ],
+    "top": 534.039
+  },
+  {
+    "title": "Goldener Kompass von Herold",
+    "page": 124,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis"
+    ],
+    "top": 369.089
+  },
+  {
+    "title": "Keine Offizielle Aufgabe",
+    "page": 125,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Überredungskunst",
+    "page": 125,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis",
+      "Keine Offizielle Aufgabe"
+    ],
+    "top": 757.089
+  },
+  {
+    "title": "Jharkendar Nebenaufgaben",
+    "page": 125,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests"
+    ],
+    "top": 613.089
+  },
+  {
+    "title": "Zum Abschuss freigeben von Eremit",
+    "page": 125,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Jharkendar Nebenaufgaben"
+    ],
+    "top": 584.889
+  },
+  {
+    "title": "KEINE OFFIZIELLE AUFGABEN",
+    "page": 125,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Jharkendar Nebenaufgaben"
+    ],
+    "top": 453.039
+  },
+  {
+    "title": "Teleport Obelisk",
+    "page": 125,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Jharkendar Nebenaufgaben",
+      "KEINE OFFIZIELLE AUFGABEN"
+    ],
+    "top": 424.939
+  },
+  {
+    "title": "Stuntbonus",
+    "page": 125,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Jharkendar Nebenaufgaben",
+      "KEINE OFFIZIELLE AUFGABEN"
+    ],
+    "top": 322.039
+  },
+  {
+    "title": "NEBENAUFGABEN KHORATA/RELENDEL",
+    "page": 125,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests"
+    ],
+    "top": 251.239
+  },
+  {
+    "title": "Im Kalten Wasser Verborgen von Botschek",
+    "page": 125,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "NEBENAUFGABEN KHORATA/RELENDEL"
+    ],
+    "top": 223.039
+  },
+  {
+    "title": "Durch Flammen Gift und Blut von Botschek",
+    "page": 126,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "NEBENAUFGABEN KHORATA/RELENDEL"
+    ],
+    "top": 755.639
+  },
+  {
+    "title": "Freudenspender gesucht von Kimon",
+    "page": 127,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "NEBENAUFGABEN KHORATA/RELENDEL"
+    ],
+    "top": 658.889
+  },
+  {
+    "title": "Der Fremdgänger von Felicitia",
+    "page": 127,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "NEBENAUFGABEN KHORATA/RELENDEL"
+    ],
+    "top": 437.289
+  },
+  {
+    "title": "Hexenwahn von Maria",
+    "page": 127,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "NEBENAUFGABEN KHORATA/RELENDEL"
+    ],
+    "top": 206.139
+  },
+  {
+    "title": "Spender - Freuden von Ork Jim",
+    "page": 128,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "NEBENAUFGABEN KHORATA/RELENDEL"
+    ],
+    "top": 635.339
+  },
+  {
+    "title": "Nebenaufgaben Minental:",
+    "page": 128,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests"
+    ],
+    "top": 445.839
+  },
+  {
+    "title": "Auf den Hund gekommen von Urs",
+    "page": 128,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenaufgaben Minental:"
+    ],
+    "top": 417.639
+  },
+  {
+    "title": "Der Schatz im Schlammsee von Gravo / Altes Lager",
+    "page": 129,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenaufgaben Minental:"
+    ],
+    "top": 276.339
+  },
+  {
+    "title": "Lagermusik von Gravo / Altes Lager",
+    "page": 130,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenaufgaben Minental:"
+    ],
+    "top": 755.639
+  },
+  {
+    "title": "Nekts Amulett für Lange Finger von Fingers / Altes Lager",
+    "page": 130,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenaufgaben Minental:"
+    ],
+    "top": 574.139
+  },
+  {
+    "title": "Nach der Verdammnis trachten von Sancho",
+    "page": 130,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenaufgaben Minental:"
+    ],
+    "top": 409.189
+  },
+  {
+    "title": "Costas Gürtel von Costa / Altes Lager",
+    "page": 130,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenaufgaben Minental:"
+    ],
+    "top": 211.139
+  },
+  {
+    "title": "Vorbereitung auf die Arena von Sly / Altes Lager",
+    "page": 131,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenaufgaben Minental:"
+    ],
+    "top": 715.539
+  },
+  {
+    "title": "Vanille mit ein Hauch Safran von Jackal / Altes Lager",
+    "page": 131,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenaufgaben Minental:"
+    ],
+    "top": 517.489
+  },
+  {
+    "title": "Zugang zur Kneipe von Khaled / Neues Lager",
+    "page": 132,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenaufgaben Minental:"
+    ],
+    "top": 755.639
+  },
+  {
+    "title": "Fliegenpilz und Lurkerschleim von Miguel / BANDITENLAGER",
+    "page": 132,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenaufgaben Minental:"
+    ],
+    "top": 623.789
+  },
+  {
+    "title": "Laufbursche für Skinner von Skinner",
+    "page": 132,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenaufgaben Minental:"
+    ],
+    "top": 385.639
+  },
+  {
+    "title": "Händlerüberfall von Juan",
+    "page": 133,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenaufgaben Minental:"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Der Feigling und Schummler von Poloch, Tretor / BURGFESTUNG",
+    "page": 133,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenaufgaben Minental:"
+    ],
+    "top": 480.839
+  },
+  {
+    "title": "Fleischersatz von Biftek / BERGFESTUNG",
+    "page": 133,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenaufgaben Minental:"
+    ],
+    "top": 348.989
+  },
+  {
+    "title": "Keine offiziellen Quests:",
+    "page": 133,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenaufgaben Minental:"
+    ],
+    "top": 150.939
+  },
+  {
+    "title": "Baal Isidro aus Taverne bekommen von Baal Kagan",
+    "page": 133,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenaufgaben Minental:",
+      "Keine offiziellen Quests:"
+    ],
+    "top": 122.839
+  },
+  {
+    "title": "Kraut für den Alchemisten von Jeremiah",
+    "page": 134,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenaufgaben Minental:",
+      "Keine offiziellen Quests:"
+    ],
+    "top": 715.539
+  },
+  {
+    "title": "Den Lurkern keine Ruhe lassen von Jeremiah",
+    "page": 134,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenaufgaben Minental:",
+      "Keine offiziellen Quests:"
+    ],
+    "top": 605.639
+  },
+  {
+    "title": "Nebenaufgaben: GELATO EISGEBIET",
+    "page": 134,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests"
+    ],
+    "top": 445.089
+  },
+  {
+    "title": "Alduins Pein von Alduin",
+    "page": 134,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenaufgaben: GELATO EISGEBIET"
+    ],
+    "top": 416.889
+  },
+  {
+    "title": "Auf der Rauen Schneide von Kommander Willingham",
+    "page": 134,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenaufgaben: GELATO EISGEBIET"
+    ],
+    "top": 164.739
+  },
+  {
+    "title": "Orkgefallen von Kommander Willingham",
+    "page": 135,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenaufgaben: GELATO EISGEBIET"
+    ],
+    "top": 616.239
+  },
+  {
+    "title": "Lebender unter Toten",
+    "page": 135,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenaufgaben: GELATO EISGEBIET"
+    ],
+    "top": 467.839
+  },
+  {
+    "title": "Neuer Zweck für den alten Turm von Luis",
+    "page": 135,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenaufgaben: GELATO EISGEBIET"
+    ],
+    "top": 399.639
+  },
+  {
+    "title": "Unblutiger Kamf von Luis",
+    "page": 135,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenaufgaben: GELATO EISGEBIET"
+    ],
+    "top": 151.939
+  },
+  {
+    "title": "Nach dem Einsiedler sehen von Alfans",
+    "page": 136,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenaufgaben: GELATO EISGEBIET"
+    ],
+    "top": 599.689
+  },
+  {
+    "title": "Gebunden und Ruhelos von Geist",
+    "page": 136,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenaufgaben: GELATO EISGEBIET"
+    ],
+    "top": 342.439
+  },
+  {
+    "title": "Keine richtige Quest:",
+    "page": 137,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenaufgaben: GELATO EISGEBIET"
+    ],
+    "top": 552.589
+  },
+  {
+    "title": "GELATO: Trophäen für Gestath:",
+    "page": 137,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenaufgaben: GELATO EISGEBIET",
+      "Keine richtige Quest:"
+    ],
+    "top": 524.489
+  },
+  {
+    "title": "Griseldas Verwandlungsarena:",
+    "page": 137,
+    "parents": [
+      "Kapitel 2",
+      "Gildenunabhängige Nebenquests",
+      "Nebenaufgaben: GELATO EISGEBIET",
+      "Keine richtige Quest:"
+    ],
+    "top": 214.089
+  },
+  {
+    "title": "Kapitel 3",
+    "page": 139,
+    "parents": [],
+    "top": 773.189
+  },
+  {
+    "title": "Hauptaufgaben und zugehörige Nebenaufgaben",
+    "page": 139,
+    "parents": [
+      "Kapitel 3"
+    ],
+    "top": 736.239
+  },
+  {
+    "title": "Xeres von Xardas",
+    "page": 139,
+    "parents": [
+      "Kapitel 3",
+      "Hauptaufgaben und zugehörige Nebenaufgaben"
+    ],
+    "top": 704.689
+  },
+  {
+    "title": "Magische Waffe von Xardas",
+    "page": 140,
+    "parents": [
+      "Kapitel 3",
+      "Hauptaufgaben und zugehörige Nebenaufgaben"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Der Fremde vom Buch Chromanin",
+    "page": 140,
+    "parents": [
+      "Kapitel 3",
+      "Hauptaufgaben und zugehörige Nebenaufgaben"
+    ],
+    "top": 609.589
+  },
+  {
+    "title": "Zwischenquestreihe:",
+    "page": 140,
+    "parents": [
+      "Kapitel 3",
+      "Hauptaufgaben und zugehörige Nebenaufgaben"
+    ],
+    "top": 356.339
+  },
+  {
+    "title": "Untoter Ork speziell Ding:",
+    "page": 140,
+    "parents": [
+      "Kapitel 3",
+      "Hauptaufgaben und zugehörige Nebenaufgaben",
+      "Zwischenquestreihe:"
+    ],
+    "top": 328.139
+  },
+  {
+    "title": "Hauptgilden",
+    "page": 141,
+    "parents": [
+      "Kapitel 3"
+    ],
+    "top": 751.639
+  },
+  {
+    "title": "Feuermagier",
+    "page": 141,
+    "parents": [
+      "Kapitel 3",
+      "Hauptgilden"
+    ],
+    "top": 720.089
+  },
+  {
+    "title": "Miliz",
+    "page": 141,
+    "parents": [
+      "Kapitel 3",
+      "Hauptgilden"
+    ],
+    "top": 667.339
+  },
+  {
+    "title": "Gidans Erkenntnisse von Lord Andre",
+    "page": 141,
+    "parents": [
+      "Kapitel 3",
+      "Hauptgilden",
+      "Miliz"
+    ],
+    "top": 639.139
+  },
+  {
+    "title": "Alte Freunde, neue Feinde auf der Insel der Sektenspinner",
+    "page": 141,
+    "parents": [
+      "Kapitel 3",
+      "Hauptgilden",
+      "Miliz"
+    ],
+    "top": 441.089
+  },
+  {
+    "title": "Kampf den Banditen von Mika",
+    "page": 142,
+    "parents": [
+      "Kapitel 3",
+      "Hauptgilden",
+      "Miliz"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Schwarzmagier",
+    "page": 142,
+    "parents": [
+      "Kapitel 3",
+      "Hauptgilden"
+    ],
+    "top": 692.439
+  },
+  {
+    "title": "Keine richtige Quest, nur Entscheidung Schwarzmagier/Schwarzer Krieger:",
+    "page": 142,
+    "parents": [
+      "Kapitel 3",
+      "Hauptgilden",
+      "Schwarzmagier"
+    ],
+    "top": 664.239
+  },
+  {
+    "title": "Der Noble Freier von Sonja",
+    "page": 143,
+    "parents": [
+      "Kapitel 3",
+      "Hauptgilden",
+      "Schwarzmagier"
+    ],
+    "top": 739.089
+  },
+  {
+    "title": "Söldner",
+    "page": 143,
+    "parents": [
+      "Kapitel 3",
+      "Hauptgilden"
+    ],
+    "top": 469.389
+  },
+  {
+    "title": "Ärger im Kessel von Lee",
+    "page": 143,
+    "parents": [
+      "Kapitel 3",
+      "Hauptgilden",
+      "Söldner"
+    ],
+    "top": 441.189
+  },
+  {
+    "title": "Ein Ort Ewiger Ruhe von Lee",
+    "page": 143,
+    "parents": [
+      "Kapitel 3",
+      "Hauptgilden",
+      "Söldner"
+    ],
+    "top": 146.389
+  },
+  {
+    "title": "Ursprung der Stinkende Crawler von Lee",
+    "page": 144,
+    "parents": [
+      "Kapitel 3",
+      "Hauptgilden",
+      "Söldner"
+    ],
+    "top": 389.639
+  },
+  {
+    "title": "Gebunden und Verborgen",
+    "page": 144,
+    "parents": [
+      "Kapitel 3",
+      "Hauptgilden",
+      "Söldner"
+    ],
+    "top": 127.939
+  },
+  {
+    "title": "Drachen und Kerker/ Den Drachen zum Reden bringen von Xardas",
+    "page": 145,
+    "parents": [
+      "Kapitel 3",
+      "Hauptgilden",
+      "Söldner"
+    ],
+    "top": 505.489
+  },
+  {
+    "title": "Gesöff für den Riesen von Kakos",
+    "page": 147,
+    "parents": [
+      "Kapitel 3",
+      "Hauptgilden",
+      "Söldner"
+    ],
+    "top": 649.339
+  },
+  {
+    "title": "Stab gegen Spruchrolle von Andokai",
+    "page": 147,
+    "parents": [
+      "Kapitel 3",
+      "Hauptgilden",
+      "Söldner"
+    ],
+    "top": 477.389
+  },
+  {
+    "title": "Was sich nicht jedem Offenbart von Xardas",
+    "page": 147,
+    "parents": [
+      "Kapitel 3",
+      "Hauptgilden",
+      "Söldner"
+    ],
+    "top": 236.689
+  },
+  {
+    "title": "Abenteuer mit Gorn im dunklen Wald von Gorn",
+    "page": 148,
+    "parents": [
+      "Kapitel 3",
+      "Hauptgilden",
+      "Söldner"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Wassermagier",
+    "page": 148,
+    "parents": [
+      "Kapitel 3",
+      "Hauptgilden"
+    ],
+    "top": 602.689
+  },
+  {
+    "title": "Wasilis Verbannung von Wasili",
+    "page": 148,
+    "parents": [
+      "Kapitel 3",
+      "Hauptgilden",
+      "Wassermagier"
+    ],
+    "top": 574.489
+  },
+  {
+    "title": "Merkwürdige Höhlengeräusche von Ethan",
+    "page": 148,
+    "parents": [
+      "Kapitel 3",
+      "Hauptgilden",
+      "Wassermagier"
+    ],
+    "top": 216.039
+  },
+  {
+    "title": "Das Große Unheil von Saturas",
+    "page": 149,
+    "parents": [
+      "Kapitel 3",
+      "Hauptgilden",
+      "Wassermagier"
+    ],
+    "top": 682.439
+  },
+  {
+    "title": "Nebengilden",
+    "page": 151,
+    "parents": [
+      "Kapitel 3"
+    ],
+    "top": 437.839
+  },
+  {
+    "title": "Altes Lager Minental",
+    "page": 151,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden"
+    ],
+    "top": 406.289
+  },
+  {
+    "title": "Angebebot an die Dämonenritter von Brief von Allisandro",
+    "page": 151,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Altes Lager Minental"
+    ],
+    "top": 337.989
+  },
+  {
+    "title": "Flucht von Allisandro",
+    "page": 152,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Altes Lager Minental"
+    ],
+    "top": 488.939
+  },
+  {
+    "title": "Der erste Schritt von Allisandro",
+    "page": 153,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Altes Lager Minental"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Der Lockvogel von Allisandro",
+    "page": 153,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Altes Lager Minental"
+    ],
+    "top": 405.089
+  },
+  {
+    "title": "Assassinen",
+    "page": 154,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden"
+    ],
+    "top": 617.789
+  },
+  {
+    "title": "Kriegerweg",
+    "page": 154,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Assassinen"
+    ],
+    "top": 566.039
+  },
+  {
+    "title": "Kriegerweg von Masut",
+    "page": 154,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Assassinen",
+      "Kriegerweg"
+    ],
+    "top": 537.939
+  },
+  {
+    "title": "Einer ist zu viel von Masut",
+    "page": 154,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Assassinen",
+      "Kriegerweg"
+    ],
+    "top": 468.139
+  },
+  {
+    "title": "Kopfsache von Malik",
+    "page": 154,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Assassinen",
+      "Kriegerweg"
+    ],
+    "top": 294.589
+  },
+  {
+    "title": "Der Wettkampf von Sinbad",
+    "page": 155,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Assassinen",
+      "Kriegerweg"
+    ],
+    "top": 715.539
+  },
+  {
+    "title": "Übung mach den Meister von Sinbad",
+    "page": 155,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Assassinen",
+      "Kriegerweg"
+    ],
+    "top": 548.989
+  },
+  {
+    "title": "Der Blutkelch von Karim",
+    "page": 155,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Assassinen",
+      "Kriegerweg"
+    ],
+    "top": 422.539
+  },
+  {
+    "title": "Magierweg",
+    "page": 156,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Assassinen"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Welt der Gifte von Masut",
+    "page": 156,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Assassinen",
+      "Magierweg"
+    ],
+    "top": 757.089
+  },
+  {
+    "title": "Kamals Zutaten von Kamal",
+    "page": 156,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Assassinen",
+      "Magierweg"
+    ],
+    "top": 604.539
+  },
+  {
+    "title": "Mana für Malek von Malek",
+    "page": 156,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Assassinen",
+      "Magierweg"
+    ],
+    "top": 485.089
+  },
+  {
+    "title": "Schlaufuchs von Mahamad",
+    "page": 156,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Assassinen",
+      "Magierweg"
+    ],
+    "top": 415.289
+  },
+  {
+    "title": "Das verlorene Amulett von Mirza",
+    "page": 156,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Assassinen",
+      "Magierweg"
+    ],
+    "top": 239.189
+  },
+  {
+    "title": "Der Blutkelch von Aaiman",
+    "page": 157,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Assassinen",
+      "Magierweg"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Banditen",
+    "page": 157,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden"
+    ],
+    "top": 445.139
+  },
+  {
+    "title": "Orks und Artefakte von Dexter",
+    "page": 157,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Banditen"
+    ],
+    "top": 416.939
+  },
+  {
+    "title": "Der Verzauberte Kamm von Rosa Hase",
+    "page": 158,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Banditen"
+    ],
+    "top": 420.189
+  },
+  {
+    "title": "Diebesgilde",
+    "page": 158,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden"
+    ],
+    "top": 247.239
+  },
+  {
+    "title": "Königsgarde",
+    "page": 158,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden"
+    ],
+    "top": 194.489
+  },
+  {
+    "title": "Erzmonster und andere Übel von Hymir",
+    "page": 158,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Königsgarde"
+    ],
+    "top": 166.289
+  },
+  {
+    "title": "Schwarze Ritual von Trent",
+    "page": 159,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Königsgarde"
+    ],
+    "top": 170.039
+  },
+  {
+    "title": "Piraten",
+    "page": 160,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden"
+    ],
+    "top": 501.939
+  },
+  {
+    "title": "Vorbereitung Schatzsuche von Greg",
+    "page": 160,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Piraten"
+    ],
+    "top": 473.739
+  },
+  {
+    "title": "Gregs Säbel von Greg",
+    "page": 160,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Piraten"
+    ],
+    "top": 355.889
+  },
+  {
+    "title": "Der Kompass von Greg",
+    "page": 160,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Piraten"
+    ],
+    "top": 214.489
+  },
+  {
+    "title": "Der Haken mit dem Enterhaken von Brandon",
+    "page": 161,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Piraten"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Rum von Samuel",
+    "page": 161,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Piraten"
+    ],
+    "top": 660.339
+  },
+  {
+    "title": "Skorbut von Owen",
+    "page": 161,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Piraten"
+    ],
+    "top": 445.739
+  },
+  {
+    "title": "Fleisch für die Meute von Skip",
+    "page": 161,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Piraten"
+    ],
+    "top": 313.889
+  },
+  {
+    "title": "Aberglauben von Malcom",
+    "page": 162,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Piraten"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Bruderschaft",
+    "page": 162,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden"
+    ],
+    "top": 619.239
+  },
+  {
+    "title": "Sumpfkrautlieferant von Baal Namib",
+    "page": 162,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Bruderschaft"
+    ],
+    "top": 591.039
+  },
+  {
+    "title": "Das Geheimnis von Freudenspender von Baal Namib",
+    "page": 162,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Bruderschaft"
+    ],
+    "top": 475.739
+  },
+  {
+    "title": "Schicksalhafte Entscheidung von Barde",
+    "page": 163,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Bruderschaft"
+    ],
+    "top": 446.289
+  },
+  {
+    "title": "1: Weg gegen den Hofstaat",
+    "page": 163,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Bruderschaft",
+      "Schicksalhafte Entscheidung von Barde"
+    ],
+    "top": 378.089
+  },
+  {
+    "title": "Fluffy ernüchtern (Aufgabe von der Liste)",
+    "page": 163,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Bruderschaft",
+      "Schicksalhafte Entscheidung von Barde",
+      "1: Weg gegen den Hofstaat"
+    ],
+    "top": 285.189
+  },
+  {
+    "title": "Den Lochgräber übertrumpfen (Aufgabe von der Liste)",
+    "page": 163,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Bruderschaft",
+      "Schicksalhafte Entscheidung von Barde",
+      "1: Weg gegen den Hofstaat"
+    ],
+    "top": 152.189
+  },
+  {
+    "title": "Die Geliebte verführen (Aufgabe von der Liste)",
+    "page": 164,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Bruderschaft",
+      "Schicksalhafte Entscheidung von Barde",
+      "1: Weg gegen den Hofstaat"
+    ],
+    "top": 718.539
+  },
+  {
+    "title": "Freudenspender macht blind (Aufgabe von der Liste)",
+    "page": 164,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Bruderschaft",
+      "Schicksalhafte Entscheidung von Barde",
+      "1: Weg gegen den Hofstaat"
+    ],
+    "top": 519.339
+  },
+  {
+    "title": "Den Freudenspender-Brunnen mit Wasser füllen (Aufgabe von der Liste)",
+    "page": 164,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Bruderschaft",
+      "Schicksalhafte Entscheidung von Barde",
+      "1: Weg gegen den Hofstaat"
+    ],
+    "top": 402.889
+  },
+  {
+    "title": "2: Weg für den Hofstaat",
+    "page": 165,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Bruderschaft",
+      "Schicksalhafte Entscheidung von Barde"
+    ],
+    "top": 715.539
+  },
+  {
+    "title": "Verwandlungsmagier",
+    "page": 166,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Gift von Turrendril in Faice Raum",
+    "page": 166,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Verwandlungsmagier"
+    ],
+    "top": 756.989
+  },
+  {
+    "title": "Devers Frage von Dever",
+    "page": 166,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Verwandlungsmagier"
+    ],
+    "top": 273.139
+  },
+  {
+    "title": "Paket für Asko von Per",
+    "page": 166,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Verwandlungsmagier"
+    ],
+    "top": 181.389
+  },
+  {
+    "title": "Teleport von Turendril",
+    "page": 167,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Verwandlungsmagier"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Waldläufer",
+    "page": 167,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden"
+    ],
+    "top": 283.789
+  },
+  {
+    "title": "Der Turm an der See von Wulfgar",
+    "page": 167,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Waldläufer"
+    ],
+    "top": 232.039
+  },
+  {
+    "title": "Weiche Felle von Turmwache",
+    "page": 168,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Waldläufer"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Hilfe für Dragomir 2 von Cyrco",
+    "page": 168,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Waldläufer"
+    ],
+    "top": 544.489
+  },
+  {
+    "title": "Der seltsame Schlüssel von Wulfgar",
+    "page": 168,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Waldläufer"
+    ],
+    "top": 419.639
+  },
+  {
+    "title": "Geheimnissvolle Spruchrolle von Wulfgar",
+    "page": 168,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Waldläufer"
+    ],
+    "top": 294.789
+  },
+  {
+    "title": "Die Opferschale von Eremit",
+    "page": 168,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Waldläufer"
+    ],
+    "top": 203.039
+  },
+  {
+    "title": "Nahkämpfer gesucht von Cyrco",
+    "page": 169,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Waldläufer"
+    ],
+    "top": 715.539
+  },
+  {
+    "title": "Feuerholz für Elsbeth von Elsbeth",
+    "page": 169,
+    "parents": [
+      "Kapitel 3",
+      "Nebengilden",
+      "Waldläufer"
+    ],
+    "top": 524.489
+  },
+  {
+    "title": "Gildenunabhängige Nebenquests",
+    "page": 169,
+    "parents": [
+      "Kapitel 3"
+    ],
+    "top": 428.739
+  },
+  {
+    "title": "Lehrlingsquests",
+    "page": 169,
+    "parents": [
+      "Kapitel 3",
+      "Gildenunabhängige Nebenquests"
+    ],
+    "top": 397.189
+  },
+  {
+    "title": "HARAD",
+    "page": 169,
+    "parents": [
+      "Kapitel 3",
+      "Gildenunabhängige Nebenquests",
+      "Lehrlingsquests"
+    ],
+    "top": 368.989
+  },
+  {
+    "title": "Die Prunkwaffe",
+    "page": 169,
+    "parents": [
+      "Kapitel 3",
+      "Gildenunabhängige Nebenquests",
+      "Lehrlingsquests",
+      "HARAD"
+    ],
+    "top": 340.889
+  },
+  {
+    "title": "BOSPER",
+    "page": 170,
+    "parents": [
+      "Kapitel 3",
+      "Gildenunabhängige Nebenquests",
+      "Lehrlingsquests"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Dicke Brummer",
+    "page": 170,
+    "parents": [
+      "Kapitel 3",
+      "Gildenunabhängige Nebenquests",
+      "Lehrlingsquests",
+      "BOSPER"
+    ],
+    "top": 757.089
+  },
+  {
+    "title": "CONSTANTINO",
+    "page": 170,
+    "parents": [
+      "Kapitel 3",
+      "Gildenunabhängige Nebenquests",
+      "Lehrlingsquests"
+    ],
+    "top": 564.439
+  },
+  {
+    "title": "Prägender Abschluss",
+    "page": 170,
+    "parents": [
+      "Kapitel 3",
+      "Gildenunabhängige Nebenquests",
+      "Lehrlingsquests",
+      "CONSTANTINO"
+    ],
+    "top": 536.339
+  },
+  {
+    "title": "THORBEN",
+    "page": 170,
+    "parents": [
+      "Kapitel 3",
+      "Gildenunabhängige Nebenquests",
+      "Lehrlingsquests"
+    ],
+    "top": 367.239
+  },
+  {
+    "title": "Thorbens Vertretung",
+    "page": 170,
+    "parents": [
+      "Kapitel 3",
+      "Gildenunabhängige Nebenquests",
+      "Lehrlingsquests",
+      "THORBEN"
+    ],
+    "top": 339.139
+  },
+  {
+    "title": "Mattheo",
+    "page": 171,
+    "parents": [
+      "Kapitel 3",
+      "Gildenunabhängige Nebenquests",
+      "Lehrlingsquests"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Nebenaufgabe",
+    "page": 171,
+    "parents": [
+      "Kapitel 3",
+      "Gildenunabhängige Nebenquests",
+      "Lehrlingsquests",
+      "Mattheo"
+    ],
+    "top": 757.089
+  },
+  {
+    "title": "Knallharte Verhandlungen",
+    "page": 171,
+    "parents": [
+      "Kapitel 3",
+      "Gildenunabhängige Nebenquests",
+      "Lehrlingsquests",
+      "Mattheo"
+    ],
+    "top": 614.089
+  },
+  {
+    "title": "Nebenquests Khorinis",
+    "page": 171,
+    "parents": [
+      "Kapitel 3",
+      "Gildenunabhängige Nebenquests"
+    ],
+    "top": 363.789
+  },
+  {
+    "title": "Fortsetzung von Randolphs Pein von Akil",
+    "page": 171,
+    "parents": [
+      "Kapitel 3",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis"
+    ],
+    "top": 335.589
+  },
+  {
+    "title": "Zutritt verschaffen von Erol",
+    "page": 172,
+    "parents": [
+      "Kapitel 3",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis"
+    ],
+    "top": 578.689
+  },
+  {
+    "title": "Wo ist Vino von Lobart",
+    "page": 172,
+    "parents": [
+      "Kapitel 3",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis"
+    ],
+    "top": 463.389
+  },
+  {
+    "title": "Der Gestohlene Wacholder von Coragon",
+    "page": 172,
+    "parents": [
+      "Kapitel 3",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis"
+    ],
+    "top": 208.689
+  },
+  {
+    "title": "Telbors Wehmut von Telbor",
+    "page": 173,
+    "parents": [
+      "Kapitel 3",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis"
+    ],
+    "top": 698.989
+  },
+  {
+    "title": "Nebenaufgaben Jharkendar",
+    "page": 173,
+    "parents": [
+      "Kapitel 3",
+      "Gildenunabhängige Nebenquests"
+    ],
+    "top": 469.389
+  },
+  {
+    "title": "Der gestrandete Wüstenpirat",
+    "page": 173,
+    "parents": [
+      "Kapitel 3",
+      "Gildenunabhängige Nebenquests",
+      "Nebenaufgaben Jharkendar"
+    ],
+    "top": 441.189
+  },
+  {
+    "title": "Plagegeister von Riordian",
+    "page": 173,
+    "parents": [
+      "Kapitel 3",
+      "Gildenunabhängige Nebenquests",
+      "Nebenaufgaben Jharkendar"
+    ],
+    "top": 292.789
+  },
+  {
+    "title": "KEINE OFFIZIELLE AUFGABEN: Teleportsteintafel",
+    "page": 173,
+    "parents": [
+      "Kapitel 3",
+      "Gildenunabhängige Nebenquests",
+      "Nebenaufgaben Jharkendar"
+    ],
+    "top": 144.389
+  },
+  {
+    "title": "NEBENAUFGABEN KHORATA/RELENDEL",
+    "page": 174,
+    "parents": [
+      "Kapitel 3",
+      "Gildenunabhängige Nebenquests"
+    ],
+    "top": 714.539
+  },
+  {
+    "title": "Durch Flammen Gift und Blut von Botschek",
+    "page": 174,
+    "parents": [
+      "Kapitel 3",
+      "Gildenunabhängige Nebenquests",
+      "NEBENAUFGABEN KHORATA/RELENDEL"
+    ],
+    "top": 686.339
+  },
+  {
+    "title": "Unruhen in Khorata von August",
+    "page": 174,
+    "parents": [
+      "Kapitel 3",
+      "Gildenunabhängige Nebenquests",
+      "NEBENAUFGABEN KHORATA/RELENDEL"
+    ],
+    "top": 634.689
+  },
+  {
+    "title": "Das Problem mit den Ratten von Cirio",
+    "page": 175,
+    "parents": [
+      "Kapitel 3",
+      "Gildenunabhängige Nebenquests",
+      "NEBENAUFGABEN KHORATA/RELENDEL"
+    ],
+    "top": 592.689
+  },
+  {
+    "title": "Für eine Handvoll Gold von Herek",
+    "page": 175,
+    "parents": [
+      "Kapitel 3",
+      "Gildenunabhängige Nebenquests",
+      "NEBENAUFGABEN KHORATA/RELENDEL"
+    ],
+    "top": 255.239
+  },
+  {
+    "title": "Nebenaufgaben Minental",
+    "page": 176,
+    "parents": [
+      "Kapitel 3",
+      "Gildenunabhängige Nebenquests"
+    ],
+    "top": 681.439
+  },
+  {
+    "title": "Morastwürmer und Sumpfkrabben von Lee",
+    "page": 176,
+    "parents": [
+      "Kapitel 3",
+      "Gildenunabhängige Nebenquests",
+      "Nebenaufgaben Minental"
+    ],
+    "top": 653.239
+  },
+  {
+    "title": "Nebenaufgaben: GELATO EISGEBIET",
+    "page": 176,
+    "parents": [
+      "Kapitel 3",
+      "Gildenunabhängige Nebenquests"
+    ],
+    "top": 298.239
+  },
+  {
+    "title": "Den Unschuldigen helfen von Serra",
+    "page": 176,
+    "parents": [
+      "Kapitel 3",
+      "Gildenunabhängige Nebenquests",
+      "Nebenaufgaben: GELATO EISGEBIET"
+    ],
+    "top": 270.039
+  },
+  {
+    "title": "Ein sicheres Geleit von Frau",
+    "page": 177,
+    "parents": [
+      "Kapitel 3",
+      "Gildenunabhängige Nebenquests",
+      "Nebenaufgaben: GELATO EISGEBIET"
+    ],
+    "top": 174.489
+  },
+  {
+    "title": "Kapitel 4",
+    "page": 179,
+    "parents": [],
+    "top": 773.189
+  },
+  {
+    "title": "Hauptaufgaben und zugehörige Nebenaufgaben",
+    "page": 179,
+    "parents": [
+      "Kapitel 4"
+    ],
+    "top": 736.239
+  },
+  {
+    "title": "Uriziel von Xardas",
+    "page": 179,
+    "parents": [
+      "Kapitel 4",
+      "Hauptaufgaben und zugehörige Nebenaufgaben"
+    ],
+    "top": 704.689
+  },
+  {
+    "title": "Rat der Magier von Xardas",
+    "page": 180,
+    "parents": [
+      "Kapitel 4",
+      "Hauptaufgaben und zugehörige Nebenaufgaben"
+    ],
+    "top": 704.989
+  },
+  {
+    "title": "Die Schlacht der Echsen von Albi",
+    "page": 180,
+    "parents": [
+      "Kapitel 4",
+      "Hauptaufgaben und zugehörige Nebenaufgaben"
+    ],
+    "top": 579.039
+  },
+  {
+    "title": "Dämonisch von Xardas",
+    "page": 180,
+    "parents": [
+      "Kapitel 4",
+      "Hauptaufgaben und zugehörige Nebenaufgaben"
+    ],
+    "top": 240.489
+  },
+  {
+    "title": "1. Informationen sammeln:",
+    "page": 180,
+    "parents": [
+      "Kapitel 4",
+      "Hauptaufgaben und zugehörige Nebenaufgaben",
+      "Dämonisch von Xardas"
+    ],
+    "top": 155.639
+  },
+  {
+    "title": "2. Kneipen Säubern:",
+    "page": 181,
+    "parents": [
+      "Kapitel 4",
+      "Hauptaufgaben und zugehörige Nebenaufgaben",
+      "Dämonisch von Xardas"
+    ],
+    "top": 522.039
+  },
+  {
+    "title": "3. Seelenpeiniger- Lager vernichten:",
+    "page": 181,
+    "parents": [
+      "Kapitel 4",
+      "Hauptaufgaben und zugehörige Nebenaufgaben",
+      "Dämonisch von Xardas"
+    ],
+    "top": 208.139
+  },
+  {
+    "title": "4. Urnol enttarnen:",
+    "page": 182,
+    "parents": [
+      "Kapitel 4",
+      "Hauptaufgaben und zugehörige Nebenaufgaben",
+      "Dämonisch von Xardas"
+    ],
+    "top": 649.339
+  },
+  {
+    "title": "Hauptgilden",
+    "page": 182,
+    "parents": [
+      "Kapitel 4"
+    ],
+    "top": 430.739
+  },
+  {
+    "title": "Feuermagier",
+    "page": 182,
+    "parents": [
+      "Kapitel 4",
+      "Hauptgilden"
+    ],
+    "top": 399.189
+  },
+  {
+    "title": "Patherion von Pyrokar Fortsetzung",
+    "page": 182,
+    "parents": [
+      "Kapitel 4",
+      "Hauptgilden",
+      "Feuermagier"
+    ],
+    "top": 370.989
+  },
+  {
+    "title": "Auren und Kristalle von Velario",
+    "page": 182,
+    "parents": [
+      "Kapitel 4",
+      "Hauptgilden",
+      "Feuermagier"
+    ],
+    "top": 262.689
+  },
+  {
+    "title": "Hexenjagd von Garan",
+    "page": 183,
+    "parents": [
+      "Kapitel 4",
+      "Hauptgilden",
+      "Feuermagier"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Hexenkönigin von Garan",
+    "page": 183,
+    "parents": [
+      "Kapitel 4",
+      "Hauptgilden",
+      "Feuermagier"
+    ],
+    "top": 596.689
+  },
+  {
+    "title": "Miliz",
+    "page": 183,
+    "parents": [
+      "Kapitel 4",
+      "Hauptgilden"
+    ],
+    "top": 421.189
+  },
+  {
+    "title": "Schwarzmagier",
+    "page": 183,
+    "parents": [
+      "Kapitel 4",
+      "Hauptgilden"
+    ],
+    "top": 368.439
+  },
+  {
+    "title": "Rüstungsverbesserung von Eduard (Schwarzer Krieger) oder Myxir (Schwarzmagier)",
+    "page": 183,
+    "parents": [
+      "Kapitel 4",
+      "Hauptgilden",
+      "Schwarzmagier"
+    ],
+    "top": 340.239
+  },
+  {
+    "title": "Die Suche von Myxir",
+    "page": 183,
+    "parents": [
+      "Kapitel 4",
+      "Hauptgilden",
+      "Schwarzmagier"
+    ],
+    "top": 166.189
+  },
+  {
+    "title": "Die Garde Innos von Myxir",
+    "page": 184,
+    "parents": [
+      "Kapitel 4",
+      "Hauptgilden",
+      "Schwarzmagier"
+    ],
+    "top": 665.889
+  },
+  {
+    "title": "Die Belagerung (automatisch)",
+    "page": 184,
+    "parents": [
+      "Kapitel 4",
+      "Hauptgilden",
+      "Schwarzmagier"
+    ],
+    "top": 198.589
+  },
+  {
+    "title": "Neue Waffen von Scar",
+    "page": 185,
+    "parents": [
+      "Kapitel 4",
+      "Hauptgilden",
+      "Schwarzmagier"
+    ],
+    "top": 552.589
+  },
+  {
+    "title": "Trollhauer von Eduard",
+    "page": 185,
+    "parents": [
+      "Kapitel 4",
+      "Hauptgilden",
+      "Schwarzmagier"
+    ],
+    "top": 238.689
+  },
+  {
+    "title": "Der zerstörte Beliarschrein von Fahim",
+    "page": 186,
+    "parents": [
+      "Kapitel 4",
+      "Hauptgilden",
+      "Schwarzmagier"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Mörder in der Nacht von Abdi",
+    "page": 186,
+    "parents": [
+      "Kapitel 4",
+      "Hauptgilden",
+      "Schwarzmagier"
+    ],
+    "top": 464.289
+  },
+  {
+    "title": "Durchbruch von Gomez",
+    "page": 186,
+    "parents": [
+      "Kapitel 4",
+      "Hauptgilden",
+      "Schwarzmagier"
+    ],
+    "top": 249.689
+  },
+  {
+    "title": "Hilfe der Söldner von Raven",
+    "page": 187,
+    "parents": [
+      "Kapitel 4",
+      "Hauptgilden",
+      "Schwarzmagier"
+    ],
+    "top": 715.539
+  },
+  {
+    "title": "Das Schwert Innos von Xardas",
+    "page": 187,
+    "parents": [
+      "Kapitel 4",
+      "Hauptgilden",
+      "Schwarzmagier"
+    ],
+    "top": 418.189
+  },
+  {
+    "title": "Rette die Adanosanbeter (automatisch)",
+    "page": 189,
+    "parents": [
+      "Kapitel 4",
+      "Hauptgilden",
+      "Schwarzmagier"
+    ],
+    "top": 370.539
+  },
+  {
+    "title": "Zugang zum Tempel von Riordian",
+    "page": 189,
+    "parents": [
+      "Kapitel 4",
+      "Hauptgilden",
+      "Schwarzmagier"
+    ],
+    "top": 222.139
+  },
+  {
+    "title": "Befreiung von Myxir",
+    "page": 190,
+    "parents": [
+      "Kapitel 4",
+      "Hauptgilden",
+      "Schwarzmagier"
+    ],
+    "top": 715.539
+  },
+  {
+    "title": "Bring das Lager wieder auf Trab von Greg",
+    "page": 190,
+    "parents": [
+      "Kapitel 4",
+      "Hauptgilden",
+      "Schwarzmagier"
+    ],
+    "top": 444.289
+  },
+  {
+    "title": "Brandon auf Entzug von Brandon",
+    "page": 190,
+    "parents": [
+      "Kapitel 4",
+      "Hauptgilden",
+      "Schwarzmagier",
+      "Bring das Lager wieder auf Trab von Greg"
+    ],
+    "top": 189.589
+  },
+  {
+    "title": "Tauchgang von Matt",
+    "page": 191,
+    "parents": [
+      "Kapitel 4",
+      "Hauptgilden",
+      "Schwarzmagier",
+      "Bring das Lager wieder auf Trab von Greg"
+    ],
+    "top": 755.639
+  },
+  {
+    "title": "Verwundet von Skip",
+    "page": 191,
+    "parents": [
+      "Kapitel 4",
+      "Hauptgilden",
+      "Schwarzmagier",
+      "Bring das Lager wieder auf Trab von Greg"
+    ],
+    "top": 629.189
+  },
+  {
+    "title": "Der verschwundene Freund von Bill",
+    "page": 191,
+    "parents": [
+      "Kapitel 4",
+      "Hauptgilden",
+      "Schwarzmagier",
+      "Bring das Lager wieder auf Trab von Greg"
+    ],
+    "top": 346.789
+  },
+  {
+    "title": "Bones Axt von Bones",
+    "page": 191,
+    "parents": [
+      "Kapitel 4",
+      "Hauptgilden",
+      "Schwarzmagier",
+      "Bring das Lager wieder auf Trab von Greg"
+    ],
+    "top": 203.789
+  },
+  {
+    "title": "Waffen für Garret von Garret",
+    "page": 192,
+    "parents": [
+      "Kapitel 4",
+      "Hauptgilden",
+      "Schwarzmagier",
+      "Bring das Lager wieder auf Trab von Greg"
+    ],
+    "top": 755.639
+  },
+  {
+    "title": "Henrys Untote von Henry",
+    "page": 192,
+    "parents": [
+      "Kapitel 4",
+      "Hauptgilden",
+      "Schwarzmagier",
+      "Bring das Lager wieder auf Trab von Greg"
+    ],
+    "top": 645.739
+  },
+  {
+    "title": "Faule Bande von Francis",
+    "page": 192,
+    "parents": [
+      "Kapitel 4",
+      "Hauptgilden",
+      "Schwarzmagier",
+      "Bring das Lager wieder auf Trab von Greg"
+    ],
+    "top": 469.639
+  },
+  {
+    "title": "Beliars Dolch von Myxir",
+    "page": 192,
+    "parents": [
+      "Kapitel 4",
+      "Hauptgilden",
+      "Schwarzmagier"
+    ],
+    "top": 293.539
+  },
+  {
+    "title": "Söldner",
+    "page": 193,
+    "parents": [
+      "Kapitel 4",
+      "Hauptgilden"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Die Klinge für Sentenza von Sentenza",
+    "page": 193,
+    "parents": [
+      "Kapitel 4",
+      "Hauptgilden",
+      "Söldner"
+    ],
+    "top": 756.989
+  },
+  {
+    "title": "Wassermagier",
+    "page": 193,
+    "parents": [
+      "Kapitel 4",
+      "Hauptgilden"
+    ],
+    "top": 631.139
+  },
+  {
+    "title": "Eine Plage kommt selten allein/ Drecksviecher von Saturas",
+    "page": 193,
+    "parents": [
+      "Kapitel 4",
+      "Hauptgilden",
+      "Wassermagier"
+    ],
+    "top": 602.939
+  },
+  {
+    "title": "Nebengilden",
+    "page": 194,
+    "parents": [
+      "Kapitel 4"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Altes Lager",
+    "page": 194,
+    "parents": [
+      "Kapitel 4",
+      "Nebengilden"
+    ],
+    "top": 753.639
+  },
+  {
+    "title": "Assassinen",
+    "page": 194,
+    "parents": [
+      "Kapitel 4",
+      "Nebengilden"
+    ],
+    "top": 700.889
+  },
+  {
+    "title": "Banditen",
+    "page": 194,
+    "parents": [
+      "Kapitel 4",
+      "Nebengilden"
+    ],
+    "top": 648.139
+  },
+  {
+    "title": "Der alte Mann des Waldes von Morgahard",
+    "page": 194,
+    "parents": [
+      "Kapitel 4",
+      "Nebengilden",
+      "Banditen"
+    ],
+    "top": 619.939
+  },
+  {
+    "title": "Diebesgilde",
+    "page": 195,
+    "parents": [
+      "Kapitel 4",
+      "Nebengilden"
+    ],
+    "top": 208.839
+  },
+  {
+    "title": "Ein neues Zuhause von Attila",
+    "page": 195,
+    "parents": [
+      "Kapitel 4",
+      "Nebengilden",
+      "Diebesgilde"
+    ],
+    "top": 180.639
+  },
+  {
+    "title": "Und stiehl unser täglich Brot von Ramirez",
+    "page": 196,
+    "parents": [
+      "Kapitel 4",
+      "Nebengilden",
+      "Diebesgilde"
+    ],
+    "top": 623.239
+  },
+  {
+    "title": "Glorreiche Halunken von Cassia",
+    "page": 196,
+    "parents": [
+      "Kapitel 4",
+      "Nebengilden",
+      "Diebesgilde"
+    ],
+    "top": 498.389
+  },
+  {
+    "title": "Königsgarde",
+    "page": 197,
+    "parents": [
+      "Kapitel 4",
+      "Nebengilden"
+    ],
+    "top": 251.789
+  },
+  {
+    "title": "Piraten",
+    "page": 197,
+    "parents": [
+      "Kapitel 4",
+      "Nebengilden"
+    ],
+    "top": 199.039
+  },
+  {
+    "title": "Die Schatzsuche von Greg",
+    "page": 198,
+    "parents": [
+      "Kapitel 4",
+      "Nebengilden",
+      "Piraten"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Bruderschaft",
+    "page": 199,
+    "parents": [
+      "Kapitel 4",
+      "Nebengilden"
+    ],
+    "top": 216.139
+  },
+  {
+    "title": "Verwandlungsmagier",
+    "page": 199,
+    "parents": [
+      "Kapitel 4",
+      "Nebengilden"
+    ],
+    "top": 163.389
+  },
+  {
+    "title": "Die Prüfung von Faice",
+    "page": 200,
+    "parents": [
+      "Kapitel 4",
+      "Nebengilden",
+      "Verwandlungsmagier"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Waldläufer",
+    "page": 201,
+    "parents": [
+      "Kapitel 4",
+      "Nebengilden"
+    ],
+    "top": 754.639
+  },
+  {
+    "title": "Gildenunabhängige Nebenquests",
+    "page": 201,
+    "parents": [
+      "Kapitel 4"
+    ],
+    "top": 698.889
+  },
+  {
+    "title": "Lehrlingsquests",
+    "page": 201,
+    "parents": [
+      "Kapitel 4",
+      "Gildenunabhängige Nebenquests"
+    ],
+    "top": 667.339
+  },
+  {
+    "title": "Harad",
+    "page": 201,
+    "parents": [
+      "Kapitel 4",
+      "Gildenunabhängige Nebenquests",
+      "Lehrlingsquests"
+    ],
+    "top": 639.139
+  },
+  {
+    "title": "Ausbruchspläne von Olav bei Harads Schmiede",
+    "page": 201,
+    "parents": [
+      "Kapitel 4",
+      "Gildenunabhängige Nebenquests",
+      "Lehrlingsquests",
+      "Harad"
+    ],
+    "top": 611.039
+  },
+  {
+    "title": "BOSPER",
+    "page": 201,
+    "parents": [
+      "Kapitel 4",
+      "Gildenunabhängige Nebenquests",
+      "Lehrlingsquests"
+    ],
+    "top": 326.089
+  },
+  {
+    "title": "Die Frau im Wargpelz",
+    "page": 201,
+    "parents": [
+      "Kapitel 4",
+      "Gildenunabhängige Nebenquests",
+      "Lehrlingsquests",
+      "BOSPER"
+    ],
+    "top": 297.989
+  },
+  {
+    "title": "CONSTANTINO",
+    "page": 202,
+    "parents": [
+      "Kapitel 4",
+      "Gildenunabhängige Nebenquests",
+      "Lehrlingsquests"
+    ],
+    "top": 515.739
+  },
+  {
+    "title": "Große Pläne",
+    "page": 202,
+    "parents": [
+      "Kapitel 4",
+      "Gildenunabhängige Nebenquests",
+      "Lehrlingsquests",
+      "CONSTANTINO"
+    ],
+    "top": 487.639
+  },
+  {
+    "title": "THORBEN",
+    "page": 203,
+    "parents": [
+      "Kapitel 4",
+      "Gildenunabhängige Nebenquests",
+      "Lehrlingsquests"
+    ],
+    "top": 739.089
+  },
+  {
+    "title": "Ein Präsent für Thorben",
+    "page": 203,
+    "parents": [
+      "Kapitel 4",
+      "Gildenunabhängige Nebenquests",
+      "Lehrlingsquests",
+      "THORBEN"
+    ],
+    "top": 710.989
+  },
+  {
+    "title": "Nebenquests Khorinis",
+    "page": 203,
+    "parents": [
+      "Kapitel 4",
+      "Gildenunabhängige Nebenquests"
+    ],
+    "top": 453.689
+  },
+  {
+    "title": "Das Große Schweigen von Aufgebrachte Frau am Marktplatz",
+    "page": 203,
+    "parents": [
+      "Kapitel 4",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis"
+    ],
+    "top": 425.489
+  },
+  {
+    "title": "Der Siegelring von Herold",
+    "page": 204,
+    "parents": [
+      "Kapitel 4",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Eine leise Hoffnung von Fisk",
+    "page": 205,
+    "parents": [
+      "Kapitel 4",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis"
+    ],
+    "top": 499.489
+  },
+  {
+    "title": "Eine Sache der Konzentration von Garvell",
+    "page": 205,
+    "parents": [
+      "Kapitel 4",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis"
+    ],
+    "top": 204.689
+  },
+  {
+    "title": "Der Einkaufsbeutel des Grauens von Jana",
+    "page": 206,
+    "parents": [
+      "Kapitel 4",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis"
+    ],
+    "top": 715.539
+  },
+  {
+    "title": "Kraut ist Kraut",
+    "page": 206,
+    "parents": [
+      "Kapitel 4",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis"
+    ],
+    "top": 427.739
+  },
+  {
+    "title": "Was die Finsternis hervorbringt von Xardas",
+    "page": 207,
+    "parents": [
+      "Kapitel 4",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis"
+    ],
+    "top": 519.489
+  },
+  {
+    "title": "Jharkendar Nebenaufgaben",
+    "page": 208,
+    "parents": [
+      "Kapitel 4",
+      "Gildenunabhängige Nebenquests"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Geheimnis der Echsen von Albi",
+    "page": 208,
+    "parents": [
+      "Kapitel 4",
+      "Gildenunabhängige Nebenquests",
+      "Jharkendar Nebenaufgaben"
+    ],
+    "top": 756.989
+  },
+  {
+    "title": "NEBENAUFGABEN KHORATA/RELENDEL",
+    "page": 208,
+    "parents": [
+      "Kapitel 4",
+      "Gildenunabhängige Nebenquests"
+    ],
+    "top": 428.089
+  },
+  {
+    "title": "Durch Flammen Gift und Blut von Botschek",
+    "page": 208,
+    "parents": [
+      "Kapitel 4",
+      "Gildenunabhängige Nebenquests",
+      "NEBENAUFGABEN KHORATA/RELENDEL"
+    ],
+    "top": 399.889
+  },
+  {
+    "title": "Nebenaufgaben Minental",
+    "page": 208,
+    "parents": [
+      "Kapitel 4",
+      "Gildenunabhängige Nebenquests"
+    ],
+    "top": 347.239
+  },
+  {
+    "title": "Nebenaufgaben: GELATO EISGEBIET",
+    "page": 208,
+    "parents": [
+      "Kapitel 4",
+      "Gildenunabhängige Nebenquests"
+    ],
+    "top": 294.489
+  },
+  {
+    "title": "Kapitel 5",
+    "page": 209,
+    "parents": [],
+    "top": 773.189
+  },
+  {
+    "title": "Hauptaufgaben und zugehörige Nebenaufgaben",
+    "page": 209,
+    "parents": [
+      "Kapitel 5"
+    ],
+    "top": 736.239
+  },
+  {
+    "title": "Uriziel (Fortsetzung)",
+    "page": 209,
+    "parents": [
+      "Kapitel 5",
+      "Hauptaufgaben und zugehörige Nebenaufgaben"
+    ],
+    "top": 704.689
+  },
+  {
+    "title": "Eine Mannschaft für die Insel von Xardas",
+    "page": 210,
+    "parents": [
+      "Kapitel 5",
+      "Hauptaufgaben und zugehörige Nebenaufgaben"
+    ],
+    "top": 331.989
+  },
+  {
+    "title": "Handwerker und Alchemiest von Jack",
+    "page": 211,
+    "parents": [
+      "Kapitel 5",
+      "Hauptaufgaben und zugehörige Nebenaufgaben"
+    ],
+    "top": 358.089
+  },
+  {
+    "title": "Hauptgilden",
+    "page": 212,
+    "parents": [
+      "Kapitel 5"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Feuermagier",
+    "page": 212,
+    "parents": [
+      "Kapitel 5",
+      "Hauptgilden"
+    ],
+    "top": 753.639
+  },
+  {
+    "title": "Miliz",
+    "page": 212,
+    "parents": [
+      "Kapitel 5",
+      "Hauptgilden"
+    ],
+    "top": 667.789
+  },
+  {
+    "title": "Mord ist sein Hobby von Lord Andre",
+    "page": 212,
+    "parents": [
+      "Kapitel 5",
+      "Hauptgilden",
+      "Miliz"
+    ],
+    "top": 639.589
+  },
+  {
+    "title": "Die Falle von Lord Andre",
+    "page": 212,
+    "parents": [
+      "Kapitel 5",
+      "Hauptgilden",
+      "Miliz"
+    ],
+    "top": 238.489
+  },
+  {
+    "title": "Andres Vermächtnis von Andre",
+    "page": 213,
+    "parents": [
+      "Kapitel 5",
+      "Hauptgilden",
+      "Miliz"
+    ],
+    "top": 536.039
+  },
+  {
+    "title": "Eliminierung der Diebesgilde",
+    "page": 213,
+    "parents": [
+      "Kapitel 5",
+      "Hauptgilden",
+      "Miliz"
+    ],
+    "top": 378.089
+  },
+  {
+    "title": "Eine Klinge Innos von Harad",
+    "page": 214,
+    "parents": [
+      "Kapitel 5",
+      "Hauptgilden",
+      "Miliz"
+    ],
+    "top": 536.039
+  },
+  {
+    "title": "Bote des Friedens von Lord Hagen",
+    "page": 215,
+    "parents": [
+      "Kapitel 5",
+      "Hauptgilden",
+      "Miliz"
+    ],
+    "top": 413.189
+  },
+  {
+    "title": "Möge Innos unsere Nase schließen von Lord Hagen",
+    "page": 215,
+    "parents": [
+      "Kapitel 5",
+      "Hauptgilden",
+      "Miliz"
+    ],
+    "top": 321.439
+  },
+  {
+    "title": "Freund oder Feind von Lord Hagen",
+    "page": 215,
+    "parents": [
+      "Kapitel 5",
+      "Hauptgilden",
+      "Miliz"
+    ],
+    "top": 180.039
+  },
+  {
+    "title": "Treu dem König! Treu der Stadt!",
+    "page": 216,
+    "parents": [
+      "Kapitel 5",
+      "Hauptgilden",
+      "Miliz"
+    ],
+    "top": 691.989
+  },
+  {
+    "title": "Schwarzmagier",
+    "page": 216,
+    "parents": [
+      "Kapitel 5",
+      "Hauptgilden"
+    ],
+    "top": 282.889
+  },
+  {
+    "title": "Ungeheuer in der Bibliothek von Andokai",
+    "page": 216,
+    "parents": [
+      "Kapitel 5",
+      "Hauptgilden",
+      "Schwarzmagier"
+    ],
+    "top": 254.689
+  },
+  {
+    "title": "Söldner",
+    "page": 217,
+    "parents": [
+      "Kapitel 5",
+      "Hauptgilden"
+    ],
+    "top": 754.639
+  },
+  {
+    "title": "Wassermagier",
+    "page": 217,
+    "parents": [
+      "Kapitel 5",
+      "Hauptgilden"
+    ],
+    "top": 701.889
+  },
+  {
+    "title": "Rasend von Saturas",
+    "page": 217,
+    "parents": [
+      "Kapitel 5",
+      "Hauptgilden",
+      "Wassermagier"
+    ],
+    "top": 673.689
+  },
+  {
+    "title": "Nebengilden",
+    "page": 218,
+    "parents": [
+      "Kapitel 5"
+    ],
+    "top": 605.239
+  },
+  {
+    "title": "Altes Lager",
+    "page": 218,
+    "parents": [
+      "Kapitel 5",
+      "Nebengilden"
+    ],
+    "top": 573.689
+  },
+  {
+    "title": "Assassinen",
+    "page": 218,
+    "parents": [
+      "Kapitel 5",
+      "Nebengilden"
+    ],
+    "top": 520.939
+  },
+  {
+    "title": "Kriegerweg",
+    "page": 218,
+    "parents": [
+      "Kapitel 5",
+      "Nebengilden",
+      "Assassinen"
+    ],
+    "top": 492.739
+  },
+  {
+    "title": "Der Zeremoniendolch von Azhar",
+    "page": 218,
+    "parents": [
+      "Kapitel 5",
+      "Nebengilden",
+      "Assassinen",
+      "Kriegerweg"
+    ],
+    "top": 441.089
+  },
+  {
+    "title": "Der Auftrag des Eremiten von Eremit",
+    "page": 219,
+    "parents": [
+      "Kapitel 5",
+      "Nebengilden",
+      "Assassinen",
+      "Kriegerweg"
+    ],
+    "top": 722.539
+  },
+  {
+    "title": "Der 3. Blutkelch von Mustafa",
+    "page": 219,
+    "parents": [
+      "Kapitel 5",
+      "Nebengilden",
+      "Assassinen",
+      "Kriegerweg"
+    ],
+    "top": 480.239
+  },
+  {
+    "title": "Die Verschwörung von Mirza",
+    "page": 220,
+    "parents": [
+      "Kapitel 5",
+      "Nebengilden",
+      "Assassinen",
+      "Kriegerweg"
+    ],
+    "top": 583.139
+  },
+  {
+    "title": "Magierweg",
+    "page": 221,
+    "parents": [
+      "Kapitel 5",
+      "Nebengilden",
+      "Assassinen"
+    ],
+    "top": 276.339
+  },
+  {
+    "title": "Der 3. Blutkelch von Norek bzw. Zettel",
+    "page": 221,
+    "parents": [
+      "Kapitel 5",
+      "Nebengilden",
+      "Assassinen",
+      "Magierweg"
+    ],
+    "top": 175.039
+  },
+  {
+    "title": "Die Stahlhacke von grüner Erzbrocken",
+    "page": 222,
+    "parents": [
+      "Kapitel 5",
+      "Nebengilden",
+      "Assassinen",
+      "Magierweg"
+    ],
+    "top": 519.489
+  },
+  {
+    "title": "Heimweh von Norek",
+    "page": 222,
+    "parents": [
+      "Kapitel 5",
+      "Nebengilden",
+      "Assassinen",
+      "Magierweg"
+    ],
+    "top": 416.589
+  },
+  {
+    "title": "Todesangst von Norek",
+    "page": 222,
+    "parents": [
+      "Kapitel 5",
+      "Nebengilden",
+      "Assassinen",
+      "Magierweg"
+    ],
+    "top": 164.739
+  },
+  {
+    "title": "Assasinengold von Norek",
+    "page": 223,
+    "parents": [
+      "Kapitel 5",
+      "Nebengilden",
+      "Assassinen",
+      "Magierweg"
+    ],
+    "top": 698.989
+  },
+  {
+    "title": "Rückkehr von Norek",
+    "page": 223,
+    "parents": [
+      "Kapitel 5",
+      "Nebengilden",
+      "Assassinen",
+      "Magierweg"
+    ],
+    "top": 230.089
+  },
+  {
+    "title": "Banditen",
+    "page": 224,
+    "parents": [
+      "Kapitel 5",
+      "Nebengilden"
+    ],
+    "top": 754.639
+  },
+  {
+    "title": "Diebesgilde",
+    "page": 224,
+    "parents": [
+      "Kapitel 5",
+      "Nebengilden"
+    ],
+    "top": 701.889
+  },
+  {
+    "title": "Königsgarde",
+    "page": 224,
+    "parents": [
+      "Kapitel 5",
+      "Nebengilden"
+    ],
+    "top": 649.139
+  },
+  {
+    "title": "Piraten",
+    "page": 224,
+    "parents": [
+      "Kapitel 5",
+      "Nebengilden"
+    ],
+    "top": 596.389
+  },
+  {
+    "title": "Bruderschaft",
+    "page": 224,
+    "parents": [
+      "Kapitel 5",
+      "Nebengilden"
+    ],
+    "top": 543.639
+  },
+  {
+    "title": "Verwandlungsmagier",
+    "page": 224,
+    "parents": [
+      "Kapitel 5",
+      "Nebengilden"
+    ],
+    "top": 490.889
+  },
+  {
+    "title": "Waldläufer",
+    "page": 224,
+    "parents": [
+      "Kapitel 5",
+      "Nebengilden"
+    ],
+    "top": 438.139
+  },
+  {
+    "title": "Süßwasser von Hock",
+    "page": 224,
+    "parents": [
+      "Kapitel 5",
+      "Nebengilden",
+      "Waldläufer"
+    ],
+    "top": 369.839
+  },
+  {
+    "title": "Reise nach Relendel von Cyrco",
+    "page": 225,
+    "parents": [
+      "Kapitel 5",
+      "Nebengilden",
+      "Waldläufer"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Mahlzeit für August von August",
+    "page": 225,
+    "parents": [
+      "Kapitel 5",
+      "Nebengilden",
+      "Waldläufer"
+    ],
+    "top": 506.939
+  },
+  {
+    "title": "Runenzauber von Daniel",
+    "page": 225,
+    "parents": [
+      "Kapitel 5",
+      "Nebengilden",
+      "Waldläufer"
+    ],
+    "top": 254.789
+  },
+  {
+    "title": "Entscheidung im Drachental",
+    "page": 226,
+    "parents": [
+      "Kapitel 5",
+      "Nebengilden",
+      "Waldläufer"
+    ],
+    "top": 698.989
+  },
+  {
+    "title": "Das Zahlenspiel von Zettel",
+    "page": 226,
+    "parents": [
+      "Kapitel 5",
+      "Nebengilden",
+      "Waldläufer"
+    ],
+    "top": 288.339
+  },
+  {
+    "title": "Drachendurst von Drache",
+    "page": 227,
+    "parents": [
+      "Kapitel 5",
+      "Nebengilden",
+      "Waldläufer"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Suchender gefunden von Drache",
+    "page": 227,
+    "parents": [
+      "Kapitel 5",
+      "Nebengilden",
+      "Waldläufer"
+    ],
+    "top": 660.339
+  },
+  {
+    "title": "Tot den Vasallen von Buchständer",
+    "page": 227,
+    "parents": [
+      "Kapitel 5",
+      "Nebengilden",
+      "Waldläufer"
+    ],
+    "top": 535.489
+  },
+  {
+    "title": "Gildenunabhängige Nebenquests",
+    "page": 227,
+    "parents": [
+      "Kapitel 5"
+    ],
+    "top": 439.739
+  },
+  {
+    "title": "Lehrlingsquests",
+    "page": 227,
+    "parents": [
+      "Kapitel 5",
+      "Gildenunabhängige Nebenquests"
+    ],
+    "top": 408.189
+  },
+  {
+    "title": "Nebenquests Khorinis",
+    "page": 227,
+    "parents": [
+      "Kapitel 5",
+      "Gildenunabhängige Nebenquests"
+    ],
+    "top": 355.439
+  },
+  {
+    "title": "Unwillkommende Überraschungen von Zettel von Moe",
+    "page": 227,
+    "parents": [
+      "Kapitel 5",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis"
+    ],
+    "top": 327.239
+  },
+  {
+    "title": "Hausbesetzung von Telbor",
+    "page": 228,
+    "parents": [
+      "Kapitel 5",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis"
+    ],
+    "top": 755.639
+  },
+  {
+    "title": "Kleinvieh macht auch Mist von Rosi",
+    "page": 228,
+    "parents": [
+      "Kapitel 5",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis"
+    ],
+    "top": 597.689
+  },
+  {
+    "title": "Zurück zu den Wurzeln von Lobart",
+    "page": 228,
+    "parents": [
+      "Kapitel 5",
+      "Gildenunabhängige Nebenquests",
+      "Nebenquests Khorinis"
+    ],
+    "top": 359.539
+  },
+  {
+    "title": "Jharkendar Nebenaufgaben",
+    "page": 228,
+    "parents": [
+      "Kapitel 5",
+      "Gildenunabhängige Nebenquests"
+    ],
+    "top": 243.239
+  },
+  {
+    "title": "NEBENAUFGABEN KHORATA/RELENDEL",
+    "page": 228,
+    "parents": [
+      "Kapitel 5",
+      "Gildenunabhängige Nebenquests"
+    ],
+    "top": 190.489
+  },
+  {
+    "title": "Durch Flammen Gift und Blut von Botschek",
+    "page": 228,
+    "parents": [
+      "Kapitel 5",
+      "Gildenunabhängige Nebenquests",
+      "NEBENAUFGABEN KHORATA/RELENDEL"
+    ],
+    "top": 162.289
+  },
+  {
+    "title": "Nebenaufgaben Minental:",
+    "page": 229,
+    "parents": [
+      "Kapitel 5",
+      "Gildenunabhängige Nebenquests"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Nebenaufgaben: GELATO EISGEBIET",
+    "page": 229,
+    "parents": [
+      "Kapitel 5",
+      "Gildenunabhängige Nebenquests"
+    ],
+    "top": 732.439
+  },
+  {
+    "title": "Ursprung der Schneegeister von Gellit",
+    "page": 229,
+    "parents": [
+      "Kapitel 5",
+      "Gildenunabhängige Nebenquests",
+      "Nebenaufgaben: GELATO EISGEBIET"
+    ],
+    "top": 704.239
+  },
+  {
+    "title": "Kapitel 6",
+    "page": 230,
+    "parents": [],
+    "top": 773.189
+  },
+  {
+    "title": "Hauptaufgaben und zugehörige Nebenaufgaben",
+    "page": 230,
+    "parents": [
+      "Kapitel 6"
+    ],
+    "top": 736.239
+  },
+  {
+    "title": "Xeres von Xardas Fortsetzung:",
+    "page": 230,
+    "parents": [
+      "Kapitel 6",
+      "Hauptaufgaben und zugehörige Nebenaufgaben"
+    ],
+    "top": 704.689
+  },
+  {
+    "title": "Anhang",
+    "page": 231,
+    "parents": [],
+    "top": 773.189
+  },
+  {
+    "title": "Xeres Rückkehr Permanente Boni (Stand Version 1.06)",
+    "page": 231,
+    "parents": [
+      "Anhang"
+    ],
+    "top": 736.239
+  },
+  {
+    "title": "Permanente Pflanzen Fundorte:",
+    "page": 231,
+    "parents": [
+      "Anhang",
+      "Xeres Rückkehr Permanente Boni (Stand Version 1.06)"
+    ],
+    "top": 704.689
+  },
+  {
+    "title": "Kronstöckel (21-26):",
+    "page": 231,
+    "parents": [
+      "Anhang",
+      "Xeres Rückkehr Permanente Boni (Stand Version 1.06)",
+      "Permanente Pflanzen Fundorte:"
+    ],
+    "top": 676.489
+  },
+  {
+    "title": "Khorinis (7 bzw. 8 für Miliz):",
+    "page": 231,
+    "parents": [
+      "Anhang",
+      "Xeres Rückkehr Permanente Boni (Stand Version 1.06)",
+      "Permanente Pflanzen Fundorte:",
+      "Kronstöckel (21-26):"
+    ],
+    "top": 648.389
+  },
+  {
+    "title": "Relendel (2 bzw. 3 für Sumpflager oder Banditen):",
+    "page": 231,
+    "parents": [
+      "Anhang",
+      "Xeres Rückkehr Permanente Boni (Stand Version 1.06)",
+      "Permanente Pflanzen Fundorte:",
+      "Kronstöckel (21-26):"
+    ],
+    "top": 295.339
+  },
+  {
+    "title": "Jharkendar (5 bzw. 7 für Beliaranhänger):",
+    "page": 232,
+    "parents": [
+      "Anhang",
+      "Xeres Rückkehr Permanente Boni (Stand Version 1.06)",
+      "Permanente Pflanzen Fundorte:",
+      "Kronstöckel (21-26):"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Minental (6):",
+    "page": 232,
+    "parents": [
+      "Anhang",
+      "Xeres Rückkehr Permanente Boni (Stand Version 1.06)",
+      "Permanente Pflanzen Fundorte:",
+      "Kronstöckel (21-26):"
+    ],
+    "top": 448.689
+  },
+  {
+    "title": "Patherion (2)",
+    "page": 232,
+    "parents": [
+      "Anhang",
+      "Xeres Rückkehr Permanente Boni (Stand Version 1.06)",
+      "Permanente Pflanzen Fundorte:",
+      "Kronstöckel (21-26):"
+    ],
+    "top": 168.839
+  },
+  {
+    "title": "Tugetso (1):",
+    "page": 233,
+    "parents": [
+      "Anhang",
+      "Xeres Rückkehr Permanente Boni (Stand Version 1.06)",
+      "Permanente Pflanzen Fundorte:",
+      "Kronstöckel (21-26):"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Gelato (1):",
+    "page": 233,
+    "parents": [
+      "Anhang",
+      "Xeres Rückkehr Permanente Boni (Stand Version 1.06)",
+      "Permanente Pflanzen Fundorte:",
+      "Kronstöckel (21-26):"
+    ],
+    "top": 738.939
+  },
+  {
+    "title": "Drachenwurzel (18-21):",
+    "page": 233,
+    "parents": [
+      "Anhang",
+      "Xeres Rückkehr Permanente Boni (Stand Version 1.06)",
+      "Permanente Pflanzen Fundorte:"
+    ],
+    "top": 676.139
+  },
+  {
+    "title": "Khorinis (7 bzw. 8 als Miliz):",
+    "page": 233,
+    "parents": [
+      "Anhang",
+      "Xeres Rückkehr Permanente Boni (Stand Version 1.06)",
+      "Permanente Pflanzen Fundorte:",
+      "Drachenwurzel (18-21):"
+    ],
+    "top": 648.039
+  },
+  {
+    "title": "Relendel (3 bzw. 4 für Sumpflager):",
+    "page": 233,
+    "parents": [
+      "Anhang",
+      "Xeres Rückkehr Permanente Boni (Stand Version 1.06)",
+      "Permanente Pflanzen Fundorte:",
+      "Drachenwurzel (18-21):"
+    ],
+    "top": 214.789
+  },
+  {
+    "title": "Jharkendar (3):",
+    "page": 234,
+    "parents": [
+      "Anhang",
+      "Xeres Rückkehr Permanente Boni (Stand Version 1.06)",
+      "Permanente Pflanzen Fundorte:",
+      "Drachenwurzel (18-21):"
+    ],
+    "top": 705.989
+  },
+  {
+    "title": "Minental (5):",
+    "page": 234,
+    "parents": [
+      "Anhang",
+      "Xeres Rückkehr Permanente Boni (Stand Version 1.06)",
+      "Permanente Pflanzen Fundorte:",
+      "Drachenwurzel (18-21):"
+    ],
+    "top": 546.439
+  },
+  {
+    "title": "Patherion (1)",
+    "page": 234,
+    "parents": [
+      "Anhang",
+      "Xeres Rückkehr Permanente Boni (Stand Version 1.06)",
+      "Permanente Pflanzen Fundorte:",
+      "Drachenwurzel (18-21):"
+    ],
+    "top": 306.689
+  },
+  {
+    "title": "Goblinbeeren (21-23 +X ):",
+    "page": 234,
+    "parents": [
+      "Anhang",
+      "Xeres Rückkehr Permanente Boni (Stand Version 1.06)",
+      "Permanente Pflanzen Fundorte:"
+    ],
+    "top": 260.439
+  },
+  {
+    "title": "Khorinis (6 +X*):",
+    "page": 234,
+    "parents": [
+      "Anhang",
+      "Xeres Rückkehr Permanente Boni (Stand Version 1.06)",
+      "Permanente Pflanzen Fundorte:",
+      "Goblinbeeren (21-23 +X ):"
+    ],
+    "top": 232.339
+  },
+  {
+    "title": "Relendel (5 bzw. 6 für Sumpflager):",
+    "page": 235,
+    "parents": [
+      "Anhang",
+      "Xeres Rückkehr Permanente Boni (Stand Version 1.06)",
+      "Permanente Pflanzen Fundorte:",
+      "Goblinbeeren (21-23 +X ):"
+    ],
+    "top": 545.589
+  },
+  {
+    "title": "Jharkendar (4)",
+    "page": 235,
+    "parents": [
+      "Anhang",
+      "Xeres Rückkehr Permanente Boni (Stand Version 1.06)",
+      "Permanente Pflanzen Fundorte:",
+      "Goblinbeeren (21-23 +X ):"
+    ],
+    "top": 249.189
+  },
+  {
+    "title": "Minental (5):",
+    "page": 236,
+    "parents": [
+      "Anhang",
+      "Xeres Rückkehr Permanente Boni (Stand Version 1.06)",
+      "Permanente Pflanzen Fundorte:",
+      "Goblinbeeren (21-23 +X ):"
+    ],
+    "top": 739.089
+  },
+  {
+    "title": "Patherion (1)",
+    "page": 236,
+    "parents": [
+      "Anhang",
+      "Xeres Rückkehr Permanente Boni (Stand Version 1.06)",
+      "Permanente Pflanzen Fundorte:",
+      "Goblinbeeren (21-23 +X ):"
+    ],
+    "top": 482.789
+  },
+  {
+    "title": "Steintafeln (fast alle in Jharkendar, Ausnahmen gekennzeichnet)",
+    "page": 236,
+    "parents": [
+      "Anhang",
+      "Xeres Rückkehr Permanente Boni (Stand Version 1.06)"
+    ],
+    "top": 411.989
+  },
+  {
+    "title": "Leben (155):",
+    "page": 236,
+    "parents": [
+      "Anhang",
+      "Xeres Rückkehr Permanente Boni (Stand Version 1.06)",
+      "Steintafeln (fast alle in Jharkendar, Ausnahmen gekennzeichnet)"
+    ],
+    "top": 383.789
+  },
+  {
+    "title": "Mana (56):",
+    "page": 237,
+    "parents": [
+      "Anhang",
+      "Xeres Rückkehr Permanente Boni (Stand Version 1.06)",
+      "Steintafeln (fast alle in Jharkendar, Ausnahmen gekennzeichnet)"
+    ],
+    "top": 639.789
+  },
+  {
+    "title": "Geschick (44):",
+    "page": 237,
+    "parents": [
+      "Anhang",
+      "Xeres Rückkehr Permanente Boni (Stand Version 1.06)",
+      "Steintafeln (fast alle in Jharkendar, Ausnahmen gekennzeichnet)"
+    ],
+    "top": 207.489
+  },
+  {
+    "title": "Stärke (36):",
+    "page": 238,
+    "parents": [
+      "Anhang",
+      "Xeres Rückkehr Permanente Boni (Stand Version 1.06)",
+      "Steintafeln (fast alle in Jharkendar, Ausnahmen gekennzeichnet)"
+    ],
+    "top": 590.139
+  },
+  {
+    "title": "Permanente Tränke",
+    "page": 238,
+    "parents": [
+      "Anhang",
+      "Xeres Rückkehr Permanente Boni (Stand Version 1.06)"
+    ],
+    "top": 355.439
+  },
+  {
+    "title": "Elixier des Lebens (+10 Leben)",
+    "page": 238,
+    "parents": [
+      "Anhang",
+      "Xeres Rückkehr Permanente Boni (Stand Version 1.06)",
+      "Permanente Tränke"
+    ],
+    "top": 327.239
+  },
+  {
+    "title": "Elixier des Geistes (+5 Mana)",
+    "page": 239,
+    "parents": [
+      "Anhang",
+      "Xeres Rückkehr Permanente Boni (Stand Version 1.06)",
+      "Permanente Tränke"
+    ],
+    "top": 755.639
+  },
+  {
+    "title": "Elixier der Stärke (+3 STR)",
+    "page": 239,
+    "parents": [
+      "Anhang",
+      "Xeres Rückkehr Permanente Boni (Stand Version 1.06)",
+      "Permanente Tränke"
+    ],
+    "top": 472.289
+  },
+  {
+    "title": "Elixier der Geschicklichkeit (+3 GES)",
+    "page": 239,
+    "parents": [
+      "Anhang",
+      "Xeres Rückkehr Permanente Boni (Stand Version 1.06)",
+      "Permanente Tränke"
+    ],
+    "top": 321.339
+  },
+  {
+    "title": "Embarla Firgasto (+15 auf STR oder GES, abhängig von höchstem Waffenskill)",
+    "page": 240,
+    "parents": [
+      "Anhang",
+      "Xeres Rückkehr Permanente Boni (Stand Version 1.06)",
+      "Permanente Tränke"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Sonstige konsumierbare Dinge:",
+    "page": 240,
+    "parents": [
+      "Anhang",
+      "Xeres Rückkehr Permanente Boni (Stand Version 1.06)"
+    ],
+    "top": 699.889
+  },
+  {
+    "title": "Stärke:",
+    "page": 240,
+    "parents": [
+      "Anhang",
+      "Xeres Rückkehr Permanente Boni (Stand Version 1.06)",
+      "Sonstige konsumierbare Dinge:"
+    ],
+    "top": 671.689
+  },
+  {
+    "title": "Geschick:",
+    "page": 240,
+    "parents": [
+      "Anhang",
+      "Xeres Rückkehr Permanente Boni (Stand Version 1.06)",
+      "Sonstige konsumierbare Dinge:"
+    ],
+    "top": 504.189
+  },
+  {
+    "title": "Mana:",
+    "page": 240,
+    "parents": [
+      "Anhang",
+      "Xeres Rückkehr Permanente Boni (Stand Version 1.06)",
+      "Sonstige konsumierbare Dinge:"
+    ],
+    "top": 386.339
+  },
+  {
+    "title": "Leben:",
+    "page": 241,
+    "parents": [
+      "Anhang",
+      "Xeres Rückkehr Permanente Boni (Stand Version 1.06)",
+      "Sonstige konsumierbare Dinge:"
+    ],
+    "top": 722.539
+  },
+  {
+    "title": "Schutz vor Magie:",
+    "page": 241,
+    "parents": [
+      "Anhang",
+      "Xeres Rückkehr Permanente Boni (Stand Version 1.06)",
+      "Sonstige konsumierbare Dinge:"
+    ],
+    "top": 621.239
+  },
+  {
+    "title": "Einhandkampf bzw. Zweihandkampf:",
+    "page": 241,
+    "parents": [
+      "Anhang",
+      "Xeres Rückkehr Permanente Boni (Stand Version 1.06)",
+      "Sonstige konsumierbare Dinge:"
+    ],
+    "top": 512.939
+  },
+  {
+    "title": "Übersicht über die Zusatzarbeit von New Visitor (alle Dateien)",
+    "page": 242,
+    "parents": [
+      "Anhang"
+    ],
+    "top": 775.189
+  },
+  {
+    "title": "Allgemeine Hilfen",
+    "page": 242,
+    "parents": [
+      "Anhang",
+      "Übersicht über die Zusatzarbeit von New Visitor (alle Dateien)"
+    ],
+    "top": 743.639
+  },
+  {
+    "title": "Baupläne, Besonderes",
+    "page": 242,
+    "parents": [
+      "Anhang",
+      "Übersicht über die Zusatzarbeit von New Visitor (alle Dateien)"
+    ],
+    "top": 564.389
+  },
+  {
+    "title": "Wichtige Karten",
+    "page": 242,
+    "parents": [
+      "Anhang",
+      "Übersicht über die Zusatzarbeit von New Visitor (alle Dateien)"
+    ],
+    "top": 340.139
+  },
+  {
+    "title": "Wichtige NPCs",
+    "page": 242,
+    "parents": [
+      "Anhang",
+      "Übersicht über die Zusatzarbeit von New Visitor (alle Dateien)"
+    ],
+    "top": 280.889
+  },
+  {
+    "title": "Div. Items und ihr Nutzen",
+    "page": 243,
+    "parents": [
+      "Anhang",
+      "Übersicht über die Zusatzarbeit von New Visitor (alle Dateien)"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Preise",
+    "page": 243,
+    "parents": [
+      "Anhang",
+      "Übersicht über die Zusatzarbeit von New Visitor (alle Dateien)"
+    ],
+    "top": 650.939
+  },
+  {
+    "title": "Questhilfen",
+    "page": 243,
+    "parents": [
+      "Anhang",
+      "Übersicht über die Zusatzarbeit von New Visitor (alle Dateien)"
+    ],
+    "top": 516.689
+  },
+  {
+    "title": "Waffenfundorte",
+    "page": 244,
+    "parents": [
+      "Anhang",
+      "Übersicht über die Zusatzarbeit von New Visitor (alle Dateien)"
+    ],
+    "top": 785.189
+  },
+  {
+    "title": "Wegbeschreibungen",
+    "page": 244,
+    "parents": [
+      "Anhang",
+      "Übersicht über die Zusatzarbeit von New Visitor (alle Dateien)"
+    ],
+    "top": 530.939
+  },
+  {
+    "title": "Wichtige Orte",
+    "page": 244,
+    "parents": [
+      "Anhang",
+      "Übersicht über die Zusatzarbeit von New Visitor (alle Dateien)"
+    ],
+    "top": 396.689
+  }
+]
