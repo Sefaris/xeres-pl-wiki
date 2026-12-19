@@ -18,14 +18,7 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_ALAX_ZUTATEN`.
 
-
-## 3 {#litera-3}
-
-### 3. krwawy puchar {#topic_mod_ass_lastblutkelch}
-
-**Niemiecki:** Der 3. Blutkelch.
-
-**Identyfikator:** `TOPIC_MOD_ASS_LASTBLUTKELCH`.
+[Przejdź do solucji](/solucja/rozdzial-1/gornicza-dolina#13-razy-szostka)
 
 
 ## 5 {#litera-5}
@@ -35,6 +28,8 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 **Niemiecki:** 5 glorreiche Halunken.
 
 **Identyfikator:** `TOPIC_MOD_DIEB_GLORIE`.
+
+[Przejdź do solucji](/solucja/rozdzial-4/gildie#5-wspanialych-lotrow)
 
 
 ## A {#litera-a}
@@ -51,11 +46,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_BELIAR_SCHREINE`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/khorinis#aktywacja-oltarzy-beliara)
+
 ### Alkohol dla Goraxa {#topic_mod_gorax_alkohol}
 
 **Niemiecki:** Alkohol für Gorax.
 
 **Identyfikator:** `TOPIC_MOD_GORAX_ALKOHOL`.
+
+[Przejdź do solucji](/solucja/rozdzial-1/gildie#alkohol-dla-goraxa)
 
 ### Amulet Angara {#topic_angarsamulett}
 
@@ -63,11 +62,13 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_ANGARSAMULETT`.
 
-### Amulet Neksa dla długich palców {#topic_mod_fingers_nek}
+### Amulet Neka dla Rączki {#topic_mod_fingers_nek}
 
 **Niemiecki:** Neks Amulett für lange Finger.
 
 **Identyfikator:** `TOPIC_MOD_FINGERS_NEK`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-gornicza-dolina#amulet-neka-dla-raczki)
 
 ### Angus i Hank {#topic_addon_angushank}
 
@@ -81,11 +82,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_AL_ARENA`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/stary-oboz#arena)
+
 ### Argez {#topic_mod_argez}
 
 **Niemiecki:** Argez.
 
 **Identyfikator:** `TOPIC_MOD_ARGEZ`.
+
+[Przejdź do solucji](/solucja/rozdzial-1/glowne#argez)
 
 ### Aury i kryształy {#topic_mod_fm_aurenundkristalle}
 
@@ -93,26 +98,32 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_FM_AURENUNDKRISTALLE`.
 
+[Przejdź do solucji](/solucja/rozdzial-4/gildie#aury-i-krysztaly)
+
 ### Awans Mario {#topic_mod_mario_upgrade}
 
 **Niemiecki:** Marios Beförderung.
 
 **Identyfikator:** `TOPIC_MOD_MARIO_UPGRADE`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/khorinis#awans-mario)
+
 
 ## B {#litera-b}
 
 ### Babo i ogród {#topic_babogaertner}
 
-**Niemiecki:** Babo und der Kräutergarten..
+**Niemiecki:** Babo und der Kräutergarten.
 
 **Identyfikator:** `TOPIC_BABOGAERTNER`.
 
-### Bagienne robale i kraby błotne {#topic_mod_nl_plage}
+### Bagienne czerwie i kraby błotne {#topic_mod_nl_plage}
 
 **Niemiecki:** Morastwürmer und Sumpfkrabben.
 
 **Identyfikator:** `TOPIC_MOD_NL_PLAGE`.
+
+[Przejdź do solucji](/solucja/rozdzial-3/poboczne-regiony#bagienne-czerwie-i-kraby-blotne)
 
 ### Bagienne ziele dla alchemika {#topic_mod_sld_jeremiahkraut}
 
@@ -120,11 +131,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_SLD_JEREMIAHKRAUT`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-gornicza-dolina#bagienne-ziele-dla-alchemika)
+
 ### Bagienne ziele dla Meldora {#topic_mod_meldor_hanna}
 
 **Niemiecki:** Sumpfkrautmeldor.
 
 **Identyfikator:** `TOPIC_MOD_MELDOR_HANNA`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/zlodzieje#bagienne-ziele-dla-meldora)
 
 ### Bajer {#topic_dar_bringorcelitering}
 
@@ -152,15 +167,9 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 ### Baranie kiełbaski {#topic_goraxessen}
 
-**Niemiecki:** Wurst verteilen..
+**Niemiecki:** Wurst verteilen.
 
 **Identyfikator:** `TOPIC_GORAXESSEN`.
-
-### Baranie skóry dla Ursuli {#topic_mod_khorata_schafsfelle}
-
-**Niemiecki:** Schafsfelle für Ursula.
-
-**Identyfikator:** `TOPIC_MOD_KHORATA_SCHAFSFELLE`.
 
 ### Bennet siedzi w więzieniu {#topic_rescuebennet}
 
@@ -170,7 +179,7 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 ### Bezczelny złodziej {#topic_joradieb}
 
-**Niemiecki:** Ein dreister Dieb..
+**Niemiecki:** Ein dreister Dieb.
 
 **Identyfikator:** `TOPIC_JORADIEB`.
 
@@ -180,11 +189,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_ANOR_NICK`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/magowie-przemiany#bezglowy-nick)
+
 ### Bezkrwawa walka {#topic_mod_eis_friedhof}
 
 **Niemiecki:** Unblutiger Kampf.
 
 **Identyfikator:** `TOPIC_MOD_EIS_FRIEDHOF`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-gelato#bezkrwawa-walka)
 
 ### Bezpieczna eskorta {#topic_mod_eis_geleit}
 
@@ -192,11 +205,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_EIS_GELEIT`.
 
+[Przejdź do solucji](/solucja/rozdzial-3/poboczne-gelato#bezpieczna-eskorta)
+
 ### Bezradny Fellan {#topic_mod_fellan_regen}
 
 **Niemiecki:** Der ratlose Fellan.
 
 **Identyfikator:** `TOPIC_MOD_FELLAN_REGEN`.
+
+[Przejdź do solucji](/solucja/rozdzial-1/khorinis#bezradny-fellan)
 
 ### Bimber {#topic_foundvinoskellerei}
 
@@ -204,15 +221,17 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_FOUNDVINOSKELLEREI`.
 
-### Bitwa z jaszczurami {#topic_mod_echsen_schlacht}
+### Bitwa jaszczuroludzi {#topic_mod_echsen_schlacht}
 
 **Niemiecki:** Die Schlacht der Echsen.
 
 **Identyfikator:** `TOPIC_MOD_ECHSEN_SCHLACHT`.
 
+[Przejdź do solucji](/solucja/rozdzial-4/glowny-watek#bitwa-jaszczuroludzi)
+
 ### Błogosławieństwo bogów {#topic_thorben}
 
-**Niemiecki:** Der Segen der Götter..
+**Niemiecki:** Der Segen der Götter.
 
 **Identyfikator:** `TOPIC_THORBEN`.
 
@@ -222,11 +241,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_FM_MANGEL`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/gildie-glowne#braki-we-wszystkim)
+
 ### Brandon na odwyku {#topic_mod_bel_pirbrandon}
 
 **Niemiecki:** Brandon auf Entzug.
 
 **Identyfikator:** `TOPIC_MOD_BEL_PIRBRANDON`.
+
+[Przejdź do solucji](/solucja/rozdzial-4/czarni-magowie#brandon-na-odwyku)
 
 ### Bromor, zabijaka {#topic_mod_vanja_bromor}
 
@@ -234,11 +257,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_VANJA_BROMOR`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-khorinis#bromor-zabijaka)
+
 ### Broń dla Garetta {#topic_mod_bel_pirgarett}
 
 **Niemiecki:** Waffen für Garett.
 
 **Identyfikator:** `TOPIC_MOD_BEL_PIRGARETT`.
+
+[Przejdź do solucji](/solucja/rozdzial-4/czarni-magowie#bron-dla-garetta)
 
 ### Broń paradna {#topic_mod_lehrling_harad_three}
 
@@ -246,11 +273,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_LEHRLING_HARAD_THREE`.
 
+[Przejdź do solucji](/solucja/rozdzial-3/poboczne-khorinis#bron-paradna)
+
 ### Brzemienna w skutki decyzja {#topic_mod_sekte_entscheidung}
 
 **Niemiecki:** Eine schicksalhafte Entscheidung.
 
 **Identyfikator:** `TOPIC_MOD_SEKTE_ENTSCHEIDUNG`.
+
+[Przejdź do solucji](/solucja/rozdzial-3/bractwo#brzemienna-w-skutki-decyzja)
 
 
 ## C {#litera-c}
@@ -261,11 +292,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_KHORATA_DOKUMENTE`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/relendel#cenne-dokumenty)
+
 ### Chrząszcze Eddy {#topic_mod_eddaswanzen}
 
 **Niemiecki:** Eddas Wanzen.
 
 **Identyfikator:** `TOPIC_MOD_EDDASWANZEN`.
+
+[Przejdź do solucji](/solucja/rozdzial-1/khorinis#chrzaszcze-eddy)
 
 ### Chrząszcze wróciły {#topic_mod_eddaswanzenback}
 
@@ -273,11 +308,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_EDDASWANZENBACK`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-khorinis#chrzaszcze-wrocily)
+
 ### Chwasty i jabłka {#topic_mod_botschek_gaertner}
 
 **Niemiecki:** Unkraut und Äpfel.
 
 **Identyfikator:** `TOPIC_MOD_BOTSCHEK_GAERTNER`.
+
+[Przejdź do solucji](/solucja/rozdzial-1/relendel#chwasty-i-jablka)
 
 ### Cicha nadzieja {#topic_mod_leisehoffnung}
 
@@ -285,23 +324,23 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_LEISEHOFFNUNG`.
 
+[Przejdź do solucji](/solucja/rozdzial-4/zadania-poboczne#cicha-nadzieja)
+
 ### Ciche morderstwo {#topic_mod_al_killmission}
 
 **Niemiecki:** Heimlicher Mord.
 
 **Identyfikator:** `TOPIC_MOD_AL_KILLMISSION`.
 
-### Cierń w oku {#topic_mod_khorata_dorn}
-
-**Niemiecki:** Der Dorn im Auge.
-
-**Identyfikator:** `TOPIC_MOD_KHORATA_DORN`.
+[Przejdź do solucji](/solucja/rozdzial-2/stary-oboz#ciche-morderstwo)
 
 ### Co nie objawia się każdemu... {#topic_mod_nl_moorhexe}
 
-**Niemiecki:** Was sich nicht jedem offenbart ....
+**Niemiecki:** Was sich nicht jedem offenbart ...
 
 **Identyfikator:** `TOPIC_MOD_NL_MOORHEXE`.
+
+[Przejdź do solucji](/solucja/rozdzial-3/najemnicy#co-nie-objawia-sie-kazdemu)
 
 ### Co rodzi ciemność {#topic_mod_xardas_altemine}
 
@@ -309,11 +348,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_XARDAS_ALTEMINE`.
 
+[Przejdź do solucji](/solucja/rozdzial-4/zadania-poboczne#co-rodzi-ciemnosc)
+
 ### Codzienność bandytów {#topic_mod_bdt_morgahard}
 
 **Niemiecki:** Banditenalltag.
 
 **Identyfikator:** `TOPIC_MOD_BDT_MORGAHARD`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/asasyni-bandyci#codziennosc-bandytow)
 
 ### Coś dla Magów Ognia {#topic_mod_erol_feuermagier}
 
@@ -321,11 +364,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_EROL_FEUERMAGIER`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-khorinis#cos-dla-magow-ognia)
+
 ### Cwany lis {#topic_mod_ass_schlaufuchs}
 
 **Niemiecki:** Ein Schlaufuchs.
 
 **Identyfikator:** `TOPIC_MOD_ASS_SCHLAUFUCHS`.
+
+[Przejdź do solucji](/solucja/rozdzial-3/asasyni-bandyci#cwany-lis)
 
 ### Czarna skóra {#topic_killtrollblack}
 
@@ -333,21 +380,17 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_KILLTROLLBLACK`.
 
-### Czarni magowie w klasztorze {#topic_mod_fm_sm}
-
-**Niemiecki:** Schwarzmagier im Kloster.
-
-**Identyfikator:** `TOPIC_MOD_FM_SM`.
-
 ### Czarny rytuał {#topic_mod_kg_ritual}
 
 **Niemiecki:** Schwarzes Ritual.
 
 **Identyfikator:** `TOPIC_MOD_KG_RITUAL`.
 
+[Przejdź do solucji](/solucja/rozdzial-3/gwardia-krolewska#czarny-rytual)
+
 ### Czeladnik z Khorinis {#topic_lehrling}
 
-**Niemiecki:** Lehrling in Khorinis..
+**Niemiecki:** Lehrling in Khorinis.
 
 **Identyfikator:** `TOPIC_LEHRLING`.
 
@@ -357,9 +400,11 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_ROTKAEPPCHEN`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/relendel#czerwony-kapturek)
+
 ### Członek straży miejskiej {#topic_becomemil}
 
-**Niemiecki:** Aufnahme bei der Miliz..
+**Niemiecki:** Aufnahme bei der Miliz.
 
 **Identyfikator:** `TOPIC_BECOMEMIL`.
 
@@ -371,15 +416,9 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 ### Cztery wilki dla Pepe {#topic_pepewolves}
 
-**Niemiecki:** Vier Wölfe für Pepe..
+**Niemiecki:** Vier Wölfe für Pepe.
 
 **Identyfikator:** `TOPIC_PEPEWOLVES`.
-
-### Czyszczenie posadzek {#topic_mod_adanos_boeden}
-
-**Niemiecki:** Reinigung der Böden.
-
-**Identyfikator:** `TOPIC_MOD_ADANOS_BOEDEN`.
 
 
 ## D {#litera-d}
@@ -390,11 +429,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_JG_DRACHENTAL`.
 
+[Przejdź do solucji](/solucja/rozdzial-5/zadania-poboczne#decyzja-w-smoczej-dolinie)
+
 ### Demoniczne {#topic_mod_daemonisch}
 
 **Niemiecki:** Dämonisch.
 
 **Identyfikator:** `TOPIC_MOD_DAEMONISCH`.
+
+[Przejdź do solucji](/solucja/rozdzial-4/glowny-watek#demoniczne)
 
 ### Dług bandyty {#topic_mod_jg_banditenschuld}
 
@@ -402,11 +445,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_JG_BANDITENSCHULD`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/lesnicy#dlug-bandyty)
+
 ### Długi miecz Hakona {#topic_mod_senyansschwert}
 
 **Niemiecki:** Hakons Langschwert.
 
 **Identyfikator:** `TOPIC_MOD_SENYANSSCHWERT`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/asasyni-bandyci#dlugi-miecz-hakona)
 
 ### Do dna {#topic_wettsaufen}
 
@@ -420,6 +467,8 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_LEHRLING_MATTEO_ONE`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/praktyki#matteo-dobre-do-garnuszka)
+
 ### Dobry wojownik {#topic_cordprove}
 
 **Niemiecki:** Kampfkunst.
@@ -432,9 +481,11 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_BEL_TEMPEL`, `TOPIC_ADDON_TEMPEL`.
 
+[Przejdź do solucji](/solucja/rozdzial-4/czarni-magowie#dojscie-do-swiatyni)
+
 ### Dokumenty {#topic_babosdocs}
 
-**Niemiecki:** Dokumente..
+**Niemiecki:** Dokumente.
 
 **Identyfikator:** `TOPIC_BABOSDOCS`.
 
@@ -444,11 +495,23 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_AUFNAHME_BANDITEN`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/asasyni-bandyci#dolaczenie-do-bandytow)
+
 ### Dołączenie do Bractwa {#topic_mod_sekte_aufnahme}
 
 **Niemiecki:** Aufnahme Bruderschaft.
 
 **Identyfikator:** `TOPIC_MOD_SEKTE_AUFNAHME`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/bractwo#dolaczenie-do-bractwa)
+
+### Dołączenie do Druidów {#topic_mod_vmg_aufnahme}
+
+**Niemiecki:** Aufnahme Verwandlungsmagier.
+
+**Identyfikator:** `TOPIC_MOD_VMG_AUFNAHME`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/magowie-przemiany#dolaczenie-do-druidow)
 
 ### Dołączenie do farmerów {#topic_mod_aufnahme_bauer}
 
@@ -462,17 +525,23 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_GILDENAUFNAHME`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/glowne#dolaczenie-do-gildii)
+
 ### Dołączenie do łowców orków {#topic_mod_sld_orkjaeger}
 
 **Niemiecki:** Aufnahme Orkjäger.
 
 **Identyfikator:** `TOPIC_MOD_SLD_ORKJAEGER`.
 
-### Dołączenie do Magów Przemiany {#topic_mod_vmg_aufnahme}
+[Przejdź do solucji](/solucja/rozdzial-2/gildie-glowne#dolaczenie-do-lowcow-orkow)
 
-**Niemiecki:** Aufnahme Verwandlungsmagier.
+### Dołączenie do najemników {#topic_mod_soeldner}
 
-**Identyfikator:** `TOPIC_MOD_VMG_AUFNAHME`.
+**Niemiecki:** Aufnahme Söldner.
+
+**Identyfikator:** `TOPIC_MOD_SOELDNER`.
+
+[Przejdź do solucji](/solucja/rozdzial-1/gildie#dolaczenie-do-najemnikow)
 
 ### Dołączenie do nowicjuszy Ognia {#topic_mod_feuermagier}
 
@@ -480,11 +549,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_FEUERMAGIER`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/gildie#dolaczenie-do-nowicjuszy-ognia)
+
 ### Dołączenie do straży miejskiej {#topic_mod_miliz}
 
 **Niemiecki:** Aufnahme Miliz.
 
 **Identyfikator:** `TOPIC_MOD_MILIZ`.
+
+[Przejdź do solucji](/solucja/rozdzial-1/gildie#dolaczenie-do-strazy-miejskiej)
 
 ### Dopuszczone do odstrzału {#topic_mod_eremit_harpien}
 
@@ -492,9 +565,11 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_EREMIT_HARPIEN`.
 
-### Dostać się do górnego miasta {#topic_ov}
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-jarkendar-khorata#dopuszczone-do-odstrzalu)
 
-**Niemiecki:** Der Weg in's obere Viertel..
+### Dostać się do Górnego Miasta {#topic_ov}
+
+**Niemiecki:** Der Weg in's obere Viertel.
 
 **Identyfikator:** `TOPIC_OV`.
 
@@ -504,9 +579,11 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_SEKTE_DEALER`.
 
+[Przejdź do solucji](/solucja/rozdzial-3/bractwo#dostawa-bagiennego-ziela)
+
 ### Dostawa Baltrama {#topic_baltram}
 
-**Niemiecki:** Baltram's Lieferung..
+**Niemiecki:** Baltram's Lieferung.
 
 **Identyfikator:** `TOPIC_BALTRAM`.
 
@@ -516,11 +593,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_KHORATA_NAGELNACHSCHUB`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/relendel#dostawa-gwozdzi)
+
 ### Dostawa rudy dla szefa {#topic_mod_khorata_erzpakete}
 
 **Niemiecki:** Eine Erzlieferung für den Boss.
 
 **Identyfikator:** `TOPIC_MOD_KHORATA_ERZPAKETE`.
+
+[Przejdź do solucji](/solucja/rozdzial-1/relendel#dostawa-rudy-dla-szefa)
 
 ### Dostawa ryb Halvora {#topic_mod_halvor_holfische}
 
@@ -528,11 +609,21 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_HALVOR_HOLFISCHE`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/khorinis#dostawa-ryb-halvora)
+
 ### Dostawa skór Bospera {#topic_mod_bosper_felllieferung}
 
 **Niemiecki:** Bospers Felllieferung.
 
 **Identyfikator:** `TOPIC_MOD_BOSPER_FELLLIEFERUNG`.
+
+[Przejdź do solucji](/solucja/rozdzial-1/khorinis#dostawa-skor-bospera)
+
+### Dostawa wina {#topic_goraxwein}
+
+**Niemiecki:** Die Wein Lieferung.
+
+**Identyfikator:** `TOPIC_GORAXWEIN`.
 
 ### Dostawa wina {#topic_mod_andokai_wein}
 
@@ -540,13 +631,9 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_ANDOKAI_WEIN`.
 
-### Dostawa wina {#topic_goraxwein}
+[Przejdź do solucji](/solucja/rozdzial-1/gildie#dostawa-wina)
 
-**Niemiecki:** Die Wein Lieferung..
-
-**Identyfikator:** `TOPIC_GORAXWEIN`.
-
-### Dostęp do górnego miasta {#topic_mod_oberesviertel}
+### Dostęp do Górnego Miasta {#topic_mod_oberesviertel}
 
 **Niemiecki:** Zugang zum Oberen Viertel.
 
@@ -557,6 +644,16 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 **Niemiecki:** Zugang zur Kneipe.
 
 **Identyfikator:** `TOPIC_MOD_NLINKNEIPE`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-gornicza-dolina#dostep-do-knajpy)
+
+### Dostojny klient {#topic_mod_sonja_freier}
+
+**Niemiecki:** Der noble Freier.
+
+**Identyfikator:** `TOPIC_MOD_SONJA_FREIER`.
+
+[Przejdź do solucji](/solucja/rozdzial-3/gildie-glowne#dostojny-klient)
 
 ### Dowody {#topic_misoldworld}
 
@@ -570,6 +667,8 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_ELSBETH_HOLZ`.
 
+[Przejdź do solucji](/solucja/rozdzial-3/przemiana-lesnicy#drewno-dla-elsbeth)
+
 ### Drewno na palisadę {#topic_addon_holowen}
 
 **Niemiecki:** Holz für die Palisade.
@@ -582,11 +681,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_KG_TROLLHOLZ`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/gwardia-krolewska#drewno-przeciw-kamieniowi)
+
 ### Droga przez mękę w Starym Obozie {#topic_mod_bdt_logan}
 
 **Niemiecki:** Spießrutenlauf im Alten Lager.
 
 **Identyfikator:** `TOPIC_MOD_BDT_LOGAN`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/asasyni-bandyci#droga-przez-meke-w-starym-obozie)
 
 ### Droga wojownika {#topic_mod_ass_krieger}
 
@@ -594,17 +697,29 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_ASS_KRIEGER`.
 
-### Dwa lodowe golemy dla Sylvia {#topic_sylviokillicegolem}
+[Przejdź do solucji](/solucja/rozdzial-3/asasyni-bandyci#droga-wojownika)
+
+### Druidzi {#topic_mod_ferco_schatti}
+
+**Niemiecki:** Die Verwandlungsmagier.
+
+**Identyfikator:** `TOPIC_MOD_FERCO_SCHATTI`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/magowie-przemiany#druidzi)
+
+### Dwa lodowe golemy dla Sylvio {#topic_sylviokillicegolem}
 
 **Niemiecki:** Zwei Eiskolosse für Sylvio.
 
 **Identyfikator:** `TOPIC_SYLVIOKILLICEGOLEM`.
 
-### Dwa stoły biesiadne dla Mattea {#topic_mod_lehrling_thorben_two}
+### Dwa stoły biesiadne dla Matteo {#topic_mod_lehrling_thorben_two}
 
 **Niemiecki:** Zwei Festtische für Matteo.
 
 **Identyfikator:** `TOPIC_MOD_LEHRLING_THORBEN_TWO`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-khorinis#dwa-stoly-biesiadne-dla-matteo)
 
 ### Dwór Irdorath {#topic_hallenvonirdorath}
 
@@ -618,11 +733,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_TELBOR_HAUSBESETZER`.
 
+[Przejdź do solucji](/solucja/rozdzial-5/zadania-poboczne#dzicy-lokatorzy)
+
 ### Dziedzictwo Andre {#topic_mod_miliz_andresvermaechtnis}
 
 **Niemiecki:** Andres Vermächtnis.
 
 **Identyfikator:** `TOPIC_MOD_MILIZ_ANDRESVERMAECHTNIS`.
+
+[Przejdź do solucji](/solucja/rozdzial-5/gildie-glowne#dziedzictwo-andre)
 
 ### Dziwna książka {#topic_mod_bel_almanach}
 
@@ -630,17 +749,23 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_BEL_ALMANACH`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/gildie#dziwna-ksiazka)
+
 ### Dziwne odgłosy w jaskini {#topic_mod_adanos_ethan}
 
 **Niemiecki:** Merkwürdige Höhlengeräusche.
 
 **Identyfikator:** `TOPIC_MOD_ADANOS_ETHAN`.
 
+[Przejdź do solucji](/solucja/rozdzial-3/magowie-wody#dziwne-odglosy-w-jaskini)
+
 ### Dziwny klucz {#topic_mod_jg_key}
 
 **Niemiecki:** Der seltsame Schlüssel.
 
 **Identyfikator:** `TOPIC_MOD_JG_KEY`.
+
+[Przejdź do solucji](/solucja/rozdzial-3/przemiana-lesnicy#dziwny-klucz)
 
 
 ## E {#litera-e}
@@ -650,6 +775,8 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 **Niemiecki:** Ausbreitung nach Khorinis.
 
 **Identyfikator:** `TOPIC_MOD_AL_AUSBREITUNGK`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/stary-oboz#ekspansja-na-khorinis)
 
 ### Eksperyment {#topic_ignaz}
 
@@ -678,6 +805,8 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_MILIZ_SEKTENSPINNER`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/gildie-glowne#fanatyczni-sekciarze)
+
 ### Farmer w potrzebie {#topic_akilssldstillthere}
 
 **Niemiecki:** Bauer in Not.
@@ -690,42 +819,34 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_ADDON_SENYAN`.
 
-### Futra dla Bospera {#topic_bosperwolf}
-
-**Niemiecki:** Felle für Bosper..
-
-**Identyfikator:** `TOPIC_BOSPERWOLF`.
-
 
 ## G {#litera-g}
 
-### Gazy trupie {#topic_mod_sl_leichengase}
-
-**Niemiecki:** Leichengase.
-
-**Identyfikator:** `TOPIC_MOD_SL_LEICHENGASE`.
-
 ### Gdzie jest Alissandro? {#topic_mod_al_wherealissandro}
 
-**Niemiecki:** Wo ist Alissandro?.
+**Niemiecki:** Wo ist Alissandro?
 
 **Identyfikator:** `TOPIC_MOD_AL_WHEREALISSANDRO`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/stary-oboz#gdzie-jest-alissandro)
+
 ### Gdzie jest Peck? {#topic_peck}
 
-**Niemiecki:** Wo ist Peck?.
+**Niemiecki:** Wo ist Peck?
 
 **Identyfikator:** `TOPIC_PECK`.
 
 ### Gdzie jest Vino? {#topic_mod_vino_wo}
 
-**Niemiecki:** Wo ist Vino?.
+**Niemiecki:** Wo ist Vino?
 
 **Identyfikator:** `TOPIC_MOD_VINO_WO`.
 
+[Przejdź do solucji](/solucja/rozdzial-3/poboczne-khorinis#gdzie-jest-vino)
+
 ### Gdzie są zaginieni ludzie? {#topic_addon_whostolepeople}
 
-**Niemiecki:** Wo sind die vermissten Leute?.
+**Niemiecki:** Wo sind die vermissten Leute?
 
 **Identyfikator:** `TOPIC_ADDON_WHOSTOLEPEOPLE`.
 
@@ -735,17 +856,13 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_DITMAR_DICKELUFT`.
 
-### Gildia złodziei {#topic_diebesgilde}
+[Przejdź do solucji](/solucja/rozdzial-1/relendel#gesta-atmosfera)
+
+### Gildia Złodziei {#topic_diebesgilde}
 
 **Niemiecki:** Diebesgilde.
 
 **Identyfikator:** `TOPIC_DIEBESGILDE`.
-
-### Głód {#topic_geroldgivefood}
-
-**Niemiecki:** Hunger.
-
-**Identyfikator:** `TOPIC_GEROLDGIVEFOOD`.
 
 ### Głodny myśliwy {#topic_gromaskteacher}
 
@@ -753,11 +870,19 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_GROMASKTEACHER`.
 
+### Głód {#topic_geroldgivefood}
+
+**Niemiecki:** Hunger.
+
+**Identyfikator:** `TOPIC_GEROLDGIVEFOOD`.
+
 ### Goniec dla Skinnera {#topic_mod_bdt_skinner}
 
 **Niemiecki:** Laufbursche für Skinner.
 
 **Identyfikator:** `TOPIC_MOD_BDT_SKINNER`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-gornicza-dolina#goniec-dla-skinnera)
 
 ### Gość Hildy {#topic_mod_hilda_argez}
 
@@ -765,11 +890,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_HILDA_ARGEZ`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/khorinis#gosc-hildy)
+
 ### Gra liczb {#topic_mod_jg_raetselwand}
 
 **Niemiecki:** Das Zahlenspiel.
 
 **Identyfikator:** `TOPIC_MOD_JG_RAETSELWAND`.
+
+[Przejdź do solucji](/solucja/rozdzial-5/zadania-poboczne#gra-liczb)
 
 ### Grog dla kucharza {#topic_addon_roastgrog}
 
@@ -783,23 +912,31 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_PIRATEN_ENTERTRUPP`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/piraci#grupa-abordazowa)
+
 ### Grupa abordażowa Francisa {#topic_mod_francis_entertrupp}
 
 **Niemiecki:** Francis Entertrupp.
 
 **Identyfikator:** `TOPIC_MOD_FRANCIS_ENTERTRUPP`.
 
-### Grupa abordażowa Henry’ego {#topic_mod_henry_entertrupp}
+[Przejdź do solucji](/solucja/rozdzial-2/piraci#grupa-abordazowa-francisa)
+
+### Grupa abordażowa Henry'ego {#topic_mod_henry_entertrupp}
 
 **Niemiecki:** Henrys Entertrupp.
 
 **Identyfikator:** `TOPIC_MOD_HENRY_ENTERTRUPP`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/piraci#grupa-abordazowa-henryego)
 
 ### Grupa abordażowa Morgana {#topic_mod_morgan_entertrupp}
 
 **Niemiecki:** Morgans Entertrupp.
 
 **Identyfikator:** `TOPIC_MOD_MORGAN_ENTERTRUPP`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/piraci#grupa-abordazowa-morgana)
 
 ### Gulasz {#topic_theklaeintopf}
 
@@ -813,6 +950,8 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_BEL_GARDEINNOS`.
 
+[Przejdź do solucji](/solucja/rozdzial-4/czarni-magowie#gwardia-innosa)
+
 
 ## H {#litera-h}
 
@@ -822,29 +961,31 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_PIR_ENTERHAKEN`.
 
+[Przejdź do solucji](/solucja/rozdzial-3/piraci#haczyk-tkwi-w-haku-abordazowym)
+
+### Handel na farmie Onara {#topic_soldiertrader}
+
+**Niemiecki:** Händler auf Onar's Hof.
+
+**Identyfikator:** `TOPIC_SOLDIERTRADER`.
+
 ### Handel na farmie Onara {#topic_mod_haendler_onar}
 
 **Niemiecki:** Händler Onars Hof.
 
 **Identyfikator:** `TOPIC_MOD_HAENDLER_ONAR`.
 
-### Handel na farmie Onara {#topic_soldiertrader}
-
-**Niemiecki:** Händler auf Onar's Hof..
-
-**Identyfikator:** `TOPIC_SOLDIERTRADER`.
-
-### Handel u Magów Przemiany {#topic_mod_haendler_vm}
+### Handel u Druidów {#topic_mod_haendler_vm}
 
 **Niemiecki:** Händler Verwandlungsmagier.
 
 **Identyfikator:** `TOPIC_MOD_HAENDLER_VM`.
 
-### Handel u piratów {#topic_mod_haendler_piraten}
+### Handel u Magów Wody {#topic_mod_haendler_wassermagier}
 
-**Niemiecki:** Händler Piraten.
+**Niemiecki:** Händler Wassermagier.
 
-**Identyfikator:** `TOPIC_MOD_HAENDLER_PIRATEN`.
+**Identyfikator:** `TOPIC_MOD_HAENDLER_WASSERMAGIER`.
 
 ### Handel u piratów {#topic_addon_pir_trader}
 
@@ -852,11 +993,23 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_ADDON_PIR_TRADER`.
 
+### Handel u piratów {#topic_mod_haendler_piraten}
+
+**Niemiecki:** Händler Piraten.
+
+**Identyfikator:** `TOPIC_MOD_HAENDLER_PIRATEN`.
+
 ### Handel w Gelato {#topic_mod_haendler_eisgebiet}
 
 **Niemiecki:** Händler Gelato.
 
 **Identyfikator:** `TOPIC_MOD_HAENDLER_EISGEBIET`.
+
+### Handel w Gwardii Królewskiej {#topic_mod_haendler_kg}
+
+**Niemiecki:** Händler königl. Garde.
+
+**Identyfikator:** `TOPIC_MOD_HAENDLER_KG`.
 
 ### Handel w Khoracie {#topic_mod_haendler_khorata}
 
@@ -866,27 +1019,21 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 ### Handel w Khorinis {#topic_citytrader}
 
-**Niemiecki:** Händler in Khorinis..
+**Niemiecki:** Händler in Khorinis.
 
 **Identyfikator:** `TOPIC_CITYTRADER`.
+
+### Handel w klasztorze {#topic_klostertrader}
+
+**Niemiecki:** Händler im Kloster.
+
+**Identyfikator:** `TOPIC_KLOSTERTRADER`.
 
 ### Handel w klasztorze {#topic_mod_haendler_kloster}
 
 **Niemiecki:** Händler Kloster.
 
 **Identyfikator:** `TOPIC_MOD_HAENDLER_KLOSTER`.
-
-### Handel w klasztorze {#topic_klostertrader}
-
-**Niemiecki:** Händler im Kloster..
-
-**Identyfikator:** `TOPIC_KLOSTERTRADER`.
-
-### Handel w Królewskiej Gwardii {#topic_mod_haendler_kg}
-
-**Niemiecki:** Händler königl. Garde.
-
-**Identyfikator:** `TOPIC_MOD_HAENDLER_KG`.
 
 ### Handel w mieście {#topic_mod_haendler_stadt}
 
@@ -912,13 +1059,13 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_ADDON_BDT_TRADER`.
 
-### Handel w obozie leśnych strażników {#topic_mod_haendler_waldis}
+### Handel w obozie Gońców Leśnych {#topic_mod_haendler_waldis}
 
 **Niemiecki:** Händler Waldläuferlager.
 
 **Identyfikator:** `TOPIC_MOD_HAENDLER_WALDIS`.
 
-### Handel w obozie na bagnie {#topic_mod_haendler_psicamp}
+### Handel w Obozie na Bagnie {#topic_mod_haendler_psicamp}
 
 **Niemiecki:** Händler Sumpflager.
 
@@ -950,7 +1097,7 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 ### Handel w zamku {#topic_trader_oc}
 
-**Niemiecki:** Händler in der Burg..
+**Niemiecki:** Händler in der Burg.
 
 **Identyfikator:** `TOPIC_TRADER_OC`.
 
@@ -965,6 +1112,8 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 **Niemiecki:** Harpien.
 
 **Identyfikator:** `TOPIC_MOD_FAICE_HARPIE`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/magowie-przemiany#harpie)
 
 ### Hordy orkowych wojowników {#topic_orcelite}
 
@@ -987,15 +1136,19 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_ROSI_KLEINVIEH`.
 
+[Przejdź do solucji](/solucja/rozdzial-5/zadania-poboczne#i-drobnica-sie-liczy)
+
 ### I ukradnij nam powszedni chleb {#topic_mod_dieb_lagerhaus}
 
 **Niemiecki:** Und stiehl unser täglich Brot.
 
 **Identyfikator:** `TOPIC_MOD_DIEB_LAGERHAUS`.
 
+[Przejdź do solucji](/solucja/rozdzial-4/gildie#i-ukradnij-nam-powszedni-chleb)
+
 ### Informacje dla Garvella {#topic_garvell}
 
-**Niemiecki:** Informationen für Garvell..
+**Niemiecki:** Informationen für Garvell.
 
 **Identyfikator:** `TOPIC_GARVELL`.
 
@@ -1004,6 +1157,8 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 **Niemiecki:** Information für Torgan.
 
 **Identyfikator:** `TOPIC_MOD_JG_TORGANSINFOS`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/lesnicy#informacje-dla-torgana)
 
 ### Informacje ogólne {#topic_mod_allgemein}
 
@@ -1017,18 +1172,20 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_CANTHAR_GESCHAEFTE`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/khorinis#interesy-canthara)
+
 
 ## J {#litera-j}
 
 ### Jak się dostać do klasztoru {#topic_kloster}
 
-**Niemiecki:** Zugang zum Innos - Kloster..
+**Niemiecki:** Zugang zum Innos - Kloster.
 
 **Identyfikator:** `TOPIC_KLOSTER`.
 
 ### Jak się dostać do miasta Khorinis {#topic_city}
 
-**Niemiecki:** Zugang zur Stadt Khorinis..
+**Niemiecki:** Zugang zur Stadt Khorinis.
 
 **Identyfikator:** `TOPIC_CITY`.
 
@@ -1038,21 +1195,17 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_JANBECOMESSMITH`.
 
-### Jaszczur plażowy {#topic_mod_brandon_waran}
-
-**Niemiecki:** Strandwaran.
-
-**Identyfikator:** `TOPIC_MOD_BRANDON_WARAN`.
-
-### Jaszczury na bagnach {#topic_mod_echsen}
+### Jaszczuroludzie na bagnach {#topic_mod_echsen}
 
 **Niemiecki:** Die Echsen im Sumpf.
 
 **Identyfikator:** `TOPIC_MOD_ECHSEN`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/glowne#jaszczuroludzie-na-bagnach)
+
 ### Jeden z najemników {#topic_becomesld}
 
-**Niemiecki:** Aufnahme bei den Söldnern..
+**Niemiecki:** Aufnahme bei den Söldnern.
 
 **Identyfikator:** `TOPIC_BECOMESLD`.
 
@@ -1062,13 +1215,17 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_ASS_JACK`.
 
-### Jedzenie dla Malcoma {#topic_mod_piraten_malcom}
+[Przejdź do solucji](/solucja/rozdzial-3/asasyni-bandyci#jeden-za-duzo)
+
+### Jedzenie dla Malcolma {#topic_mod_piraten_malcom}
 
 **Niemiecki:** Essen für Malcom.
 
 **Identyfikator:** `TOPIC_MOD_PIRATEN_MALCOM`.
 
-### Język budowniczych {#topic_language}
+[Przejdź do solucji](/solucja/rozdzial-2/piraci#jedzenie-dla-malcolma)
+
+### Język Budowniczych {#topic_language}
 
 **Niemiecki:** Die Sprache der Erbauer.
 
@@ -1101,6 +1258,8 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_STEINKREIS`.
 
+[Przejdź do solucji](/solucja/rozdzial-3/poboczne-regiony#kamienne-kregi)
+
 ### Kamienne tablice {#topic_addon_stoneplates}
 
 **Niemiecki:** Steintafeln.
@@ -1113,11 +1272,7 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_ECHSEN_WEIBCHENFUETTERUNG`.
 
-### Kieł trolla {#topic_mod_bel_trollhauer}
-
-**Niemiecki:** Trollhauer.
-
-**Identyfikator:** `TOPIC_MOD_BEL_TROLLHAUER`.
+[Przejdź do solucji](/solucja/rozdzial-2/glowne#karmienie-samic)
 
 ### Kielich asasyna {#topic_mod_ass_lehmar}
 
@@ -1125,23 +1280,23 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_ASS_LEHMAR`.
 
-### Kłopot z psem {#topic_mod_urs_hund}
+[Przejdź do solucji](/solucja/rozdzial-2/asasyni-bandyci#kielich-asasyna)
 
-**Niemiecki:** Auf den Hund gekommen.
+### Kieł trolla {#topic_mod_bel_trollhauer}
 
-**Identyfikator:** `TOPIC_MOD_URS_HUND`.
+**Niemiecki:** Trollhauer.
 
-### Kłopoty w kotle {#topic_mod_nl_talkesselprob}
+**Identyfikator:** `TOPIC_MOD_BEL_TROLLHAUER`.
 
-**Niemiecki:** Ärger im Kessel.
+[Przejdź do solucji](/solucja/rozdzial-4/czarni-magowie#kiel-trolla)
 
-**Identyfikator:** `TOPIC_MOD_NL_TALKESSELPROB`.
+### Kiepskie miejsce na złamany sztych {#topic_mod_argez_ort}
 
-### Kłótnia {#topic_mod_bronko_streit}
+**Niemiecki:** Kein guter Ort für einen zerbrochenen Ort.
 
-**Niemiecki:** Der Streit.
+**Identyfikator:** `TOPIC_MOD_ARGEZ_ORT`.
 
-**Identyfikator:** `TOPIC_MOD_BRONKO_STREIT`.
+[Przejdź do solucji](/solucja/rozdzial-4/glowny-watek#kiepskie-miejsce-na-zlamany-sztych)
 
 ### Klucz do szczęścia {#topic_mod_dieb_elvira}
 
@@ -1149,15 +1304,43 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_DIEB_ELVIRA`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/zlodzieje#klucz-do-szczescia)
+
+### Kłopot z psem {#topic_mod_urs_hund}
+
+**Niemiecki:** Auf den Hund gekommen.
+
+**Identyfikator:** `TOPIC_MOD_URS_HUND`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-gornicza-dolina#klopot-z-psem)
+
+### Kłopoty w Kotle {#topic_mod_nl_talkesselprob}
+
+**Niemiecki:** Ärger im Kessel.
+
+**Identyfikator:** `TOPIC_MOD_NL_TALKESSELPROB`.
+
+[Przejdź do solucji](/solucja/rozdzial-3/najemnicy#klopoty-w-kotle)
+
+### Kłótnia {#topic_mod_bronko_streit}
+
+**Niemiecki:** Der Streit.
+
+**Identyfikator:** `TOPIC_MOD_BRONKO_STREIT`.
+
+[Przejdź do solucji](/solucja/rozdzial-1/khorinis#klotnia)
+
 ### Kobieta w futrze warga {#topic_mod_lehrling_bosper_four}
 
 **Niemiecki:** Die Frau im Wargpelz.
 
 **Identyfikator:** `TOPIC_MOD_LEHRLING_BOSPER_FOUR`.
 
+[Przejdź do solucji](/solucja/rozdzial-4/zadania-poboczne#kobieta-w-futrze-warga)
+
 ### Komnaty nowicjuszy. {#topic_parlanfegen}
 
-**Niemiecki:** Die Kammern der Novizen..
+**Niemiecki:** Die Kammern der Novizen.
 
 **Identyfikator:** `TOPIC_PARLANFEGEN`.
 
@@ -1173,7 +1356,9 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_GREG_KOMPASS`.
 
-### Kompas Garretta {#topic_addon_kompass}
+[Przejdź do solucji](/solucja/rozdzial-3/piraci#kompas)
+
+### Kompas Garetta {#topic_addon_kompass}
 
 **Niemiecki:** Garetts Kompass.
 
@@ -1191,6 +1376,8 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_NL_STAB`.
 
+[Przejdź do solucji](/solucja/rozdzial-3/najemnicy#kostur-zamiast-zwojow)
+
 ### Kradzież {#topic_kerolothsgeldbeutel}
 
 **Niemiecki:** Diebstahl.
@@ -1202,6 +1389,14 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 **Niemiecki:** Diebstahl von Bartholo.
 
 **Identyfikator:** `TOPIC_MOD_AL_KARTE`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/stary-oboz#kradziez-u-bartholo)
+
+### Krąg Wody {#topic_addon_ringofwater}
+
+**Niemiecki:** Der'Ring des Wassers'.
+
+**Identyfikator:** `TOPIC_ADDON_RINGOFWATER`.
 
 ### Kręgi magii {#topic_talentmagiccircle}
 
@@ -1215,15 +1410,19 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_SEKTE_KING`.
 
+[Przejdź do solucji](/solucja/rozdzial-3/bractwo#krolewskie-zlecenie-specjalne)
+
 ### Królowa wiedźm {#topic_mod_fm_hexenqueen}
 
 **Niemiecki:** Die Hexenkönigin.
 
 **Identyfikator:** `TOPIC_MOD_FM_HEXENQUEEN`.
 
+[Przejdź do solucji](/solucja/rozdzial-4/gildie#krolowa-wiedzm)
+
 ### Krótka wycieczka do miasta {#topic_karrascharm}
 
-**Niemiecki:** Ein Gang in die Stadt..
+**Niemiecki:** Ein Gang in die Stadt.
 
 **Identyfikator:** `TOPIC_KARRASCHARM`.
 
@@ -1245,23 +1444,23 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_ASS_BLUTKELCH`.
 
+[Droga wojownika](/solucja/rozdzial-3/asasyni-bandyci#krwawy-puchar-droga-wojownika) · [Droga maga](/solucja/rozdzial-3/asasyni-bandyci#krwawy-puchar-droga-maga)
+
 ### Kryjówka asasynów {#topic_mod_ass_versteck}
 
 **Niemiecki:** Das Versteck der Assassinen.
 
 **Identyfikator:** `TOPIC_MOD_ASS_VERSTECK`.
 
-### Kryjówka bagiennego ziela {#topic_mod_meldor_paket}
+[Przejdź do solucji](/solucja/rozdzial-2/asasyni-bandyci#kryjowka-asasynow)
 
-**Niemiecki:** Sumpfkrautversteck.
-
-**Identyfikator:** `TOPIC_MOD_MELDOR_PAKET`.
-
-### Kryształ Paladynów {#topic_mod_diego_kristall}
+### Kryształ paladynów {#topic_mod_diego_kristall}
 
 **Niemiecki:** Der Kristall der Paladine.
 
 **Identyfikator:** `TOPIC_MOD_DIEGO_KRISTALL`.
+
+[Przejdź do solucji](/solucja/rozdzial-1/khorinis#krysztal-paladynow)
 
 ### Krzesło dla Coragona {#topic_mod_lehrling_thorben_one}
 
@@ -1269,27 +1468,31 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_LEHRLING_THORBEN_ONE`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/praktyki#thorben-krzeslo-dla-coragona)
+
 ### Kto będzie dowodził moim okrętem? {#topic_captain}
 
-**Niemiecki:** Wer wird mein Kapitän?.
+**Niemiecki:** Wer wird mein Kapitän?
 
 **Identyfikator:** `TOPIC_CAPTAIN`.
 
 ### Ktoś coś zgubił? {#topic_hannaretrieveletter}
 
-**Niemiecki:** Abhanden gekommen?.
+**Niemiecki:** Abhanden gekommen?
 
 **Identyfikator:** `TOPIC_HANNARETRIEVELETTER`.
 
-### Kupiec z górnej dzielnicy {#topic_mod_dieb_salandril}
+### Kupiec z Górnego Miasta {#topic_mod_dieb_salandril}
 
 **Niemiecki:** Der Händler im oberen Viertel.
 
 **Identyfikator:** `TOPIC_MOD_DIEB_SALANDRIL`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/zlodzieje#kupiec-z-gornego-miasta)
+
 ### Kupieckie złoto {#topic_jora}
 
-**Niemiecki:** Das Gold des Händlers..
+**Niemiecki:** Das Gold des Händlers.
 
 **Identyfikator:** `TOPIC_JORA`.
 
@@ -1304,6 +1507,8 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 **Niemiecki:** Kopfsache.
 
 **Identyfikator:** `TOPIC_MOD_ASS_KISSEN`.
+
+[Przejdź do solucji](/solucja/rozdzial-3/asasyni-bandyci#kwestia-glowy)
 
 
 ## L {#litera-l}
@@ -1326,11 +1531,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_BEL_PIRFRANCIS`.
 
+[Przejdź do solucji](/solucja/rozdzial-4/czarni-magowie#leniwa-banda)
+
 ### Leniwe metody {#topic_mod_lehrling_matteo_two}
 
 **Niemiecki:** Faule Methoden.
 
 **Identyfikator:** `TOPIC_MOD_LEHRLING_MATTEO_TWO`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-khorinis#leniwe-metody)
 
 ### Leniwy farmer {#topic_bronkoeingeschuechtert}
 
@@ -1338,17 +1547,29 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_BRONKOEINGESCHUECHTERT`.
 
-### Likwidacja gildii złodziei {#topic_mod_miliz_diebesgilde}
+### Leniwy myśliwy {#topic_mod_faulerjaeger}
+
+**Niemiecki:** Der faule Jäger.
+
+**Identyfikator:** `TOPIC_MOD_FAULERJAEGER`.
+
+[Przejdź do solucji](/solucja/rozdzial-1/gildie#leniwy-mysliwy)
+
+### Likwidacja Gildii Złodziei {#topic_mod_miliz_diebesgilde}
 
 **Niemiecki:** Eliminierung der Diebesgilde.
 
 **Identyfikator:** `TOPIC_MOD_MILIZ_DIEBESGILDE`.
 
-### List do Paladynów {#topic_mod_kg_olebrief}
+[Przejdź do solucji](/solucja/rozdzial-5/gildie-glowne#likwidacja-gildii-zlodziei)
+
+### List do paladynów {#topic_mod_kg_olebrief}
 
 **Niemiecki:** Der Brief für die Paladine.
 
 **Identyfikator:** `TOPIC_MOD_KG_OLEBRIEF`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/gwardia-krolewska#list-do-paladynow)
 
 ### Listy gończe {#topic_bandits}
 
@@ -1362,11 +1583,27 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_NL_DRACHEN`.
 
+[Przejdź do solucji](/solucja/rozdzial-3/najemnicy#lochy-i-smoki)
+
 ### Lokaj sędziego {#topic_richterlakai}
 
 **Niemiecki:** Des Richters Lakai.
 
 **Identyfikator:** `TOPIC_RICHTERLAKAI`.
+
+### Lucia {#topic_addon_lucia}
+
+**Niemiecki:** Lucia.
+
+**Identyfikator:** `TOPIC_ADDON_LUCIA`.
+
+### Lutnia dla Zekiego {#topic_mod_ass_zeki_laute}
+
+**Niemiecki:** Eine Laute für Zeki.
+
+**Identyfikator:** `TOPIC_MOD_ASS_ZEKI_LAUTE`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/asasyni-bandyci#lutnia-dla-zekiego)
 
 ### Łowcy smoków {#topic_dragonhunter}
 
@@ -1380,23 +1617,13 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_JG_JAGDGEBIETE`.
 
-### Lucia {#topic_addon_lucia}
-
-**Niemiecki:** Lucia.
-
-**Identyfikator:** `TOPIC_ADDON_LUCIA`.
+[Przejdź do solucji](/solucja/rozdzial-2/lesnicy#lowiska-dragomira)
 
 ### Łuk Bospera {#topic_bosperbogen}
 
-**Niemiecki:** Bosper's Bogen..
+**Niemiecki:** Bosper's Bogen.
 
 **Identyfikator:** `TOPIC_BOSPERBOGEN`.
-
-### Lutnia dla Zekiego {#topic_mod_ass_zeki_laute}
-
-**Niemiecki:** Eine Laute für Zeki.
-
-**Identyfikator:** `TOPIC_MOD_ASS_ZEKI_LAUTE`.
 
 
 ## M {#litera-m}
@@ -1413,11 +1640,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_AL_LAGERHAUS`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/stary-oboz#magazyn-w-porcie)
+
 ### Magiczna broń {#topic_mod_erstewaffe}
 
 **Niemiecki:** Magische Waffe.
 
 **Identyfikator:** `TOPIC_MOD_ERSTEWAFFE`.
+
+[Przejdź do solucji](/solucja/rozdzial-3/glowny-watek#magiczna-bron)
 
 ### Magiczny znak {#topic_mod_magischemarkierung}
 
@@ -1425,11 +1656,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_MAGISCHEMARKIERUNG`.
 
-### Magowie Przemiany {#topic_mod_ferco_schatti}
+[Przejdź do solucji](/solucja/rozdzial-2/glowne#magiczny-znak)
 
-**Niemiecki:** Die Verwandlungsmagier.
+### Magowie Mroku w klasztorze {#topic_mod_fm_sm}
 
-**Identyfikator:** `TOPIC_MOD_FERCO_SCHATTI`.
+**Niemiecki:** Schwarzmagier im Kloster.
+
+**Identyfikator:** `TOPIC_MOD_FM_SM`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/gildie-glowne#magowie-mroku-w-klasztorze)
 
 ### Magowie Wody {#topic_addon_kdw}
 
@@ -1449,15 +1684,19 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_ASS_MANAEXTRAKT`.
 
+[Przejdź do solucji](/solucja/rozdzial-3/asasyni-bandyci#mana-dla-maleka)
+
 ### Mana dla Parlana {#topic_mod_parlan_mana}
 
 **Niemiecki:** Mana für Parlan.
 
 **Identyfikator:** `TOPIC_MOD_PARLAN_MANA`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/gildie#mana-dla-parlana)
+
 ### Matteo i Gritta {#topic_matteo}
 
-**Niemiecki:** Matteo und Gritta..
+**Niemiecki:** Matteo und Gritta.
 
 **Identyfikator:** `TOPIC_MATTEO`.
 
@@ -1469,13 +1708,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 ### Melvin nosi sukienki! {#topic_mod_khorata_frauenkleider}
 
-**Niemiecki:** Melvin trägt Frauenkleider!.
+**Niemiecki:** Melvin trägt Frauenkleider!
 
 **Identyfikator:** `TOPIC_MOD_KHORATA_FRAUENKLEIDER`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/relendel#melvin-nosi-sukienki)
+
 ### Miecz Alrika {#topic_alrikschwert}
 
-**Niemiecki:** Alrik's Schwert..
+**Niemiecki:** Alrik's Schwert.
 
 **Identyfikator:** `TOPIC_ALRIKSCHWERT`.
 
@@ -1491,11 +1732,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_BEL_INNOSSCHWERT`.
 
+[Przejdź do solucji](/solucja/rozdzial-4/czarni-magowie#miecz-innosa)
+
 ### Miecz nadzorcy {#topic_mod_sl_schmiedefeuern}
 
 **Niemiecki:** Eine Hüterklinge.
 
 **Identyfikator:** `TOPIC_MOD_SL_SCHMIEDEFEUERN`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/bractwo#miecz-nadzorcy)
 
 ### Miecz Roda {#topic_rodwette}
 
@@ -1515,15 +1760,19 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_SLD_FRIEDHOF`.
 
+[Przejdź do solucji](/solucja/rozdzial-3/najemnicy#miejsce-wiecznego-spoczynku)
+
 ### Miękkie skóry {#topic_mod_jg_turmfelle}
 
 **Niemiecki:** Weiche Felle.
 
 **Identyfikator:** `TOPIC_MOD_JG_TURMFELLE`.
 
+[Przejdź do solucji](/solucja/rozdzial-3/przemiana-lesnicy#miekkie-skory)
+
 ### Mięso {#topic_bringmeat}
 
-**Niemiecki:** Fleisch..
+**Niemiecki:** Fleisch.
 
 **Identyfikator:** `TOPIC_BRINGMEAT`.
 
@@ -1533,17 +1782,29 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_ADDON_BRINGMEAT`.
 
-### Mięso kąsacza dla Henry’ego {#topic_mod_henry_beisser}
+### Mięso dla watahy {#topic_mod_skip_vorraete}
+
+**Niemiecki:** Fleisch für die Meute.
+
+**Identyfikator:** `TOPIC_MOD_SKIP_VORRAETE`.
+
+[Przejdź do solucji](/solucja/rozdzial-3/piraci#mieso-dla-watahy)
+
+### Mięso kąsacza dla Henry'ego {#topic_mod_henry_beisser}
 
 **Niemiecki:** Beisserfleisch für Henry.
 
 **Identyfikator:** `TOPIC_MOD_HENRY_BEISSER`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/piraci#mieso-kasacza-dla-henryego)
 
 ### Mikstura Neorasa {#topic_mod_neoras_trank}
 
 **Niemiecki:** Neoras' Trank.
 
 **Identyfikator:** `TOPIC_MOD_NEORAS_TRANK`.
+
+[Przejdź do solucji](/solucja/rozdzial-1/gildie#roslina-dla-miltena-i-mikstura-neorasa)
 
 ### Mikstura Neorasa ze smoczych jaj {#topic_dracheneierneoras}
 
@@ -1557,11 +1818,7 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_JG_OPFERSCHALE`.
 
-### Mnóstwo dymu o pancerz {#topic_mod_bartok_sumpfkrautruestung}
-
-**Niemiecki:** Viel Rauch um eine Rüstung.
-
-**Identyfikator:** `TOPIC_MOD_BARTOK_SUMPFKRAUTRUESTUNG`.
+[Przejdź do solucji](/solucja/rozdzial-3/przemiana-lesnicy#misa-ofiarna)
 
 ### Moc kamieni ogniskujących {#topic_addon_teleportsadw}
 
@@ -1583,7 +1840,7 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 ### Modlitwa za paladynów {#topic_mardukbeten}
 
-**Niemiecki:** Ein Gebet für die Paladine..
+**Niemiecki:** Ein Gebet für die Paladine.
 
 **Identyfikator:** `TOPIC_MARDUKBETEN`.
 
@@ -1611,11 +1868,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_BEL_DAEMON`.
 
+[Przejdź do solucji](/solucja/rozdzial-4/czarni-magowie#morderca-w-nocy)
+
 ### Morderstwo to jego hobby {#topic_mod_pal_rl}
 
 **Niemiecki:** Mord ist sein Hobby.
 
 **Identyfikator:** `TOPIC_MOD_PAL_RL`.
+
+[Przejdź do solucji](/solucja/rozdzial-5/gildie-glowne#morderstwo-to-jego-hobby)
 
 ### Mroczna magia {#topic_mod_dunklemagie}
 
@@ -1623,17 +1884,23 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_DUNKLEMAGIE`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/glowne#mroczna-magia)
+
 ### Mroczny pielgrzym {#topic_mod_dunklerpilger}
 
 **Niemiecki:** Der dunkle Pilger.
 
 **Identyfikator:** `TOPIC_MOD_DUNKLERPILGER`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/glowne#mroczny-pielgrzym)
+
 ### Muchomor i śluz topielca {#topic_mod_bdt_fliegenpilzlurkerschleim}
 
 **Niemiecki:** Fliegenpilz und Lurkerschleim.
 
 **Identyfikator:** `TOPIC_MOD_BDT_FLIEGENPILZLURKERSCHLEIM`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-gornicza-dolina#muchomor-i-sluz-topielca)
 
 ### Muszę się stąd wydostać! {#topic_talbin_runs}
 
@@ -1656,11 +1923,23 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_EIS_RAUESCHNEIDE`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-gelato#na-ostrej-krawedzi)
+
 ### Na tropie mordercy {#topic_mod_jg_gardisten}
 
 **Niemiecki:** Dem Mörder auf der Spur.
 
 **Identyfikator:** `TOPIC_MOD_JG_GARDISTEN`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/lesnicy#na-tropie-mordercy)
+
+### Nadmorski jaszczur {#topic_mod_brandon_waran}
+
+**Niemiecki:** Strandwaran.
+
+**Identyfikator:** `TOPIC_MOD_BRANDON_WARAN`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/piraci#nadmorski-jaszczur)
 
 ### Najazdy bandytów {#topic_hakonbanditen}
 
@@ -1674,11 +1953,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_NL_DRAGON`.
 
+[Przejdź do solucji](/solucja/rozdzial-3/najemnicy#naklonic-smoka-do-rozmowy)
+
 ### Napad na kupca {#topic_mod_bdt_juan}
 
 **Niemiecki:** Händlerüberfall.
 
 **Identyfikator:** `TOPIC_MOD_BDT_JUAN`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-gornicza-dolina#napad-na-kupca)
 
 ### Napadnięci kupcy {#topic_addon_erol}
 
@@ -1686,17 +1969,13 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_ADDON_EROL`.
 
-### Napełnienie studni Umilacza {#topic_mod_sl_brunnen}
+### Napełnienie studni Rozweselacza {#topic_mod_sl_brunnen}
 
 **Niemiecki:** Den Freudenspender-Brunnen mit Wasser füllen.
 
 **Identyfikator:** `TOPIC_MOD_SL_BRUNNEN`.
 
-### Napój dla Brandona {#topic_addon_brandonbooze}
-
-**Niemiecki:** Ein Drink für Brandon.
-
-**Identyfikator:** `TOPIC_ADDON_BRANDONBOOZE`.
+[Przejdź do solucji](/solucja/rozdzial-3/bractwo#napelnienie-studni-rozweselacza)
 
 ### Napoje {#topic_talentalchemy}
 
@@ -1704,11 +1983,23 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_TALENTALCHEMY`.
 
+### Napój dla Brandona {#topic_addon_brandonbooze}
+
+**Niemiecki:** Ein Drink für Brandon.
+
+**Identyfikator:** `TOPIC_ADDON_BRANDONBOOZE`.
+
 ### Nauka {#topic_teacher}
 
 **Niemiecki:** Lehrer.
 
 **Identyfikator:** `TOPIC_TEACHER`.
+
+### Nauka na farmie Onara {#topic_soldierteacher}
+
+**Niemiecki:** Lehrer auf Onar's Hof.
+
+**Identyfikator:** `TOPIC_SOLDIERTEACHER`.
 
 ### Nauka na farmie Onara {#topic_mod_lehrer_soeldner_onar}
 
@@ -1716,11 +2007,11 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_LEHRER_SOELDNER_ONAR`.
 
-### Nauka na farmie Onara {#topic_soldierteacher}
+### Nauka u Druidów {#topic_mod_lehrer_vm}
 
-**Niemiecki:** Lehrer auf Onar's Hof..
+**Niemiecki:** Lehrer Verwandlungsmagier.
 
-**Identyfikator:** `TOPIC_SOLDIERTEACHER`.
+**Identyfikator:** `TOPIC_MOD_LEHRER_VM`.
 
 ### Nauka u farmerów {#topic_mod_lehrer_bauern}
 
@@ -1728,11 +2019,11 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_LEHRER_BAUERN`.
 
-### Nauka u magów przemiany {#topic_mod_lehrer_vm}
+### Nauka u Magów Wody {#topic_addon_kdwteacher}
 
-**Niemiecki:** Lehrer Verwandlungsmagier.
+**Niemiecki:** Lehrer bei den Wassermagiern.
 
-**Identyfikator:** `TOPIC_MOD_LEHRER_VM`.
+**Identyfikator:** `TOPIC_ADDON_KDWTEACHER`.
 
 ### Nauka u Magów Wody {#topic_mod_lehrer_wassermagier}
 
@@ -1740,23 +2031,23 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_LEHRER_WASSERMAGIER`.
 
-### Nauka u Magów Wody {#topic_addon_kdwteacher}
+### Nauka u najemników {#topic_mod_lehrer_soldner}
 
-**Niemiecki:** Lehrer bei den Wassermagiern.
+**Niemiecki:** Lehrer Söldner.
 
-**Identyfikator:** `TOPIC_ADDON_KDWTEACHER`.
-
-### Nauka u piratów {#topic_mod_lehrer_piraten}
-
-**Niemiecki:** Lehrer Piraten.
-
-**Identyfikator:** `TOPIC_MOD_LEHRER_PIRATEN`.
+**Identyfikator:** `TOPIC_MOD_LEHRER_SOLDNER`.
 
 ### Nauka u piratów {#topic_addon_pir_teacher}
 
 **Niemiecki:** Lehrer bei den Piraten.
 
 **Identyfikator:** `TOPIC_ADDON_PIR_TEACHER`.
+
+### Nauka u piratów {#topic_mod_lehrer_piraten}
+
+**Niemiecki:** Lehrer Piraten.
+
+**Identyfikator:** `TOPIC_MOD_LEHRER_PIRATEN`.
 
 ### Nauka u Wojowników Wody {#topic_mod_lehrer_wasserkrieger}
 
@@ -1796,21 +2087,21 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 ### Nauka w Khorinis {#topic_cityteacher}
 
-**Niemiecki:** Lehrer in Khorinis..
+**Niemiecki:** Lehrer in Khorinis.
 
 **Identyfikator:** `TOPIC_CITYTEACHER`.
+
+### Nauka w klasztorze {#topic_klosterteacher}
+
+**Niemiecki:** Lehrer im Kloster.
+
+**Identyfikator:** `TOPIC_KLOSTERTEACHER`.
 
 ### Nauka w klasztorze {#topic_mod_lehrer_kloster}
 
 **Niemiecki:** Lehrer Kloster.
 
 **Identyfikator:** `TOPIC_MOD_LEHRER_KLOSTER`.
-
-### Nauka w klasztorze {#topic_klosterteacher}
-
-**Niemiecki:** Lehrer im Kloster..
-
-**Identyfikator:** `TOPIC_KLOSTERTEACHER`.
 
 ### Nauka w mieście {#topic_mod_lehrer_stadt}
 
@@ -1836,13 +2127,13 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_ADDON_BDT_TEACHER`.
 
-### Nauka w obozie leśnych łowców {#topic_mod_lehrer_waldis}
+### Nauka w obozie Gońców Leśnych {#topic_mod_lehrer_waldis}
 
 **Niemiecki:** Lehrer Waldläuferlager.
 
 **Identyfikator:** `TOPIC_MOD_LEHRER_WALDIS`.
 
-### Nauka w Obozie na Bagnach {#topic_mod_lehrer_sumpf}
+### Nauka w Obozie na Bagnie {#topic_mod_lehrer_sumpf}
 
 **Niemiecki:** Lehrer Sumpflager.
 
@@ -1866,7 +2157,7 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_OUTTEACHER`.
 
-### Nauka w twierdzy Beliara {#topic_mod_lehrer_beliarfestung}
+### Nauka w Twierdzy Beliara {#topic_mod_lehrer_beliarfestung}
 
 **Niemiecki:** Lehrer Beliarfestung.
 
@@ -1884,11 +2175,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_JG_PENNER`.
 
+[Przejdź do solucji](/solucja/rozdzial-5/zadania-poboczne#nedzarz)
+
 ### Nie dać topielcom spokoju... {#topic_mod_sld_jeremiahlurker}
 
-**Niemiecki:** Den Lurkern keine Ruhe lassen ....
+**Niemiecki:** Den Lurkern keine Ruhe lassen ...
 
 **Identyfikator:** `TOPIC_MOD_SLD_JEREMIAHLURKER`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-gornicza-dolina#nie-dac-topielcom-spokoju)
 
 ### Nie można podróżować bez załogi {#topic_crew}
 
@@ -1902,11 +2197,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_MILIZ_NASE`.
 
+[Przejdź do solucji](/solucja/rozdzial-5/gildie-glowne#niech-innos-zatka-nam-nosy)
+
 ### Niepokoje w Khoracie {#topic_mod_khorata_unruhen}
 
 **Niemiecki:** Unruhen in Khorata.
 
 **Identyfikator:** `TOPIC_MOD_KHORATA_UNRUHEN`.
+
+[Przejdź do solucji](/solucja/rozdzial-3/poboczne-regiony#niepokoje-w-khoracie)
 
 ### Niepożądane niespodzianki {#topic_mod_moe_dead}
 
@@ -1914,11 +2213,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_MOE_DEAD`.
 
+[Przejdź do solucji](/solucja/rozdzial-5/zadania-poboczne#niepozadane-niespodzianki)
+
 ### Nieproszony gość {#topic_mod_saturas_taggast}
 
 **Niemiecki:** Ein ungebetener Besucher.
 
 **Identyfikator:** `TOPIC_MOD_SATURAS_TAGGAST`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/glowne#nieproszony-gosc-nocny-gosc)
 
 ### Nieszczęście na farmie Akila {#topic_mod_akilshof}
 
@@ -1926,17 +2229,23 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_AKILSHOF`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/khorinis#nieszczescie-na-farmie-akila)
+
 ### Nieumarli Henry'ego {#topic_mod_bel_pirhenry}
 
 **Niemiecki:** Henrys Untote.
 
 **Identyfikator:** `TOPIC_MOD_BEL_PIRHENRY`.
 
+[Przejdź do solucji](/solucja/rozdzial-4/czarni-magowie#nieumarli-henryego)
+
 ### Niewinność Morgaharda {#topic_mod_al_morgahard}
 
 **Niemiecki:** Morgahards Unschuld.
 
 **Identyfikator:** `TOPIC_MOD_AL_MORGAHARD`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/stary-oboz#niewinnosc-morgaharda)
 
 ### Niewolnicy Kruka {#topic_addon_sklaven}
 
@@ -1950,11 +2259,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_THERIDDLE`.
 
+[Przejdź do solucji](/solucja/rozdzial-3/glowny-watek#nieznajomy)
+
 ### Nocna zmiana dla Marduka {#topic_mod_marduk_nachtschicht}
 
 **Niemiecki:** Nachtschicht für Marduk.
 
 **Identyfikator:** `TOPIC_MOD_MARDUK_NACHTSCHICHT`.
+
+[Przejdź do solucji](/solucja/rozdzial-1/gildie#nocna-zmiana-dla-marduka)
 
 ### Nocne strachy {#topic_mod_fernando_mitternachtsspuk}
 
@@ -1962,11 +2275,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_FERNANDO_MITTERNACHTSSPUK`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/khorinis#nocne-strachy)
+
 ### Nocny gość {#topic_mod_saturas_nachtgast}
 
 **Niemiecki:** Ein nächtlicher Besucher.
 
 **Identyfikator:** `TOPIC_MOD_SATURAS_NACHTGAST`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/glowne#nieproszony-gosc-nocny-gosc)
 
 ### Nowa broń {#topic_mod_bel_staebe}
 
@@ -1974,11 +2291,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_BEL_STAEBE`.
 
+[Przejdź do solucji](/solucja/rozdzial-4/czarni-magowie#nowa-bron)
+
 ### Nowe przeznaczenie starej wieży {#topic_mod_eis_alterturm}
 
 **Niemiecki:** Neuer Zweck für den alten Turm.
 
 **Identyfikator:** `TOPIC_MOD_EIS_ALTERTURM`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-gelato#nowe-przeznaczenie-starej-wiezy)
 
 ### Nowe zagrożenie {#topic_mod_diebedrohung}
 
@@ -1986,11 +2307,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_DIEBEDROHUNG`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/glowne#nowe-zagrozenie)
+
 ### Nowi ludzie do kopalni {#topic_mod_kg_buddler}
 
 **Niemiecki:** Neue Männer für die Mine.
 
 **Identyfikator:** `TOPIC_MOD_KG_BUDDLER`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/gwardia-krolewska#nowi-ludzie-do-kopalni)
 
 ### Nowy dom {#topic_mod_dieb_umzug}
 
@@ -1998,11 +2323,23 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_DIEB_UMZUG`.
 
+[Przejdź do solucji](/solucja/rozdzial-4/gildie#nowy-dom)
+
+### Nowy kandydat {#topic_mod_torlof_neueranwaerter}
+
+**Niemiecki:** Ein neuer Anwärter.
+
+**Identyfikator:** `TOPIC_MOD_TORLOF_NEUERANWAERTER`.
+
+[Przejdź do solucji](/solucja/rozdzial-1/gildie#nowy-kandydat)
+
 ### Nurkowanie {#topic_mod_bel_pirmatt}
 
 **Niemiecki:** Tauchgang.
 
 **Identyfikator:** `TOPIC_MOD_BEL_PIRMATT`.
+
+[Przejdź do solucji](/solucja/rozdzial-4/czarni-magowie#nurkowanie)
 
 
 ## O {#litera-o}
@@ -2025,17 +2362,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_MORTIS_KONTROLLE`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/gildie#obchod-po-miescie)
+
 ### Obelisk teleportacyjny {#topic_mod_obelisk}
 
 **Niemiecki:** Teleport-Obelisk.
 
 **Identyfikator:** `TOPIC_MOD_OBELISK`.
 
-### Obłęd wiedźm {#topic_mod_khorata_hexenwahn}
-
-**Niemiecki:** Hexenwahn.
-
-**Identyfikator:** `TOPIC_MOD_KHORATA_HEXENWAHN`.
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-jarkendar-khorata#obelisk-teleportacyjny)
 
 ### Oblężenie {#topic_mod_bel_belagerung}
 
@@ -2043,11 +2378,23 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_BEL_BELAGERUNG`.
 
+[Przejdź do solucji](/solucja/rozdzial-4/czarni-magowie#oblezenie)
+
 ### Obozowa muzyka {#topic_mod_gravo_musik}
 
 **Niemiecki:** Lagermusik.
 
 **Identyfikator:** `TOPIC_MOD_GRAVO_MUSIK`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-gornicza-dolina#obozowa-muzyka)
+
+### Obywatel miasta {#topic_mod_buerger}
+
+**Niemiecki:** Bürger der Stadt.
+
+**Identyfikator:** `TOPIC_MOD_BUERGER`.
+
+[Przejdź do solucji](/solucja/rozdzial-1/glowne#obywatel-miasta)
 
 ### Obywatele Khoraty {#topic_mod_khorata_buerger}
 
@@ -2055,11 +2402,23 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_KHORATA_BUERGER`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/relendel#obywatele-khoraty)
+
 ### Ocal wyznawców Adanosa {#topic_mod_bel_adanos}
 
 **Niemiecki:** Rette die Adanosanbeter.
 
 **Identyfikator:** `TOPIC_MOD_BEL_ADANOS`.
+
+[Przejdź do solucji](/solucja/rozdzial-4/czarni-magowie#ocal-wyznawcow-adanosa)
+
+### Oczyszczenie ziemi {#topic_mod_adanos_boeden}
+
+**Niemiecki:** Reinigung der Böden.
+
+**Identyfikator:** `TOPIC_MOD_ADANOS_BOEDEN`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/gildie-glowne#oczyszczenie-ziemi)
 
 ### Odpędzić straż {#topic_torlofmiliz}
 
@@ -2067,11 +2426,13 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_TORLOFMILIZ`.
 
-### Oferta dla Rycerzy Demonów {#topic_mod_al_mine}
+### Oferta dla demonicznych rycerzy {#topic_mod_al_mine}
 
 **Niemiecki:** Angebot an die Dämonenritter.
 
 **Identyfikator:** `TOPIC_MOD_AL_MINE`.
+
+[Przejdź do solucji](/solucja/rozdzial-3/stary-oboz#oferta-dla-demonicznych-rycerzy)
 
 ### Oferta pokoju {#topic_frieden}
 
@@ -2085,17 +2446,23 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_FM_FEUEREIS`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/gildie-glowne#ogien-kontra-lod)
+
 ### Ognisty pierścień Parlana {#topic_mod_parlan_feuerring}
 
 **Niemiecki:** Parlans Feuerring.
 
 **Identyfikator:** `TOPIC_MOD_PARLAN_FEUERRING`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/gildie#ognisty-pierscien-parlana)
+
 ### Ojciec nędzarza {#topic_mod_jg_pennersvater}
 
 **Niemiecki:** Penners Vater.
 
 **Identyfikator:** `TOPIC_MOD_JG_PENNERSVATER`.
+
+[Przejdź do solucji](/solucja/rozdzial-5/zadania-poboczne#ojciec-nedzarza)
 
 ### Oko Innosa {#topic_innoseye}
 
@@ -2105,7 +2472,7 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 ### Opolos i biblioteka {#topic_opolosstudy}
 
-**Niemiecki:** Opolos und die Bibliothek..
+**Niemiecki:** Opolos und die Bibliothek.
 
 **Identyfikator:** `TOPIC_OPOLOSSTUDY`.
 
@@ -2115,29 +2482,29 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_OPOLOSREZEPT`.
 
-### Orcze patrole {#topic_mod_garond_orklager}
+### Orkowe patrole {#topic_mod_garond_orklager}
 
 **Niemiecki:** Die Orkischen Spähtrupps.
 
 **Identyfikator:** `TOPIC_MOD_GAROND_ORKLAGER`.
 
-### Orcze przysługi {#topic_mod_eis_orkring}
+Po pierwszym otwarciu [mapy obozów orków](/slownik/przedmioty/#itwr_lageplanorks) pojawia się wpis o pokazaniu jej Garondowi. W obecnych skryptach nie znaleziono rozmowy kończącej ten wątek. Nie wiadomo, czy mapę można zdobyć w zwykłej rozgrywce.
+
+### Orkowe przysługi {#topic_mod_eis_orkring}
 
 **Niemiecki:** Orkgefallen.
 
 **Identyfikator:** `TOPIC_MOD_EIS_ORKRING`.
 
-### Orczy problem Garonda {#topic_mod_garond_orks}
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-gelato#orkowe-przyslugi)
 
-**Niemiecki:** Garonds Orkproblem.
-
-**Identyfikator:** `TOPIC_MOD_GAROND_ORKS`.
-
-### Orki i artefakty {#topic_mod_bdt_orks}
+### Orkowie i artefakty {#topic_mod_bdt_orks}
 
 **Niemiecki:** Orks und Artefakte.
 
 **Identyfikator:** `TOPIC_MOD_BDT_ORKS`.
+
+[Przejdź do solucji](/solucja/rozdzial-3/asasyni-bandyci#orkowie-i-artefakty)
 
 ### Orkowie w kanionie {#topic_addon_canyonorcs}
 
@@ -2145,11 +2512,19 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_ADDON_CANYONORCS`.
 
+### Orkowy problem Garonda {#topic_mod_garond_orks}
+
+**Niemiecki:** Garonds Orkproblem.
+
+**Identyfikator:** `TOPIC_MOD_GAROND_ORKS`.
+
 ### Ostrze dla Sentenzy {#topic_mod_nl_sentenzaklinge}
 
 **Niemiecki:** Die Klinge für Sentenza.
 
 **Identyfikator:** `TOPIC_MOD_NL_SENTENZAKLINGE`.
+
+[Przejdź do solucji](/solucja/rozdzial-4/gildie#ostrze-dla-sentenzy)
 
 ### Ostrze Innosa {#topic_mod_miliz_innosklinge}
 
@@ -2157,17 +2532,31 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_MILIZ_INNOSKLINGE`.
 
+[Przejdź do solucji](/solucja/rozdzial-5/gildie-glowne#ostrze-innosa)
+
 ### Oszukany kupiec {#topic_mod_kimonstrauben}
 
 **Niemiecki:** Der betrogene Händler.
 
 **Identyfikator:** `TOPIC_MOD_KIMONSTRAUBEN`.
 
-### Otrzeźwić Fluffy’ego {#topic_mod_sl_fluffy}
+[Przejdź do solucji](/solucja/rozdzial-1/khorinis#oszukany-kupiec)
+
+### Otrzeźwić Puszka {#topic_mod_sl_fluffy}
 
 **Niemiecki:** Fluffy ernüchtern.
 
 **Identyfikator:** `TOPIC_MOD_SL_FLUFFY`.
+
+[Przejdź do solucji](/solucja/rozdzial-3/bractwo#otrzezwic-puszka)
+
+### Owcze skóry dla Ursuli {#topic_mod_khorata_schafsfelle}
+
+**Niemiecki:** Schafsfelle für Ursula.
+
+**Identyfikator:** `TOPIC_MOD_KHORATA_SCHAFSFELLE`.
+
+[Przejdź do solucji](/solucja/rozdzial-1/relendel#owcze-skory-dla-ursuli)
 
 
 ## P {#litera-p}
@@ -2178,11 +2567,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_PER_ASKO`.
 
+[Przejdź do solucji](/solucja/rozdzial-3/przemiana-lesnicy#paczka-dla-asko)
+
 ### Paczka Liselotty {#topic_mod_liselottesbeutel}
 
 **Niemiecki:** Liselottes Paket.
 
 **Identyfikator:** `TOPIC_MOD_LISELOTTESBEUTEL`.
+
+[Przejdź do solucji](/solucja/rozdzial-1/khorinis#paczka-liselotty)
 
 ### Paczka pełna wytrychów {#topic_addon_fisk}
 
@@ -2195,6 +2588,8 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 **Niemiecki:** Pakete voller Sumpfkraut.
 
 **Identyfikator:** `TOPIC_MOD_ASS_AABID_PAKET`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/asasyni-bandyci#paczki-pelne-bagiennego-ziela)
 
 ### Paczuszka pełna ziela {#topic_warehouse}
 
@@ -2220,6 +2615,8 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_COSTA_GUERTEL`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-gornicza-dolina#pas-costy)
+
 ### Paskudna nora {#topic_brutusmeatbugs}
 
 **Niemiecki:** Dreckstall.
@@ -2232,9 +2629,11 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_BALTHASAR_SCHAFE`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/khorinis#pasterz-dla-balthasara)
+
 ### Patelnia dla Hildy {#topic_hilda}
 
-**Niemiecki:** Eine Pfanne für Hilda..
+**Niemiecki:** Eine Pfanne für Hilda.
 
 **Identyfikator:** `TOPIC_HILDA`.
 
@@ -2243,6 +2642,8 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 **Niemiecki:** Patherion.
 
 **Identyfikator:** `TOPIC_MOD_PATHERION`.
+
+[Rozdział II](/solucja/rozdzial-2/gildie-glowne#patherion) · [Rozdział IV](/solucja/rozdzial-4/gildie#patherion-kontynuacja)
 
 ### Pazury zębacza {#topic_lutero}
 
@@ -2256,21 +2657,17 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_TRAITORPEDRO`.
 
-### Pięć kamieni ogniskujących czarnych magów {#topic_mod_fm_foki}
-
-**Niemiecki:** Die fünf Foki der Schwarzmagier.
-
-**Identyfikator:** `TOPIC_MOD_FM_FOKI`.
-
 ### Pielenie chwastów {#topic_mod_gorax_unkraut}
 
 **Niemiecki:** Unkraut jäten.
 
 **Identyfikator:** `TOPIC_MOD_GORAX_UNKRAUT`.
 
-### Pierścień Constantina {#topic_cassiaring}
+[Przejdź do solucji](/solucja/rozdzial-1/gildie#pielenie-chwastow)
 
-**Niemiecki:** Constantino's Ring..
+### Pierścień Constantino {#topic_cassiaring}
+
+**Niemiecki:** Constantino's Ring.
 
 **Identyfikator:** `TOPIC_CASSIARING`.
 
@@ -2286,11 +2683,23 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_HEROLD_SIEGELRING`.
 
+[Przejdź do solucji](/solucja/rozdzial-4/zadania-poboczne#pierscien-z-pieczecia)
+
 ### Pierwszy krok {#topic_mod_al_ersterschritt}
 
 **Niemiecki:** Der erste Schritt.
 
 **Identyfikator:** `TOPIC_MOD_AL_ERSTERSCHRITT`.
+
+[Przejdź do solucji](/solucja/rozdzial-3/stary-oboz#pierwszy-krok)
+
+### Pięć kamieni ogniskujących Magów Mroku {#topic_mod_fm_foki}
+
+**Niemiecki:** Die fünf Foki der Schwarzmagier.
+
+**Identyfikator:** `TOPIC_MOD_FM_FOKI`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/gildie-glowne#piec-kamieni-ogniskujacych-magow-mroku)
 
 ### Piracki handel {#topic_addon_baltramskiptrade}
 
@@ -2304,11 +2713,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_KHORATA_BIERHEXEN`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/relendel#piwne-wiedzmy)
+
 ### Plaga goblinów {#topic_mod_ferco_goblin}
 
 **Niemiecki:** Goblinplage.
 
 **Identyfikator:** `TOPIC_MOD_FERCO_GOBLIN`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/magowie-przemiany#plaga-goblinow)
 
 ### Plaga rzadko przychodzi sama {#topic_mod_adanos_plage}
 
@@ -2316,17 +2729,23 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_ADANOS_PLAGE`.
 
+[Przejdź do solucji](/solucja/rozdzial-4/gildie#plaga-rzadko-przychodzi-sama-i-scierwa)
+
 ### Plaga wilków {#topic_mod_maleth_wolfsplage}
 
 **Niemiecki:** Wolfsplage.
 
 **Identyfikator:** `TOPIC_MOD_MALETH_WOLFSPLAGE`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-khorinis#plaga-wilkow)
+
 ### Plany ucieczki {#topic_mod_lehrling_harad_four}
 
 **Niemiecki:** Ausbruchspläne.
 
 **Identyfikator:** `TOPIC_MOD_LEHRLING_HARAD_FOUR`.
+
+[Przejdź do solucji](/solucja/rozdzial-4/zadania-poboczne#plany-ucieczki)
 
 ### Plany wyrobu biżuterii {#topic_mod_schmuck}
 
@@ -2346,11 +2765,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_DEPPENHANS_TRUHE`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/relendel#po-lbie)
+
 ### Pobić chłopów {#topic_mod_sld_leftybauern}
 
 **Niemiecki:** Bauern verprügeln.
 
 **Identyfikator:** `TOPIC_MOD_SLD_LEFTYBAUERN`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/gildie-glowne#pobic-chlopow)
 
 ### Poboczne gildie {#topic_mod_nebengilden}
 
@@ -2364,11 +2787,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_NL_CRAWLER`.
 
+[Przejdź do solucji](/solucja/rozdzial-3/najemnicy#pochodzenie-smierdzacych-pelzaczy)
+
 ### Pochodzenie śnieżnych duchów {#topic_mod_gellit_schneegeister}
 
 **Niemiecki:** Ursprung der Schneegeister.
 
 **Identyfikator:** `TOPIC_MOD_GELLIT_SCHNEEGEISTER`.
+
+[Przejdź do solucji](/solucja/rozdzial-5/zadania-poboczne#pochodzenie-snieznych-duchow)
 
 ### Początek {#topic_mod_anfang}
 
@@ -2376,11 +2803,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_ANFANG`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/glowne#poczatek)
+
 ### Podróż do Relendel {#topic_mod_jg_relendel}
 
 **Niemiecki:** Reise nach Relendel.
 
 **Identyfikator:** `TOPIC_MOD_JG_RELENDEL`.
+
+[Przejdź do solucji](/solucja/rozdzial-5/zadania-poboczne#podroz-do-relendel)
 
 ### Podstawowe wprowadzenie {#topic_mod_lehrling_constantino_one}
 
@@ -2388,11 +2819,7 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_LEHRLING_CONSTANTINO_ONE`.
 
-### Poglądy {#topic_mod_gesinnung}
-
-**Niemiecki:** Gesinnungen.
-
-**Identyfikator:** `TOPIC_MOD_GESINNUNG`.
+[Przejdź do solucji](/solucja/rozdzial-1/praktyki#constantino-podstawowe-wprowadzenie)
 
 ### Pojedynek {#topic_mod_khorata_wettstreit}
 
@@ -2400,11 +2827,7 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_KHORATA_WETTSTREIT`.
 
-### Polne bestie {#topic_mod_jg_bugs}
-
-**Niemiecki:** Feldräuber.
-
-**Identyfikator:** `TOPIC_MOD_JG_BUGS`.
+[Przejdź do solucji](/solucja/rozdzial-1/relendel#pojedynek)
 
 ### Polne bestie {#topic_festerrauber}
 
@@ -2412,11 +2835,13 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_FESTERRAUBER`.
 
-### Polowanie na błotne węże {#topic_addon_logan}
+### Polne bestie {#topic_mod_jg_bugs}
 
-**Niemiecki:** Sumpfhai Jagd.
+**Niemiecki:** Feldräuber.
 
-**Identyfikator:** `TOPIC_ADDON_LOGAN`.
+**Identyfikator:** `TOPIC_MOD_JG_BUGS`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/lesnicy#polne-bestie)
 
 ### Polowanie na brzytwiaki {#topic_addon_clearcanyon}
 
@@ -2436,11 +2861,19 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_ADDON_RATHUNT`.
 
+### Polowanie na węże błotne {#topic_addon_logan}
+
+**Niemiecki:** Sumpfhai Jagd.
+
+**Identyfikator:** `TOPIC_ADDON_LOGAN`.
+
 ### Polowanie na wiedźmy {#topic_mod_fm_hexen}
 
 **Niemiecki:** Hexenjagd.
 
 **Identyfikator:** `TOPIC_MOD_FM_HEXEN`.
+
+[Przejdź do solucji](/solucja/rozdzial-4/gildie#polowanie-na-wiedzmy)
 
 ### Polowanie na zębacze {#topic_fajethkillsnapper}
 
@@ -2454,11 +2887,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_SLD_FESTER`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/gildie-glowne#polowanie-z-festerem)
+
 ### Polowanie z Gomezem {#topic_mod_gomezhorn}
 
 **Niemiecki:** Jagd mit Gomez.
 
 **Identyfikator:** `TOPIC_MOD_GOMEZHORN`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/gildie-glowne#polowanie-z-gomezem)
 
 ### Polowanie z Ramsim {#topic_mod_ass_ramsi_jagd}
 
@@ -2466,11 +2903,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_ASS_RAMSI_JAGD`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/asasyni-bandyci#polowanie-z-ramsim)
+
 ### Pomiary gruntów {#topic_mod_khorata_landvermessung}
 
 **Niemiecki:** Landvermessung.
 
 **Identyfikator:** `TOPIC_MOD_KHORATA_LANDVERMESSUNG`.
+
+[Przejdź do solucji](/solucja/rozdzial-1/relendel#pomiary-gruntow)
 
 ### Pomoc dla Dragomira {#topic_mod_jg_dragomirhilfe}
 
@@ -2478,11 +2919,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_JG_DRAGOMIRHILFE`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/lesnicy#pomoc-dla-dragomira)
+
 ### Pomoc dla Dragomira II {#topic_mod_jg_dragomirhilfe2}
 
 **Niemiecki:** Hilfe für Dragomir II.
 
 **Identyfikator:** `TOPIC_MOD_JG_DRAGOMIRHILFE2`.
+
+[Przejdź do solucji](/solucja/rozdzial-3/przemiana-lesnicy#pomoc-dla-dragomira-ii)
 
 ### Pomoc dla Laresa {#topic_addon_bringrangertolares}
 
@@ -2492,7 +2937,7 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 ### Pomoc dla Marcosa {#topic_marcosjungs}
 
-**Niemiecki:** Unterstützung für Marcos..
+**Niemiecki:** Unterstützung für Marcos.
 
 **Identyfikator:** `TOPIC_MARCOSJUNGS`.
 
@@ -2508,11 +2953,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_ASS_YUSSUF_HILFE`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/asasyni-bandyci#pomoc-dla-yussufa)
+
 ### Pomoc najemników {#topic_mod_bel_soeldner}
 
 **Niemiecki:** Hilfe der Söldner.
 
 **Identyfikator:** `TOPIC_MOD_BEL_SOELDNER`.
+
+[Przejdź do solucji](/solucja/rozdzial-4/czarni-magowie#pomoc-najemnikow)
 
 ### Pomoc niewinnym {#topic_mod_eis_unschuldig}
 
@@ -2520,11 +2969,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_EIS_UNSCHULDIG`.
 
+[Przejdź do solucji](/solucja/rozdzial-3/poboczne-gelato#pomoc-niewinnym)
+
 ### Pomoc w ucieczce {#topic_mod_mario_fluchthilfe}
 
 **Niemiecki:** Fluchthilfe.
 
 **Identyfikator:** `TOPIC_MOD_MARIO_FLUCHTHILFE`.
+
+[Przejdź do solucji](/solucja/rozdzial-1/khorinis#pomoc-w-ucieczce)
 
 ### Portal {#topic_mod_portal}
 
@@ -2532,17 +2985,23 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_PORTAL`, `TOPIC_ADDON_ORNAMENT`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/glowne#portal)
+
 ### Porwanie kobiety {#topic_mod_sld_bullco}
 
 **Niemiecki:** Frauenraub.
 
 **Identyfikator:** `TOPIC_MOD_SLD_BULLCO`.
 
-### Porwanie Valentina {#topic_mod_moe_valentino}
+[Przejdź do solucji](/solucja/rozdzial-2/gildie-glowne#porwanie-kobiety)
+
+### Porwanie Valentino {#topic_mod_moe_valentino}
 
 **Niemiecki:** Valentinos Entführung.
 
 **Identyfikator:** `TOPIC_MOD_MOE_VALENTINO`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-khorinis#porwanie-valentino)
 
 ### Porwanie z Nowego Obozu {#topic_mod_al_orik}
 
@@ -2550,19 +3009,25 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_AL_ORIK`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/stary-oboz#porwanie-z-nowego-obozu)
+
 ### Posag dla Neorasa {#topic_mod_neoras_mitgift}
 
 **Niemiecki:** Mitgift für Neoras.
 
 **Identyfikator:** `TOPIC_MOD_NEORAS_MITGIFT`.
 
-### Posąg Thorbena {#topic_mod_thorbensstatue}
+[Przejdź do solucji](/solucja/rozdzial-1/gildie#posag-dla-neorasa)
+
+### Posążek Thorbena {#topic_mod_thorbensstatue}
 
 **Niemiecki:** Thorbens Statue.
 
 **Identyfikator:** `TOPIC_MOD_THORBENSSTATUE`.
 
-### Posiadłości budowniczych {#topic_addon_housesofrulers}
+[Przejdź do solucji](/solucja/rozdzial-1/glowne#posazek-thorbena)
+
+### Posiadłości Budowniczych {#topic_addon_housesofrulers}
 
 **Niemiecki:** Die Herrenhäuser der Erbauer.
 
@@ -2574,11 +3039,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_JG_AUGUST`.
 
+[Przejdź do solucji](/solucja/rozdzial-5/zadania-poboczne#posilek-dla-augusta)
+
 ### Posłaniec dla Engardo {#topic_mod_sld_engardo}
 
 **Niemiecki:** Bote für Engardo.
 
 **Identyfikator:** `TOPIC_MOD_SLD_ENGARDO`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/gildie-glowne#poslaniec-dla-engardo)
 
 ### Posłaniec kryształu {#topic_mod_nl_kristall}
 
@@ -2586,11 +3055,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_NL_KRISTALL`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/gildie#poslaniec-krysztalu)
+
 ### Posłaniec pokoju {#topic_mod_miliz_friedensbote}
 
 **Niemiecki:** Bote des Friedens.
 
 **Identyfikator:** `TOPIC_MOD_MILIZ_FRIEDENSBOTE`.
+
+[Przejdź do solucji](/solucja/rozdzial-5/gildie-glowne#poslaniec-pokoju)
 
 ### Postaw obóz na nogi {#topic_mod_bel_piratenlager}
 
@@ -2598,11 +3071,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_BEL_PIRATENLAGER`.
 
+[Przejdź do solucji](/solucja/rozdzial-4/czarni-magowie#postaw-oboz-na-nogi)
+
 ### Poszukiwacz znaleziony {#topic_mod_jg_suchender}
 
 **Niemiecki:** Suchender gefunden.
 
 **Identyfikator:** `TOPIC_MOD_JG_SUCHENDER`.
+
+[Przejdź do solucji](/solucja/rozdzial-5/zadania-poboczne#poszukiwacz-znaleziony)
 
 ### Poszukiwacze {#topic_dementoren}
 
@@ -2616,11 +3093,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_BEL_SUCHE`.
 
+[Przejdź do solucji](/solucja/rozdzial-4/czarni-magowie#poszukiwania)
+
 ### Poszukiwanie bagiennego ziela {#topic_mod_dieb_andre_meldor}
 
 **Niemiecki:** Sumpfkrautsuche.
 
 **Identyfikator:** `TOPIC_MOD_DIEB_ANDRE_MELDOR`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/zlodzieje#poszukiwanie-bagiennego-ziela)
 
 ### Poszukiwanie kamieni ogniskujących {#topic_mod_fokussuche}
 
@@ -2628,11 +3109,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_FOKUSSUCHE`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/glowne#poszukiwanie-kamieni-ogniskujacych)
+
 ### Poszukiwanie skarbu {#topic_mod_piraten_di}
 
 **Niemiecki:** Die Schatzsuche.
 
 **Identyfikator:** `TOPIC_MOD_PIRATEN_DI`.
+
+[Przejdź do solucji](/solucja/rozdzial-4/gildie#poszukiwanie-skarbu)
 
 ### Poszukiwany wojownik do walki wręcz {#topic_mod_jg_nahkampf}
 
@@ -2640,11 +3125,21 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_JG_NAHKAMPF`.
 
+[Przejdź do solucji](/solucja/rozdzial-3/przemiana-lesnicy#poszukiwany-wojownik-do-walki-wrecz)
+
 ### Potęga Gwiazd {#topic_hyglasbringbook}
 
-**Niemiecki:** Kraft der Gestirne..
+**Niemiecki:** Kraft der Gestirne.
 
 **Identyfikator:** `TOPIC_HYGLASBRINGBOOK`.
+
+### Potępienie Dama {#topic_mod_sancho_dam}
+
+**Niemiecki:** Nach der Ver-Dam-nis trachten.
+
+**Identyfikator:** `TOPIC_MOD_SANCHO_DAM`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-gornicza-dolina#potepienie-dama)
 
 ### Potrzebujący ochrony {#topic_mod_jim_schutz}
 
@@ -2652,17 +3147,13 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_JIM_SCHUTZ`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/relendel#potrzebujacy-ochrony)
+
 ### Potrzebuję okrętu {#topic_ship}
 
 **Niemiecki:** Ich brauche ein Schiff.
 
 **Identyfikator:** `TOPIC_SHIP`.
-
-### Potwór w bibliotece {#topic_mod_beliar_ungeheuer}
-
-**Niemiecki:** Ungeheuer in der Bibliothek.
-
-**Identyfikator:** `TOPIC_MOD_BELIAR_UNGEHEUER`.
 
 ### Potwory z rudy i inne paskudztwa {#topic_mod_kg_steinmonster}
 
@@ -2670,11 +3161,23 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_KG_STEINMONSTER`.
 
+[Przejdź do solucji](/solucja/rozdzial-3/gwardia-krolewska#potwory-z-rudy-i-inne-paskudztwa)
+
+### Potwór w bibliotece {#topic_mod_beliar_ungeheuer}
+
+**Niemiecki:** Ungeheuer in der Bibliothek.
+
+**Identyfikator:** `TOPIC_MOD_BELIAR_UNGEHEUER`.
+
+[Przejdź do solucji](/solucja/rozdzial-5/gildie-glowne#potwor-w-bibliotece)
+
 ### Poufne informacje {#topic_mod_cornelius_help}
 
 **Niemiecki:** Vertrauliche Informationen.
 
 **Identyfikator:** `TOPIC_MOD_CORNELIUS_HELP`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-khorinis#poufne-informacje)
 
 ### Powrót {#topic_mod_ass_comeback}
 
@@ -2682,15 +3185,19 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_ASS_COMEBACK`.
 
+[Przejdź do solucji](/solucja/rozdzial-5/asasyni#powrot)
+
 ### Powrót do korzeni {#topic_mod_lobart_unkraut}
 
 **Niemiecki:** Zurück zu den Wurzeln.
 
 **Identyfikator:** `TOPIC_MOD_LOBART_UNKRAUT`.
 
+[Przejdź do solucji](/solucja/rozdzial-5/zadania-poboczne#powrot-do-korzeni)
+
 ### Powrót do wieży {#topic_pyrokarcleardemontower}
 
-**Niemiecki:** Rückkehr zum Turm..
+**Niemiecki:** Rückkehr zum Turm.
 
 **Identyfikator:** `TOPIC_PYROKARCLEARDEMONTOWER`.
 
@@ -2700,17 +3207,13 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_BACKTOSHIP`.
 
-### Pożądać potępienia {#topic_mod_sancho_dam}
-
-**Niemiecki:** Nach der Ver-Dam-nis trachten.
-
-**Identyfikator:** `TOPIC_MOD_SANCHO_DAM`.
-
 ### Pożar nad jeziorem {#topic_mod_fm_feuersbrunst}
 
 **Niemiecki:** Feuersbrunst am See.
 
 **Identyfikator:** `TOPIC_MOD_FM_FEUERSBRUNST`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/gildie-glowne#pozar-nad-jeziorem)
 
 ### Preparowanie zwierząt {#topic_talentanimaltrophy}
 
@@ -2724,35 +3227,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_LEHRLING_THORBEN_FOUR`.
 
-### Próba {#topic_mod_faice_pruefung}
-
-**Niemiecki:** Die Prüfung.
-
-**Identyfikator:** `TOPIC_MOD_FAICE_PRUEFUNG`.
-
-### Próba mistrzowska dla Marduka {#topic_mod_marduk_feuerball}
-
-**Niemiecki:** Meisterprüfung für Marduk.
-
-**Identyfikator:** `TOPIC_MOD_MARDUK_FEUERBALL`.
-
-### Próba Ognia {#topic_firecontest}
-
-**Niemiecki:** Die Prüfung des Feuers.
-
-**Identyfikator:** `TOPIC_FIRECONTEST`.
-
-### Próba zabójstwa {#topic_addon_esteban}
-
-**Niemiecki:** Das Attentat.
-
-**Identyfikator:** `TOPIC_ADDON_ESTEBAN`.
+[Przejdź do solucji](/solucja/rozdzial-4/zadania-poboczne#prezent-dla-thorbena)
 
 ### Problem Dena {#topic_mod_densproblem}
 
 **Niemiecki:** Dens Problem.
 
 **Identyfikator:** `TOPIC_MOD_DENSPROBLEM`.
+
+[Przejdź do solucji](/solucja/rozdzial-1/khorinis#problem-dena)
 
 ### Problem Lobarta z orkami {#topic_lobartsorkproblem}
 
@@ -2766,11 +3249,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_HAGEN_ASYLANTEN`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/glowne#problem-z-uchodzcami)
+
 ### Problem ze szczurami {#topic_mod_rattenquest}
 
 **Niemiecki:** Das Problem mit den Ratten.
 
 **Identyfikator:** `TOPIC_MOD_RATTENQUEST`.
+
+[Przejdź do solucji](/solucja/rozdzial-3/poboczne-regiony#problem-ze-szczurami)
 
 ### Problemy Isgarotha {#topic_isgarothwolf}
 
@@ -2790,11 +3277,41 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_KHORATA_WASSERWERK`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/relendel#problemy-w-wodociagach)
+
 ### Problemy ze strażą {#topic_addon_farimsfish}
 
 **Niemiecki:** Ärger mit der Miliz.
 
 **Identyfikator:** `TOPIC_ADDON_FARIMSFISH`.
+
+### Próba {#topic_mod_faice_pruefung}
+
+**Niemiecki:** Die Prüfung.
+
+**Identyfikator:** `TOPIC_MOD_FAICE_PRUEFUNG`.
+
+[Przejdź do solucji](/solucja/rozdzial-4/gildie#proba)
+
+### Próba mistrzowska dla Marduka {#topic_mod_marduk_feuerball}
+
+**Niemiecki:** Meisterprüfung für Marduk.
+
+**Identyfikator:** `TOPIC_MOD_MARDUK_FEUERBALL`.
+
+[Przejdź do solucji](/solucja/rozdzial-1/gildie#proba-mistrzowska-dla-marduka)
+
+### Próba Ognia {#topic_firecontest}
+
+**Niemiecki:** Die Prüfung des Feuers.
+
+**Identyfikator:** `TOPIC_FIRECONTEST`.
+
+### Próba zabójstwa {#topic_addon_esteban}
+
+**Niemiecki:** Das Attentat.
+
+**Identyfikator:** `TOPIC_ADDON_ESTEBAN`.
 
 ### Prychająca istota {#topic_gaanschnaubi}
 
@@ -2808,11 +3325,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_MAGIEPRISMA`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/glowne#pryzmat-magii)
+
 ### Przeklęty nowicjusz {#topic_mod_adanos_novize}
 
 **Niemiecki:** Der verfluchte Novize.
 
 **Identyfikator:** `TOPIC_MOD_ADANOS_NOVIZE`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/gildie-glowne#przeklety-nowicjusz)
 
 ### Przełom {#topic_mod_bel_durchbruch}
 
@@ -2820,11 +3341,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_BEL_DURCHBRUCH`.
 
+[Przejdź do solucji](/solucja/rozdzial-4/czarni-magowie#przelom)
+
 ### Przemiana w chrząszcza {#topic_mod_ferco_wanze}
 
 **Niemiecki:** Verwandlung Fleischwanze.
 
 **Identyfikator:** `TOPIC_MOD_FERCO_WANZE`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/magowie-przemiany#przemiana-w-chrzaszcza)
 
 ### Przemycić miecze {#topic_mod_lehrling_harad_two}
 
@@ -2832,11 +3357,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_LEHRLING_HARAD_TWO`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-khorinis#przemycic-miecze)
+
 ### Przemytnicy {#topic_mod_al_schmuggler}
 
 **Niemiecki:** Die Schmuggler.
 
 **Identyfikator:** `TOPIC_MOD_AL_SCHMUGGLER`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/stary-oboz#przemytnicy)
 
 ### Przepisy {#topic_mod_kochrezepte}
 
@@ -2850,11 +3379,21 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_SL_LOCHGRAEBER`.
 
+[Przejdź do solucji](/solucja/rozdzial-3/bractwo#przescignac-kopacza-dziur)
+
 ### Przez płomienie, truciznę i krew {#topic_mod_botschek_seuchendolch}
 
 **Niemiecki:** Durch Flammen, Gift und Blut.
 
 **Identyfikator:** `TOPIC_MOD_BOTSCHEK_SEUCHENDOLCH`.
+
+[Rozdział II](/solucja/rozdzial-2/poboczne-jarkendar-khorata#przez-plomienie-trucizne-i-krew) · [Rozdział III](/solucja/rozdzial-3/poboczne-regiony#przez-plomienie-trucizne-i-krew-drugi-sztylet) · [Rozdział IV](/solucja/rozdzial-4/zadania-poboczne#przez-plomienie-trucizne-i-krew-kontynuacja) · [Rozdział V](/solucja/rozdzial-5/zadania-poboczne#przez-plomienie-trucizne-i-krew-kontynuacja)
+
+### Przychylność bogów {#topic_mod_gesinnung}
+
+**Niemiecki:** Gesinnungen.
+
+**Identyfikator:** `TOPIC_MOD_GESINNUNG`.
 
 ### Przygoda z Gornem w mrocznym lesie {#topic_mod_nl_gorn}
 
@@ -2862,17 +3401,23 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_NL_GORN`.
 
+[Przejdź do solucji](/solucja/rozdzial-3/najemnicy#przygoda-z-gornem-w-mrocznym-lesie)
+
 ### Przygotowania do areny {#topic_mod_sly_arena}
 
 **Niemiecki:** Vorbereitung auf die Arena.
 
 **Identyfikator:** `TOPIC_MOD_SLY_ARENA`.
 
-### Przygotowania do kopalni {#topic_mod_kg_vorbereitungen}
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-gornicza-dolina#przygotowania-do-areny)
+
+### Przygotowania do wyprawy do kopalni {#topic_mod_kg_vorbereitungen}
 
 **Niemiecki:** Vorbereitungen für die Mine.
 
 **Identyfikator:** `TOPIC_MOD_KG_VORBEREITUNGEN`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/gwardia-krolewska#przygotowania-do-wyprawy-do-kopalni)
 
 ### Przygotowania: poszukiwanie skarbu {#topic_mod_piraten_schatzsuche}
 
@@ -2880,11 +3425,23 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_PIRATEN_SCHATZSUCHE`.
 
+[Przejdź do solucji](/solucja/rozdzial-3/piraci#przygotowania-poszukiwanie-skarbu)
+
 ### Przyjaciel Toma {#topic_mod_tomsfreund}
 
 **Niemiecki:** Toms Freund.
 
 **Identyfikator:** `TOPIC_MOD_TOMSFREUND`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/asasyni-bandyci#przyjaciel-toma)
+
+### Przyjęcie do Kręgu Mroku {#topic_mod_daemonenbeschwoerer}
+
+**Niemiecki:** Aufnahme Schwarzer Novize.
+
+**Identyfikator:** `TOPIC_MOD_DAEMONENBESCHWOERER`.
+
+[Przejdź do solucji](/solucja/rozdzial-1/gildie#przyjecie-do-kregu-mroku)
 
 ### Przyjęcie do Kręgu Wody {#topic_mod_wassermagier}
 
@@ -2892,11 +3449,7 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_WASSERMAGIER`.
 
-### Przyjęcie na czarnego nowicjusza {#topic_mod_daemonenbeschwoerer}
-
-**Niemiecki:** Aufnahme Schwarzer Novize.
-
-**Identyfikator:** `TOPIC_MOD_DAEMONENBESCHWOERER`.
+[Przejdź do solucji](/solucja/rozdzial-1/gildie#przyjecie-do-kregu-wody)
 
 ### Przynęta {#topic_mod_al_lockvogel}
 
@@ -2904,15 +3457,19 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_AL_LOCKVOGEL`.
 
+[Przejdź do solucji](/solucja/rozdzial-3/stary-oboz#przyneta)
+
 ### Przyprawa do zupy {#topic_mod_jg_dung}
 
 **Niemiecki:** Suppenwürze.
 
 **Identyfikator:** `TOPIC_MOD_JG_DUNG`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/khorinis#przyprawa-do-zupy)
+
 ### Przysługa Canthara. {#topic_canthar}
 
-**Niemiecki:** Canthar's Gefallen..
+**Niemiecki:** Canthar's Gefallen.
 
 **Identyfikator:** `TOPIC_CANTHAR`.
 
@@ -2922,23 +3479,31 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_DARONSGEFALLEN`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/gildie#przysluga-dla-darona)
+
 ### Pułapka {#topic_mod_pal_bot}
 
 **Niemiecki:** Die Falle.
 
 **Identyfikator:** `TOPIC_MOD_PAL_BOT`.
 
-### Pustynny pirat – rozbitek {#topic_mod_brody_canyon}
+[Przejdź do solucji](/solucja/rozdzial-5/gildie-glowne#pulapka)
+
+### Pustynny pirat - rozbitek {#topic_mod_brody_canyon}
 
 **Niemiecki:** Ein gestrandeter Wüstenpirat.
 
 **Identyfikator:** `TOPIC_MOD_BRODY_CANYON`.
+
+[Przejdź do solucji](/solucja/rozdzial-3/poboczne-regiony#pustynny-pirat-rozbitek)
 
 ### Pytanie Devera {#topic_mod_dever_dean}
 
 **Niemiecki:** Devers Frage.
 
 **Identyfikator:** `TOPIC_MOD_DEVER_DEAN`.
+
+[Przejdź do solucji](/solucja/rozdzial-3/przemiana-lesnicy#pytanie-devera)
 
 
 ## R {#litera-r}
@@ -2949,11 +3514,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_BDT_ESTEBAN`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/asasyni-bandyci#rabunki-i-napady)
+
 ### Rada Magów {#topic_mod_magierrat}
 
 **Niemiecki:** Der Rat der Magier.
 
 **Identyfikator:** `TOPIC_MOD_MAGIERRAT`.
+
+[Przejdź do solucji](/solucja/rozdzial-4/glowny-watek#rada-magow)
 
 ### Radość Shakira {#topic_mod_ass_shakir_frau}
 
@@ -2961,11 +3530,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_ASS_SHAKIR_FRAU`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/asasyni-bandyci#radosc-shakira)
+
 ### Ranny {#topic_mod_bel_pirskip}
 
 **Niemiecki:** Verwundet.
 
 **Identyfikator:** `TOPIC_MOD_BEL_PIRSKIP`.
+
+[Przejdź do solucji](/solucja/rozdzial-4/czarni-magowie#ranny)
 
 ### Relikty {#topic_addon_relicts}
 
@@ -2991,11 +3564,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_MILTEN_TROLL`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/gildie#roslina-dla-miltena-i-mikstura-neorasa)
+
 ### Rośliny dla Myxira {#topic_mod_giftpflanzen}
 
 **Niemiecki:** Pflanzen für Myxir.
 
 **Identyfikator:** `TOPIC_MOD_GIFTPFLANZEN`.
+
+[Przejdź do solucji](/solucja/rozdzial-1/gildie#rosliny-dla-myxira)
 
 ### Rozpal ognie {#topic_mod_echsen_signalfeuer}
 
@@ -3003,11 +3580,31 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_ECHSEN_SIGNALFEUER`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/glowne#rozpal-ognie)
+
+### Rozweselacz {#topic_mod_jim_freudenspender}
+
+**Niemiecki:** Spender-Freuden.
+
+**Identyfikator:** `TOPIC_MOD_JIM_FREUDENSPENDER`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-jarkendar-khorata#rozweselacz)
+
+### Rozweselacz oślepia {#topic_mod_sl_blind}
+
+**Niemiecki:** Freudenspender macht blind.
+
+**Identyfikator:** `TOPIC_MOD_SL_BLIND`.
+
+[Przejdź do solucji](/solucja/rozdzial-3/bractwo#rozweselacz-oslepia)
+
 ### Rum {#topic_mod_samuel_rum}
 
 **Niemiecki:** Rum.
 
 **Identyfikator:** `TOPIC_MOD_SAMUEL_RUM`.
+
+[Przejdź do solucji](/solucja/rozdzial-3/piraci#rum)
 
 ### Runy {#topic_talentrunes}
 
@@ -3021,17 +3618,23 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_ASS_ZEREMONIENDOLCH`.
 
+[Przejdź do solucji](/solucja/rozdzial-5/asasyni#rytualny-sztylet)
+
 ### Rzeczy Edgora {#topic_mod_edgorsgold}
 
 **Niemiecki:** Edgors Sachen.
 
 **Identyfikator:** `TOPIC_MOD_EDGORSGOLD`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/asasyni-bandyci#rzeczy-edgora)
+
 ### Rzemieślnik i alchemik {#topic_mod_hq_jack}
 
 **Niemiecki:** Handwerker und Alchemist.
 
 **Identyfikator:** `TOPIC_MOD_HQ_JACK`.
+
+[Przejdź do solucji](/solucja/rozdzial-5/glowny-watek#rzemieslnik-i-alchemik)
 
 
 ## S {#litera-s}
@@ -3041,6 +3644,8 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 **Niemiecki:** Wilfrieds Geldbörse.
 
 **Identyfikator:** `TOPIC_MOD_WILFRIED_GOLD`.
+
+[Przejdź do solucji](/solucja/rozdzial-1/khorinis#sakiewka-wilfrieda)
 
 ### Samotność i bezradność {#topic_bengarallein}
 
@@ -3054,25 +3659,13 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_SCHAGBY`.
 
-### Ścierwa {#topic_mod_adanos_drecksviecher}
-
-**Niemiecki:** Drecksviecher.
-
-**Identyfikator:** `TOPIC_MOD_ADANOS_DRECKSVIECHER`.
-
-### Ścieżka Wiernych {#topic_schnitzeljagd}
-
-**Niemiecki:** Der Pfad der Gläubigen..
-
-**Identyfikator:** `TOPIC_SCHNITZELJAGD`.
-
 ### Sekob tęskni za żoną {#topic_bringrosibacktosekob}
 
 **Niemiecki:** Sekob vermisst seine Frau.
 
 **Identyfikator:** `TOPIC_BRINGROSIBACKTOSEKOB`.
 
-### Sekstans {#topic_ramirezsextant}
+### Sekstant {#topic_ramirezsextant}
 
 **Niemiecki:** Ein Sextant.
 
@@ -3084,9 +3677,11 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_KHORATA_UNFRIEDEN`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/relendel#siac-niezgode)
+
 ### Siedem ziół {#topic_neoraspflanzen}
 
-**Niemiecki:** Sieben Pflanzen..
+**Niemiecki:** Sieben Pflanzen.
 
 **Identyfikator:** `TOPIC_NEORASPFLANZEN`.
 
@@ -3096,11 +3691,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_MOE_PORT`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/khorinis#skarb-johannesa-porta)
+
 ### Skarb w błotnym jeziorze {#topic_mod_gravo_schatz}
 
 **Niemiecki:** Der Schatz im Schlammsee.
 
 **Identyfikator:** `TOPIC_MOD_GRAVO_SCHATZ`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-gornicza-dolina#skarb-w-blotnym-jeziorze)
 
 ### Skarby Grega {#topic_mod_greg_aufnahme}
 
@@ -3108,11 +3707,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_GREG_AUFNAHME`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/piraci#skarby-grega)
+
 ### Skip bez wiosła {#topic_mod_skip_paddel}
 
 **Niemiecki:** Skip sitzt auf dem Trockenen.
 
 **Identyfikator:** `TOPIC_MOD_SKIP_PADDEL`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/piraci#skip-bez-wiosla)
 
 ### Skipowi skończył się alkohol {#topic_addon_skipsgrog}
 
@@ -3120,11 +3723,13 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_ADDON_SKIPSGROG`.
 
-### Składniki dla Constantina {#topic_mod_constantinoszutaten}
+### Składniki dla Constantino {#topic_mod_constantinoszutaten}
 
 **Niemiecki:** Zutaten für Constantino.
 
 **Identyfikator:** `TOPIC_MOD_CONSTANTINOSZUTATEN`.
+
+[Przejdź do solucji](/solucja/rozdzial-1/glowne#skladniki-dla-constantino)
 
 ### Składniki Kamala {#topic_mod_ass_kamal}
 
@@ -3132,7 +3737,9 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_ASS_KAMAL`.
 
-### Skopać tyłek Bullkowi {#topic_kickbullco}
+[Przejdź do solucji](/solucja/rozdzial-3/asasyni-bandyci#skladniki-kamala)
+
+### Skopać tyłek Bullko {#topic_kickbullco}
 
 **Niemiecki:** Auf's Maul.
 
@@ -3144,17 +3751,37 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_LEHRLING_BOSPER_TWO`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-khorinis#skory-cieniostworow)
+
 ### Skóry dla Bospera {#topic_mod_bospersfelle}
 
 **Niemiecki:** Felle für Bosper.
 
 **Identyfikator:** `TOPIC_MOD_BOSPERSFELLE`.
 
-### Skradziona jałowcówka {#topic_mod_coragon_wacholder}
+[Przejdź do solucji](/solucja/rozdzial-1/glowne#skory-dla-bospera)
+
+### Skóry dla Bospera {#topic_bosperwolf}
+
+**Niemiecki:** Felle für Bosper.
+
+**Identyfikator:** `TOPIC_BOSPERWOLF`.
+
+### Skradziony gin {#topic_mod_coragon_wacholder}
 
 **Niemiecki:** Der gestohlene Wacholder.
 
 **Identyfikator:** `TOPIC_MOD_CORAGON_WACHOLDER`.
+
+[Przejdź do solucji](/solucja/rozdzial-3/poboczne-khorinis#skradziony-gin)
+
+### Skrytka z bagiennym zielem {#topic_mod_meldor_paket}
+
+**Niemiecki:** Sumpfkrautversteck.
+
+**Identyfikator:** `TOPIC_MOD_MELDOR_PAKET`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/zlodzieje#skrytka-z-bagiennym-zielem)
 
 ### Skrzynia rudy dla Thofeistosa {#topic_mod_nl_erzkiste}
 
@@ -3162,17 +3789,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_NL_ERZKISTE`.
 
-### Śledzenie magów ognia {#topic_mod_karras_bote}
-
-**Niemiecki:** Beschattung der Feuermagier.
-
-**Identyfikator:** `TOPIC_MOD_KARRAS_BOTE`.
+[Przejdź do solucji](/solucja/rozdzial-2/gildie-glowne#skrzynia-rudy-dla-thofeistosa)
 
 ### Słodka woda {#topic_mod_jg_sweetwater}
 
 **Niemiecki:** Süßwasser.
 
 **Identyfikator:** `TOPIC_MOD_JG_SWEETWATER`.
+
+[Przejdź do solucji](/solucja/rozdzial-5/zadania-poboczne#slodka-woda)
 
 ### Słoneczny aloes {#topic_sagittaherb}
 
@@ -3186,18 +3811,6 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_GEMEINSCHAFT`.
 
-### Śmierć posła {#topic_mod_al_botschafter}
-
-**Niemiecki:** Tod des Botschafters.
-
-**Identyfikator:** `TOPIC_MOD_AL_BOTSCHAFTER`.
-
-### Śmierć wasalom {#topic_mod_jg_vasallen}
-
-**Niemiecki:** Tod den Vasallen.
-
-**Identyfikator:** `TOPIC_MOD_JG_VASALLEN`.
-
 ### Smocze jaja {#topic_dracheneier}
 
 **Niemiecki:** Dracheneier.
@@ -3210,11 +3823,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_JG_DRACHENDURST`.
 
+[Przejdź do solucji](/solucja/rozdzial-5/zadania-poboczne#smocze-pragnienie)
+
 ### Smutek Telbora {#topic_mod_telbor_wehmut}
 
 **Niemiecki:** Telbors Wehmut.
 
 **Identyfikator:** `TOPIC_MOD_TELBOR_WEHMUT`.
+
+[Przejdź do solucji](/solucja/rozdzial-3/poboczne-khorinis#smutek-telbora)
 
 ### Sok z jagód dla Virana {#topic_mod_viran_sumpfbeeren}
 
@@ -3222,11 +3839,23 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_VIRAN_SUMPFBEEREN`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/relendel#sok-z-jagod-dla-virana)
+
+### Sól w oku {#topic_mod_khorata_dorn}
+
+**Niemiecki:** Der Dorn im Auge.
+
+**Identyfikator:** `TOPIC_MOD_KHORATA_DORN`.
+
+[Przejdź do solucji](/solucja/rozdzial-1/relendel#sol-w-oku)
+
 ### Spalony obóz {#topic_mod_jg_lager}
 
 **Niemiecki:** Das verbrannte Lager.
 
 **Identyfikator:** `TOPIC_MOD_JG_LAGER`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/lesnicy#spalony-oboz)
 
 ### Spętany i niespokojny {#topic_mod_geist_bruder}
 
@@ -3234,11 +3863,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_GEIST_BRUDER`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-gelato#spetany-i-niespokojny)
+
 ### Spisek {#topic_mod_ass_verschwoerung}
 
 **Niemiecki:** Die Verschwörung.
 
 **Identyfikator:** `TOPIC_MOD_ASS_VERSCHWOERUNG`.
+
+[Przejdź do solucji](/solucja/rozdzial-5/asasyni#spisek)
 
 ### Spotkanie {#topic_mod_treffen}
 
@@ -3246,15 +3879,17 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_TREFFEN`.
 
-### Sprawa Diega {#topic_diegosresidence}
+[Przejdź do solucji](/solucja/rozdzial-1/khorinis#spotkanie)
 
-**Niemiecki:** Diegos Geschäft..
+### Sprawa Diego {#topic_diegosresidence}
+
+**Niemiecki:** Diegos Geschäft.
 
 **Identyfikator:** `TOPIC_DIEGOSRESIDENCE`.
 
-### Sprawa Fernanda {#topic_fernando}
+### Sprawa Fernando {#topic_fernando}
 
-**Niemiecki:** Fernando's Geschäfte..
+**Niemiecki:** Fernando's Geschäfte.
 
 **Identyfikator:** `TOPIC_FERNANDO`.
 
@@ -3264,13 +3899,17 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_GARVELL_FENIA`.
 
+[Przejdź do solucji](/solucja/rozdzial-4/zadania-poboczne#sprawa-koncentracji)
+
 ### Stal dla Harada {#topic_mod_haradsstahl}
 
 **Niemiecki:** Stahl für Harad.
 
 **Identyfikator:** `TOPIC_MOD_HARADSSTAHL`.
 
-### Stal Huna {#topic_addon_huno}
+[Przejdź do solucji](/solucja/rozdzial-1/glowne#stal-dla-harada)
+
+### Stal Huno {#topic_addon_huno}
 
 **Niemiecki:** Huno's Stahl.
 
@@ -3282,17 +3921,13 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_ASS_STAHLHACKE`.
 
+[Przejdź do solucji](/solucja/rozdzial-5/asasyni#stalowy-kilof)
+
 ### Stara chata Cavalorna {#topic_addon_cavalornthehut}
 
 **Niemiecki:** Cavalorns alte Hütte.
 
 **Identyfikator:** `TOPIC_ADDON_CAVALORNTHEHUT`.
-
-### Stary człowiek z lasu {#topic_mod_bdt_altermann}
-
-**Niemiecki:** Der alte Mann des Waldes.
-
-**Identyfikator:** `TOPIC_MOD_BDT_ALTERMANN`.
 
 ### Stary Obóz {#topic_mod_alteslager}
 
@@ -3300,11 +3935,21 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_ALTESLAGER`.
 
+### Starzec z Lasu {#topic_mod_bdt_altermann}
+
+**Niemiecki:** Der alte Mann des Waldes.
+
+**Identyfikator:** `TOPIC_MOD_BDT_ALTERMANN`.
+
+[Przejdź do solucji](/solucja/rozdzial-4/gildie#starzec-z-lasu)
+
 ### Starzy znajomi i nowi wrogowie {#topic_mod_pal_fi}
 
 **Niemiecki:** Alte Bekannte und neue Feinde.
 
 **Identyfikator:** `TOPIC_MOD_PAL_FI`.
+
+[Przejdź do solucji](/solucja/rozdzial-3/gildie-glowne#starzy-znajomi-i-nowi-wrogowie)
 
 ### Strach przed śmiercią {#topic_mod_ass_todesangst}
 
@@ -3312,9 +3957,11 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_ASS_TODESANGST`.
 
+[Przejdź do solucji](/solucja/rozdzial-5/asasyni#strach-przed-smiercia)
+
 ### Strach Torlofa przed Złym {#topic_torlof_dmt}
 
-**Niemiecki:** Torlofs Angst vor´m schwarzen Mann..
+**Niemiecki:** Torlofs Angst vor´m schwarzen Mann.
 
 **Identyfikator:** `TOPIC_TORLOF_DMT`.
 
@@ -3330,29 +3977,23 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_JOE_WASSERSNAPPER`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/gildie-glowne#straznik-stworzenia)
+
 ### Strzały w nogi {#topic_mod_lehrling_bosper_one}
 
 **Niemiecki:** Beinschüsse.
 
 **Identyfikator:** `TOPIC_MOD_LEHRLING_BOSPER_ONE`.
 
-### Świat trucizn {#topic_mod_ass_magier}
-
-**Niemiecki:** Die Welt der Gifte.
-
-**Identyfikator:** `TOPIC_MOD_ASS_MAGIER`.
-
-### Świeże mięso {#topic_mod_khorata_frischfleisch}
-
-**Niemiecki:** Frischfleisch.
-
-**Identyfikator:** `TOPIC_MOD_KHORATA_FRISCHFLEISCH`.
+[Przejdź do solucji](/solucja/rozdzial-1/praktyki#bosper-strzaly-w-nogi)
 
 ### Swój czy wróg? {#topic_mod_miliz_freundfeind}
 
-**Niemiecki:** Freund oder Feind?.
+**Niemiecki:** Freund oder Feind?
 
 **Identyfikator:** `TOPIC_MOD_MILIZ_FREUNDFEIND`.
+
+[Przejdź do solucji](/solucja/rozdzial-5/gildie-glowne#swoj-czy-wrog)
 
 ### Szabla Grega {#topic_mod_greg_rost}
 
@@ -3360,17 +4001,13 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_GREG_ROST`.
 
+[Przejdź do solucji](/solucja/rozdzial-3/piraci#szabla-grega)
+
 ### Szacunek {#topic_sldrespekt}
 
-**Niemiecki:** Respekt der Söldner..
+**Niemiecki:** Respekt der Söldner.
 
 **Identyfikator:** `TOPIC_SLDRESPEKT`.
-
-### Szał {#topic_mod_adanos_rasend}
-
-**Niemiecki:** Rasend.
-
-**Identyfikator:** `TOPIC_MOD_ADANOS_RASEND`.
 
 ### Szalony Fellan {#topic_alwin}
 
@@ -3378,11 +4015,21 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_ALWIN`.
 
-### Szanowny adorator {#topic_mod_sonja_freier}
+### Szał {#topic_mod_adanos_rasend}
 
-**Niemiecki:** Der noble Freier.
+**Niemiecki:** Rasend.
 
-**Identyfikator:** `TOPIC_MOD_SONJA_FREIER`.
+**Identyfikator:** `TOPIC_MOD_ADANOS_RASEND`.
+
+[Przejdź do solucji](/solucja/rozdzial-5/gildie-glowne#szal)
+
+### Szał polowania na czarownice {#topic_mod_khorata_hexenwahn}
+
+**Niemiecki:** Hexenwahn.
+
+**Identyfikator:** `TOPIC_MOD_KHORATA_HEXENWAHN`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-jarkendar-khorata#szal-polowania-na-czarownice)
 
 ### Szczur mierzy wysoko {#topic_mod_flora_ratte}
 
@@ -3390,11 +4037,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_FLORA_RATTE`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-khorinis#szczur-mierzy-wysoko)
+
 ### Sześciu wojowników {#topic_mod_bel_fiveknights}
 
 **Niemiecki:** Die sechs Krieger.
 
 **Identyfikator:** `TOPIC_MOD_BEL_FIVEKNIGHTS`.
+
+[Przejdź do solucji](/solucja/rozdzial-1/gildie#topor-zaglady-zagadka-czarnoksieznika-i-szesciu-wojownikow)
 
 ### Szkorbut {#topic_mod_owen_skorbut}
 
@@ -3402,23 +4053,29 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_OWEN_SKORBUT`.
 
+[Przejdź do solucji](/solucja/rozdzial-3/piraci#szkorbut)
+
 ### Szpiegowanie bandytów {#topic_addon_scoutbandits}
 
-**Niemiecki:** Spioniere bei den Banditen..
+**Niemiecki:** Spioniere bei den Banditen.
 
 **Identyfikator:** `TOPIC_ADDON_SCOUTBANDITS`.
 
-### Szpiegowanie u Paladynów {#topic_mod_torlofspionage}
+### Szpiegowanie u paladynów {#topic_mod_torlofspionage}
 
 **Niemiecki:** Spionieren bei den Paladinen.
 
 **Identyfikator:** `TOPIC_MOD_TORLOFSPIONAGE`.
+
+[Przejdź do solucji](/solucja/rozdzial-1/gildie#szpiegowanie-u-paladynow)
 
 ### Szpiegowanie w Starym Obozie {#topic_mod_sld_spy}
 
 **Niemiecki:** Spionieren im Alten Lager.
 
 **Identyfikator:** `TOPIC_MOD_SLD_SPY`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/gildie-glowne#szpiegowanie-w-starym-obozie)
 
 ### Szpon Beliara {#topic_addon_klaue}
 
@@ -3432,11 +4089,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_LEHRLING_HARAD_ONE`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/praktyki#harad-sztuka-miecza)
+
 ### Sztylet Beliara {#topic_mod_bel_beliardolch}
 
 **Niemiecki:** Beliars Dolch.
 
 **Identyfikator:** `TOPIC_MOD_BEL_BELIARDOLCH`.
+
+[Przejdź do solucji](/solucja/rozdzial-4/czarni-magowie#sztylet-beliara)
 
 ### Szukający ognik {#topic_wispdetector}
 
@@ -3444,11 +4105,13 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_WISPDETECTOR`.
 
-### Szukany Umilacz {#topic_mod_kimon_freudenspender}
+### Szukany Rozweselacz {#topic_mod_kimon_freudenspender}
 
 **Niemiecki:** Freudenspender gesucht.
 
 **Identyfikator:** `TOPIC_MOD_KIMON_FREUDENSPENDER`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-jarkendar-khorata#szukany-rozweselacz)
 
 ### Szybka kontynuacja {#topic_mod_lehrling_constantino_two}
 
@@ -3456,11 +4119,69 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_LEHRLING_CONSTANTINO_TWO`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-khorinis#szybka-kontynuacja)
+
 ### Szybkie leczenie {#topic_mod_faice_heilung}
 
 **Niemiecki:** Schnelle Heilung.
 
 **Identyfikator:** `TOPIC_MOD_FAICE_HEILUNG`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/magowie-przemiany#szybkie-leczenie)
+
+### Ścierwa {#topic_mod_adanos_drecksviecher}
+
+**Niemiecki:** Drecksviecher.
+
+**Identyfikator:** `TOPIC_MOD_ADANOS_DRECKSVIECHER`.
+
+[Przejdź do solucji](/solucja/rozdzial-4/gildie#plaga-rzadko-przychodzi-sama-i-scierwa)
+
+### Ścieżka Wiernych {#topic_schnitzeljagd}
+
+**Niemiecki:** Der Pfad der Gläubigen.
+
+**Identyfikator:** `TOPIC_SCHNITZELJAGD`.
+
+### Śledzenie Magów Ognia {#topic_mod_karras_bote}
+
+**Niemiecki:** Beschattung der Feuermagier.
+
+**Identyfikator:** `TOPIC_MOD_KARRAS_BOTE`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/gildie-glowne#sledzenie-magow-ognia)
+
+### Śmierć posła {#topic_mod_al_botschafter}
+
+**Niemiecki:** Tod des Botschafters.
+
+**Identyfikator:** `TOPIC_MOD_AL_BOTSCHAFTER`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/stary-oboz#smierc-posla)
+
+### Śmierć wasalom {#topic_mod_jg_vasallen}
+
+**Niemiecki:** Tod den Vasallen.
+
+**Identyfikator:** `TOPIC_MOD_JG_VASALLEN`.
+
+[Przejdź do solucji](/solucja/rozdzial-5/zadania-poboczne#smierc-wasalom)
+
+### Świat trucizn {#topic_mod_ass_magier}
+
+**Niemiecki:** Die Welt der Gifte.
+
+**Identyfikator:** `TOPIC_MOD_ASS_MAGIER`.
+
+[Przejdź do solucji](/solucja/rozdzial-3/asasyni-bandyci#swiat-trucizn)
+
+### Świeże mięso {#topic_mod_khorata_frischfleisch}
+
+**Niemiecki:** Frischfleisch.
+
+**Identyfikator:** `TOPIC_MOD_KHORATA_FRISCHFLEISCH`.
+
+[Przejdź do solucji](/solucja/rozdzial-1/relendel#swieze-mieso)
 
 
 ## T {#litera-t}
@@ -3471,17 +4192,21 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_ANSCHLAGTAFEL`.
 
-### Tajemnica jaszczurów {#topic_mod_echsis_eiersuche}
+### Tajemnica jaszczuroludzi {#topic_mod_echsis_eiersuche}
 
 **Niemiecki:** Geheimnis der Echsen.
 
 **Identyfikator:** `TOPIC_MOD_ECHSIS_EIERSUCHE`.
 
-### Tajemnica Umilacza {#topic_mod_sekte_freudenspender}
+[Przejdź do solucji](/solucja/rozdzial-4/zadania-poboczne#tajemnica-jaszczuroludzi)
+
+### Tajemnica Rozweselacza {#topic_mod_sekte_freudenspender}
 
 **Niemiecki:** Das Geheimnis von Freudenspender.
 
 **Identyfikator:** `TOPIC_MOD_SEKTE_FREUDENSPENDER`.
+
+[Przejdź do solucji](/solucja/rozdzial-3/bractwo#tajemnica-rozweselacza)
 
 ### Tajemnicze zniknięcie {#topic_mod_khorata_endres}
 
@@ -3489,11 +4214,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_KHORATA_ENDRES`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/relendel#tajemnicze-znikniecie)
+
 ### Tajemniczy zwój {#topic_mod_jg_scroll}
 
 **Niemiecki:** Geheimnisvolle Spruchrolle.
 
 **Identyfikator:** `TOPIC_MOD_JG_SCROLL`.
+
+[Przejdź do solucji](/solucja/rozdzial-3/przemiana-lesnicy#tajemniczy-zwoj)
 
 ### Tajna komnata {#topic_mod_ot_geheimkammer}
 
@@ -3501,11 +4230,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_OT_GEHEIMKAMMER`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/khorinis#tajna-komnata)
+
 ### Tajna piwnica {#topic_mod_dieb_andre_hanna}
 
 **Niemiecki:** Der geheime Keller.
 
 **Identyfikator:** `TOPIC_MOD_DIEB_ANDRE_HANNA`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/zlodzieje#tajna-piwnica)
 
 ### Tchórz {#topic_mod_khorata_hasenfuss}
 
@@ -3513,11 +4246,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_KHORATA_HASENFUSS`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/relendel#tchorz)
+
 ### Tchórz i oszust {#topic_mod_polochtretor_schummler}
 
 **Niemiecki:** Der Feigling und der Schummler.
 
 **Identyfikator:** `TOPIC_MOD_POLOCHTRETOR_SCHUMMLER`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-gornicza-dolina#tchorz-i-oszust)
 
 ### Te świnie {#topic_mod_khorata_schweine}
 
@@ -3525,17 +4262,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_KHORATA_SCHWEINE`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/relendel#te-swinie)
+
 ### Teleportacja {#topic_mod_turendil_golem}
 
 **Niemiecki:** Teleport.
 
 **Identyfikator:** `TOPIC_MOD_TURENDIL_GOLEM`.
 
-### Tęsknota za domem {#topic_mod_ass_heimweh}
-
-**Niemiecki:** Heiwmeh.
-
-**Identyfikator:** `TOPIC_MOD_ASS_HEIMWEH`.
+[Przejdź do solucji](/solucja/rozdzial-3/przemiana-lesnicy#teleportacja)
 
 ### Test zaufania {#topic_mod_pdv}
 
@@ -3543,17 +4278,23 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_PDV`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/stary-oboz#test-zaufania)
+
+### Tęsknota za domem {#topic_mod_ass_heimweh}
+
+**Niemiecki:** Heiwmeh.
+
+**Identyfikator:** `TOPIC_MOD_ASS_HEIMWEH`.
+
+[Przejdź do solucji](/solucja/rozdzial-5/asasyni#tesknota-za-domem)
+
 ### Tłuste łupy {#topic_mod_ass_fett}
 
 **Niemiecki:** Fette Beute.
 
 **Identyfikator:** `TOPIC_MOD_ASS_FETT`.
 
-### To nie najlepsze miejsce dla czegoś rozbitego {#topic_mod_argez_ort}
-
-**Niemiecki:** Kein guter Ort für einen zerbrochenen Ort.
-
-**Identyfikator:** `TOPIC_MOD_ARGEZ_ORT`.
+[Przejdź do solucji](/solucja/rozdzial-5/asasyni#tluste-lupy)
 
 ### To upiorne wycie {#topic_mod_sl_sumpfmensch}
 
@@ -3561,27 +4302,35 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_SL_SUMPFMENSCH`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/bractwo#to-upiorne-wycie)
+
 ### Topór Bonesa {#topic_mod_bel_pirbones}
 
 **Niemiecki:** Bones' Axt.
 
 **Identyfikator:** `TOPIC_MOD_BEL_PIRBONES`.
 
-### Topór zagłady {#topic_mod_bel_axt}
+[Przejdź do solucji](/solucja/rozdzial-4/czarni-magowie#topor-bonesa)
+
+### Topór Zagłady {#topic_mod_bel_axt}
 
 **Niemiecki:** Die Axt des Untergangs.
 
 **Identyfikator:** `TOPIC_MOD_BEL_AXT`.
 
-### Torba zakupowa grozy {#topic_mod_jana_beutel}
+[Przejdź do solucji](/solucja/rozdzial-1/gildie#topor-zaglady-zagadka-czarnoksieznika-i-szesciu-wojownikow)
+
+### Torba pełna grozy {#topic_mod_jana_beutel}
 
 **Niemiecki:** Der Einkaufsbeutel des Grauens.
 
 **Identyfikator:** `TOPIC_MOD_JANA_BEUTEL`.
 
+[Przejdź do solucji](/solucja/rozdzial-4/zadania-poboczne#torba-pelna-grozy)
+
 ### Trening bojowy Babo {#topic_babotrain}
 
-**Niemiecki:** Kampftraining für Babo..
+**Niemiecki:** Kampftraining für Babo.
 
 **Identyfikator:** `TOPIC_BABOTRAIN`.
 
@@ -3591,11 +4340,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_ASS_TRAINING`.
 
+[Przejdź do solucji](/solucja/rozdzial-3/asasyni-bandyci#trening-czyni-mistrza)
+
 ### Trening u Patricka {#topic_mod_sld_patrick}
 
 **Niemiecki:** Training bei Patrick.
 
 **Identyfikator:** `TOPIC_MOD_SLD_PATRICK`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/gildie-glowne#trening-u-patricka)
 
 ### Trucizna {#topic_mod_faice_gift}
 
@@ -3603,13 +4356,35 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_FAICE_GIFT`.
 
+[Przejdź do solucji](/solucja/rozdzial-3/przemiana-lesnicy#trucizna)
+
 ### Trunek dla olbrzyma {#topic_mod_nl_kakos}
 
 **Niemiecki:** Gesöff für den Riesen.
 
 **Identyfikator:** `TOPIC_MOD_NL_KAKOS`.
 
-### Trzy kamienie – trzech kopaczy {#topic_addon_buddler}
+[Przejdź do solucji](/solucja/rozdzial-3/najemnicy#trunek-dla-olbrzyma)
+
+### Trupie gazy {#topic_mod_sl_leichengase}
+
+**Niemiecki:** Leichengase.
+
+**Identyfikator:** `TOPIC_MOD_SL_LEICHENGASE`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/bractwo#trupie-gazy)
+
+### Trzeci Krwawy puchar {#topic_mod_ass_lastblutkelch}
+
+<span id="litera-3"></span>
+
+**Niemiecki:** Der 3. Blutkelch.
+
+**Identyfikator:** `TOPIC_MOD_ASS_LASTBLUTKELCH`.
+
+[Droga wojownika](/solucja/rozdzial-5/asasyni#trzeci-krwawy-puchar-wojownik) · [Droga maga](/solucja/rozdzial-5/asasyni#trzeci-krwawy-puchar-mag)
+
+### Trzy kamienie - trzech kopaczy {#topic_addon_buddler}
 
 **Niemiecki:** Drei Steine - drei Buddler.
 
@@ -3621,11 +4396,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_NAGUR_GESCHAEFT`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-khorinis#tu-chodzi-tylko-o-interesy)
+
 ### Turniej straży miejskiej {#topic_mod_milizturnier}
 
 **Niemiecki:** Miliz-Turnier.
 
 **Identyfikator:** `TOPIC_MOD_MILIZTURNIER`.
+
+[Przejdź do solucji](/solucja/rozdzial-1/gildie#turniej-strazy-miejskiej)
 
 ### Twarde negocjacje {#topic_mod_lehrling_matteo_three}
 
@@ -3633,9 +4412,11 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_LEHRLING_MATTEO_THREE`.
 
+[Przejdź do solucji](/solucja/rozdzial-3/poboczne-khorinis#twarde-negocjacje)
+
 ### Tworzenie runy {#topic_rune}
 
-**Niemiecki:** Die Rune des Feuers..
+**Niemiecki:** Die Rune des Feuers.
 
 **Identyfikator:** `TOPIC_RUNE`.
 
@@ -3644,7 +4425,7 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 ### Ubiór roboczy Lobarta {#topic_kleidung}
 
-**Niemiecki:** Lobart's Arbeiterkleidung..
+**Niemiecki:** Lobart's Arbeiterkleidung.
 
 **Identyfikator:** `TOPIC_KLEIDUNG`.
 
@@ -3654,15 +4435,19 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_BDT_EDGOR`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/asasyni-bandyci#uboj-owiec)
+
 ### Ucieczka {#topic_mod_al_flucht}
 
 **Niemiecki:** Flucht.
 
 **Identyfikator:** `TOPIC_MOD_AL_FLUCHT`.
 
+[Przejdź do solucji](/solucja/rozdzial-3/stary-oboz#ucieczka)
+
 ### Ucieczka Bilgota. {#topic_bilgotescort}
 
-**Niemiecki:** Bilgot´s Flucht..
+**Niemiecki:** Bilgot´s Flucht.
 
 **Identyfikator:** `TOPIC_BILGOTESCORT`.
 
@@ -3678,11 +4463,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_ALDARO_TIERGIFT`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-gelato#udreka-aldaro)
+
 ### Udręka Randolpha {#topic_mod_akil_randolph}
 
 **Niemiecki:** Randolphs Pein.
 
 **Identyfikator:** `TOPIC_MOD_AKIL_RANDOLPH`.
+
+[Rozdział II](/solucja/rozdzial-2/poboczne-khorinis#udreka-randolpha) · [Rozdział III](/solucja/rozdzial-3/poboczne-khorinis#udreka-randolpha-zakonczenie)
 
 ### Ukryć zapasy {#topic_mod_bronko_mehlsack}
 
@@ -3690,11 +4479,39 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_BRONKO_MEHLSACK`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-khorinis#ukryc-zapasy)
+
 ### Ukryte w zimnych wodach {#topic_mod_botschek_wasserleichen}
 
 **Niemiecki:** In kalten Wassern verborgen.
 
 **Identyfikator:** `TOPIC_MOD_BOTSCHEK_WASSERLEICHEN`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-jarkendar-khorata#ukryte-w-zimnych-wodach)
+
+### Ulepszanie zbroi {#topic_mod_ruestungsupgadse}
+
+**Niemiecki:** Rüstungsverbesserung.
+
+**Identyfikator:** `TOPIC_MOD_RUESTUNGSUPGADSE`.
+
+[Przejdź do solucji](/solucja/rozdzial-4/czarni-magowie#ulepszanie-zbroi)
+
+### Ulotki Matteo {#topic_mod_matteoflugblatt}
+
+**Niemiecki:** Matteos Flugblätter.
+
+**Identyfikator:** `TOPIC_MOD_MATTEOFLUGBLATT`.
+
+[Przejdź do solucji](/solucja/rozdzial-1/glowne#ulotki-matteo)
+
+### Ulu-Mulu {#topic_mod_ulumulu}
+
+**Niemiecki:** Das Ulu-Mulu.
+
+**Identyfikator:** `TOPIC_MOD_ULUMULU`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/glowne#ulu-mulu)
 
 ### Ułatwione przyjęcie do klasztoru {#topic_addon_rangerhelpkdf}
 
@@ -3714,36 +4531,6 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_ADDON_RANGERHELPMIL`.
 
-### Ulepszanie zbroi {#topic_mod_ruestungsupgadse}
-
-**Niemiecki:** Rüstungsverbesserung.
-
-**Identyfikator:** `TOPIC_MOD_RUESTUNGSUPGADSE`.
-
-### Ulotki Mattea {#topic_mod_matteoflugblatt}
-
-**Niemiecki:** Matteos Flugblätter.
-
-**Identyfikator:** `TOPIC_MOD_MATTEOFLUGBLATT`.
-
-### Ulu‑Mulu {#topic_mod_ulumulu}
-
-**Niemiecki:** Das Ulu-Mulu.
-
-**Identyfikator:** `TOPIC_MOD_ULUMULU`.
-
-### Umilacz {#topic_mod_jim_freudenspender}
-
-**Niemiecki:** Spender-Freuden.
-
-**Identyfikator:** `TOPIC_MOD_JIM_FREUDENSPENDER`.
-
-### Umilacz oślepia {#topic_mod_sl_blind}
-
-**Niemiecki:** Freudenspender macht blind.
-
-**Identyfikator:** `TOPIC_MOD_SL_BLIND`.
-
 ### Ur-Shak {#topic_urshak}
 
 **Niemiecki:** Ur-shak.
@@ -3752,7 +4539,7 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 ### Uratować Gorna {#topic_rescuegorn}
 
-**Niemiecki:** Die Befreiung von Gorn..
+**Niemiecki:** Die Befreiung von Gorn.
 
 **Identyfikator:** `TOPIC_RESCUEGORN`.
 
@@ -3762,11 +4549,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_URIZIEL`.
 
+[Rozdział IV](/solucja/rozdzial-4/glowny-watek#uriziel) · [Rozdział V](/solucja/rozdzial-5/glowny-watek#uriziel-kontynuacja)
+
 ### Ustalenia Gidana {#topic_mod_miliz_gidan}
 
 **Niemiecki:** Gidans Erkenntnisse.
 
 **Identyfikator:** `TOPIC_MOD_MILIZ_GIDAN`.
+
+[Przejdź do solucji](/solucja/rozdzial-3/gildie-glowne#ustalenia-gidana)
 
 ### Utrapieńcy {#topic_mod_riordian_plagegeister}
 
@@ -3774,11 +4565,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_RIORDIAN_PLAGEGEISTER`.
 
-### Uwiedzenie ukochanej {#topic_mod_sl_geliebte}
+[Przejdź do solucji](/solucja/rozdzial-3/poboczne-regiony#utrapiency)
+
+### Uwiedzenie Królewskiej Kochanki {#topic_mod_sl_geliebte}
 
 **Niemiecki:** Die Geliebte verführen.
 
 **Identyfikator:** `TOPIC_MOD_SL_GELIEBTE`.
+
+[Przejdź do solucji](/solucja/rozdzial-3/bractwo#uwiedzenie-krolewskiej-kochanki)
 
 
 ## W {#litera-w}
@@ -3789,17 +4584,23 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_MIKA_BANDITEN`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/gildie-glowne#walka-z-bandytami)
+
 ### Walka z konkurencją {#topic_mod_monty_konkurrenzkampf}
 
 **Niemiecki:** Konkurrenzkampf.
 
 **Identyfikator:** `TOPIC_MOD_MONTY_KONKURRENZKAMPF`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/khorinis#walka-z-konkurencja)
+
 ### Wanilia z nutą szafranu {#topic_mod_jackal_tabak}
 
 **Niemiecki:** Vanille mit einem Hauch Safran.
 
 **Identyfikator:** `TOPIC_MOD_JACKAL_TABAK`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-gornicza-dolina#wanilia-z-nuta-szafranu)
 
 ### Wejdź (do obozu bandytów) {#topic_addon_franco}
 
@@ -3813,6 +4614,8 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_JG_EREMITENCAMP`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/lesnicy#wejscie-do-obozu)
+
 ### Wiadomość {#topic_botschaft}
 
 **Niemiecki:** Die Botschaft.
@@ -3825,11 +4628,23 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_WAMBO_ANGAR`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-khorinis#wiadomosc-dla-angara)
+
+### Wiele dymu o zbroję {#topic_mod_bartok_sumpfkrautruestung}
+
+**Niemiecki:** Viel Rauch um eine Rüstung.
+
+**Identyfikator:** `TOPIC_MOD_BARTOK_SUMPFKRAUTRUESTUNG`.
+
+[Przejdź do solucji](/solucja/rozdzial-1/gildie#wiele-dymu-o-zbroje)
+
 ### Wielka cisza {#topic_mod_moe_talk}
 
 **Niemiecki:** Das große Schweigen.
 
 **Identyfikator:** `TOPIC_MOD_MOE_TALK`.
+
+[Przejdź do solucji](/solucja/rozdzial-4/zadania-poboczne#wielka-cisza)
 
 ### Wielki sukces {#topic_mod_dieb_attila}
 
@@ -3837,11 +4652,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_DIEB_ATTILA`.
 
-### Wielkie bąki {#topic_mod_lehrling_bosper_three}
+[Przejdź do solucji](/solucja/rozdzial-2/zlodzieje#wielki-sukces)
+
+### Wielkie bestie {#topic_mod_lehrling_bosper_three}
 
 **Niemiecki:** Dicke Brummer.
 
 **Identyfikator:** `TOPIC_MOD_LEHRLING_BOSPER_THREE`.
+
+[Przejdź do solucji](/solucja/rozdzial-3/poboczne-khorinis#wielkie-bestie)
 
 ### Wielkie nieszczęście {#topic_mod_adanos_unheil}
 
@@ -3849,23 +4668,29 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_ADANOS_UNHEIL`.
 
+[Przejdź do solucji](/solucja/rozdzial-3/magowie-wody#wielkie-nieszczescie)
+
 ### Wielkie plany {#topic_mod_lehrling_constantino_four}
 
 **Niemiecki:** Große Pläne.
 
 **Identyfikator:** `TOPIC_MOD_LEHRLING_CONSTANTINO_FOUR`.
 
+[Przejdź do solucji](/solucja/rozdzial-4/zadania-poboczne#wielkie-plany)
+
 ### Wielkie wyzwanie {#topic_haradork}
 
-**Niemiecki:** Eine große Herausforderung..
+**Niemiecki:** Eine große Herausforderung.
 
 **Identyfikator:** `TOPIC_HARADORK`.
 
 ### Wierność królowi! Wierność miastu? {#topic_mod_miliz_treue}
 
-**Niemiecki:** Treue dem König! Treue der Stadt?.
+**Niemiecki:** Treue dem König! Treue der Stadt?
 
 **Identyfikator:** `TOPIC_MOD_MILIZ_TREUE`.
+
+[Przejdź do solucji](/solucja/rozdzial-5/gildie-glowne#wiernosc-krolowi-wiernosc-miastu)
 
 ### Wieża {#topic_addon_banditstower}
 
@@ -3873,11 +4698,13 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_ADDON_BANDITSTOWER`.
 
-### Wieża nad jeziorem {#topic_mod_jg_turm}
+### Wieża nad morzem {#topic_mod_jg_turm}
 
 **Niemiecki:** Der Turm an der See.
 
 **Identyfikator:** `TOPIC_MOD_JG_TURM`.
+
+[Przejdź do solucji](/solucja/rozdzial-3/przemiana-lesnicy#wieza-nad-morzem)
 
 ### Wino dla Hildy {#topic_mod_hilda_wein}
 
@@ -3885,17 +4712,13 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_HILDA_WEIN`.
 
-### Wodny Krąg {#topic_addon_ringofwater}
-
-**Niemiecki:** Der'Ring des Wassers'.
-
-**Identyfikator:** `TOPIC_ADDON_RINGOFWATER`.
-
 ### Worek pełen złota {#topic_mod_malcom_gold}
 
 **Niemiecki:** Ein Beutel voller Gold.
 
 **Identyfikator:** `TOPIC_MOD_MALCOM_GOLD`.
+
+[Przejdź do solucji](/solucja/rozdzial-1/khorinis#worek-pelen-zlota)
 
 ### Wrzód {#topic_mod_ferco_mud}
 
@@ -3903,17 +4726,23 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_FERCO_MUD`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/magowie-przemiany#wrzod)
+
 ### Wstęp wzbroniony {#topic_mod_dieb_milizangriff}
 
 **Niemiecki:** Zutritt verboten.
 
 **Identyfikator:** `TOPIC_MOD_DIEB_MILIZANGRIFF`.
 
-### Wygnanie Wasila {#topic_mod_adanos_wasili}
+[Przejdź do solucji](/solucja/rozdzial-2/zlodzieje#wstep-wzbroniony)
+
+### Wygnanie Wasiliego {#topic_mod_adanos_wasili}
 
 **Niemiecki:** Wasilis Verbannung.
 
 **Identyfikator:** `TOPIC_MOD_ADANOS_WASILI`.
+
+[Przejdź do solucji](/solucja/rozdzial-3/magowie-wody#wygnanie-wasiliego)
 
 ### Wygnany farmer {#topic_sekobdmt}
 
@@ -3933,11 +4762,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_NL_DJGEQUIP`.
 
-### Wyrywanie buraków {#topic_mod_ruebenziehen}
+[Przejdź do solucji](/solucja/rozdzial-3/najemnicy#wyposazenie-lowcy-smokow)
+
+### Wyrywanie rzepy {#topic_mod_ruebenziehen}
 
 **Niemiecki:** Rübenziehen.
 
 **Identyfikator:** `TOPIC_MOD_RUEBENZIEHEN`.
+
+[Przejdź do solucji](/solucja/rozdzial-1/khorinis#wyrywanie-rzepy)
 
 ### Wytwarzanie strzał {#topic_mod_pfeile}
 
@@ -3947,7 +4780,7 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 ### Wyzwanie Jarvisa {#topic_jarvissldko}
 
-**Niemiecki:** Mit freundlichen Grüßen..
+**Niemiecki:** Mit freundlichen Grüßen.
 
 **Identyfikator:** `TOPIC_JARVISSLDKO`.
 
@@ -3956,6 +4789,8 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 **Niemiecki:** Befreiung.
 
 **Identyfikator:** `TOPIC_MOD_BEL_BEFREIUNG`.
+
+[Przejdź do solucji](/solucja/rozdzial-4/czarni-magowie#wyzwolenie)
 
 
 ## X {#litera-x}
@@ -3966,12 +4801,14 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_XERES`.
 
+[Rozdział III](/solucja/rozdzial-3/glowny-watek#xeres) · [Rozdział VI](/solucja/rozdzial-6/final#xeres)
+
 
 ## Z {#litera-z}
 
 ### Za butelkę wina. {#topic_vino}
 
-**Niemiecki:** Für eine Flasche Wein..
+**Niemiecki:** Für eine Flasche Wein.
 
 **Identyfikator:** `TOPIC_VINO`.
 
@@ -3981,9 +4818,11 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_HEREK_GOLD`.
 
+[Przejdź do solucji](/solucja/rozdzial-3/poboczne-regiony#za-garsc-zlota)
+
 ### Za kilka skrętów bagiennego ziela. {#topic_cipherherb}
 
-**Niemiecki:** Für ein paar Stängel Kraut..
+**Niemiecki:** Für ein paar Stängel Kraut.
 
 **Identyfikator:** `TOPIC_CIPHERHERB`.
 
@@ -3993,11 +4832,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_MILIZ_MINE`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/gildie-glowne#zaatakowana-kopalnia)
+
 ### Zabobon {#topic_mod_pir_talisman}
 
 **Niemiecki:** Aberglauben.
 
 **Identyfikator:** `TOPIC_MOD_PIR_TALISMAN`.
+
+[Przejdź do solucji](/solucja/rozdzial-3/piraci#zabobon)
 
 ### Zabójstwo Miki {#topic_mod_ass_yasin_mika}
 
@@ -4005,11 +4848,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_ASS_YASIN_MIKA`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/asasyni-bandyci#zabojstwo-miki)
+
 ### Zaczarowany grzebień {#topic_mod_bdt_kamm}
 
 **Niemiecki:** Der verzauberte Kamm.
 
 **Identyfikator:** `TOPIC_MOD_BDT_KAMM`.
+
+[Przejdź do solucji](/solucja/rozdzial-3/asasyni-bandyci#zaczarowany-grzebien)
 
 ### Zagadka czarnoksiężnika {#topic_mod_bel_raetsel}
 
@@ -4017,11 +4864,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_BEL_RAETSEL`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/gildie#topor-zaglady-zagadka-czarnoksieznika-i-szesciu-wojownikow)
+
 ### Zaginieni ludzie {#topic_mod_vermisste}
 
 **Niemiecki:** Die Vermissten.
 
 **Identyfikator:** `TOPIC_MOD_VERMISSTE`, `TOPIC_ADDON_MISSINGPEOPLE`.
+
+[Przejdź do solucji](/solucja/rozdzial-1/gildie#zaginieni-ludzie)
 
 ### Zaginiony amulet {#topic_mod_ass_amulett}
 
@@ -4029,15 +4880,19 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_ASS_AMULETT`.
 
+[Przejdź do solucji](/solucja/rozdzial-3/asasyni-bandyci#zaginiony-amulet)
+
 ### Zaginiony nowicjusz {#topic_mod_ass_aufnahme}
 
 **Niemiecki:** Der verschollene Novize.
 
 **Identyfikator:** `TOPIC_MOD_ASS_AUFNAHME`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/khorinis#zaginiony-nowicjusz)
+
 ### Zaginiony przepis {#topic_neorasrezept}
 
-**Niemiecki:** Das verlorene Rezept..
+**Niemiecki:** Das verlorene Rezept.
 
 **Identyfikator:** `TOPIC_NEORASREZEPT`.
 
@@ -4047,17 +4902,23 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_BEL_PIRBILL`.
 
+[Przejdź do solucji](/solucja/rozdzial-4/czarni-magowie#zaginiony-przyjaciel)
+
 ### Zaginiony wynalazca {#topic_mod_miliz_wissenschaftler}
 
 **Niemiecki:** Der verschwundene Erfinder.
 
 **Identyfikator:** `TOPIC_MOD_MILIZ_WISSENSCHAFTLER`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/gildie-glowne#zaginiony-wynalazca)
+
 ### Zajrzeć do pustelnika {#topic_mod_alfans_halfmar}
 
 **Niemiecki:** Nach dem Einsiedler sehen.
 
 **Identyfikator:** `TOPIC_MOD_ALFANS_HALFMAR`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-gelato#zajrzec-do-pustelnika)
 
 ### Zakazane pastwisko {#topic_balthasarsschafe}
 
@@ -4071,11 +4932,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_JG_RUNENZAUBER`.
 
-### Zaległe transporty towarów {#topic_mod_baltram_warentransporte}
+[Przejdź do solucji](/solucja/rozdzial-5/zadania-poboczne#zaklecia-runiczne)
+
+### Zaległe dostawy {#topic_mod_baltram_warentransporte}
 
 **Niemiecki:** Ausstehende Warentransporte.
 
 **Identyfikator:** `TOPIC_MOD_BALTRAM_WARENTRANSPORTE`.
+
+[Przejdź do solucji](/solucja/rozdzial-1/khorinis#zalegle-dostawy)
 
 ### Załoga na wyspę {#topic_mod_hq_crew}
 
@@ -4083,15 +4948,19 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_HQ_CREW`.
 
+[Przejdź do solucji](/solucja/rozdzial-5/glowny-watek#zaloga-na-wyspe)
+
 ### Zamiennik mięsa {#topic_mod_biftek_fleischersatz}
 
 **Niemiecki:** Fleischersatz.
 
 **Identyfikator:** `TOPIC_MOD_BIFTEK_FLEISCHERSATZ`.
 
-### Zanieść buraki Hildzie {#topic_ruebenbringen}
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-gornicza-dolina#zamiennik-miesa)
 
-**Niemiecki:** Die Rüben zu Hilda bringen..
+### Zanieść rzepę Hildzie {#topic_ruebenbringen}
+
+**Niemiecki:** Die Rüben zu Hilda bringen.
 
 **Identyfikator:** `TOPIC_RUEBENBRINGEN`.
 
@@ -4101,17 +4970,23 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_KG_NAHRUNGSVERSORGUNG`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/gwardia-krolewska#zaopatrzenie-w-zywnosc)
+
 ### Zapewnić dostęp {#topic_mod_erol_lance}
 
 **Niemiecki:** Zutritt verschaffen.
 
 **Identyfikator:** `TOPIC_MOD_EROL_LANCE`.
 
-### Zastępstwo Atili {#topic_mod_ramirez_bande}
+[Przejdź do solucji](/solucja/rozdzial-3/poboczne-khorinis#zapewnic-dostep)
+
+### Zastępstwo Attili {#topic_mod_ramirez_bande}
 
 **Niemiecki:** Attilas Vertretung.
 
 **Identyfikator:** `TOPIC_MOD_RAMIREZ_BANDE`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/zlodzieje#zastepstwo-attili)
 
 ### Zastępstwo Thorbena {#topic_mod_lehrling_thorben_three}
 
@@ -4119,23 +4994,29 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_LEHRLING_THORBEN_THREE`.
 
+[Przejdź do solucji](/solucja/rozdzial-3/poboczne-khorinis#zastepstwo-thorbena)
+
 ### Zatopione miasto {#topic_addon_flut}
 
 **Niemiecki:** Die versunkene Stadt.
 
 **Identyfikator:** `TOPIC_ADDON_FLUT`.
 
-### Zaufanie jaszczurów {#topic_mod_echsen_vertrauen}
+### Zaufanie jaszczuroludzi {#topic_mod_echsen_vertrauen}
 
 **Niemiecki:** Vertrauen der Echsen.
 
 **Identyfikator:** `TOPIC_MOD_ECHSEN_VERTRAUEN`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/glowne#zaufanie-jaszczuroludzi)
 
 ### Zawody {#topic_mod_ass_wettkampf}
 
 **Niemiecki:** Der Wettkampf.
 
 **Identyfikator:** `TOPIC_MOD_ASS_WETTKAMPF`.
+
+[Przejdź do solucji](/solucja/rozdzial-3/asasyni-bandyci#zawody)
 
 ### Zbezczeszczone kapliczki {#topic_ulthar_heileschreine_pal}
 
@@ -4149,9 +5030,11 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_SLD_RUFUS`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/gildie-glowne#zbiegly-chlop)
+
 ### Zbrodnia Dyriana {#topic_dyriandrin}
 
-**Niemiecki:** Dyrian's Vergehen..
+**Niemiecki:** Dyrian's Vergehen.
 
 **Identyfikator:** `TOPIC_DYRIANDRIN`.
 
@@ -4173,11 +5056,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_METZGER_SCHAF`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/relendel#zbuntowana-owca)
+
 ### Zdobądź zaufanie asasynów {#topic_mod_ass_vertrauen}
 
 **Niemiecki:** Erwirb das Vertrauen der Assassinen.
 
 **Identyfikator:** `TOPIC_MOD_ASS_VERTRAUEN`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/asasyni-bandyci#zdobadz-zaufanie-asasynow)
 
 ### Zdobycie Starego Obozu {#topic_mod_al_eroberung}
 
@@ -4185,11 +5072,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_AL_EROBERUNG`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/stary-oboz#zdobycie-starego-obozu)
+
 ### Zdradzający mąż {#topic_mod_ass_felicita}
 
 **Niemiecki:** Der Fremdgänger.
 
 **Identyfikator:** `TOPIC_MOD_ASS_FELICITA`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-jarkendar-khorata#zdradzajacy-maz)
 
 ### Zdrajca w klasztorze {#topic_mod_fm_verrat}
 
@@ -4197,11 +5088,7 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_FM_VERRAT`.
 
-### Zebrać buraki z pola {#topic_rueben}
-
-**Niemiecki:** Die Rüben ziehen..
-
-**Identyfikator:** `TOPIC_RUEBEN`.
+[Przejdź do solucji](/solucja/rozdzial-2/gildie-glowne#zdrajca-w-klasztorze)
 
 ### Zebrać czynsz {#topic_torlofpacht}
 
@@ -4209,11 +5096,19 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_TORLOFPACHT`.
 
+### Zebrać rzepę z pola {#topic_rueben}
+
+**Niemiecki:** Die Rüben ziehen.
+
+**Identyfikator:** `TOPIC_RUEBEN`.
+
 ### Zemsta {#topic_mod_mario_rache}
 
 **Niemiecki:** Rache.
 
 **Identyfikator:** `TOPIC_MOD_MARIO_RACHE`.
+
+[Przejdź do solucji](/solucja/rozdzial-1/khorinis#zemsta)
 
 ### Zepsuty młot {#topic_mod_akil_hammer}
 
@@ -4227,17 +5122,17 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_SENGRATH_MISSING`.
 
-### Zioła dla Constantina {#topic_constantinoplants}
-
-**Niemiecki:** Pflanzen für Constantino..
-
-**Identyfikator:** `TOPIC_CONSTANTINOPLANTS`.
-
-### Zioła dla Constantina {#topic_addon_pickforconstantino}
+### Zioła dla Constantino {#topic_addon_pickforconstantino}
 
 **Niemiecki:** Kräuter für Constantino.
 
 **Identyfikator:** `TOPIC_ADDON_PICKFORCONSTANTINO`.
+
+### Zioła dla Constantino {#topic_constantinoplants}
+
+**Niemiecki:** Pflanzen für Constantino.
+
+**Identyfikator:** `TOPIC_CONSTANTINOPLANTS`.
 
 ### Zioła dla zielarki {#topic_mod_sagitta_kraeuter}
 
@@ -4245,23 +5140,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_SAGITTA_KRAEUTER`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/khorinis#ziola-dla-zielarki)
+
 ### Zioło to zioło {#topic_mod_tom_kraut}
 
 **Niemiecki:** Kraut ist Kraut.
 
 **Identyfikator:** `TOPIC_MOD_TOM_KRAUT`.
 
-### Złe wieści {#topic_oricbruder}
-
-**Niemiecki:** Schlechte Nachricht..
-
-**Identyfikator:** `TOPIC_ORICBRUDER`.
-
-### Zlecenie, którego nie było {#topic_mod_cavalorn_banditen}
-
-**Niemiecki:** Ein nicht gegebener Auftrag.
-
-**Identyfikator:** `TOPIC_MOD_CAVALORN_BANDITEN`.
+[Przejdź do solucji](/solucja/rozdzial-4/zadania-poboczne#ziolo-to-ziolo)
 
 ### Zlecenie pustelnika {#topic_mod_ass_eremit}
 
@@ -4269,11 +5156,29 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_ASS_EREMIT`.
 
+[Przejdź do solucji](/solucja/rozdzial-5/asasyni#zlecenie-pustelnika)
+
+### Zlecenie, którego nie było {#topic_mod_cavalorn_banditen}
+
+**Niemiecki:** Ein nicht gegebener Auftrag.
+
+**Identyfikator:** `TOPIC_MOD_CAVALORN_BANDITEN`.
+
+[Przejdź do solucji](/solucja/rozdzial-1/khorinis#zlecenie-ktorego-nie-bylo)
+
+### Złe wieści {#topic_oricbruder}
+
+**Niemiecki:** Schlechte Nachricht.
+
+**Identyfikator:** `TOPIC_ORICBRUDER`.
+
 ### Złodziej {#topic_mod_bauer_dieb}
 
 **Niemiecki:** Der Dieb.
 
 **Identyfikator:** `TOPIC_MOD_BAUER_DIEB`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-khorinis#zlodziej)
 
 ### Złodzieje owiec {#topic_akilschafdiebe}
 
@@ -4287,11 +5192,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_SERPENTES_WEINDIEBE`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/gildie#zlodzieje-wina)
+
 ### Złodzieje zboża {#topic_mod_khorata_korndiebe}
 
 **Niemiecki:** Die Korndiebe.
 
 **Identyfikator:** `TOPIC_MOD_KHORATA_KORNDIEBE`.
+
+[Przejdź do solucji](/solucja/rozdzial-1/relendel#zlodzieje-zboza)
 
 ### Złota misa Bromora {#topic_addon_bromorsgold}
 
@@ -4305,15 +5214,17 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_ASS_ASSASSINENGOLD`.
 
-### Złoto Diega {#topic_helpdiegonw}
+[Przejdź do solucji](/solucja/rozdzial-5/asasyni#zloto-asasynow)
 
-**Niemiecki:** Diegos Gold..
+### Złoto Diego {#topic_helpdiegonw}
+
+**Niemiecki:** Diegos Gold.
 
 **Identyfikator:** `TOPIC_HELPDIEGONW`.
 
 ### Złoto dla Brutusa {#topicbrutuskasse}
 
-**Niemiecki:** Gold für Brutus..
+**Niemiecki:** Gold für Brutus.
 
 **Identyfikator:** `TOPICBRUTUSKASSE`.
 
@@ -4323,11 +5234,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_HEROLD_KOMPASS`.
 
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-khorinis#zloty-kompas)
+
 ### Znajdź białego węża błotnego {#topic_mod_echsen_sumpfhaifinden}
 
 **Niemiecki:** Einen weißen Sumpfhai finden.
 
 **Identyfikator:** `TOPIC_MOD_ECHSEN_SUMPFHAIFINDEN`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/glowne#znajdz-bialego-weza-blotnego)
 
 ### Znajdź owczarka {#topic_mod_lobart_hund}
 
@@ -4335,11 +5250,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_LOBART_HUND`.
 
+[Przejdź do solucji](/solucja/rozdzial-1/khorinis#znajdz-owczarka)
+
 ### Znajomy Marcusa {#topic_mod_eis_marcus}
 
 **Niemiecki:** Marcus' Bekannter.
 
 **Identyfikator:** `TOPIC_MOD_EIS_MARCUS`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-gelato#znajomy-marcusa)
 
 ### Zniszczony ołtarz Beliara {#topic_mod_bel_beliarschrein}
 
@@ -4347,11 +5266,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_BEL_BELIARSCHREIN`.
 
+[Przejdź do solucji](/solucja/rozdzial-4/czarni-magowie#zniszczony-oltarz-beliara)
+
 ### Związane i ukryte {#topic_mod_nl_siegelbuch}
 
 **Niemiecki:** Gebunden und verborgen.
 
 **Identyfikator:** `TOPIC_MOD_NL_SIEGELBUCH`.
+
+[Przejdź do solucji](/solucja/rozdzial-3/najemnicy#zwiazane-i-ukryte)
 
 ### Zwieńczenie nauki {#topic_mod_lehrling_constantino_three}
 
@@ -4359,11 +5282,15 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 **Identyfikator:** `TOPIC_MOD_LEHRLING_CONSTANTINO_THREE`.
 
+[Przejdź do solucji](/solucja/rozdzial-3/poboczne-khorinis#zwienczenie-nauki)
+
 ### Zwinny złodziej {#topic_mod_dieb_gold}
 
 **Niemiecki:** Der flinke Dieb.
 
 **Identyfikator:** `TOPIC_MOD_DIEB_GOLD`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/zlodzieje#zwinny-zlodziej)
 
 ### Zwoje {#topic_talentscrolls}
 
@@ -4373,7 +5300,7 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 
 ### Żyjąca skała {#topic_golem}
 
-**Niemiecki:** Der lebende Fels..
+**Niemiecki:** Der lebende Fels.
 
 **Identyfikator:** `TOPIC_GOLEM`.
 
@@ -4382,3 +5309,5 @@ Obecność tematu w skryptach nie gwarantuje, że zadanie jest dostępne w każd
 **Niemiecki:** Lebender unter Toten.
 
 **Identyfikator:** `TOPIC_MOD_EIS_UNTOTEORKS`.
+
+[Przejdź do solucji](/solucja/rozdzial-2/poboczne-gelato#zywy-wsrod-umarlych)

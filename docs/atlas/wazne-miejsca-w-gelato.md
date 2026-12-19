@@ -16,7 +16,7 @@ Materiał rozszerza [mapę Gelato](/atlas/gelato-mapa-lodowej-krainy/) i [galeri
 
 **Ukryte miejsca:** jaskinia ducha i łuk duchów, stado lodowych smoczych zębaczy koło olbrzyma, późniejsze pojawienia dwóch ognistych golemów i dwóch trolli, jaskinia Kultu Wiedźm z pulpitem oraz jaskinia Balroga. Przy jego palenisku leżą bryłki magicznej rudy i **ognisty miecz: 140 obrażeń, wymagane 95 siły**.
 
-Końcowe strony pokazują ciało pod łóżkiem u goblinów w drodze do zrujnowanej wieży, krótki łuk, krąg przy wiosce, uwolnioną żonę Richarda, świątynię pod jeziorem (wymagany pierścień od Aldara), zombie z notatką, igloo z goblinami, Melchiora i Marcusa, ciało orka, Starą Wieżę z robotem-wiedźmą, cieniostwory przy jeziorze i torach, trolle (między innymi `Lore_sw`) oraz Dalmę.
+Końcowe strony pokazują ciało pod łóżkiem u goblinów w drodze do zrujnowanej wieży, krótki łuk, krąg przy wiosce, uwolnioną żonę Richarda, świątynię pod jeziorem (wymagany pierścień od Aldaro), zombie z notatką, igloo z goblinami, Melchiora i Marcusa, ciało orka, Starą Wieżę z robotem-wiedźmą, cieniostwory przy jeziorze i torach, trolle (między innymi `Lore_sw`) oraz Dalmę.
 
 ## Ilustracje z gry {#ilustracje}
 

@@ -445,6 +445,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `SWAMPCRAWLER`.
 
+### Bagienny smok {#mst_default_dragon_swamp}
+
+**Niemiecki:** Sumpfdrache.
+
+**Identyfikator:** `MST_DEFAULT_DRAGON_SWAMP`.
+
 ### Bagienny szczur {#mst_default_swamprat}
 
 **Niemiecki:** Sumpfratte.
@@ -601,13 +607,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_7590_OUT_BERTI_REL`.
 
-### Biały błotny wąż {#swampshark_weiss}
-
-**Niemiecki:** Weißer Sumpfhai.
-
-**Identyfikator:** `SWAMPSHARK_WEISS`.
-
-### Biały jaszczur {#mod_12021_dra_albino_aw}
+### Biały jaszczuroczłek {#mod_12021_dra_albino_aw}
 
 **Niemiecki:** Weiße Echse.
 
@@ -618,6 +618,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Weißer Tiger.
 
 **Identyfikator:** `MST_DEFAULT_TIGER_WEISS`.
+
+### Biały wąż błotny {#swampshark_weiss}
+
+**Niemiecki:** Weißer Sumpfhai.
+
+**Identyfikator:** `SWAMPSHARK_WEISS`.
 
 ### Bibliotekarz {#mod_7278_out_bibliothekar_rel}
 
@@ -654,12 +660,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Bloodwyn.
 
 **Identyfikator:** `MOD_1876_EBR_BLOODWYN_MT`, `MOD_943_GRD_BLOODWYN_MT`.
-
-### Błotny wąż {#mst_default_swampshark}
-
-**Niemiecki:** Sumpfhai.
-
-**Identyfikator:** `MST_DEFAULT_SWAMPSHARK`, `SUMPFHAI_11023_AW`.
 
 ### Bobo {#mod_1410_bau_bobo_nw}
 
@@ -720,12 +720,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Brahim.
 
 **Identyfikator:** `MOD_565_NONE_BRAHIM_NW`.
-
-### Bramkarz {#mod_7020_hs_tuersteher_rel}
-
-**Niemiecki:** Türsteher.
-
-**Identyfikator:** `MOD_7020_HS_TUERSTEHER_REL`.
 
 ### Bramrad {#mod_1019_kgd_bamrad_mt}
 
@@ -1030,12 +1024,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MST_DEFAULT_GOBBO_BLACK`.
 
-### Czarny mag {#mod_1916_kdf_magier_pat_ug}
-
-**Niemiecki:** Schwarzmagier.
-
-**Identyfikator:** `MOD_1916_KDF_MAGIER_PAT_UG`, `MOD_7503_KDS_HINAX_MT`, `MOD_7504_KDS_TORRAN_MT`.
-
 ### Czarny smok {#mst_default_dragon_black}
 
 **Niemiecki:** Schwarzer Drache.
@@ -1071,6 +1059,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Bandenmitglied.
 
 **Identyfikator:** `MOD_1892_NONE_BANDENMITGLIED1_NW`.
+
+### Człowiek-zagadka {#bau_989_riddler}
+
+**Niemiecki:** Riddler.
+
+**Identyfikator:** `BAU_989_RIDDLER`.
 
 
 ## D {#litera-d}
@@ -1141,17 +1135,23 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MST_DEFAULT_DEMON`, `MONSTER_11041_DEMON_EIS`, `MONSTER_11042_DEMON_EIS`, `MONSTER_11043_DEMON_EIS`, `MONSTER_11058_DEMON_MT`.
 
-### Demoniczna jaszczurka {#demonechse_bk}
-
-**Niemiecki:** Dämonenechse.
-
-**Identyfikator:** `DEMONECHSE_BK`.
-
 ### Demoniczny drzewiec {#monster_11044_schrat_eis}
 
 **Niemiecki:** Dämonenschrat.
 
 **Identyfikator:** `MONSTER_11044_SCHRAT_EIS`, `MONSTER_11045_SCHRAT_EIS`, `MONSTER_11046_SCHRAT_EIS`, `SCHRAT_11011_NW`, `SCHRAT_11019_NW`, `SCHRAT_11020_NW`, `SCHRAT_11021_NW`, `SCHRAT_11022_NW`.
+
+### Demoniczny jaszczur {#demonechse_bk}
+
+**Niemiecki:** Dämonenechse.
+
+**Identyfikator:** `DEMONECHSE_BK`.
+
+### Demoniczny rycerz {#demonknight_01}
+
+**Niemiecki:** Dämonenritter.
+
+**Identyfikator:** `DEMONKNIGHT_01`, `DEMONKNIGHT_02`, `MOD_1935_DMR_DAEMONENRITTER_MT`, `MOD_1936_DMR_DAEMONENRITTER_MT`, `MOD_7051_DMR_DAEMONENRITTER_MT`, `MOD_7052_DMR_DAEMONENRITTER_MT`, `MOD_7053_DMR_DAEMONENRITTER_MT`, `MOD_7054_DMR_DAEMONENRITTER_MT`, `MOD_7055_DMR_DAEMONENRITTER_MT`, `MOD_7056_DMR_DAEMONENRITTER_MT`, `MOD_7057_DMR_DAEMONENRITTER_MT`, `MOD_7058_DMR_DAEMONENRITTER_MT`, `MOD_7059_DMR_DAEMONENRITTER_MT`, `MOD_7060_DMR_DAEMONENRITTER_MT`, `MOD_7061_DMR_DAEMONENRITTER_MT`, `MOD_7062_DMR_DAEMONENRITTER_MT`, `MOD_7063_DMR_DAEMONENRITTER_MT`, `MOD_7064_DMR_DAEMONENRITTER_MT`, `MOD_7065_DMR_DAEMONENRITTER_MT`, `MOD_7066_DMR_DAEMONENRITTER_MT`, `MOD_7399_DMR_DAEMONENRITTER_OM`, `MOD_7713_DMR_DAEMONENRITTER_MT`.
 
 ### Demoniczny wilk {#mst_default_demonwolf}
 
@@ -1213,12 +1213,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `SCAVENGER_FETT_01`, `SCAVENGER_FETT_02`, `SCAVENGER_FETT_03`, `SCAVENGER_FETT_04`, `SCAVENGER_FETT_05`.
 
-### Dojeżdżający {#mod_7706_out_pendler_rel}
-
-**Niemiecki:** Pendler.
-
-**Identyfikator:** `MOD_7706_OUT_PENDLER_REL`, `MOD_7707_OUT_PENDLER_REL`.
-
 ### Dr. Pymonte {#pir_1390_addon_inextremo_drpymonte}
 
 **Niemiecki:** Dr. Pymonte.
@@ -1248,6 +1242,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Dragomir.
 
 **Identyfikator:** `MOD_759_NONE_DRAGOMIR_NW`.
+
+### Dragon {#dragon_11009_nw}
+
+**Niemiecki:** Dragon.
+
+**Identyfikator:** `DRAGON_11009_NW`.
 
 ### Drake {#mod_7798_smk_drake_om}
 
@@ -1555,7 +1555,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_1725_PSINOV_NOVIZE_NW`, `MOD_1726_PSINOV_NOVIZE_NW`, `MOD_1727_PSINOV_NOVIZE_NW`, `MOD_7396_PSINOV_NOVIZE_NW`.
 
-### Fanatyczny Strażnik {#mod_1728_psinov_novize_nw}
+### Fanatyczny strażnik {#mod_1728_psinov_novize_nw}
 
 **Niemiecki:** Fanatischer Templer.
 
@@ -1710,12 +1710,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Florentius.
 
 **Identyfikator:** `MOD_7191_OUT_FLORENTIUS_MT`.
-
-### Fluffy {#mod_7013_hs_fluffy_rel}
-
-**Niemiecki:** Fluffy.
-
-**Identyfikator:** `MOD_7013_HS_FLUFFY_REL`.
 
 ### Fore {#mod_7356_vmg_fore_tug}
 
@@ -2146,6 +2140,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_1427_BUD_GUY_MT`.
 
+### Gwardzista królewski {#mod_7699_kgd_typ_nw}
+
+**Niemiecki:** Königstreuer.
+
+**Identyfikator:** `MOD_7699_KGD_TYP_NW`.
+
 
 ## H {#litera-h}
 
@@ -2215,7 +2215,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_1972_GRD_HECTA_MT`.
 
-### Hedwig {#mod_7723_out_hedwig_rel}
+### Hedwiga {#mod_7723_out_hedwig_rel}
 
 **Niemiecki:** Hedwig.
 
@@ -2263,17 +2263,17 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_7238_OUT_HEROLD_NW`.
 
-### Herszt bandy {#mod_7778_bdt_bandit_nw}
-
-**Niemiecki:** Räuberhauptmann.
-
-**Identyfikator:** `MOD_7778_BDT_BANDIT_NW`.
-
 ### Herszt bandy {#mod_1891_none_bandenchef_nw}
 
 **Niemiecki:** Bandenchef.
 
 **Identyfikator:** `MOD_1891_NONE_BANDENCHEF_NW`.
+
+### Herszt bandy {#mod_7778_bdt_bandit_nw}
+
+**Niemiecki:** Räuberhauptmann.
+
+**Identyfikator:** `MOD_7778_BDT_BANDIT_NW`.
 
 ### Hilda {#mod_909_bau_hilda_nw}
 
@@ -2447,7 +2447,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Niemiecki:** Ich.
 
-**Identyfikator:** `BLOODFLY_HERO`, `PC_HERO`, `FAKE_HERO`.
+**Identyfikator:** `BLOODFLY_HERO`, `PC_HERO`.
 
 ### Jabłoń {#apfelbaum}
 
@@ -2491,17 +2491,17 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MST_DEFAULT_DUNGEONHARPIE`.
 
+### Jaskiniowy topielec {#lurker_hoehle}
+
+**Niemiecki:** Höhlenlurker.
+
+**Identyfikator:** `LURKER_HOEHLE`.
+
 ### Jason {#mod_1178_mil_jason_nw}
 
 **Niemiecki:** Jason.
 
 **Identyfikator:** `MOD_1178_MIL_JASON_NW`.
-
-### Jaszczur {#mod_12006_dra_echse_aw}
-
-**Niemiecki:** Echse.
-
-**Identyfikator:** `MOD_12006_DRA_ECHSE_AW`.
 
 ### Jaszczur {#mst_default_waran}
 
@@ -2509,11 +2509,29 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MST_DEFAULT_WARAN`.
 
+### Jaszczuroczłek {#mod_12006_dra_echse_aw}
+
+**Niemiecki:** Echse.
+
+**Identyfikator:** `MOD_12006_DRA_ECHSE_AW`.
+
 ### Jaszczuroczłek {#mod_12000_dra_wache_aw}
 
 **Niemiecki:** Echsenmensch.
 
 **Identyfikator:** `MOD_12000_DRA_WACHE_AW`, `MOD_12001_DRA_WACHE_AW`, `MOD_12002_DRA_PATROULLIE_AW`, `MOD_12004_DRA_WACHE_AW`, `MOD_12005_DRA_WACHE_AW`, `MOD_12007_DRA_WACHE_AW`, `MOD_12008_DRA_WACHE_AW`, `MOD_12009_DRA_ECHSE_AW`, `MOD_12010_DRA_ECHSE_AW`, `MOD_12011_DRA_ECHSE_AW`, `MOD_12017_DRA_WACHE_AW`, `MOD_12018_DRA_ECHSE_AW`, `MOD_12019_DRA_ECHSE_AW`, `MOD_12020_DRA_WACHE_AW`.
+
+### Jaszczurzy handlarz {#mod_12016_dra_echsenhaendler_aw}
+
+**Niemiecki:** Echsenhändler.
+
+**Identyfikator:** `MOD_12016_DRA_ECHSENHAENDLER_AW`.
+
+### Jednorożec {#pir_1393_addon_inextremo_unicorn}
+
+**Niemiecki:** Unicorn.
+
+**Identyfikator:** `PIR_1393_ADDON_INEXTREMO_UNICORN`.
 
 ### Jeremiasz {#mod_1087_bau_jeremiah_mt}
 
@@ -2704,7 +2722,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_1951_PRIESTER_NW`.
 
-### Kapłan Zakonu {#mod_1768_kdf_magier_pat}
+### Kapłan zakonu {#mod_1768_kdf_magier_pat}
 
 **Niemiecki:** Ordenspriester.
 
@@ -2728,12 +2746,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_514_DMB_KARRAS_MT`, `MOD_6008_DMB_KARRAS_GDG`.
 
-### Kąsacz {#mst_default_orcbiter}
-
-**Niemiecki:** Beisser.
-
-**Identyfikator:** `MST_DEFAULT_ORCBITER`.
-
 ### Kat {#mod_7391_out_henker_rel}
 
 **Niemiecki:** Henker.
@@ -2751,6 +2763,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Kati.
 
 **Identyfikator:** `MOD_905_BAU_KATI_NW`, `ZOMBIE_KATI`.
+
+### Kąsacz {#mst_default_orcbiter}
+
+**Niemiecki:** Beisser.
+
+**Identyfikator:** `MST_DEFAULT_ORCBITER`.
 
 ### Keith {#mod_7568_out_keith_eis}
 
@@ -2854,7 +2872,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_1981_KOLAM_FI`.
 
-### Komandor Willingham {#mod_7728_out_willingham_eis}
+### Komendant Willingham {#mod_7728_out_willingham_eis}
 
 **Niemiecki:** Kommander Willingham.
 
@@ -2865,6 +2883,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Minenzwerg.
 
 **Identyfikator:** `MINENZWERG_01`, `MINENZWERG_02`, `MINENZWERG_03`, `MINENZWERG_04`.
+
+### Korbacz {#pir_1391_addon_inextremo_theflail}
+
+**Niemiecki:** The Flail.
+
+**Identyfikator:** `PIR_1391_ADDON_INEXTREMO_THEFLAIL`.
 
 ### Korzeniowy skrzat {#wurzelzwerg}
 
@@ -2884,6 +2908,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `NIGHTMARE`.
 
+### Kowal Tomasz {#pir_1392_addon_inextremo_thomastheforger}
+
+**Niemiecki:** Thomas the forger.
+
+**Identyfikator:** `PIR_1392_ADDON_INEXTREMO_THOMASTHEFORGER`.
+
 ### Kretoszczur {#mst_default_molerat}
 
 **Niemiecki:** Molerat.
@@ -2896,77 +2926,73 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_7285_HS_KOENIG_REL`, `MOD_7331_HS_KOENIG_MT`.
 
-### Królewska karma dla psów {#mod_7334_hs_typ_rel}
-
-**Niemiecki:** Königliches Hunderfutter.
-
-**Identyfikator:** `MOD_7334_HS_TYP_REL`.
-
-### Królewska kochanka {#mod_7339_hs_geliebte_rel}
+### Królewska Kochanka {#mod_7339_hs_geliebte_rel}
 
 **Niemiecki:** Königliche Geliebte.
 
 **Identyfikator:** `MOD_7339_HS_GELIEBTE_REL`.
 
-### Królewski błazen {#mod_7328_hs_hofnarr_rel}
+### Królewski Błazen {#mod_7328_hs_hofnarr_rel}
 
 **Niemiecki:** Königlicher Hofnarr.
 
 **Identyfikator:** `MOD_7328_HS_HOFNARR_REL`.
 
-### Królewski dupek {#mod_7283_hs_arsch_rel}
-
-**Niemiecki:** Königlicher Arsch.
-
-**Identyfikator:** `MOD_7283_HS_ARSCH_REL`.
-
-### Królewski handlarz {#mod_7274_hs_haendler_rel}
-
-**Niemiecki:** Königlicher Händler.
-
-**Identyfikator:** `MOD_7274_HS_HAENDLER_REL`.
-
-### Królewski kobieciarz {#mod_7270_out_weiberheld_rel}
+### Królewski Kobieciarz {#mod_7270_out_weiberheld_rel}
 
 **Niemiecki:** Königlicher Weiberheld.
 
 **Identyfikator:** `MOD_7270_OUT_WEIBERHELD_REL`.
 
-### Królewski kupiec {#mod_7273_hs_haendler_rel}
+### Królewski Kupiec {#mod_7273_hs_haendler_rel}
+
+<span id="mod_7274_hs_haendler_rel"></span>
 
 **Niemiecki:** Königlicher Händler.
 
-**Identyfikator:** `MOD_7273_HS_HAENDLER_REL`.
+**Identyfikator:** `MOD_7273_HS_HAENDLER_REL`, `MOD_7274_HS_HAENDLER_REL`.
 
-### Królewski minister narkotyków {#mod_7288_hs_drogenminister_rel}
+### Królewski Minister Narkotyków {#mod_7288_hs_drogenminister_rel}
 
 **Niemiecki:** Königlicher Drogenminister.
 
 **Identyfikator:** `MOD_7288_HS_DROGENMINISTER_REL`.
 
-### Królewski minister równowagi {#mod_7287_hs_gleichgewichtsminister_rel}
+### Królewski Minister Równowagi {#mod_7287_hs_gleichgewichtsminister_rel}
 
 **Niemiecki:** Königlicher Gleichgewichtsminister.
 
 **Identyfikator:** `MOD_7287_HS_GLEICHGEWICHTSMINISTER_REL`.
 
-### Królewski myśliwy {#mod_7289_hs_jaeger_rel}
+### Królewski Myśliwy {#mod_7289_hs_jaeger_rel}
 
 **Niemiecki:** Königlicher Jäger.
 
 **Identyfikator:** `MOD_7289_HS_JAEGER_REL`.
 
-### Królewski pustelnik {#mod_7286_hs_eremit_rel}
+### Królewski Psi Żer {#mod_7334_hs_typ_rel}
+
+**Niemiecki:** Königliches Hunderfutter.
+
+**Identyfikator:** `MOD_7334_HS_TYP_REL`.
+
+### Królewski Pustelnik {#mod_7286_hs_eremit_rel}
 
 **Niemiecki:** Königlicher Eremit.
 
 **Identyfikator:** `MOD_7286_HS_EREMIT_REL`.
 
-### Królewski rycerz von und zu Raufbold {#mod_7284_hs_raufbold_rel}
+### Królewski Rycerz von und zu Raufbold {#mod_7284_hs_raufbold_rel}
 
 **Niemiecki:** Königlicher Ritter von und zu Raufbold.
 
 **Identyfikator:** `MOD_7284_HS_RAUFBOLD_REL`, `MOD_7329_HS_RAUFBOLD_HAL`.
+
+### Królewski Tyłek {#mod_7283_hs_arsch_rel}
+
+**Niemiecki:** Königlicher Arsch.
+
+**Identyfikator:** `MOD_7283_HS_ARSCH_REL`.
 
 ### Królowa pająków {#spider_queen}
 
@@ -3015,12 +3041,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Blutfliege.
 
 **Identyfikator:** `MST_DEFAULT_BLOODFLY`.
-
-### Krwiopijca {#mst_default_fleischfly}
-
-**Niemiecki:** Fleischfliege.
-
-**Identyfikator:** `MST_DEFAULT_FLEISCHFLY`.
 
 ### Krwiopijczy ścierwojad {#scavenger_blut}
 
@@ -3076,12 +3096,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_4076_VLK_HAENDLER_MT`, `MOD_4077_VLK_HAENDLER_MT`, `MOD_7326_VLK_HAENDLER_MT`, `MOD_7327_VLK_HAENDLER_MT`.
 
-### Kupiec jaszczurów {#mod_12016_dra_echsenhaendler_aw}
-
-**Niemiecki:** Echsenhändler.
-
-**Identyfikator:** `MOD_12016_DRA_ECHSENHAENDLER_AW`.
-
 ### Kurgan {#mod_1000_dmr_kurgan_nw}
 
 **Niemiecki:** Kurgan.
@@ -3096,12 +3110,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 
 ## L {#litera-l}
-
-### Łąkowy topielec {#lurker_wiese}
-
-**Niemiecki:** Wiesenlurker.
-
-**Identyfikator:** `LURKER_WIESE`.
 
 ### Lance {#mod_926_rdw_lance_nw}
 
@@ -3157,23 +3165,17 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_7419_OUT_LEONHARD_REL`.
 
-### Leprikon {#monster_11073_leprechaun_aw}
+### Lester {#mod_7445_psinov_lester_ir}
 
-**Niemiecki:** Leprechaun.
+**Niemiecki:** Lester.
 
-**Identyfikator:** `MONSTER_11073_LEPRECHAUN_AW`, `MONSTER_11074_LEPRECHAUN_XW`.
+**Identyfikator:** `MOD_7445_PSINOV_LESTER_IR`, `MOD_7764_PSINOV_LESTER_XW`, `MOD_557_PSINOV_LESTER_NW`, `MOD_7268_PSINOV_LESTER_MT`, `MOD_7612_PSINOV_LESTER_REL`.
 
 ### Leśny topielec {#lurker_wald}
 
 **Niemiecki:** Waldlurker.
 
 **Identyfikator:** `LURKER_WALD`.
-
-### Lester {#mod_7445_psinov_lester_ir}
-
-**Niemiecki:** Lester.
-
-**Identyfikator:** `MOD_7445_PSINOV_LESTER_IR`, `MOD_7764_PSINOV_LESTER_XW`, `MOD_557_PSINOV_LESTER_NW`, `MOD_7268_PSINOV_LESTER_MT`, `MOD_7612_PSINOV_LESTER_REL`.
 
 ### Lewus {#mod_1294_sld_lefty_mt}
 
@@ -3186,12 +3188,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Lich.
 
 **Identyfikator:** `LICH_11008_NW`.
-
-### Lindwurm {#lindwurm}
-
-**Niemiecki:** Lindwurm.
-
-**Identyfikator:** `LINDWURM`.
 
 ### Liselotte {#mod_546_none_liselotte_nw}
 
@@ -3235,12 +3231,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MONSTER_11068_EISRIESE_EIS`.
 
-### Lodowy ścierwojad {#mst_default_scavenger_ice}
-
-**Niemiecki:** Eisscavenger.
-
-**Identyfikator:** `MST_DEFAULT_SCAVENGER_ICE`.
-
 ### Lodowy smoczy zębacz {#mst_default_eisdrachensnapper}
 
 **Niemiecki:** Eisdrachensnapper.
@@ -3252,6 +3242,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Eisdrache.
 
 **Identyfikator:** `MST_DEFAULT_DRAGON_ICE`.
+
+### Lodowy ścierwojad {#mst_default_scavenger_ice}
+
+**Niemiecki:** Eisscavenger.
+
+**Identyfikator:** `MST_DEFAULT_SCAVENGER_ICE`.
 
 ### Lodowy wilk {#icewolfeisgebiet}
 
@@ -3337,22 +3333,40 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `PIR_1395_ADDON_INEXTREMO_LUTTER`.
 
+### Ławnik {#mod_7372_out_schoeppe_rel}
+
+**Niemiecki:** Schöppe.
+
+**Identyfikator:** `MOD_7372_OUT_SCHOEPPE_REL`, `MOD_7373_OUT_SCHOEPPE_REL`.
+
+### Łąkowy topielec {#lurker_wiese}
+
+**Niemiecki:** Wiesenlurker.
+
+**Identyfikator:** `LURKER_WIESE`.
+
 
 ## M {#litera-m}
 
-### Mag Krwawego Kultu {#mod_4097_blutkultmagier_nw}
-
-**Niemiecki:** Blutkultmagier.
-
-**Identyfikator:** `MOD_4097_BLUTKULTMAGIER_NW`.
-
-### Mag Krwawego Kultu {#mod_7497_blutkultmagier_nw}
+### Mag Kultu Krwi {#mod_7497_blutkultmagier_nw}
 
 **Niemiecki:** Blutkult Magier.
 
 **Identyfikator:** `MOD_7497_BLUTKULTMAGIER_NW`, `MOD_7526_BLUTKULTMAGIER_NW`.
 
-### Mag Uzdrowienia {#mod_9999_hmg_heilungsmagier_mt}
+### Mag Kultu Krwi {#mod_4097_blutkultmagier_nw}
+
+**Niemiecki:** Blutkultmagier.
+
+**Identyfikator:** `MOD_4097_BLUTKULTMAGIER_NW`.
+
+### Mag Mroku {#mod_1916_kdf_magier_pat_ug}
+
+**Niemiecki:** Schwarzmagier.
+
+**Identyfikator:** `MOD_1916_KDF_MAGIER_PAT_UG`, `MOD_7503_KDS_HINAX_MT`, `MOD_7504_KDS_TORRAN_MT`.
+
+### Mag uzdrowiciel {#mod_9999_hmg_heilungsmagier_mt}
 
 **Niemiecki:** Heilungsmagier.
 
@@ -3418,17 +3432,17 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_7123_ASS_MALIK_NW`.
 
+### Mała mięsożerna mucha {#mst_default_yfleischfly}
+
+**Niemiecki:** Kleine Fleischfliege.
+
+**Identyfikator:** `MST_DEFAULT_YFLEISCHFLY`.
+
 ### Mały krwiopijca {#ybloodfly}
 
 **Niemiecki:** Kleine Blutfliege.
 
 **Identyfikator:** `YBLOODFLY`.
-
-### Mały krwiopijca {#mst_default_yfleischfly}
-
-**Niemiecki:** Kleine Fleischfliege.
-
-**Identyfikator:** `MST_DEFAULT_YFLEISCHFLY`.
 
 ### Mały nieumarły smok {#dragon_undead_mini}
 
@@ -3538,12 +3552,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_7122_ASS_MAYSARA_NW`.
 
-### Meer {#mod_7330_meer_hal}
-
-**Niemiecki:** Meer.
-
-**Identyfikator:** `MOD_7330_MEER_HAL`.
-
 ### Melcador {#mod_1024_kgd_melcador_mt}
 
 **Niemiecki:** Melcador.
@@ -3598,6 +3606,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_1968_EIS_DORFBEWOHNER_EIS`.
 
+### Mięsożerna mucha {#mst_default_fleischfly}
+
+**Niemiecki:** Fleischfliege.
+
+**Identyfikator:** `MST_DEFAULT_FLEISCHFLY`.
+
 ### Miguel {#mod_7183_bdt_miguel_oc}
 
 **Niemiecki:** Miguel.
@@ -3627,6 +3641,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Mirza.
 
 **Identyfikator:** `MOD_7156_ASS_MIRZA_NW`.
+
+### Mistrz gry {#mod_505_vlk_spielleiter_nw}
+
+**Niemiecki:** Spielleiter.
+
+**Identyfikator:** `MOD_505_VLK_SPIELLEITER_NW`, `MOD_506_VLK_SPIELLEITER_NW`, `MOD_507_VLK_SPIELLEITER_NW`, `MOD_508_VLK_SPIELLEITER_MT`, `MOD_509_VLK_SPIELLEITER_EIS`.
 
 ### Młoda polna bestia {#mst_default_ygiant_bug}
 
@@ -3730,11 +3750,23 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_742_MIL_MORTIS_NW`.
 
+### Morze {#mod_7330_meer_hal}
+
+**Niemiecki:** Meer.
+
+**Identyfikator:** `MOD_7330_MEER_HAL`.
+
 ### Mourad {#mod_7157_ass_mourad_nw}
 
 **Niemiecki:** Mourad.
 
 **Identyfikator:** `MOD_7157_ASS_MOURAD_NW`.
+
+### Mój sobowtór {#fake_hero}
+
+**Niemiecki:** Ich.
+
+**Identyfikator:** `FAKE_HERO`.
 
 ### Mówiący zombie {#mod_1552_ske_skelett_di2}
 
@@ -3775,12 +3807,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 ## N {#litera-n}
 
-### Na'im {#mod_7147_ass_naim_nw}
-
-**Niemiecki:** Na'im.
-
-**Identyfikator:** `MOD_7147_ASS_NAIM_NW`.
-
 ### Na Kosh {#mod_7803_tpl_gornakosh_om}
 
 **Niemiecki:** Na Kosh.
@@ -3792,6 +3818,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Halbinfernalischer Randolph.
 
 **Identyfikator:** `MOD_7174_DEM_RANDOLPH_NW`.
+
+### Na'im {#mod_7147_ass_naim_nw}
+
+**Niemiecki:** Na'im.
+
+**Identyfikator:** `MOD_7147_ASS_NAIM_NW`.
 
 ### Nadja {#mod_7115_none_nadja_nw}
 
@@ -3835,7 +3867,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_7424_OUT_NARKOMANE_REL`.
 
-### Następna królewska karma dla psów {#mod_7335_hs_typ_rel}
+### Następny Królewski Psi Żer {#mod_7335_hs_typ_rel}
 
 **Niemiecki:** Nächstes Königliches Hunderfutter.
 
@@ -3919,12 +3951,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_4085_HOHERUNTOTERMAGIER_NW`, `MOD_4088_HOHERUNTOTERMAGIER_NW`, `MOD_4091_HOHERUNTOTERMAGIER_NW`, `MOD_7001_HOHERUNTOTERMAGIER_AW`, `MOD_7002_HOHERUNTOTERMAGIER_AW`, `MOD_7003_HOHERUNTOTERMAGIER_AW`, `MOD_7004_HOHERUNTOTERMAGIER_AW`, `MOD_7005_HOHERUNTOTERMAGIER_AW`, `MOD_7304_HOHERUNTOTERMAGIER_NW`, `MOD_7313_HOHERUNTOTERMAGIER_AW`, `MOD_7321_HOHERUNTOTERMAGIER_AW`.
 
-### Nieumarły błotny wąż {#swampshark_undead}
-
-**Niemiecki:** Untoter Sumpfhai.
-
-**Identyfikator:** `SWAMPSHARK_UNDEAD`, `SWAMPSHARK_UNDEAD2`.
-
 ### Nieumarły elitarny nowicjusz {#mod_4082_untoternovize_nw}
 
 **Niemiecki:** Untoter Elite-Novize.
@@ -3949,6 +3975,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_10032_ORC_UNDEADSHAMANE_MT`, `MOD_10033_ORC_UNDEADSHAMANE_OGY`, `MOD_10039_ORC_UNDEADSHAMANE_OT`.
 
+### Nieumarły wąż błotny {#swampshark_undead}
+
+**Niemiecki:** Untoter Sumpfhai.
+
+**Identyfikator:** `SWAMPSHARK_UNDEAD`, `SWAMPSHARK_UNDEAD2`.
+
 ### Nieumarły wojownik {#mod_4083_untoterkrieger_nw}
 
 **Niemiecki:** Untoter Krieger.
@@ -3960,6 +3992,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Unbekannter Kämpfer.
 
 **Identyfikator:** `MOD_1872_NONE_UNBEKANNT_MT`.
+
+### Niezwykły szkielet-mag {#skeletonmage_riddler}
+
+**Niemiecki:** Besonderer Skelettmagier.
+
+**Identyfikator:** `SKELETONMAGE_RIDDLER`.
 
 ### Nimius {#mod_1054_vlk_nimius_nw}
 
@@ -4030,11 +4068,17 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_7711_OUT_LEIBWACHE_REL`, `MOD_1014_KGD_LEIBWACHE_MT`, `MOD_1015_KGD_LEIBWACHE_MT`.
 
-### Ochroniarz Caine’a {#mod_1213_tpl_templer_mt}
+### Ochroniarz Caine'a {#mod_1213_tpl_templer_mt}
 
 **Niemiecki:** Caines Leibwache.
 
 **Identyfikator:** `MOD_1213_TPL_TEMPLER_MT`.
+
+### Odźwierny {#mod_7020_hs_tuersteher_rel}
+
+**Niemiecki:** Türsteher.
+
+**Identyfikator:** `MOD_7020_HS_TUERSTEHER_REL`.
 
 ### Ognik {#mst_default_wisp}
 
@@ -4102,7 +4146,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `RIESENBUG`.
 
-### Olbrzymi odyniec {#riesenkeiler}
+### Olbrzymi dzik {#riesenkeiler}
 
 **Niemiecki:** Riesenkeiler.
 
@@ -4114,17 +4158,17 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `SPIDER_BIG`, `RIESENSPINNE_XW_01`, `RIESENSPINNE_XW_02`, `RIESENSPINNE_XW_03`, `RIESENSPINNE_XW_04`.
 
-### Olbrzymi ścierwojad {#gscavenger}
-
-**Niemiecki:** Riesenscavenger.
-
-**Identyfikator:** `GSCAVENGER`.
-
 ### Olbrzymi szczur {#mst_default_giant_rat}
 
 **Niemiecki:** Riesenratte.
 
 **Identyfikator:** `MST_DEFAULT_GIANT_RAT`.
+
+### Olbrzymi ścierwojad {#gscavenger}
+
+**Niemiecki:** Riesenscavenger.
+
+**Identyfikator:** `GSCAVENGER`.
 
 ### Olbrzymi wilk {#riesenwolf}
 
@@ -4162,7 +4206,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ALRAUNE_MOOR`.
 
-### Opętany czarny nowicjusz {#mod_4015_snov_besessenernovize_mt}
+### Opętany nowicjusz Mroku {#mod_4015_snov_besessenernovize_mt}
 
 **Niemiecki:** Besessener schwarzer Novize.
 
@@ -4192,12 +4236,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_10042_ORC_ORK_REL`, `ORCPEASANTDANCE`, `ORCPEASANTDRUM`, `ORCPEASANTEATANDDRINK`.
 
-### Ork-kapitan {#schiffork_berserker}
-
-**Niemiecki:** Ork-Kapitän.
-
-**Identyfikator:** `SCHIFFORK_BERSERKER`.
-
 ### Ork łowca {#orkscout_schnee_ork}
 
 **Niemiecki:** Ork Jäger.
@@ -4209,6 +4247,36 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Ork Jäger.
 
 **Identyfikator:** `ORCHUNTER_REST`.
+
+### Ork szaman {#mod_10034_orc_schamane_aw}
+
+**Niemiecki:** Ork Shamane.
+
+**Identyfikator:** `MOD_10034_ORC_SCHAMANE_AW`, `MOD_10055_ORC_SCHAMANE_MT`, `MOD_10058_ORC_SCHAMANE_MT`.
+
+### Ork szaman {#mod_10041_orc_schamane_mt}
+
+**Niemiecki:** Orkschamane.
+
+**Identyfikator:** `MOD_10041_ORC_SCHAMANE_MT`.
+
+### Ork wodny {#waterorc}
+
+**Niemiecki:** Wasserork.
+
+**Identyfikator:** `WATERORC`.
+
+### Ork zwiadowca {#mod_10012_orc_scout_mt}
+
+**Niemiecki:** Ork Späher.
+
+**Identyfikator:** `MOD_10012_ORC_SCOUT_MT`, `MOD_10013_ORC_SCOUT_MT`, `MOD_10037_ORC_SCOUT_AW`, `MOD_10038_ORC_SCOUT_AW`, `MOD_10052_ORC_SCOUT_MT`, `MOD_10053_ORC_SCOUT_MT`, `ORKSCOUT_BDTPATROULLIE_01`, `ORKSCOUT_BDTPATROULLIE_02`, `ORKSCOUT_BDTPATROULLIE_03`, `MST_DEFAULT_ORCSCOUT`, `ORCWARRIOR_HARAD`, `ORCSCOUT`, `ORCSCOUT_OSCHUST_01`, `ORCSCOUT_OSCHUST_02`, `ORCSCOUT_GAROND_01`, `ORCSCOUT_GAROND_02`, `ORCSCOUT_GAROND_03`, `ORCSCOUT_GAROND_04`, `ORCSCOUT_GAROND_05`, `ORCSCOUT_GAROND_06`, `ORCSCOUT_GAROND_07`, `ORCSCOUT_GAROND_08`, `ORCSCOUT_GAROND_09`, `ORCSCOUT_GAROND_10`, `ORCSCOUT_GAROND_11`, `ORCSCOUT_BANDITENANGRIFF`.
+
+### Ork-kapitan {#schiffork_berserker}
+
+**Niemiecki:** Ork-Kapitän.
+
+**Identyfikator:** `SCHIFFORK_BERSERKER`.
 
 ### Ork-niewolnik {#mst_default_orcslave}
 
@@ -4234,29 +4302,11 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ORKELITE_ANTIPALADINORKOBERST`, `ORKELITE_ANTIPALADINORKOBERST_DI`.
 
-### Ork szaman {#mod_10034_orc_schamane_aw}
-
-**Niemiecki:** Ork Shamane.
-
-**Identyfikator:** `MOD_10034_ORC_SCHAMANE_AW`, `MOD_10055_ORC_SCHAMANE_MT`, `MOD_10058_ORC_SCHAMANE_MT`.
-
-### Ork szaman {#mod_10041_orc_schamane_mt}
-
-**Niemiecki:** Orkschamane.
-
-**Identyfikator:** `MOD_10041_ORC_SCHAMANE_MT`.
-
 ### Ork-szaman {#mst_default_orcshaman}
 
 **Niemiecki:** Ork Schamane.
 
 **Identyfikator:** `MST_DEFAULT_ORCSHAMAN`.
-
-### Ork wodny {#waterorc}
-
-**Niemiecki:** Wasserork.
-
-**Identyfikator:** `WATERORC`.
 
 ### Ork-żołnierz {#mod_10023_orc_warrior_mt}
 
@@ -4264,11 +4314,11 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_10023_ORC_WARRIOR_MT`, `MOD_10024_ORC_WARRIOR_MT`, `MOD_10025_ORC_WARRIOR_MT`, `MOD_10026_ORC_WARRIOR_MT`, `MOD_10027_ORC_WARRIOR_MT`, `MOD_10028_ORC_WARRIOR_MT`, `MOD_10029_ORC_WARRIOR_MT`, `MOD_10030_ORC_WARRIOR_MT`, `MOD_10031_ORC_WARRIOR_MT`, `MOD_10035_ORC_WARRIOR_AW`, `MOD_10036_ORC_WARRIOR_AW`, `MOD_10054_ORC_WARRIOR_MT`, `MOD_10056_ORC_WARRIOR_MT`, `MOD_10057_ORC_WARRIOR_MT`, `ORKWARRIOR_BDTPATROULLIE`, `MST_DEFAULT_ORCWARRIOR`, `SCHIFFORK`.
 
-### Ork zwiadowca {#mod_10012_orc_scout_mt}
+### Orkowy pies {#mst_default_orcdog}
 
-**Niemiecki:** Ork Späher.
+**Niemiecki:** Orkhund.
 
-**Identyfikator:** `MOD_10012_ORC_SCOUT_MT`, `MOD_10013_ORC_SCOUT_MT`, `MOD_10037_ORC_SCOUT_AW`, `MOD_10038_ORC_SCOUT_AW`, `MOD_10052_ORC_SCOUT_MT`, `MOD_10053_ORC_SCOUT_MT`, `ORKSCOUT_BDTPATROULLIE_01`, `ORKSCOUT_BDTPATROULLIE_02`, `ORKSCOUT_BDTPATROULLIE_03`, `MST_DEFAULT_ORCSCOUT`, `ORCWARRIOR_HARAD`, `ORCSCOUT`, `ORCSCOUT_OSCHUST_01`, `ORCSCOUT_OSCHUST_02`, `ORCSCOUT_GAROND_01`, `ORCSCOUT_GAROND_02`, `ORCSCOUT_GAROND_03`, `ORCSCOUT_GAROND_04`, `ORCSCOUT_GAROND_05`, `ORCSCOUT_GAROND_06`, `ORCSCOUT_GAROND_07`, `ORCSCOUT_GAROND_08`, `ORCSCOUT_GAROND_09`, `ORCSCOUT_GAROND_10`, `ORCSCOUT_GAROND_11`, `ORCSCOUT_BANDITENANGRIFF`.
+**Identyfikator:** `MST_DEFAULT_ORCDOG`.
 
 ### Orlan {#mod_776_none_orlan_nw}
 
@@ -4281,12 +4331,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Oschust.
 
 **Identyfikator:** `MOD_7022_BDT_OSCHUST_MT`, `MOD_7175_BDT_OSCHUST_MT`.
-
-### Oszust {#mod_505_vlk_spielleiter_nw}
-
-**Niemiecki:** Spielleiter.
-
-**Identyfikator:** `MOD_505_VLK_SPIELLEITER_NW`, `MOD_506_VLK_SPIELLEITER_NW`, `MOD_507_VLK_SPIELLEITER_NW`, `MOD_508_VLK_SPIELLEITER_MT`, `MOD_509_VLK_SPIELLEITER_EIS`.
 
 ### Owca {#mst_default_sheep}
 
@@ -4349,7 +4393,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Niemiecki:** Schattenlord Urnol.
 
-**Identyfikator:** `SCHATTENLORD_877_URNOL`, `SCHATTENLORD_998_URNOL`, `SCHATTENLORD_999_URNOL`, `SCHATTENLORD_542_URNOL`.
+**Identyfikator:** `SCHATTENLORD_542_URNOL`, `SCHATTENLORD_877_URNOL`, `SCHATTENLORD_998_URNOL`, `SCHATTENLORD_999_URNOL`.
 
 ### Pan zamku {#zombie_burgherr}
 
@@ -4477,12 +4521,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_7573_OUT_BAECKER_REL`.
 
-### Pies orków {#mst_default_orcdog}
-
-**Niemiecki:** Orkhund.
-
-**Identyfikator:** `MST_DEFAULT_ORCDOG`.
-
 ### Pig {#mod_555_mil_pig_nw}
 
 **Niemiecki:** Pig.
@@ -4561,12 +4599,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_10048_ORC_POLOCH_MT`.
 
-### Półżywy {#mod_7681_ass_halbtoter_nw}
-
-**Niemiecki:** Halbtoter.
-
-**Identyfikator:** `MOD_7681_ASS_HALBTOTER_NW`.
-
 ### Pomniejszy szkielet {#lesser_skeleton}
 
 **Niemiecki:** Niederes Skelett.
@@ -4621,6 +4653,18 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `WASSERDRACHE_11003_MT`.
 
+### Pozer {#mod_7702_out_moechtegern_nw}
+
+**Niemiecki:** Möchtegern.
+
+**Identyfikator:** `MOD_7702_OUT_MOECHTEGERN_NW`.
+
+### Półżywy {#mod_7681_ass_halbtoter_nw}
+
+**Niemiecki:** Halbtoter.
+
+**Identyfikator:** `MOD_7681_ASS_HALBTOTER_NW`.
+
 ### Pradawny gigant {#gigantdervorzeit}
 
 **Niemiecki:** Gigant der Vorzeit.
@@ -4651,23 +4695,29 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_7783_OUT_SCHMUGGLER_NW`.
 
+### Przywoływacz demonów {#mod_7500_dmb_olof_mt}
+
+**Niemiecki:** Dämonenbeschwörer.
+
+**Identyfikator:** `MOD_7500_DMB_OLOF_MT`, `MOD_7501_DMB_NETUX_MT`, `GOBBO_EIS_BESCHWOERER`.
+
 ### Przywódca owiec {#hammel_ww}
 
 **Niemiecki:** Anführer der Schafe.
 
 **Identyfikator:** `HAMMEL_WW`.
 
+### Przywódca szkieletów {#skeleton_anfuehrer}
+
+**Niemiecki:** Skelett-Anführer.
+
+**Identyfikator:** `SKELETON_ANFUEHRER`.
+
 ### Przywódca wilków {#wolf_relendel}
 
 **Niemiecki:** Leitwolf.
 
 **Identyfikator:** `WOLF_RELENDEL`, `MONSTER_11060_LEITWOLF_TUG`.
-
-### Przywoływacz demonów {#mod_7500_dmb_olof_mt}
-
-**Niemiecki:** Dämonenbeschwörer.
-
-**Identyfikator:** `MOD_7500_DMB_OLOF_MT`, `MOD_7501_DMB_NETUX_MT`, `GOBBO_EIS_BESCHWOERER`.
 
 ### Przyzwana harpia {#summoned_harpie}
 
@@ -4681,7 +4731,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `GOBBO_MATRONE_SUMMONED`.
 
-### Przyzwany błotny golem {#summoned_swampgolem}
+### Przyzwany bagienny golem {#summoned_swampgolem}
 
 **Niemiecki:** Beschworener Sumpfgolem.
 
@@ -4705,7 +4755,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `SUMMONED_DEMON`, `DEMON_FAICE`.
 
-### Przyzwany goblin - wojownik {#summoned_gobbo_warrior}
+### Przyzwany gobliński wojownik {#summoned_gobbo_warrior}
 
 **Niemiecki:** Beschworenes Goblin - Krieger.
 
@@ -4741,7 +4791,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `SUMMONED_EISWOLF`.
 
-### Przyzwany nieumarły błotny wąż {#summoned_undeadswampshark}
+### Przyzwany nieumarły wąż błotny {#summoned_undeadswampshark}
 
 **Niemiecki:** Beschworener untoter Sumpfhai.
 
@@ -4777,7 +4827,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `SUMMONED_SKELETON`, `SKELETON_ALBERT_MT`, `SKELETON_ALBERT_OC`, `SKELETON_THORGE_MT`, `SKELETON_THORGE_TUG`.
 
-### Przyzwany szkielet goblina {#summoned_gobbo_skeleton}
+### Przyzwany szkielet-goblin {#summoned_gobbo_skeleton}
 
 **Niemiecki:** Beschworenes Goblin Skelett.
 
@@ -4801,6 +4851,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MST_DEFAULT_GIANT_DESERTRAT`.
 
+### Puszek {#mod_7013_hs_fluffy_rel}
+
+**Niemiecki:** Fluffy.
+
+**Identyfikator:** `MOD_7013_HS_FLUFFY_REL`.
+
 ### Pyrokar {#mod_551_kdf_pyrokar_nw}
 
 **Niemiecki:** Pyrokar.
@@ -4818,12 +4874,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 
 ## R {#litera-r}
-
-### Rączka {#mod_1173_stt_fingers_mt}
-
-**Niemiecki:** Fingers.
-
-**Identyfikator:** `MOD_1173_STT_FINGERS_MT`.
 
 ### Ramirez {#mod_746_none_ramirez_nw}
 
@@ -4891,6 +4941,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_1308_SLD_RATH_MT`.
 
+### Rączka {#mod_1173_stt_fingers_mt}
+
+**Niemiecki:** Fingers.
+
+**Identyfikator:** `MOD_1173_STT_FINGERS_MT`.
+
 ### Rega {#mod_104_bau_rega_nw}
 
 **Niemiecki:** Rega.
@@ -4939,12 +4995,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_4017_EIS_RICO_EIS`.
 
-### Riddler {#bau_989_riddler}
-
-**Niemiecki:** Riddler.
-
-**Identyfikator:** `BAU_989_RIDDLER`.
-
 ### Riordian {#mod_771_kdw_riordian_nw}
 
 **Niemiecki:** Riordian.
@@ -4974,6 +5024,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Rod.
 
 **Identyfikator:** `MOD_7533_SLD_ROD_OGY`, `MOD_795_SLD_ROD_MT`.
+
+### Rogaty troll {#hauertroll}
+
+**Niemiecki:** Hauertroll.
+
+**Identyfikator:** `HAUERTROLL`, `HAUERTROLL_XW_01`, `HAUERTROLL_XW_02`, `HAUERTROLL_XW_03`, `HAUERTROLL_XW_04`.
 
 ### Roka {#mod_1536_wkr_roka_nw}
 
@@ -5071,12 +5127,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_1942_RYAN_NW`.
 
-### Rycerz demona {#demonknight_01}
-
-**Niemiecki:** Dämonenritter.
-
-**Identyfikator:** `DEMONKNIGHT_01`, `DEMONKNIGHT_02`, `MOD_1935_DMR_DAEMONENRITTER_MT`, `MOD_1936_DMR_DAEMONENRITTER_MT`, `MOD_7051_DMR_DAEMONENRITTER_MT`, `MOD_7052_DMR_DAEMONENRITTER_MT`, `MOD_7053_DMR_DAEMONENRITTER_MT`, `MOD_7054_DMR_DAEMONENRITTER_MT`, `MOD_7055_DMR_DAEMONENRITTER_MT`, `MOD_7056_DMR_DAEMONENRITTER_MT`, `MOD_7057_DMR_DAEMONENRITTER_MT`, `MOD_7058_DMR_DAEMONENRITTER_MT`, `MOD_7059_DMR_DAEMONENRITTER_MT`, `MOD_7060_DMR_DAEMONENRITTER_MT`, `MOD_7061_DMR_DAEMONENRITTER_MT`, `MOD_7062_DMR_DAEMONENRITTER_MT`, `MOD_7063_DMR_DAEMONENRITTER_MT`, `MOD_7064_DMR_DAEMONENRITTER_MT`, `MOD_7065_DMR_DAEMONENRITTER_MT`, `MOD_7066_DMR_DAEMONENRITTER_MT`, `MOD_7399_DMR_DAEMONENRITTER_OM`, `MOD_7713_DMR_DAEMONENRITTER_MT`.
-
 ### Ryżowy Książę {#mod_2002_bau_ricelord_mt}
 
 **Niemiecki:** Reislord.
@@ -5134,7 +5184,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_1533_WKR_SALVADOR_NW`.
 
-### Samica {#alligator_aj_09}
+### Samica aligatora {#alligator_aj_09}
 
 **Niemiecki:** Muttertier.
 
@@ -5169,30 +5219,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Scatty.
 
 **Identyfikator:** `MOD_962_STT_SCATTY_MT`.
-
-### Schoeppe {#mod_7372_out_schoeppe_rel}
-
-**Niemiecki:** Schöppe.
-
-**Identyfikator:** `MOD_7372_OUT_SCHOEPPE_REL`, `MOD_7373_OUT_SCHOEPPE_REL`.
-
-### Ścierwojad {#mst_default_scavenger}
-
-**Niemiecki:** Scavenger.
-
-**Identyfikator:** `MST_DEFAULT_SCAVENGER`.
-
-### Ścierwojad wysiadujący jaja {#scavenger_breed}
-
-**Niemiecki:** brütender Scavenger.
-
-**Identyfikator:** `SCAVENGER_BREED`.
-
-### Sędzia {#mod_1034_vlk_richter_nw}
-
-**Niemiecki:** Richter.
-
-**Identyfikator:** `MOD_1034_VLK_RICHTER_NW`, `MOD_7371_OUT_RICHTER_REL`.
 
 ### Sekob {#mod_105_bau_sekob_nw}
 
@@ -5241,6 +5267,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Setta.
 
 **Identyfikator:** `MOD_7360_OUT_SETTA_WS`, `MOD_7361_OUT_SETTA_TUG`.
+
+### Sędzia {#mod_1034_vlk_richter_nw}
+
+**Niemiecki:** Richter.
+
+**Identyfikator:** `MOD_1034_VLK_RICHTER_NW`, `MOD_7371_OUT_RICHTER_REL`.
 
 ### Shakir {#mod_7104_ass_shakir_nw}
 
@@ -5314,6 +5346,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_1109_GRD_SCORPIO_MT`, `MOD_7600_GRD_SCORPIO_NW`.
 
+### Skrzat {#monster_11073_leprechaun_aw}
+
+**Niemiecki:** Leprechaun.
+
+**Identyfikator:** `MONSTER_11073_LEPRECHAUN_AW`, `MONSTER_11074_LEPRECHAUN_XW`.
+
 ### Skrzynia Deppenhansa {#truhe_deppenhans}
 
 **Niemiecki:** Deppenhans' Truhe.
@@ -5344,23 +5382,11 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `SCHATTENWOLF_MAGD`.
 
-### Śmierdzący pełzacz {#minecrawlerwarrior_undead}
-
-**Niemiecki:** stinkender Minecrawler.
-
-**Identyfikator:** `MINECRAWLERWARRIOR_UNDEAD`.
-
 ### Smoczy zębacz {#mst_default_dragonsnapper}
 
 **Niemiecki:** Drachensnapper.
 
 **Identyfikator:** `MST_DEFAULT_DRAGONSNAPPER`.
-
-### Smok {#dragon_11009_nw}
-
-**Niemiecki:** Dragon.
-
-**Identyfikator:** `DRAGON_11009_NW`.
 
 ### Smok {#wasserdrache_11054_dt}
 
@@ -5368,11 +5394,11 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `WASSERDRACHE_11054_DT`.
 
-### Smok błotny {#mst_default_dragon_swamp}
+### Smok błotny {#swampdragon}
 
 **Niemiecki:** Sumpfdrache.
 
-**Identyfikator:** `MST_DEFAULT_DRAGON_SWAMP`, `SWAMPDRAGON`.
+**Identyfikator:** `SWAMPDRAGON`.
 
 ### Smok-ożywieniec {#mst_default_dragon_undead}
 
@@ -5385,18 +5411,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Snaf.
 
 **Identyfikator:** `MOD_965_STT_SNAF_MT`.
-
-### Śniący {#mst_default_sleeper}
-
-**Niemiecki:** Schläfer.
-
-**Identyfikator:** `MST_DEFAULT_SLEEPER`.
-
-### Śnieżny duch {#schneegeist}
-
-**Niemiecki:** Schneegeist.
-
-**Identyfikator:** `SCHNEEGEIST`.
 
 ### Snorre {#kobold_11010_nw}
 
@@ -5440,19 +5454,13 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `UNDEADOWH`.
 
-### Stary człowiek z lasu {#mod_7529_out_altermann_rel}
-
-**Niemiecki:** Alter Mann des Waldes.
-
-**Identyfikator:** `MOD_7529_OUT_ALTERMANN_REL`.
-
 ### Stary kretoszczur {#molerat_relendel}
 
 **Niemiecki:** Alter Molerat.
 
 **Identyfikator:** `MOLERAT_RELENDEL`.
 
-### stary ranny cieniostwór {#shadowbeast_gornakosh}
+### Stary ranny cieniostwór {#shadowbeast_gornakosh}
 
 **Niemiecki:** alter verwundeter Schattenläufer.
 
@@ -5463,6 +5471,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Alter Scavenger.
 
 **Identyfikator:** `SCAVENGER_RELENDEL`.
+
+### Starzec z Lasu {#mod_7529_out_altermann_rel}
+
+**Niemiecki:** Alter Mann des Waldes.
+
+**Identyfikator:** `MOD_7529_OUT_ALTERMANN_REL`.
 
 ### Sterling {#mod_7507_bud_sterling_rel}
 
@@ -5482,17 +5496,17 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_7203_BK_STRASCHIDUO_NW`.
 
-### Strażnik {#mod_7727_out_wache_eis}
-
-**Niemiecki:** Wache.
-
-**Identyfikator:** `MOD_7727_OUT_WACHE_EIS`, `MOD_7731_OUT_WACHE_EIS`, `MOD_7732_OUT_WACHE_EIS`, `MOD_7014_HS_WACHE_REL`, `MOD_7583_OUT_WACHE_REL`, `MOD_7584_OUT_WACHE_REL`, `MOD_7620_OUT_WACHE_REL`, `MOD_7621_OUT_WACHE_REL`, `MOD_7544_OUT_WACHE_DT`, `MOD_7545_OUT_WACHE_DT`, `MOD_7546_OUT_WACHE_DT`, `MOD_7547_OUT_WACHE_DT`, `MOD_7548_OUT_WACHE_DT`, `MOD_7549_OUT_WACHE_DT`, `MOD_7550_OUT_WACHE_DT`, `MOD_7551_OUT_WACHE_DT`, `MOD_7552_OUT_WACHE_DT`, `MOD_7553_OUT_WACHE_DT`.
-
 ### Strażnik {#mod_1124_grd_gardist_mt}
 
 **Niemiecki:** Gardist.
 
 **Identyfikator:** `MOD_1124_GRD_GARDIST_MT`, `MOD_1125_GRD_GARDIST_MT`, `MOD_4078_GRD_GARDIST_MT`, `MOD_4079_GRD_GARDIST_MT`, `MOD_4080_GRD_GARDIST_MT`, `MOD_4081_GRD_GARDIST_MT`.
+
+### Strażnik {#mod_7727_out_wache_eis}
+
+**Niemiecki:** Wache.
+
+**Identyfikator:** `MOD_7727_OUT_WACHE_EIS`, `MOD_7731_OUT_WACHE_EIS`, `MOD_7732_OUT_WACHE_EIS`, `MOD_7014_HS_WACHE_REL`, `MOD_7583_OUT_WACHE_REL`, `MOD_7584_OUT_WACHE_REL`, `MOD_7620_OUT_WACHE_REL`, `MOD_7621_OUT_WACHE_REL`, `MOD_7544_OUT_WACHE_DT`, `MOD_7545_OUT_WACHE_DT`, `MOD_7546_OUT_WACHE_DT`, `MOD_7547_OUT_WACHE_DT`, `MOD_7548_OUT_WACHE_DT`, `MOD_7549_OUT_WACHE_DT`, `MOD_7550_OUT_WACHE_DT`, `MOD_7551_OUT_WACHE_DT`, `MOD_7552_OUT_WACHE_DT`, `MOD_7553_OUT_WACHE_DT`.
 
 ### Strażnik {#mod_1943_waechter_01_nw}
 
@@ -5572,18 +5586,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_1956_VMK_STRUK_MT`, `MOD_1961_VMK_STRUK_TUG`.
 
-### Świątynny pełzacz {#otminecrawler}
-
-**Niemiecki:** Tempel Minecrawler.
-
-**Identyfikator:** `OTMINECRAWLER`.
-
-### Świstak {#mod_1161_stt_whistler_mt}
-
-**Niemiecki:** Whistler.
-
-**Identyfikator:** `MOD_1161_STT_WHISTLER_MT`, `MOD_1927_STT_WHISTLER_NW`.
-
 ### Sygnałowe ognisko {#mod_7387_signalfeuer_aw}
 
 **Niemiecki:** Signalfeuer.
@@ -5614,23 +5616,11 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `FELDARBEITERSKELETT_AKIL`, `FELDARBEITERSKELETT_BENGAR`, `MST_DEFAULT_SKELETON`.
 
-### Szkielet-cieniostwór {#mst_default_shadowbeast_skeleton}
-
-**Niemiecki:** Schattenläuferskelett.
-
-**Identyfikator:** `MST_DEFAULT_SHADOWBEAST_SKELETON`.
-
 ### Szkielet dinozaura {#mst_default_razorskelett}
 
 **Niemiecki:** Dino-Skelett.
 
 **Identyfikator:** `MST_DEFAULT_RAZORSKELETT`.
-
-### Szkielet goblina {#mst_default_gobbo_skeleton}
-
-**Niemiecki:** Goblin-Skelett.
-
-**Identyfikator:** `MST_DEFAULT_GOBBO_SKELETON`.
 
 ### Szkielet koszmaru {#nightmare_skeleton}
 
@@ -5638,23 +5628,83 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `NIGHTMARE_SKELETON`.
 
+### Szkielet-cieniostwór {#mst_default_shadowbeast_skeleton}
+
+**Niemiecki:** Schattenläuferskelett.
+
+**Identyfikator:** `MST_DEFAULT_SHADOWBEAST_SKELETON`.
+
+### Szkielet-goblin {#mst_default_gobbo_skeleton}
+
+**Niemiecki:** Goblin-Skelett.
+
+**Identyfikator:** `MST_DEFAULT_GOBBO_SKELETON`.
+
 ### Szkielet-mag {#mst_default_skeleton_mage}
 
 **Niemiecki:** Skelettmagier.
 
 **Identyfikator:** `MST_DEFAULT_SKELETON_MAGE`.
 
-### Szkielet - robotnik {#monster_11076_skelett_mt}
+### Szkielet-robotnik {#monster_11076_skelett_mt}
 
 **Niemiecki:** Skelett - Arbeiter.
 
 **Identyfikator:** `MONSTER_11076_SKELETT_MT`, `MONSTER_11077_SKELETT_MT`, `MONSTER_11078_SKELETT_MT`.
 
-### Szkielet Xardasa - robotnik {#monster_11055_skelett_ot}
+### Szkielet-robotnik Xardasa {#monster_11055_skelett_ot}
 
 **Niemiecki:** Xardas' Skelett - Arbeiter.
 
 **Identyfikator:** `MONSTER_11055_SKELETT_OT`, `MONSTER_11056_SKELETT_OT`.
+
+### Szkielet-wojownik {#skeletonwarrior}
+
+**Niemiecki:** Skelettkrieger.
+
+**Identyfikator:** `SKELETONWARRIOR`, `SKELETONWARRIOR_WEG`, `SKELETON_HALFMAR`, `SKELETON_COSTA`.
+
+### Ścierwojad {#mst_default_scavenger}
+
+**Niemiecki:** Scavenger.
+
+**Identyfikator:** `MST_DEFAULT_SCAVENGER`.
+
+### Ścierwojad wysiadujący jaja {#scavenger_breed}
+
+**Niemiecki:** brütender Scavenger.
+
+**Identyfikator:** `SCAVENGER_BREED`.
+
+### Śmierdzący pełzacz {#minecrawlerwarrior_undead}
+
+**Niemiecki:** stinkender Minecrawler.
+
+**Identyfikator:** `MINECRAWLERWARRIOR_UNDEAD`.
+
+### Śniący {#mst_default_sleeper}
+
+**Niemiecki:** Schläfer.
+
+**Identyfikator:** `MST_DEFAULT_SLEEPER`.
+
+### Śnieżny duch {#schneegeist}
+
+**Niemiecki:** Schneegeist.
+
+**Identyfikator:** `SCHNEEGEIST`.
+
+### Świątynny pełzacz {#otminecrawler}
+
+**Niemiecki:** Tempel Minecrawler.
+
+**Identyfikator:** `OTMINECRAWLER`.
+
+### Świstak {#mod_1161_stt_whistler_mt}
+
+**Niemiecki:** Whistler.
+
+**Identyfikator:** `MOD_1161_STT_WHISTLER_MT`, `MOD_1927_STT_WHISTLER_NW`.
 
 
 ## T {#litera-t}
@@ -5701,12 +5751,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_7451_RIT_TENGRON_IR`, `MOD_981_RIT_TENGRON_NW`.
 
-### The Flail {#pir_1391_addon_inextremo_theflail}
-
-**Niemiecki:** The Flail.
-
-**Identyfikator:** `PIR_1391_ADDON_INEXTREMO_THEFLAIL`.
-
 ### Thekla {#mod_799_bau_thekla_nw}
 
 **Niemiecki:** Thekla.
@@ -5730,12 +5774,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Thofeistos.
 
 **Identyfikator:** `MOD_7220_SLD_THOFEISTOS_MT`.
-
-### Thomas the forger {#pir_1392_addon_inextremo_thomastheforger}
-
-**Niemiecki:** Thomas the forger.
-
-**Identyfikator:** `PIR_1392_ADDON_INEXTREMO_THOMASTHEFORGER`.
 
 ### Thorben {#mod_536_none_thorben_nw}
 
@@ -5809,6 +5847,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_7352_OUT_TRADOR_TUG`.
 
+### Tragarz {#mod_7706_out_pendler_rel}
+
+**Niemiecki:** Pendler.
+
+**Identyfikator:** `MOD_7706_OUT_PENDLER_REL`, `MOD_7707_OUT_PENDLER_REL`.
+
 ### Trent {#mod_7528_rit_trent_mt}
 
 **Niemiecki:** Trent.
@@ -5832,12 +5876,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Troll.
 
 **Identyfikator:** `MST_DEFAULT_TROLL`.
-
-### Troll górniczy {#hauertroll}
-
-**Niemiecki:** Hauertroll.
-
-**Identyfikator:** `HAUERTROLL`, `HAUERTROLL_XW_01`, `HAUERTROLL_XW_02`, `HAUERTROLL_XW_03`, `HAUERTROLL_XW_04`.
 
 ### Troll jaskiniowy {#troll_s}
 
@@ -5896,12 +5934,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_7712_OUT_GELEHRTER_REL`.
 
-### Udawacz {#mod_7702_out_moechtegern_nw}
-
-**Niemiecki:** Möchtegern.
-
-**Identyfikator:** `MOD_7702_OUT_MOECHTEGERN_NW`.
-
 ### Ulf {#mod_753_nov_ulf_nw}
 
 **Niemiecki:** Ulf.
@@ -5919,12 +5951,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Ulthar.
 
 **Identyfikator:** `MOD_553_KDF_ULTHAR_NW`, `MOD_6009_KDF_ULTHAR_GDG`.
-
-### Unicorn {#pir_1393_addon_inextremo_unicorn}
-
-**Niemiecki:** Unicorn.
-
-**Identyfikator:** `PIR_1393_ADDON_INEXTREMO_UNICORN`.
 
 ### Uparta roślina {#alraune_sumpfis}
 
@@ -6118,6 +6144,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_7714_BUD_VIPER_OM`.
 
+### Wąż błotny {#mst_default_swampshark}
+
+**Niemiecki:** Sumpfhai.
+
+**Identyfikator:** `MST_DEFAULT_SWAMPSHARK`, `SUMPFHAI_11023_AW`.
+
 ### Wendel {#mod_7480_out_wendel_rel}
 
 **Niemiecki:** Wendel.
@@ -6130,13 +6162,13 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_7565_HEX_HEXE_EIS`.
 
-### Wielki pies orków {#orcdog_big}
+### Wielki orkowy pies {#orcdog_big}
 
 **Niemiecki:** Großer Orkhund.
 
 **Identyfikator:** `ORCDOG_BIG`.
 
-### Wielki zły wilk {#wolf_rotkaeppchen}
+### Wielki Zły Wilk {#wolf_rotkaeppchen}
 
 **Niemiecki:** Großer böser Wolf.
 
@@ -6202,12 +6234,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `WASSERSNAPPER`, `WASSERSNAPPER_JOE_01`, `WASSERSNAPPER_JOE_02`, `WASSERSNAPPER_JOE_03`.
 
-### Wódz Hordy {#orcshaman_sit_canyonlibrarykey}
-
-**Niemiecki:** Anführer der Horde.
-
-**Identyfikator:** `ORCSHAMAN_SIT_CANYONLIBRARYKEY`.
-
 ### Wojownik asasynów {#mod_7101_ass_krieger_nw}
 
 **Niemiecki:** Assassinenkrieger.
@@ -6220,23 +6246,23 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MST_SKELETON_LORD`.
 
-### Wojownik Krwawego Kultu {#mod_4092_blutkultkrieger_nw}
-
-**Niemiecki:** Blutkultkrieger.
-
-**Identyfikator:** `MOD_4092_BLUTKULTKRIEGER_NW`, `MOD_4093_BLUTKULTKRIEGER_NW`, `MOD_4094_BLUTKULTKRIEGER_NW`, `MOD_4095_BLUTKULTKRIEGER_NW`, `MOD_4096_BLUTKULTKRIEGER_NW`.
-
-### Wojownik Krwawego Kultu {#mod_7244_blutkultkrieger_nw}
+### Wojownik Kultu Krwi {#mod_7244_blutkultkrieger_nw}
 
 **Niemiecki:** Blutkult Krieger.
 
 **Identyfikator:** `MOD_7244_BLUTKULTKRIEGER_NW`, `MOD_7525_BLUTKULTKRIEGER_NW`.
 
-### Wojownik Krwawego Kultu {#mod_7805_blutkultkrieger_mt}
+### Wojownik Kultu Krwi {#mod_7805_blutkultkrieger_mt}
 
 **Niemiecki:** Blutkult-Krieger.
 
 **Identyfikator:** `MOD_7805_BLUTKULTKRIEGER_MT`.
+
+### Wojownik Kultu Krwi {#mod_4092_blutkultkrieger_nw}
+
+**Niemiecki:** Blutkultkrieger.
+
+**Identyfikator:** `MOD_4092_BLUTKULTKRIEGER_NW`, `MOD_4093_BLUTKULTKRIEGER_NW`, `MOD_4094_BLUTKULTKRIEGER_NW`, `MOD_4095_BLUTKULTKRIEGER_NW`, `MOD_4096_BLUTKULTKRIEGER_NW`.
 
 ### Wojownik przemian {#mod_7595_out_verwandlungskrieger_tug}
 
@@ -6244,17 +6270,17 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_7595_OUT_VERWANDLUNGSKRIEGER_TUG`.
 
-### Wojownik szkieletów {#skeletonwarrior}
-
-**Niemiecki:** Skelettkrieger.
-
-**Identyfikator:** `SKELETONWARRIOR`, `SKELETONWARRIOR_WEG`, `SKELETON_HALFMAR`, `SKELETON_COSTA`.
-
 ### Woron {#mod_7521_jg_woron_jl}
 
 **Niemiecki:** Woron.
 
 **Identyfikator:** `MOD_7521_JG_WORON_JL`.
+
+### Wódz Hordy {#orcshaman_sit_canyonlibrarykey}
+
+**Niemiecki:** Anführer der Horde.
+
+**Identyfikator:** `ORCSHAMAN_SIT_CANYONLIBRARYKEY`.
 
 ### Wrzód {#mod_7697_stt_mud_rel}
 
@@ -6274,17 +6300,11 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_7436_JG_WULFGAR_MT`, `MOD_756_MIL_WULFGAR_NW`.
 
-### Wyjący bagienny stwór {#swampgolem_100001_mt}
+### Wyjący Człowiek z Bagien {#swampgolem_100001_mt}
 
 **Niemiecki:** Heulender Sumpfmensch.
 
 **Identyfikator:** `SWAMPGOLEM_100001_MT`.
-
-### Wyjątkowy mag szkieletów {#skeletonmage_riddler}
-
-**Niemiecki:** Besonderer Skelettmagier.
-
-**Identyfikator:** `SKELETONMAGE_RIDDLER`.
 
 ### Wyniszczony bezduszny {#zombie_sp_01}
 
@@ -6358,12 +6378,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_7111_ASS_YASIN_NW`.
 
-### Yellow Pfeiffer {#pir_1394_addon_inextremo_yellowpfeiffer}
-
-**Niemiecki:** Yellow Pfeiffer.
-
-**Identyfikator:** `PIR_1394_ADDON_INEXTREMO_YELLOWPFEIFFER`.
-
 ### Yussuf {#mod_7113_ass_yussuf_nw}
 
 **Niemiecki:** Yussuf.
@@ -6391,18 +6405,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_7647_OUT_STREWAK_EIS`.
 
-### Zębacz {#mst_default_snapper}
-
-**Niemiecki:** Snapper.
-
-**Identyfikator:** `MST_DEFAULT_SNAPPER`.
-
-### Zębacz transportowy {#monster_11071_transportsnapper_rel}
-
-**Niemiecki:** Transportsnapper.
-
-**Identyfikator:** `MONSTER_11071_TRANSPORTSNAPPER_REL`, `MONSTER_11072_TRANSPORTSNAPPER_REL`.
-
 ### Zeki {#mod_7102_ass_zeki_nw}
 
 **Niemiecki:** Zeki.
@@ -6415,11 +6417,17 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_7433_JG_ZELAR_MT`.
 
-### Żelazny golem {#eisengolem}
+### Zębacz {#mst_default_snapper}
 
-**Niemiecki:** Eisengolem.
+**Niemiecki:** Snapper.
 
-**Identyfikator:** `EISENGOLEM`.
+**Identyfikator:** `MST_DEFAULT_SNAPPER`.
+
+### Zębacz juczny {#monster_11071_transportsnapper_rel}
+
+**Niemiecki:** Transportsnapper.
+
+**Identyfikator:** `MONSTER_11071_TRANSPORTSNAPPER_REL`, `MONSTER_11072_TRANSPORTSNAPPER_REL`.
 
 ### Ziemny gigant {#mst_default_erdgigant}
 
@@ -6469,11 +6477,23 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `B_SETVISUAL_ZOM`, `ZOMBIE_GRISELDA_01`, `ZOMBIE_GRISELDA_02`.
 
-### Żona karmy dla psów {#mod_7271_out_hffrau_rel}
+### Zuris {#mod_757_none_zuris_nw}
 
-**Niemiecki:** Frau des Hundefutters.
+**Niemiecki:** Zuris.
 
-**Identyfikator:** `MOD_7271_OUT_HFFRAU_REL`.
+**Identyfikator:** `MOD_757_NONE_ZURIS_NW`.
+
+### Żelazny golem {#eisengolem}
+
+**Niemiecki:** Eisengolem.
+
+**Identyfikator:** `EISENGOLEM`.
+
+### Żmij {#lindwurm}
+
+**Niemiecki:** Lindwurm.
+
+**Identyfikator:** `LINDWURM`.
 
 ### Żona piekarza {#mod_7575_out_baeckerfrau_rel}
 
@@ -6487,14 +6507,14 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_7580_OUT_BRAUERFRAU_REL`.
 
-### Zuris {#mod_757_none_zuris_nw}
+### Żona Psiego Żera {#mod_7271_out_hffrau_rel}
 
-**Niemiecki:** Zuris.
+**Niemiecki:** Frau des Hundefutters.
 
-**Identyfikator:** `MOD_757_NONE_ZURIS_NW`.
+**Identyfikator:** `MOD_7271_OUT_HFFRAU_REL`.
 
-### Zwolennik króla {#mod_7699_kgd_typ_nw}
+### Żółty Pfeiffer {#pir_1394_addon_inextremo_yellowpfeiffer}
 
-**Niemiecki:** Königstreuer.
+**Niemiecki:** Yellow Pfeiffer.
 
-**Identyfikator:** `MOD_7699_KGD_TYP_NW`.
+**Identyfikator:** `PIR_1394_ADDON_INEXTREMO_YELLOWPFEIFFER`.

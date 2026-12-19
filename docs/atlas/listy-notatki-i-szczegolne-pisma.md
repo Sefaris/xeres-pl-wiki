@@ -10,10 +10,10 @@ Galeria przechowuje 51 stron listów i notatek. Są to pisma z gry, więc zrzuty
 
 - **1–6:** dar Adanosa, Stara Kopalnia, Stary Obóz i początek przygody.
 - **7–14:** asasyni w Khorinis, cztery kartki z pytaniami Mahamada oraz trzy części zagadki trzeciego krwawego kielicha.
-- **15–18:** wątek Canthara — notatki przy zbirze, od Moe i z namiotu, gdzie więziono Valentina.
-- **19–26:** Gelato — zombie spod jeziora, list na strzale, pismo Serry, notatka przy zwłokach, trzy fragmenty Strewaka i list Ciria do Richarda.
-- **27–29:** trzy notatki jaszczurów z Jarkendaru.
-- **30–35:** pytania o Khoratę, rachunek kata od Hansa, list i notatka zombie przy dręczycielach dusz, ulotka Mattea i notatka Wilfrieda.
+- **15–18:** wątek Canthara — notatki przy zbirze, od Moe i z namiotu, gdzie więziono Valentino.
+- **19–26:** Gelato — zombie spod jeziora, list na strzale, pismo Serry, notatka przy zwłokach, trzy fragmenty Strewaka i list Cirio do Richarda.
+- **27–29:** trzy notatki jaszczuroludzi z Jarkendaru.
+- **30–35:** pytania o Khoratę, rachunek kata od Hansa, list i notatka zombie przy dręczycielach dusz, ulotka Matteo i notatka Wilfrieda.
 - **36–40:** Snorre, Urs, wskazówki osłabienia dworu, list Sentenzy i notatka włóczęgi związana z sygnetem Lorda Hagena.
 - **41–44:** Tugettso — Genn, golem, Soeren i sługa Pitunii.
 - **45–49:** notatka Dragomira, kartka ze skrzyni z szatą maga, pożółkła notatka w dawnej części magów Starego Obozu, pismo ze starej wieży Xardasa, notatka z regału i objaśnienie ściany zagadek.

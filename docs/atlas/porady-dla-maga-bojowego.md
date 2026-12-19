@@ -18,11 +18,11 @@ Jeżeli przeciwnik przewraca się przy około połowie zdrowia, poczekaj, aż ws
 
 ## Poprawki do zadań {#poprawki}
 
-**Karras i nieumarłe błotne węże:** podczas rytuału upuść magiczny kamień obok zabitego nieumarłego błotnego węża i podnieś go. Powtórz co najmniej 10 razy, niezależnie od tego, kto zabił potwora. Autor zrobił to 13 razy i otrzymał runę silnego nieumarłego błotnego węża, przydatnego przeciw widmowym harpiom.
+**Karras i nieumarłe węże błotne:** podczas rytuału upuść magiczny kamień obok zabitego nieumarłego węża błotnego i podnieś go. Powtórz co najmniej 10 razy, niezależnie od tego, kto zabił potwora. Autor zrobił to 13 razy i otrzymał runę silnego nieumarłego węża błotnego, przydatnego przeciw widmowym harpiom.
 
-**Starzec z lasu:** wcześniejsza lista rozmówców z Sonorem jest błędna. Sonor został oddelegowany do Onara w zamian za Hocka i nie ma potrzebnej kwestii. Porozmawiaj kolejno z **Zelarem, Baldurem, Torganem, Dragomirem i Nandorem**. Starzec pojawi się przy Vincencie nad dużym jeziorem Relendel.
+**Starzec z Lasu:** wcześniejsza lista rozmówców z Sonorem jest błędna. Sonor został oddelegowany do Onara w zamian za Hocka i nie ma potrzebnej kwestii. Porozmawiaj kolejno z **Zelarem, Baldurem, Torganem, Dragomirem i Nandorem**. Starzec pojawi się przy Vincencie nad dużym jeziorem Relendel.
 
-**Ojciec nędzarza i skarb:** po wskazówce nędzarza od razu odwiedź ojca, najlepiej z jabłkiem. Nakarm go i uzyskaj dalszą informację, a potem bez wykonywania innych zadań idź do jeziora. Dopiero ta rozmowa tworzy worek skarbu na dnie przy wodospadzie. Zanurkuj, przepłyń nad workiem i otwórz go w ekwipunku.
+W zadaniu [Ojciec nędzarza](/solucja/rozdzial-5/zadania-poboczne#ojciec-nedzarza) odwiedź starego pirata, zanim odkupisz fragment runy od Menela. Przynieś mu chleb, kiełbasę, gulasz, wino, ser i jabłko. Dopiero po oddaniu jedzenia na dnie jeziora pod wodospadem pojawi się skarb. Podnieś go i otwórz w ekwipunku.
 
 **Gęsta atmosfera u Ditmara:** zakończ przed rozpoczęciem niepokojów w Khoracie u Augusta. Gdy Anselm ucieknie, potrzebne rozmowy stają się niedostępne, a jego żona może stale chodzić za bohaterem.
 
@@ -36,13 +36,13 @@ Jeżeli przeciwnik przewraca się przy około połowie zdrowia, poczekaj, aż ws
 
 Zlecenia kupców od rozdziału II są losowe i powtarzalne. Nie musisz zbierać wszystkiego naraz. Zmarli Ignaz i Lutero nie odbiorą zamówień. Dla Lobarta potrzebna jest motyka, a w zadaniu na kosę konkretnie `itmw_sense_02`. Autor nie odnalazł miejsca jej zwykłego zdobycia. Pełniejsze omówienie i zrzuty są w [zadaniach tablicy](/atlas/zadania-z-tablicy-ogloszen/).
 
-Pełne wytwarzanie strzał dostępne jest u Bospera jako jego uczeń; Wolf uczy najemnika tylko strzał żelaznych i z rudy. Ignaz do tworzenia zwoju wymaga oprócz składników odpowiedniej runy. Autor nie znalazł sprzedawcy wszystkich tych run, więc jego możliwości ograniczały znalezione egzemplarze.
+Jako uczeń Bospera możesz poznać wszystkie etapy wytwarzania strzał. Wilk na farmie Onara uczy najemników strugania strzał i kucia grotów. Według autora dodatku szkolenie u Wilka obejmuje tylko strzały żelazne i strzały z rudy. Ignaz do tworzenia zwoju wymaga oprócz składników odpowiedniej runy. Autor nie znalazł sprzedawcy wszystkich tych run, więc jego możliwości ograniczały znalezione egzemplarze.
 
 Uwagi o handlowaniu gałęziami przez Broma, większych zapasach Sagitty, nowych handlarzach narzędzi, mięsa czy alchemii i sprzedaży papieru przez Erola są **propozycjami autora**, a nie opisem istniejących sklepów.
 
 ## Błędy i obejścia {#bledy}
 
-- Przy karmieniu błotnych węży można przypadkiem zabić już utworzoną samicę podczas zbierania mięsa. Przywołanie `swampshark_fuetterung_02_03` nie naprawiło w pełni próby autora: samice, także silne, ginęły za mostem koło dawnego stanowiska Miguela. Nie traktuj przywoływania jako pewnej naprawy.
+- Przy karmieniu węży błotnych można przypadkiem zabić już utworzoną samicę podczas zbierania mięsa. Przywołanie `swampshark_fuetterung_02_03` nie naprawiło w pełni próby autora: samice, także silne, ginęły za mostem koło dawnego stanowiska Miguela. Nie traktuj przywoływania jako pewnej naprawy.
 - Skrzyni przy wraku na Trimedronie nie udało się otworzyć. W starszej małej modyfikacji klucz był pod roślinami w zagłębieniu, gdzie teraz są srebrny troll i srebrny ork.
 - Po zgłoszeniu śmierci Furta, dniu odpoczynku i teleportacji Alberta do innej części Tugettso trzeba przy cokole rozsypać magiczne nasiona i użyć kamienia ładującego. Autor zgłasza, że etap nie zawsze działa poprawnie.
 - Błędy geometrii mogą powodować awarie koło obozu myśliwych i w drodze do miasta Tugettso, przy kopule wiedźmy w rozdziale III oraz za bramą Twierdzy Beliara.
@@ -55,7 +55,7 @@ Uwagi o handlowaniu gałęziami przez Broma, większych zapasach Sagitty, nowych
 
 ## Eksploracja i otwarte uwagi {#eksploracja}
 
-Za bimbrownią Vina są dwie jaskinie kryształowe, pełzacze, kryształowy golem, liczne pająki z królową i około 100 starych borowików. Niżej jest piec z ruchomym tyglem, a przy wyjściu nad morze brązowy golem i wrak bez łupu. Propozycja powiązania pełzaczy z brakującymi żuwaczkami w Patherionie jest pomysłem autora. Tak samo przypuszczenie o wspólnym wątku goblinów z płaskowyżu, Tugettso i Gelato nie stanowi potwierdzonego zadania.
+Za bimbrownią Vino są dwie jaskinie kryształowe, pełzacze, kryształowy golem, liczne pająki z królową i około 100 starych borowików. Niżej jest piec z ruchomym tyglem, a przy wyjściu nad morze brązowy golem i wrak bez łupu. Propozycja powiązania pełzaczy z brakującymi żuwaczkami w Patherionie jest pomysłem autora. Tak samo przypuszczenie o wspólnym wątku goblinów z płaskowyżu, Tugettso i Gelato nie stanowi potwierdzonego zadania.
 
 W ratuszu Khoraty górny przełącznik otwiera piwnicę win, a ukryta płyta prowadzi do biblioteki. Autor nie znalazł tam szczególnych nagród, podobnie jak w wysoko położonej części sądu. Dodatkowe książki, przepisy i zadanie ze skrzynią to jego sugestie.
 

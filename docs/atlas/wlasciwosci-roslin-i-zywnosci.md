@@ -18,14 +18,14 @@ Wartości zapisane w dodatku New Visitora. Odzyskiwanie życia i many odróżnia
 | Chleb | +10 | — | — | — |
 | Mięso kopacza | +15 | +1 za 100 sztuk | — | — |
 | Specjalne piwo Coragona | +3 | +1 | — | — |
-| Parujący gulasz | — | — | — | +1 |
+| Gulasz | — | — | — | +1 |
 | Smoczy korzeń | — | — | — | +1 |
 | Ciemne piwo | +3 | +1 | — | — |
 | Ciemny grzyb | +5 | +1 za 100 sztuk | — | — |
-| Grog prawdziwego marynarza | +1 | — | — | — |
+| Grog | +1 | — | — | — |
 | Gulasz | +20 | — | — | — |
 | Jabłko Eriki | — | — | — | +2 |
-| Burak | +2 | — | — | — |
+| Rzepa | +2 | — | — | — |
 | Rdest polny | +5 | — | — | — |
 | Ognista pokrzywa | — | +10 | — | — |
 | Ogniste ziele | — | +15 | — | — |
@@ -37,7 +37,7 @@ Wartości zapisane w dodatku New Visitora. Odzyskiwanie życia i many odróżnia
 | Potrawka z chrząszcza | +25 | — | — | — |
 | Muchomor | +30 | — | — | — |
 | Smażone mięso | +12 | — | — | — |
-| Żółty Scherling | +20 | — | — | — |
+| Zasłonak żółtozłoty | +20 | — | — | — |
 | Peklowana jagnięcina | +12 | — | — | — |
 | Goblinie jagody | — | — | +1 | — |
 | Pąk leczniczy | 20% | — | — | — |
@@ -86,7 +86,7 @@ Wartości zapisane w dodatku New Visitora. Odzyskiwanie życia i many odróżnia
 
 Jabłka dają +1 siły po zjedzeniu 25 sztuk; ciemne grzyby i mięso kopacza po 100 sztuk dają +1 many. Informacje o gotowaniu i premiach z gotowych dań opisuje [zupa grzybowa i potrawka z chrząszcza](/atlas/zupa-grzybowa-i-potrawka-z-chrzaszcza/).
 
-Mięso ścierwojada, który nie wykluł się z jaja, ma znaczenie zadaniowe. Fungo, Menduluskraut, Mithrida, Piante, Ponzola i Venena są roślinami z zadań w Tugettso. Słonowodny pęd wiąże się z zadaniem Sagitty na Irdorath. Chwasty pochodzą z farmy Lobarta.
+Mięso niewyklutego ścierwojada, ma znaczenie zadaniowe. Fungo, Menduluskraut, Mithrida, Piante, Ponzola i Venena są roślinami z zadań w Tugettso. Słonowodny pęd wiąże się z zadaniem Sagitty na Irdorath. Chwasty pochodzą z farmy Lobarta.
 
 Przy szponie harpii i zielu Herkulesa autor zapisał brak działania. Działania księżycowego oka i bagiennych jagód nie ustalił. Jabłko many, Purpurowy Księżyc, słona woda, bagienne ziele i magiczna woda występują bez liczbowych danych. Takie zapisy nie oznaczają, że przedmiot nie ma żadnego zastosowania.
 

@@ -17,14 +17,14 @@ slug: /atlas/miejsca-znalezienia-run/
 | Przełęcz w Górniczej Dolinie | Beczka |
 | Przełęcz w Khorinis | Stary wóz |
 | Słoneczny Krąg | Ołtarz koło środkowego kamienia |
-| Magowie Przemiany / ruiny klasztoru | Po prawej na stercie rzeczy, przy skrzyniach |
+| Druidzi / ruiny klasztoru | Po prawej na stercie rzeczy, przy skrzyniach |
 | Nowy Obóz | Thofeistos |
 | Stary Obóz | Fisk |
 | Obóz bandytów | Za stertą skrzyń przy posągu Beliara |
 | Przełęcz w Relendel | Po lewej na rupieciach |
 | Bagna Relendel | Ruina z ogniskiem, w rogu |
 | Duże jezioro Relendel | Na kamieniu przy brzegu koło namiotu Vincenta |
-| Górska Forteca | Na samej górze |
+| Górska Twierdza | Na samej górze |
 | Leśny Obóz | Za stosem drewna przed wejściem do jaskini |
 | Khorata | Daniel na rynku |
 | Rabusie w Relendel | Na ziemi za namiotem |

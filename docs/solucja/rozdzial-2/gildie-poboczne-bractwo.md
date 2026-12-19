@@ -1,78 +1,82 @@
 ---
 title: "Bractwo — rozdział 2"
-description: "Dołączenie do Bractwa, nieumarłe błotne węże oraz zadania guru i świątynnego strażnika w Powrocie Xeresa."
+description: "Dołączenie do Bractwa, nieumarłe węże błotne oraz zadania guru i świątynnego strażnika w Powrocie Xeresa."
 slug: /solucja/rozdzial-2/bractwo
 ---
-
-Solucja obejmuje strony 109–114 głównego niemieckiego PDF. Nazwy porównano z polskimi skryptami.
 
 ## Dołączenie do Bractwa {#dolaczenie-do-bractwa}
 
 <!-- source: main-pdf p.109–111; topic: TOPIC_MOD_SEKTE_AUFNAHME -->
 
-Wątek Lestera zaczyna się w rozdziale 1, ale można go zakończyć dopiero w rozdziale 2. W Obozie Bractwa powiedz Baal Namibowi, że chcesz dołączyć. Wyznawca Beliara powinien po tej rozmowie odwiedzić Karrasa, aby odebrać dodatkowe zadanie ładowania kamienia.
+Wątek Lestera zaczyna się w rozdziale 1, ale można go zakończyć dopiero w rozdziale 2. W Obozie na Bagnie powiedz Baalowi Namibowi, że chcesz dołączyć. Wyznawca Beliara powinien po tej rozmowie odwiedzić Karrasa, aby odebrać dodatkowe zadanie ładowania kamienia.
 
-Namib skieruje cię do Lestera, który miał dostarczyć paczkę Constantinowi, lecz zajmuje się testowaniem ziela. Lester nadal siedzi w jaskini kilka kroków od ogniska Cavalorna, koło wieży Xardasa. Zabierz paczkę i zanieś Constantinowi. Lester ma jednak długi. Są trzy wyjścia:
+Namib skieruje cię do Lestera, który miał dostarczyć paczkę Constantino, lecz zajmuje się testowaniem ziela. Lester nadal siedzi w jaskini kilka kroków od ogniska Cavalorna, koło wieży Xardasa. Zabierz paczkę i zanieś Constantino. Lester ma jednak długi. Są trzy wyjścia:
 
 - **Zapłacić 3500 złota** i otrzymać magiczną wodę dla Lestera.
-- **Odpracować dług.** Constantino chce wyprodukować nową partię magicznej wody. Wypytaj go o składniki; większość znajdziesz u handlarzy lub w lesie. Słoną wodę da Farim w drewnianej chacie na drodze z portu ku statkowi paladynów. Następnie roznieś dostawy do czterech tawern: w dolnym mieście, u Kardifa w porcie, u Orlana w Martwej Harpii na trasie ku klasztorowi i u Thekli na farmie Onara. Wróć do Constantina po wodę.
-- **Odmówić i ukraść wodę** ze skrzyni Constantina, w której znajduje się jedna sztuka.
+- **Odpracować dług.** Constantino chce wyprodukować nową partię magicznej wody. Przynieś mu **5 ognistych pokrzyw, 5 roślin leczniczych, 3 niebieskie bzy, 1 rdest polny, 10 butelek wody i 2 butelki słonej wody**. Słoną wodę da Farim w drewnianej chacie na drodze z portu ku statkowi paladynów. Następnie roznieś dostawy do czterech tawern: w Dolnym Mieście, u Kardifa w porcie, u Orlana w Gospodzie Pod Martwą Harpią na trasie ku klasztorowi i u Thekli na farmie Onara. Wróć do Constantino po wodę.
+- **Odmówić i ukraść wodę** ze skrzyni Constantino, w której znajduje się jedna sztuka.
 
 Dostarcz wodę Lesterowi i odbierz raport dla Namiba. Namib poleci zanieść kolejną paczkę Balorowi. Od guru idź kawałek prosto, potem w prawo na bagno, do nowicjuszy uprawiających ziele. Balor każe samodzielnie rozsypać nawóz. Stań przy znaku przypominającym piracki krzyż skarbu i użyj lewego przycisku myszy. Po przekopaniu ziemi wróć do Namiba.
 
-Teraz trzeba poprosić o pomoc czarnych magów; Namib wspomina również o zabraniu Laresa podczas powrotu do Górniczej Doliny. Xardas wskaże Karrasa. W twierdzy Beliara wejdź po drabinie i idź prawą drogą do końca. Karras chce odzyskać książkę od magów ognia i daje usypiającą pałkę.
+Teraz trzeba poprosić o pomoc Magów Mroku. Namib wspomina również o zabraniu Laresa podczas powrotu do Górniczej Doliny. Xardas wskaże Karrasa. W Twierdzy Beliara wejdź po drabinie i idź prawą drogą do końca. Karras chce odzyskać księgę **Necronomicon** od Magów Ognia i daje usypiającą pałkę.
 
-**Sposób przez Katara:** na targowisku w Khorinis mag Darron kłóci się z nowicjuszem Katarem. Umów z Katarem spotkanie następnego ranka pod mostem przy tawernie Orlana. Na miejscu zażąda 4000 złota. Pobij go i odzyskaj książkę oraz paczkę ziela.
+**Sposób przez Katara:** na targowisku w Khorinis mag Ognia Daron kłóci się z nowicjuszem Katarem. Umów się z Katarem na następny ranek pod mostem przy tawernie Orlana. Weź ze sobą **paczkę bagiennego ziela**. Po jej oddaniu Katar zażąda jeszcze **4000 sztuk złota**. Możesz mu zapłacić albo pobić go i odzyskać książkę oraz paczkę ziela.
 
-**Sposób przez klasztor:** wejdź do piwnicy magów ognia, ogłusz Talosa usypiającą pałką lub zaklęciem snu i zabierz książkę ze stołu.
+**Kradzież na zlecenie.** Zanim dogadasz się z Katarem, możesz skorzystać z usług Joseppe. Gdy zaczepi cię w mieście, przyjmij propozycję i odwiedź go przy ołtarzu Adanosa między **20:30 a 5:00**. Za kradzież księgi chce **10 000 sztuk złota**. Za każdy z trzech przedmiotów obniży cenę o 2500 sztuk złota. Możesz oddać mu magiczną pałkę, sfałszowaną szatę nowicjusza Ognia i paczkę bagiennego ziela. Jeśli przekażesz wszystko, zapłacisz 2500 sztuk złota. Po książkę wróć następnego dnia.
 
-Oddaj książkę Karrasowi. Zgodzi się pójść do Bractwa, lecz najpierw powiadom Lestera w jaskini. Po powrocie Karras teleportuje cię do Obozu Bractwa. Namib każe zwołać guru. Talas na placu świątynnym może zaprowadzić cię do każdego z osobna.
+**Sposób przez klasztor:** wejdź do piwnicy Magów Ognia, ogłusz Talamona usypiającą pałką lub zaklęciem snu i zabierz książkę ze stołu.
 
-Po zebraniu guru porozmawiaj z Namibem, stojącym ponad zgromadzeniem z innym guru. Powiadom Cor Angara, którego znajdziesz nad Baal Tyonem. Wybierz oferowaną broń albo magię i udaj się do Balora, aby poprowadzić drugi oddział. Zaczekaj na świątynnych strażników i rozmowę. Po nadejściu nieumarłych błotnych węży zabij wszystkie, potem idź dalej bagnem do Cor Angara i pomóż mu z pozostałymi.
+Oddaj książkę Karrasowi. Zgodzi się pójść do Bractwa, lecz najpierw powiadom Lestera w jaskini. Po powrocie Karras teleportuje cię do Obozu na Bagnie. Namib każe zwołać guru. Talas na placu świątynnym może zaprowadzić cię do każdego z osobna.
+
+Po zebraniu guru porozmawiaj z Namibem, stojącym ponad zgromadzeniem z innym guru. Powiadom Cor Angara, którego znajdziesz nad Baalem Tyonem. Wybierz oferowaną broń albo magię i udaj się do Balora, aby poprowadzić drugi oddział. Zaczekaj na świątynnych strażników i rozmowę. Po nadejściu nieumarłych węży błotnych zabij wszystkie, potem idź dalej bagnem do Cor Angara i pomóż mu z pozostałymi.
 
 Po zwycięstwie Cor Angar zagadnie. Wróć do Namiba, zakończ zadanie i dołącz do Bractwa. Możesz od razu zostać guru lub świątynnym strażnikiem. Cor Cadar udostępni **szybką naukę: koszt 5 PN, dodatkowy 1 PN przy każdym awansie na poziom**.
 
 **Nagroda:** 500 PD i przyjęcie do Bractwa.
 
-### Ładowanie kamienia dla Karrasa {#ladowanie-kamienia}
+<span id="ladowanie-kamienia"></span>
+
+### Ładowanie kamienia dla Karrasa {#ladowanie-kamienia-dla-karrasa}
 
 <!-- source: main-pdf p.111; topic: Zusatzaufgabe Steinladen -->
 
-Dodatkowe zadanie jest dostępne wyznawcy Beliara po rozmowie z Namibem i Karrasem przed bitwą.
+Dodatkowe zadanie jest dostępne wyznawcy Beliara po rozmowie z Namibem i Karrasem przed bitwą. Miej kamień przy sobie podczas walki. Musisz zebrać energię z **co najmniej 10 nieumarłych węży błotnych**. Liczą się węże zabite przez ciebie albo dwóch świątynnych strażników z twojego oddziału. Po bitwie oddaj kamień Karrasowi i odwiedź go później w Dolinie po runę.
 
-:::warning Obejście błędu ze źródła
+:::warning Kamień się nie ładuje
 
-Po zabiciu **wszystkich** nieumarłych błotnych węży zapisz grę. Jeśli kamień nie zaliczył ładowania, autor zaleca otwarcie tego zapisu przez GVE lub Spine → Dodatki → Edytor zapisów i ustawienie `Mod_Sekte_UDS_Stein` na `10` lub więcej. Nie może pozostać żaden żywy przeciwnik z tej grupy. Następnie Cor Angar odeśle cię do Karrasa.
+Upewnij się, że zabiłeś **wszystkie nieumarłe węże błotne**. Jeśli kamień nadal się nie naładował, zrób kopię zapisu gry. Otwórz zapis w GVE lub w edytorze zapisów w zakładce „Dodatki” w Spine. Ustaw wartość `Mod_Sekte_UDS_Stein` na `10`. Po wczytaniu gry porozmawiaj z Cor Angarem. Odeśle cię do Karrasa.
 
 :::
 
-**Nagroda:** PD za zabite węże i runa przyzwania nieumarłego błotnego węża.
+**Nagroda:** PD za zabite węże i runa przyzwania nieumarłego węża błotnego.
 
-## Gazy trupie {#gazy-trupie}
+<span id="gazy-trupie"></span>
+
+## Trupie gazy {#trupie-gazy}
 
 <!-- source: main-pdf p.111–112; topic: TOPIC_MOD_SL_LEICHENGASE -->
 
 **Warunek:** członkostwo w Bractwie. **Zleca:** Baal Namib.
 
-Zwłoki nieumarłych błotnych węży cuchną. Baal Caine potrzebuje próbki z jednego stosu, na przykład w pobliżu miejsca walki grupy Cor Angara. Daje ci zwój przemiany w kamiennego golema. Użyj go i uderz stos zwłok. Odsuń się, wróć do ludzkiej postaci i zanieś próbkę Caine'owi.
+Zwłoki nieumarłych węży błotnych cuchną. Baal Caine potrzebuje próbki z jednego stosu, na przykład w pobliżu miejsca walki grupy Cor Angara. Daje ci zwój przemiany w kamiennego golema. Użyj go i uderz stos zwłok. Odsuń się, wróć do ludzkiej postaci i zanieś próbkę Caine'owi.
 
 <!-- verification: PL Content/Story/NPC/SumpfNovize/Mod_1116_PSINOV_Caine_MT.d:4; Content/Story/Dialoge/BaalCaine.d:75-90 (name and supplied transformation scroll). -->
 
-Przyjdź na platformę świątynnych strażników, gdzie stoi Cor Angar, na eksperyment. Potem trzeba nakarmić trolla mieszanką bagiennego ziela. Źródło opisuje trzy metody:
+Idź na platformę świątynnych strażników, na której stoi Cor Angar. Po eksperymencie musisz nakarmić trolla mieszanką z bagiennym zielem. Masz trzy możliwości.
 
-1. Milten poleca Hyglasa w bibliotece magów ognia. Za **500 złota** i po jednym dniu Hyglas przygotuje zwój przyzwania owcy nakarmionej ziołami.
+1. Milten poleca Hyglasa w bibliotece Magów Ognia. Za **500 złota** i po jednym dniu Hyglas przygotuje zwój przyzwania owcy nakarmionej ziołami.
 2. Dragomir w obozie myśliwych koło tawerny Orlana radzi posmarować mieszankę sadłem kretoszczura. Możesz dać mu **50 złota** albo nie płacić.
-3. Lobart żąda **300 złota** i worka z bagiennym zielem. Wróć **następnego dnia**, odbierz nakarmioną owcę, zabij ją z dala od gospodarza i wyjmij **żołądek owcy**. To jego zabierz do Trollowego Kanionu. Odebranie owcy daje **150 PD**.
+3. Lobart żąda **300 złota** i worka z bagiennym zielem. Wróć **następnego dnia**, odbierz nakarmioną owcę, zabij ją z dala od gospodarza i wyjmij **żołądek owcy**. Zabierz go do Kanionu Trolli. Odebranie owcy daje **150 PD**.
 
 <!-- correction: main-pdf p.112 omits waiting and sheep stomach; PL Content/Story/Dialoge/Lobart.d:617-659 and Content/Story/NPC/Monster/MST_Sheep.d:106-112 confirm next-day Trollschaf containing ItMi_Schafsmagen. -->
 
-:::warning Sprawdzony wariant
+:::tip Jaką przynętę wybrać
 
-Autorowi PDF zadziałała tylko metoda Dragomira. Pozostałe dwie opisuje jako niedziałające w jego rozgrywce.
+Najpewniejsza jest metoda Dragomira. Jeśli troll nie zareaguje na owcę lub jej żołądek, spróbuj mieszanki z sadłem kretoszczura.
 
 :::
 
-W Trollowym Kanionie mieszanka Dragomira zostaje odłożona automatycznie. Wariant Hyglasa wymaga użycia otrzymanego zwoju. Po wyłożeniu przynęty odczekaj albo krótko prześpij się w obozie bandytów. Wróć: troll będzie podchodził coraz bliżej, aż pojawi się kupa odchodów. Zabierz ją do Caine'a, a następnie odwiedź Namiba.
+W Kanionie Trolli mieszanka Dragomira zostaje odłożona automatycznie. Wariant Hyglasa wymaga użycia otrzymanego zwoju. Po wyłożeniu przynęty odczekaj albo krótko prześpij się w obozie bandytów. Po powrocie poczekaj, aż troll podejdzie do przynęty i zostawi po sobie kupę odchodów. Zanieś ją do Caine'a, a następnie odwiedź Namiba.
 
 **Nagroda:** 150 PD.
 
@@ -82,13 +86,13 @@ W Trollowym Kanionie mieszanka Dragomira zostaje odłożona automatycznie. Waria
 
 **Tylko dla guru. Zleca:** Balor.
 
-Balor opowiada o człowieku z bagien. Nocą idź od wejścia prawą kładką do ogniska pod platformą świątynnych strażników. Ghorim zaprosi cię do wysłuchania historii Fortuna. Potem wypytaj Fortuna o jedynego ocalałego świadka: Darriona.
+Balor opowiada o człowieku z bagien. Nocą idź od wejścia prawą kładką do ogniska pod platformą świątynnych strażników. Ghorim zaprosi cię do wysłuchania historii Fortuno. Potem wypytaj Fortuno o jedynego ocalałego świadka: Darriona.
 
-Po rozmowie z Darrionem Balor zaprowadzi cię do Baal Joru na bagno. Zginął świątynny strażnik, a podejrzenie pada na potwora. Darrion zachowuje się podejrzanie. Śledź go nocą, aż do bagiennego golema, który go ogłuszy. Zabij golema; zostaniesz przeniesiony do Baal Joru. Guru wręczy klucz i poleci poznać przeszłość Darriona.
+Po rozmowie z Darrionem Balor zaprowadzi cię do Baala Joru na bagno. Zginął świątynny strażnik, a podejrzenie pada na potwora. Darrion zachowuje się podejrzanie. Śledź go nocą, aż do bagiennego golema, który go ogłuszy. Gdy zabijesz golema, trafisz z powrotem do Baala Joru. Guru da ci klucz i poprosi, żebyś zbadał przeszłość Darriona.
 
 Fortuno wskaże piratów w Jarkendarze. Greg odeśle do Skipa, a ten wymieni opuszczoną wieżę na prawo od obozu piratów i pustelnika. W skrzyni w wieży znajdziesz dziennik Darriona i śmierdzący ser. Pustelnik początkowo nie chce mówić, ale ser przekona go do wyjawienia prawdy: roślina hodowana przez Darriona na bagnach stworzyła pięć bagiennych golemów.
 
-Wróć do Bractwa. Balor przed wejściem powie, że Darrion odzyskał przytomność. Szukaj go w chacie za platformą Baal Tondrala. Darrion znał tylko jednego, spokojnego golema.
+Wróć do Bractwa. Balor przed wejściem powie, że Darrion odzyskał przytomność. Szukaj go w chacie za platformą Baala Tondrala. Darrion znał tylko jednego, spokojnego golema.
 
 <!-- embedded main-pdf p.113 -->
 
@@ -99,23 +103,21 @@ Wróć do Bractwa. Balor przed wejściem powie, że Darrion odzyskał przytomno�
 
 ![Chata Darriona za platformą Baala Tondrala — dojście od strony obozu — ilustracja 2](/img/solucja/strona-113-2.webp)
 
-Napisy wewnątrz ilustracji pochodzą z niemieckiego oryginału.
-
 </details>
 
-Wyrusz z nim zabić pozostałe trzy agresywne:
+Wyrusz z Darrionem na polowanie na trzy agresywne golemy.
 
-- pierwszy jest bezpośrednio na waszej drodze;
-- drugi znajduje się ukośnie w lewo od miejsca, w którym Darrion się zatrzyma;
-- trzeci pojawia się właśnie w miejscu postoju Darriona.
+1. Pierwszego spotkacie po drodze.
+2. Gdy Darrion się zatrzyma, spójrz na ukos w lewo. Tam czeka drugi golem.
+3. Trzeci pojawi się tuż przy Darrionie. Od razu rusz mu na pomoc.
 
 :::warning Chroń Darriona
 
-Jest słaby. Przed wyprawą warto usunąć błotne węże z trasy; przy pojawieniu się trzeciego golema reaguj szybko, by towarzysz nie zginął.
+Darrion łatwo ginie w walce. Jeszcze przed wyprawą zabij węże błotne na trasie, którą będziecie szli.
 
 :::
 
-Po trzecim golemie wrócisz teleportem do Baal Joru, który pozwoli spokojnemu stworzeniu zamieszkać w obozie. Prześpij noc; gdy pojawi się Darrion, zakończ zadanie.
+Po zabiciu trzeciego golema wrócisz teleportem do Baala Joru. Guru pozwoli łagodnemu golemowi zamieszkać w obozie. Prześpij noc i porozmawiaj z Darrionem, gdy się pojawi.
 
 **Nagroda:** 500 PD, tytoń z bagiennym zielem.
 
@@ -125,12 +127,12 @@ Po trzecim golemie wrócisz teleportem do Baal Joru, który pozwoli spokojnemu s
 
 **Tylko dla świątynnego strażnika. Zleca:** Cor Angar.
 
-Do wykucia ostrza potrzebujesz specjalnych składników. Wypytaj świątynnych strażników. Gor Na Ran użył zwykłych materiałów; Gor Na Kar poleci Baal Yrdana. Gor Na Kar zwykle stoi przy lewych schodach do świątyni, lecz po wyzwoleniu Starego Obozu w jego wątku gildyjnym przebywa w sali tronowej zamku.
+Do wykucia ostrza potrzebujesz specjalnych składników. Wypytaj świątynnych strażników. Gor Na Ran użył zwykłych materiałów, ale Gor Na Kar odeśle cię do Baala Yrdana. Gor Na Kar zwykle stoi przy lewych schodach do świątyni, lecz po wyzwoleniu Starego Obozu w jego wątku gildyjnym przebywa w sali tronowej zamku.
 
-Namib powie, że Yrdan jest na cmentarzu przy morzu. Za kuźnią znajdziesz jego grób. Wróć do Namiba i zapytaj o innego strażnika potrzebującego podobnej broni. Jego chata stoi tuż za drzewem Namiba. Przeczytaj książkę z chaty: wskazuje pustelnika koło górskiej twierdzy.
+Namib powie, że Yrdan jest na cmentarzu przy morzu. Za kuźnią znajdziesz jego grób. Wróć do Namiba i zapytaj o innego strażnika potrzebującego podobnej broni. Jego chata stoi tuż za drzewem Namiba. Przeczytaj książkę z chaty: wskazuje pustelnika koło Górskiej Twierdzy.
 
-Wyjdź z Obozu Bractwa na piasek z jaszczurami, idź prosto obok zębaczy i dalej w wąski przesmyk. Znajdziesz grób pustelnika i kolejną książkę. Dalsze możliwości:
+Wyjdź z Obozu na Bagnie na piasek z jaszczurami, idź prosto obok zębaczy i dalej w wąski przesmyk. Znajdziesz grób pustelnika i kolejną książkę. Dalsze możliwości:
 
-- **Właściwe składniki:** przeczytaj książkę na szczycie Mglistej Wieży, koło magów przemiany. Wróć do grobu, zabij osłabionego cieniostwora i porozmawiaj z bandytą. Rozkop grób po rzeczy świątynnego strażnika. Otwórz jego skórzaną sakiewkę, odwiedź kowala Darriona, wykonaj ostrze i zgłoś się do Cor Angara. **350 PD i lepszy miecz nadzorcy.**
+- **Właściwe składniki:** przeczytaj książkę na szczycie Wieży Mgieł, koło Druidów. Wróć do grobu, zabij osłabionego cieniostwora i porozmawiaj z bandytą. Rozkop grób po rzeczy świątynnego strażnika. Otwórz jego skórzaną sakiewkę, odwiedź kowala Darriona, wykonaj ostrze i zgłoś się do Cor Angara. **350 PD i lepszy miecz nadzorcy.**
 - **Niewłaściwe składniki:** przekaż zwykłe materiały i zgłoś się do Cor Angara. **200 PD i niewłaściwy miecz nadzorcy.**
-- **Samodzielne szukanie składników:** PDF wymienia taką możliwość, ale autor jej nie sprawdził i nie podaje przebiegu.
+- **Samodzielne poszukiwania.** Możesz też spróbować zebrać składniki na własną rękę. Jeśli zależy ci na lepszym mieczu, skorzystaj z pierwszej metody.

@@ -13,7 +13,7 @@ slug: /atlas/asasyni-wazne-postacie/
 | Zahit | Strażnik |
 | Karim | Skradanie i skrytobójstwo; to drugie za 10 PN |
 | Maysara | Broń jednoręczna, łuki, handel |
-| Kamal | Alchemia: mieszana trucizna i Mikstura tymczasowej odporności na trucizny |
+| Kamal | Alchemia: mieszana trucizna i Mikstura odporności na trucizny |
 | Mufid | Handlarz |
 
 Pozostali rozbójnicy: Ramsi, Yasin, Yussuf. Wojownicy: Malik, Masuf i Sindbad. Do grupy magów/elity dodatek zalicza Mustafę, Na'ima, Noreka, Aadela, Adila, Aimana, Azhara, Kaisa, Mahamada, Maleka, Mirzę i Mourada.

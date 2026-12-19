@@ -8,7 +8,7 @@ slug: /atlas/dwor-w-relendel/
 
 **Dostęp:** według dodatku do dworu można dotrzeć jako członek pobocznej gildii Obozu na Bagnie.
 
-Ilustracje pokazują wioskę, Fluffy'ego, żonę postaci zwanej Psia Karma, pąk leczniczy i króla, a następnie jego kochankę, królewskiego ministra narkotyków, pustelnika, ministra równowagi, handlarza (bez towarów), błazna, myśliwego, rycerza, kobieciarza i przechodzącą kobietę. Na ostatniej stronie są Sabine i pijak oraz **runa dworu w królewskiej sypialni**. Zachowane żartobliwe role pochodzą z tekstu dodatku.
+Ilustracje pokazują wioskę, Puszka, Żonę Psiego Żera, pąk leczniczy i króla, a następnie jego kochankę, królewskiego ministra narkotyków, pustelnika, ministra równowagi, handlarza (bez towarów), błazna, myśliwego, rycerza, kobieciarza i przechodzącą kobietę. Na ostatniej stronie są Sabine i pijak oraz **runa dworu w królewskiej sypialni**. Zachowane żartobliwe role pochodzą z tekstu dodatku.
 
 ## Ilustracje z gry {#ilustracje}
 

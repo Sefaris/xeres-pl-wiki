@@ -6,9 +6,9 @@ slug: /atlas/tugettso-proba/
 
 <!-- source: appendix 059, Xeres PDFs/Zusatzarbeit von New Visitor/Tugettso Die Pruefung.pdf; pages 1-7 -->
 
-Galeria przedstawia trzy części **Próby** w Tugettso. W drugim zadaniu po rozmowie z przywódcą stada uzyskasz u Aska dodatkowy zwój przemiany w warga. Przynieś przywódcy **20 porcji mięsa**; odejdzie ze stadem, co zalicza drugą próbę.
+Galeria przedstawia trzy części **Próby** w Tugettso. W drugim zadaniu po rozmowie z przywódcą stada uzyskasz u Asko dodatkowy zwój przemiany w warga. Przynieś przywódcy **20 porcji mięsa**; odejdzie ze stadem, co zalicza drugą próbę.
 
-Trzecia dotyczy wygnanej magini przemiany Pitunii. Oszczędź ją i doprowadź do ponownego przyjęcia. Następnie wypowiedz formułę i zapadnij w trans. Poznasz miejsce poszukiwanego liścia; odnieś go Perowi.
+Trzecia dotyczy wygnanej druidki Pitunii. Oszczędź ją i doprowadź do ponownego przyjęcia. Następnie wypowiedz formułę i zapadnij w trans. Poznasz miejsce poszukiwanego liścia; odnieś go Perowi.
 
 Faice nagrodzi cię szatą maga albo wybranym zamiast niej pancerzem wojownika oraz umiejętnością **rozmowy ze zwierzętami**.
 

@@ -8,7 +8,7 @@ slug: /atlas/pulpity-i-pisma/
 
 Galeria zachowuje 106 stron pulpitów i pism z gry. Obejmuje między innymi tajniki myślistwa i trucizn, wiedzę o nieumarłych obdarzonych magią, użycie boskiej magii do przywołań, manifestacje sferyczne oraz księgi fabularne.
 
-W końcowej części znajdują się: stara księga z początku gry (84), oryginalny dziennik Alvara (85), cztery strony o mocy kultu Eris (86–89), sześć ksiąg Cromanin (90–95), dziennik Emerin (96), zakurzony dziennik Gor Na Kosha (97), pulpit w języku czarnej magii (98), wskazówka Griseldy dotycząca Talosa (99), boska moc gwiazd (100), dar Adanosa (104), przebłaganie Beliara (105) i pismo maga Kultu Krwi (106).
+W końcowej części znajdują się: stara księga z początku gry (84), oryginalny dziennik Alvara (85), cztery strony o mocy kultu Eris (86–89), sześć ksiąg Chromanin (90–95), dziennik Emerin (96), zakurzony dziennik Gor Na Kosha (97), pulpit w języku czarnej magii (98), wskazówka Griseldy dotycząca Talosa (99), boska moc gwiazd (100), dar Adanosa (104), przebłaganie Beliara (105) i pismo maga Kultu Krwi (106).
 
 Treści ksiąg na obrazach pochodzą z niemieckiej wersji. Polskie nazwy ksiąg i przedmiotów są dostępne w [słowniku](/slownik/przedmioty/).
 

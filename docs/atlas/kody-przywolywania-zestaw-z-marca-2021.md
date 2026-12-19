@@ -15,7 +15,7 @@ Zestaw poleceń z dodatku, z nazwami odczytanymi z polskich skryptów. `insert` 
 | `goto vob itmi_ornament_Priester` | Ornament |
 | `goto vob mod_7720_out_chad_eis` | Chad |
 | `goto vob mod_537_none_lehmar_nw` | Lehmar |
-| `goto vob mod_7728_out_willingham_eis` | Komandor Willingham |
+| `goto vob mod_7728_out_willingham_eis` | Komendant Willingham |
 | `goto vob mod_7567_out_luis_eis` | Luis |
 | `goto vob mod_7566_out_pilar_eis` | Pilar |
 | `goto vob mod_1506_bud_jesse_mt` | Jesse |
@@ -62,7 +62,7 @@ Zestaw poleceń z dodatku, z nazwami odczytanymi z polskich skryptów. `insert` 
 | `insert mod_7241_out_anselm_rel` | Anselm |
 | `insert mod_779_sld_bullco_mt` | Bullko |
 | `insert mod_598_mil_mika_nw` | Mika |
-| `insert wolf_rotkaeppchen` | Wielki zły wilk |
+| `insert wolf_rotkaeppchen` | Wielki Zły Wilk |
 | `insert mod_513_DMB_Xardas_NW` | Xardas |
 | `insert mod_680_DMB_Xardas_MT` | Xardas |
 | `insert mod_774_KDW_Saturas_NW` | Saturas |
@@ -84,9 +84,9 @@ Zestaw poleceń z dodatku, z nazwami odczytanymi z polskich skryptów. `insert` 
 | `insert ItMw_1H_VLK_Dagger` | Sztylet |
 | `insert ItFo_Pilzsuppe` | Zupa grzybowa |
 | `insert ItFo_Fangheuschreckensuppe` | Zupa z polnego pełzacza |
-| `insert ItMi_Focus_Troll` | Kamień z kanionu trolli |
+| `insert ItMi_Focus_Troll` | Kamień z Kanionu Trolli |
 | `insert ItMi_Focus_Meer` | Kamień z morskiego klifu |
-| `insert ItMi_Focus_Bergfestung` | Kamień z górskiej fortecy |
+| `insert ItMi_Focus_Bergfestung` | Kamień z Górskiej Twierdzy |
 | `insert ItMi_Focus_Moor` | Kamień ogniskujący |
 | `insert ItMi_Focus_Fake` | Kamień z morskiego klifu (fałszywy) |
 | `insert ItMi_Hammer` | Młotek |
@@ -104,19 +104,19 @@ Zestaw poleceń z dodatku, z nazwami odczytanymi z polskich skryptów. `insert` 
 | `insert ItMw_2H_Axe_L_01` | Kilof |
 | `insert ItMi_Pliers` | Szczypce |
 | `insert Mod_PaladinKristall` | Kryształ ognia |
-| `insert ItWr_TorlofForSaturas` | od Torlofa dla Saturasa |
+| `insert ItWr_TorlofForSaturas` | List |
 | `insert ItMi_NagurPaket` | Paczka |
 | `insert ItMi_Runeblank_Greg` | Runa Grega |
 | `insert ItMw_Piratensaebel_Greg` | Stary piracki kordelas Grega |
 | `insert ItMi_Darkpearl_Greg` | Czarna perła Grega |
 | `insert ItMi_Jewelerychest_Greg` | Szkatułka Grega z klejnotami |
-| `insert ItMi_Sextant_Greg` | Sekstans Grega |
+| `insert ItMi_Sextant_Greg` | Sekstant Grega |
 | `insert ItAm_Geisteramulett` | Amulet Jima |
 | `insert ItMi_Magieprisma` | Pryzmat magii |
 | `insert ItMi_Trollholz` | Trollowiec |
 | `insert Itar_finsternispanzerhandschuh` | Pancerne rękawice mroku |
 | `insert Itar_Schlachtenhelm` | Hełm bitewny |
-| `insert itpo_giftneutralisierer` | Mikstura tymczasowej odporności na trucizny |
+| `insert itpo_giftneutralisierer` | Mikstura odporności na trucizny |
 | `insert itpo_regeneration` | Mikstura regeneracji |
 | `insert itpo_genesung` | Mikstura uzdrowienia |
 | `insert ItMi_ReinerErzrohling_Small` | Mała sztabka czystej rudy |
@@ -142,15 +142,15 @@ Zestaw poleceń z dodatku, z nazwami odczytanymi z polskich skryptów. `insert` 
 | `insert itmi_ornament_priester` | Ornament |
 | `insert itmi_ornament_krieger` | Ornament |
 | `insert itmi_ornament_totenwaechter` | Ornament |
-| `insert itfo_ziegenmilch_bloody` | krwawe kozie mleko |
+| `insert itfo_ziegenmilch_bloody` | Krwawe kozie mleko |
 | `insert itmi_erzbrocken_seltsam` | Dziwna bryła rudy |
-| `insert itwr_axtalmanach_pre` | Zawiera pierwszą zagadkę |
-| `insert itwr_axtalmanach_01` | Zawiera drugą zagadkę |
-| `insert itwr_axtalmanach_02` | Zawiera trzecią zagadkę |
-| `insert itwr_axtalmanach_03` | Zawiera czwartą zagadkę |
-| `insert itwr_axtalmanach_04` | Zawiera piątą zagadkę |
-| `insert itwr_axtalmanach_05` | Zawiera szóstą zagadkę |
-| `insert itwr_axtalmanach_06` | Zawiera siódmą zagadkę |
+| `insert itwr_axtalmanach_pre` | Almanach |
+| `insert itwr_axtalmanach_01` | Almanach |
+| `insert itwr_axtalmanach_02` | Almanach |
+| `insert itwr_axtalmanach_03` | Almanach |
+| `insert itwr_axtalmanach_04` | Almanach |
+| `insert itwr_axtalmanach_05` | Almanach |
+| `insert itwr_axtalmanach_06` | Almanach |
 | `insert theriddle1` | Chromanin |
 | `insert theriddle2` | Chromanin 2 |
 | `insert theriddle3` | Chromanin 3 |

@@ -16,7 +16,7 @@ Jeśli Ignaz albo Lutero zginą podczas innych zadań, ich zamówień nie oddasz
 
 :::
 
-Galeria przedstawia ogłoszenia z rozgrywki rycerzem demonów i paladynem. Treść obejmuje między innymi zamówienia Baltrama, Bospera, Constantina, Hakona, Harada, Ignaza, Jory, Lobarta, Thorbena i Zurisa. Ograniczeniem bywa dostępność roślin, narzędzi i innych przedmiotów.
+Galeria przedstawia ogłoszenia z rozgrywki demonicznym rycerzem i paladynem. Treść obejmuje między innymi zamówienia Baltrama, Bospera, Constantino, Hakona, Harada, Ignaza, Jory, Lobarta, Thorbena i Zurisa. Ograniczeniem bywa dostępność roślin, narzędzi i innych przedmiotów.
 
 ## Ilustracje z gry {#ilustracje}
 

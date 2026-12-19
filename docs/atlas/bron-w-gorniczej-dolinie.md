@@ -14,12 +14,12 @@ slug: /atlas/bron-w-gorniczej-dolinie/
 | Sztylet i Kiepski miecz | Plac wymian; sztylety również w jaskini bandytów |
 | Pałka z kolcami | Zrujnowana Wieża Mgieł |
 | Zardzewiały topór | Jaskinia cieniostwora i obóz bandytów |
-| Zardzewiały krótki miecz | Tunel do Starej Kopalni, poniżej Kena u Magów Przemiany, obóz bandytów, jaskinia naprzeciw wejścia na bagno, koło karczmy i jeziora Nowego Obozu oraz drogi do kopalni |
+| Zardzewiały krótki miecz | Tunel do Starej Kopalni, poniżej Kena u Druidów, obóz bandytów, jaskinia naprzeciw wejścia na bagno, koło karczmy i jeziora Nowego Obozu oraz drogi do kopalni |
 | Kiepski tasak, Kiepski miecz, Zardzewiały topór, Zardzewiały krótki miecz, Sierp | Wóz w obozie bandytów |
 | Kiepski długi miecz | Kuźnia i inne miejsca w zamku |
 | Nóż na wilki | Jaskinia przy małym jeziorze Nowego Obozu |
 | Miecz łowcy demonów | Stara wieża Xardasa |
-| Mała kosa | Droga do Górskiej Fortecy |
+| Mała kosa | Droga do Górskiej Twierdzy |
 | Miecz | Nad Nowym Obozem, w drodze do kopalni |
 | Duży miecz dwuręczny | Nowy Obóz |
 | Kiepski topór bojowy | Kopalnia na przełęczy i miasto orków |

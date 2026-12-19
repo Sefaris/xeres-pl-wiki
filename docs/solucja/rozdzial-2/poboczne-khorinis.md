@@ -1,10 +1,8 @@
 ---
 title: "Khorinis i praktyka rzemieślnicza — rozdział 2"
-description: "Zadania mistrzów, Porwanie Valentina, Złoty kompas i pozostałe sprawy Khorinis w Powrocie Xeresa."
+description: "Zadania mistrzów, Porwanie Valentino, Złoty kompas i pozostałe sprawy Khorinis w Powrocie Xeresa."
 slug: /solucja/rozdzial-2/poboczne-khorinis
 ---
-
-Zadania niezależne od gildii ze stron 119–125 głównej niemieckiej solucji. Tytuły porównano z polskimi skryptami.
 
 ## Zadania czeladnika {#zadania-czeladnika}
 
@@ -12,29 +10,43 @@ Zadania niezależne od gildii ze stron 119–125 głównej niemieckiej solucji. 
 
 <!-- source: main-pdf p.119–120; topic: TOPIC_MOD_LEHRLING_HARAD_TWO -->
 
-**Warunek:** terminowanie u Harada.
+**Warunek:** zostań czeladnikiem Harada i opowiedz mu, jak poszła próba w zadaniu [Sztuka miecza](/solucja/rozdzial-1/praktyki#harad-sztuka-miecza). Od II rozdziału możesz poprosić go o kolejne zlecenie, nawet jeśli przegrałeś walkę z Hockiem.
 
-Harad powierzy dostawę broni dla najemników. Nie daj się złapać; najbezpieczniej teleportować się na farmę Onara. Torlof stwierdzi, że zamiast 20 mieczy otrzymał 17, i zapłaci tylko **1700 złota**. U Harada możesz wybrać, czy rozliczyć pełną sumę. Solucja zaleca oddać mistrzowi całość, samemu wykuć brakujące trzy miecze i donieść je Torlofowi, który dopłaci **300 złota**.
+Zanieś Torlofowi paczkę mieczy od Harada. **Unikaj strażników.** Jeśli cię przeszukają i zabiorą paczkę, zadanie przepadnie. Najbezpieczniej teleportować się prosto na farmę Onara.
 
-**Nagroda:** 400 PD, nauka ostrzenia broni. Ostrzenie daje **+10 obrażeń** broni, która nie jest unikatowa ani samodzielnie wykuta.
+Torlof twierdzi, że w paczce było tylko 17 mieczy zamiast 20. Zapłaci ci **1700 sztuk złota**. Z tą kwotą możesz już wrócić do Harada, ale jeśli chcesz mieć do wyboru obie odpowiedzi, przed rozmową dołóż **300 sztuk złota** z własnej kieszeni.
+
+- **Oddaj 2000 sztuk złota.** Harad nauczy cię ostrzyć broń. Za zadanie dostaniesz łącznie **400 PD**. Żeby odzyskać **300 sztuk złota** i zdobyć dodatkowe **100 PD**, wykuj dla Torlofa trzy zwykłe miecze tego samego rodzaju. Nie ostrz ich przed oddaniem.
+- **Zrezygnuj z nauki ostrzenia.** Harad weźmie tylko **1700 sztuk złota**, a ty dostaniesz łącznie **300 PD**.
+
+<!-- PL: Harad.d:674-679,717-795, Torlof.d:564-597, SmithWeapon.d:154, Text.d (MOBNAME_GRINDSTONE), Schleifstein.d:716-731,5485-5499, IT_Melee_Weapons.d:2790-2843, IT_Addon_Weapons.d:1128-1175 -->
+
+**Ostrzenie broni.** Na osełce możesz naostrzyć również własnoręcznie wykuty miecz. Większość broni zyskuje **+10 obrażeń**, niektóre ostrza **+5**, a miecze nadzorcy **+20**. Topora pokładowego nie warto ostrzyć, bo nadal zadaje tyle samo obrażeń.
 
 ### Skóry cieniostworów {#skory-cieniostworow}
 
 <!-- source: main-pdf p.120; topic: TOPIC_MOD_LEHRLING_BOSPER_TWO -->
 
-Bosper potrzebuje **3 nieuszkodzonych skór cieniostworów**. Strzelaj wyłącznie w nogę albo próbuj szczęścia w zwarciu. PDF podaje około 50% szansy na nieuszkodzoną skórę i zaleca zabicie jednym ciosem, jeśli jest to możliwe. Oddaj skóry Bosperowi.
+Przynieś Bosperowi **3 nieuszkodzone skóry cieniostworów**. Po przyjęciu zlecenia w okolicach Khorinis pojawią się cztery dodatkowe cieniostwory. Zanim ruszysz na polowanie, naucz się zdejmować skóry.
 
-**Nagroda:** 200 PD, 150 złota.
+- **Łuk lub kusza.** Celuj w łapy. Jeśli grasz bez swobodnego celowania, wybierz na klawiaturze numerycznej **1** (lewa łapa) albo **3** (prawa łapa). Trafienie w tułów lub głowę uszkodzi skórę. Unikaj strzał wybuchowych.
+- **Walka wręcz.** Użyj broni obuchowej. Każdy cios inną bronią białą ma **50% szans na uszkodzenie skóry**.
+
+<!-- PL: Bosper.d:540-543,559-598, B_CalculateDamage.d:378-458,524-536, B_GiveDeathInv.d:244-255, FrameFunc.d:149-201 -->
+
+**Nagroda:** 200 PD, 150 sztuk złota i nauka wyrobu precyzyjnych strzał i bełtów.
 
 ### Szybka kontynuacja {#szybka-kontynuacja}
 
 <!-- source: main-pdf p.120; topic: TOPIC_MOD_LEHRLING_CONSTANTINO_TWO -->
 
-Constantino każe przygotować miksturę szybkości z zębatego ziela i rdestu polnego. Przy stole alchemicznym wybierz specjalne mikstury, potem miksturę szybkości. Kolejność jest istotna: najpierw włóż zębate ziele do gorącej wody, potem powieś je nad moździerzem i dodaj rdest polny, a na końcu wykonaj pozostałe czynności. Polski dialog Constantina doprecyzowuje: po około dwóch minutach wyjmij ziele, rozgniataj rdest pod ociekającą rośliną, spal pozostałość ziela, wymieszaj popiół z papką, dodaj wodę i podgrzej do wrzenia, po czym zbierz mieszankę i rozlej płyn do butelki. Oddaj gotowy trunek mistrzowi.
+Constantino każe przygotować miksturę szybkości z zębatego ziela i rdestu polnego. Przy stole alchemicznym wybierz specjalne mikstury, potem miksturę szybkości. Kolejność jest istotna: najpierw włóż zębate ziele do gorącej wody, potem powieś je nad moździerzem i dodaj rdest polny, a na końcu wykonaj pozostałe czynności. Polski dialog Constantino doprecyzowuje: po około dwóch minutach wyjmij ziele, rozgniataj rdest pod ociekającą rośliną, spal pozostałość ziela, wymieszaj popiół z papką, dodaj wodę i podgrzej do wrzenia, po czym zbierz mieszankę i rozlej płyn do butelki. Oddaj gotowy trunek mistrzowi.
 
 **Nagroda:** 200 PD i nauka warzenia mikstur szybkości.
 
-### Dwa stoły biesiadne dla Mattea {#dwa-stoly-biesiadne}
+<span id="dwa-stoly-biesiadne"></span>
+
+### Dwa stoły biesiadne dla Matteo {#dwa-stoly-biesiadne-dla-matteo}
 
 <!-- source: main-pdf p.120; topic: TOPIC_MOD_LEHRLING_THORBEN_TWO -->
 
@@ -46,7 +58,7 @@ Thorben potrzebuje rysunku. Zamów go u Brahima i odbierz następnego dnia. Po p
 
 <!-- source: main-pdf p.120–121; topic: TOPIC_MOD_LEHRLING_MATTEO_TWO -->
 
-Matteo daje **5 zgniłych jabłek**, które należy podrzucić konkurentom: Jorze, Fenii, Baltramowi, Koragonowi i Rupertowi przy stoisku tuż obok domu Mattea. Każdy ma trzy odpowiedzi pozwalające wcisnąć mu jabłko. Po wszystkich dostawach wróć do mistrza.
+Matteo daje **5 zgniłych jabłek**, które należy podrzucić konkurentom: Jorze, Fenii, Baltramowi, Koragonowi i Rupertowi przy stoisku tuż obok domu Matteo. Każdy ma trzy odpowiedzi pozwalające wcisnąć mu jabłko. Po wszystkich dostawach wróć do mistrza.
 
 :::warning Nie przewijaj szybko rozmowy
 
@@ -54,17 +66,19 @@ Zapisz grę przed przyjęciem. Przy szybkim pomijaniu dialogu Matteo potrafi wr�
 
 :::
 
-**Nagroda:** +5 umiejętności handlu.
+**Nagroda:** 200 PD i +5 do handlu.
 
 ## Miasto i farmy {#miasto-i-farmy}
 
-### Porwanie Valentina {#porwanie-valentina}
+<span id="porwanie-valentina"></span>
+
+### Porwanie Valentino {#porwanie-valentino}
 
 <!-- source: main-pdf p.121; topic: TOPIC_MOD_MOE_VALENTINO -->
 
-To część „Interesów Canthara”. Moe przed tawerną Kardifa powie o porwaniu. Andre boi się wystąpić przeciw Cantharowi, więc trzeba działać samemu. Siostra Valentina, Valentine w górnym mieście, zna miejsce uwięzienia.
+To część „Interesów Canthara”. Moe przed tawerną Kardifa powie o porwaniu. Andre boi się wystąpić przeciw Cantharowi, więc trzeba działać samemu. W Górnym Mieście odszukaj Valentine, siostrę Valentino. Wie, gdzie przetrzymują jej brata.
 
-Możesz wyruszyć sam albo zapytać o jej plan i skorzystać z pomocy. Samodzielne pokonanie porywaczy daje około **2000 PD za walki i 300 PD od Valentina**. Sztuczki Valentine przynoszą **500 PD za jej pomoc i 300 PD za uwolnienie**.
+Możesz wyruszyć sam albo zapytać o jej plan i skorzystać z pomocy. Samodzielne pokonanie porywaczy daje około **2000 PD za walki i 300 PD od Valentino**. Sztuczki Valentine przynoszą **500 PD za jej pomoc i 300 PD za uwolnienie**.
 
 ### Udręka Randolpha {#udreka-randolpha}
 
@@ -76,15 +90,16 @@ Po uratowaniu gospodarstwa Akil powie, że zaginął Randolph. Znajdziesz go w j
 
 <!-- source: main-pdf p.121–122; topic: TOPIC_MOD_BAUER_DIEB -->
 
-Onar chce złapać złodzieja na gorącym uczynku. Nocą wejdź do magazynu przy Thekli, przyłap Gunnara, podążaj za nim i zatrzymaj go. Towary odnieś Onarowi.
+Onar chce złapać złodzieja na gorącym uczynku. Między **23:40 a 2:00** przyłap Gunnara w magazynie przy kuchni Thekli. Biegnij za nim na pole i tam zatrzymaj go ponownie.
+
+- **Zmuś go do walki**, zabierz mu klucz i przynieś Onarowi **20 kawałków surowego mięsa, 6 kawałków sera i 10 butelek wody**. Dostaniesz **100 PD, 100 sztuk złota i +1 punkt Adanosa**.
+- **Przyjmij część łupu.** Dostaniesz 10 kawałków mięsa, 3 sery i 5 butelek wody, ale zadanie zakończy się **niepowodzeniem**.
 
 :::warning Pusta skrzynia
 
-Autor odnotował pustą skrzynię z łupem. Według przytoczonych informacji do rozliczenia potrzeba **20 surowych mięs, 6 serów i 10 wód**; dla maga wody pojawia się też wartość **22 surowych mięs**. Źródło nie rozstrzyga tej różnicy.
+Jeśli skrzynia jest pusta, uzupełnij zapasy na własną rękę. Onar sprawdza tylko, czy masz przy sobie wszystkie produkty. Nawet jako mag Wody musisz mu przynieść 20 kawałków mięsa.
 
 :::
-
-**Nagroda:** 100 PD.
 
 ### Tu chodzi tylko o interesy {#tu-chodzi-tylko-o-interesy}
 
@@ -92,18 +107,18 @@ Autor odnotował pustą skrzynię z łupem. Według przytoczonych informacji do 
 
 **Warunek:** zabicie Akasha dla Nagura w rozdziale 1 podczas sprawy zaginionego nowicjusza.
 
-Wyjdź z tawerny, skręć w prawo ku dźwigowi i podejdź do skrzyń na początku po lewej. Kliknij je jak skrzynię i włóż paczkę Nagura. Wejdź drogą do drzewa. Scena pokaże mrocznego nowicjusza zabierającego paczkę do magazynu. Śledź go do ostatnich drzwi na piętrze.
+Wyjdź z tawerny, skręć w prawo ku dźwigowi i podejdź do skrzyń na początku po lewej. Kliknij je jak skrzynię i włóż paczkę Nagura. Wejdź drogą do drzewa. Scena pokaże nowicjusza Mroku zabierającego paczkę do magazynu. Śledź go do ostatnich drzwi na piętrze.
 
-- **Zabij nowicjusza** i zgłoś wykonanie Nagurze: **350 PD, 200 złota**.
+- **Zabij nowicjusza** i zgłoś wykonanie Nagurowi: **350 PD, 200 złota**.
 - **Przyznaj, że przysłał cię Nagur, i przyjmij łapówkę.** Okłam zleceniodawcę, że złodzieje nie żyją: **150 PD i 200 złota** od Nagura. Dwa dni później spotkaj w tawernie przemytnika, który usunął Nagura: dostaniesz **150 PD**, a przemytnik stanie się handlarzem.
 
 ### Wiadomość dla Angara {#wiadomosc-dla-angara}
 
 <!-- source: main-pdf p.122; topic: TOPIC_MOD_WAMBO_ANGAR -->
 
-**Warunek:** dobre stosunki z Wambem podczas pierwszej rozmowy oraz zgoda Lorda Hagena na wejście do Górniczej Doliny.
+**Warunek:** dobre stosunki z Wambo podczas pierwszej rozmowy oraz zgoda Lorda Hagena na wejście do Górniczej Doliny.
 
-Wambo prosi o wiadomość do Cor Angara. Od południowej bramy Starego Obozu idź prosto, przejdź drewniany most, dalej przez piaszczysty teren aż do Bractwa. Cor Angar ćwiczy strażników na platformie nad Baal Tyonem. Przekaż wiadomość.
+Wambo prosi o wiadomość do Cor Angara. Od południowej bramy Starego Obozu idź prosto, przejdź drewniany most, dalej przez piaszczysty teren aż do Bractwa. Cor Angar ćwiczy strażników na platformie nad Baalem Tyonem. Przekaż wiadomość.
 
 **Nagroda:** 150 PD.
 
@@ -111,9 +126,9 @@ Wambo prosi o wiadomość do Cor Angara. Od południowej bramy Starego Obozu id�
 
 <!-- source: main-pdf p.122–123; topic: TOPIC_MOD_EROL_FEUERMAGIER -->
 
-Zadanie Erola powinno udostępnić się po rozwiązaniu problemu uchodźców u Hagena. W domu magów ognia w Starym Obozie przeczytaj pożółkłą notatkę z dolnej skrzyni. Udaj się do starej wieży Xardasa w Górniczej Dolinie. Na parterze w kominku znajdziesz runę teleportacji, a w skrzyni dalszą notatkę.
+Zapytaj Erola, jak poszła mu wyprawa do Górniczej Doliny. Po złożeniu Lordowi Hagenowi raportu w sprawie uchodźców powiedz Erolowi, że przełęcz powinna być znów otwarta. W kaplicy Magów Ognia w Starym Obozie przeczytaj pożółkłą notatkę z dolnej skrzyni. Udaj się do starej wieży Xardasa w Górniczej Dolinie. Na parterze w kominku znajdziesz runę teleportacji, a w skrzyni dalszą notatkę.
 
-Runą przenieś się na górę wieży. Przeszukaj regały i przeczytaj następną notatkę. Namierz zamkniętą skrzynię obok drabiny i naciśnij **8**, wcześniej przypisując zaklęcie do tego klawisza. Zabierz szatę i oddaj Erolowi. Po kilku dniach wróć po zapłatę.
+Runą przenieś się na górę wieży. Przeszukaj regały i przeczytaj następną notatkę. Namierz zamkniętą skrzynię obok drabiny i naciśnij **8**, wcześniej przypisując zaklęcie do tego klawisza. Zabierz **Szatę mocy** i oddaj ją Erolowi. Wróć następnego dnia po zapłatę.
 
 **Nagroda:** 250 PD, później 2000 złota.
 
@@ -129,7 +144,7 @@ Po uzyskaniu dostępu do Hagena Cornelius poprosi o dobre słowo, by zostać dor
 
 <!-- source: main-pdf p.123; topic: TOPIC_MOD_VANJA_BROMOR -->
 
-Vanja prosi o pomoc; zadanie jest dostępne dla wszystkich. Każ Bromorowi przestać, a jeśli odmówi, pobij go.
+Niezależnie od gildii możesz pomóc Vanji. Każ Bromorowi przestać się nad nią znęcać. Jeśli odmówi, pobij go.
 
 **Nagroda:** 100 PD, 50 złota.
 
@@ -139,21 +154,26 @@ Vanja prosi o pomoc; zadanie jest dostępne dla wszystkich. Każ Bromorowi przes
 
 **Warunek:** wcześniejsza pomoc Eddzie z chrząszczami.
 
-Ponownie zabij szkodniki. Edda poprosi o nocną obserwację za domem. O północy idź do kowala Carla; niedaleko zobaczysz Fenię przy podejrzanych czynnościach. Zagadnij ją. Wydanie jej Eddzie daje **100 PD i 50 złota**; zachowanie tajemnicy za zapłatą — **50 PD i 125 złota**.
+Zabij **5 chrząszczy** i wróć do Eddy po **50 PD**. Edda poprosi cię, żebyś w nocy zaczaił się za jej chatą. Między **22:05 a 4:55** zajrzyj w okolice kuźni Carla. Spotkasz tam Fenię. Zapytaj ją „Co tu robisz?”.
+
+- **Wydaj Fenię.** Opowiedz Eddzie, co się stało. Dostaniesz jeszcze **100 PD, 50 sztuk złota i +1 punkt Innosa**. Jeśli służysz w straży miejskiej, jesteś rycerzem lub paladynem, zamiast 100 PD otrzymasz **150 PD**.
+- **Zachowaj tajemnicę.** Fenia da ci **50 PD, 100 sztuk złota i +1 punkt Adanosa**. Powiedz Eddzie, że nikogo nie widziałeś, a dostaniesz od niej jeszcze **25 sztuk złota**.
+
+<!-- PL: Edda.d:265-398, Fenia.d:149-220, Andre.d:748 -->
 
 ### Plaga wilków {#plaga-wilkow}
 
 <!-- source: main-pdf p.123–124; topic: TOPIC_MOD_MALETH_WOLFSPLAGE -->
 
-Czarne wilki zabijają owce Maletha. Wataha kryje się przy skale naprzeciw kapliczki Innosa. Zabij ją i wróć po PD oraz złoto; PDF nie podaje wartości.
+Czarne wilki zabijają owce Maletha. Wataha kryje się przy skale naprzeciw kapliczki Innosa. Zabij **trzy czarne wilki** i wróć do Maletha po **150 PD i +1 punkt Innosa**.
 
 ### Szczur mierzy wysoko {#szczur-mierzy-wysoko}
 
 <!-- source: main-pdf p.124; topic: TOPIC_MOD_FLORA_RATTE -->
 
-**Warunek:** co najmniej **100 zręczności**; zadanie nie zależy od rozdziału.
+**Warunek:** co najmniej **100 punktów zręczności**. Zadanie możesz rozpocząć w dowolnym rozdziale.
 
-Flora w górnym mieście poprosi o zabicie szczura na swoim dachu. Wejdź na dach domu paladynów, gdzie spotyka się Valentina podczas nocnego straszenia: skorzystaj z podejścia po lewej stronie budynku i wskocz w dogodnym miejscu. Przejdź po dachach, zabij szczura i wróć do Flory.
+Flora w Górnym Mieście poprosi o zabicie szczura na swoim dachu. Wejdź na dach domu paladynów, gdzie spotyka się Valentino podczas nocnego straszenia: skorzystaj z podejścia po lewej stronie budynku i wskocz w dogodnym miejscu. Przejdź po dachach, zabij szczura i wróć do Flory.
 
 **Nagroda:** 100 PD.
 
@@ -161,9 +181,9 @@ Flora w górnym mieście poprosi o zabicie szczura na swoim dachu. Wejdź na dac
 
 <!-- source: main-pdf p.124; topic: TOPIC_MOD_BRONKO_MEHLSACK -->
 
-**Dostępność:** strażnik miejski lub nowicjusz ognia; według autora być może także mag wody. Najemnik i czarny mag nie otrzymują zadania.
+**Dostępność:** od **rozdziału II** na ścieżce straży miejskiej (również jako rycerz lub paladyn) albo Kręgu Ognia (nowicjusz Ognia, mag Ognia lub kapłan zakonu).
 
-Bronko chce ocalić zapasy przed najemnikami. Zanieś je do jaskini goblinów na drodze między farmą Onara a tawerną. Bohater odkłada je automatycznie przy wejściu. Wróć do Bronka.
+Bronko chce ocalić zapasy przed najemnikami. Zanieś **5 worków mąki** do jaskini goblinów na północ od jeziora, przy drodze do tawerny Orlana. Bohater odkłada je automatycznie przy wejściu. Wróć do Bronko.
 
 **Nagroda:** 100 PD, +1 punkt Innosa.
 
@@ -171,7 +191,7 @@ Bronko chce ocalić zapasy przed najemnikami. Zanieś je do jaskini goblinów na
 
 <!-- source: main-pdf p.124; topic: TOPIC_MOD_HEROLD_KOMPASS -->
 
-Po rozwiązaniu problemu uchodźców posłuchaj herolda. Zadanie pojawia się losowo. Złodziej może przebywać w jednym z pięciu miejsc; sprawdzaj również różne pory dnia:
+Po rozwiązaniu problemu uchodźców posłuchaj herolda. Zadanie pojawia się losowo. Szukaj złodzieja w pięciu miejscach o różnych porach dnia.
 
 1. Most, pod którym Erol siedział w podstawowym Gothic II.
 2. Małe bagno z zielem w lesie koło latarni Jacka.
@@ -181,8 +201,10 @@ Po rozwiązaniu problemu uchodźców posłuchaj herolda. Zadanie pojawia się lo
 
 **Nagroda:** 800 PD, 600 złota.
 
-### Przekonanie Olafa {#przekonanie-olafa}
+<span id="przekonanie-olafa"></span>
+
+### Przekonanie Olava {#przekonanie-olava}
 
 <!-- source: main-pdf p.125; topic: Überredungskunst -->
 
-To interakcja bez osobnego zadania. Odpowiednio wysoka umiejętność handlu pozwala przekonać strażnika Olafa do wpuszczenia do wieży. W środku są zwoje, mikstura siły i mikstura zręczności. Potwierdzony w PDF przykład to czeladnik Mattea z **47% handlu**; nie jest to ustalony minimalny próg.
+Przy co najmniej **40% handlu** możesz po przywitaniu zapytać Olava o wieże strażnicze przy bramie miasta. Wybierz opcję targowania się o klucz. Próg 40% odblokowuje pytanie, ale powodzenie negocjacji zależy od osobnego testu. Jeśli się powiedzie, otrzymasz klucz i **+2 do handlu**. W wieży znajdziesz zwoje, miksturę siły i miksturę zręczności. W dzienniku nie pojawi się osobne zadanie.

@@ -6,7 +6,7 @@ slug: /atlas/bezglowy-nick-rozmowa-z-bradem/
 
 <!-- source: appendix 012, Xeres PDFs/Zusatzarbeit von New Visitor/Dialog Brad - Drer kopflose Nick.pdf; pages 1-10 -->
 
-Dziesięć stron ilustracji przedstawia rozmowę z Bradem w zadaniu **Bezgłowy Nick** od Anora, należącym do wątku Magów Przemiany. Zachowana jest kolejność wypowiedzi z gry. Materiał uzupełnia [galerię zadania](/atlas/bezglowy-nick-ilustracje-zadania/).
+Dziesięć stron ilustracji przedstawia rozmowę z Bradem w zadaniu **Bezgłowy Nick** od Anora, należącym do wątku Druidów. Zachowana jest kolejność wypowiedzi z gry. Materiał uzupełnia [galerię zadania](/atlas/bezglowy-nick-ilustracje-zadania/).
 
 ## Ilustracje z gry {#ilustracje}
 

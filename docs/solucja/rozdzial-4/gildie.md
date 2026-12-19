@@ -1,20 +1,22 @@
 ---
 title: "Rozdział IV — pozostałe gildie"
-description: "Zadania magów Ognia i Wody, najemników, bandytów, złodziei, piratów oraz magów Przemiany w IV rozdziale Powrotu Xeresa."
+description: "Zadania magów Ognia i Wody, najemników, bandytów, złodziei, piratów oraz Druidów w IV rozdziale Powrotu Xeresa."
 slug: /solucja/rozdzial-4/gildie
 ---
 
-Opracowanie głównej solucji PDF, strony 182–183 i 193–201. Wątek czarnych magów i wojowników opisano na [osobnej stronie](/solucja/rozdzial-4/czarni-magowie/). PDF nie wymienia tutaj nowych zadań straży miejskiej, Starego Obozu, asasynów, Gwardii Królewskiej, Bractwa ani myśliwych.
+Zadania Magów Mroku i Wojowników Mroku znajdziesz na [osobnej stronie](/solucja/rozdzial-4/czarni-magowie/).
 
 ## Magowie Ognia {#magowie-ognia}
 
-### Patherion — kontynuacja {#patherion}
+<span id="patherion"></span>
+
+### Patherion — kontynuacja {#patherion-kontynuacja}
 
 <!-- source: main-pdf p.182; topic: TOPIC_MOD_PATHERION -->
 
-Talamon poleci ponownie udać się do Patherionu. Wątek kończy się po „Królowej wiedźm”, gdy otrzymasz Łzy Innosa.
+Talamon poleci ponownie udać się do Patherionu. Po pokonaniu królowej wiedźm porozmawiaj z Garanem w klasztorze, żeby zakończyć oba zadania.
 
-**Nagroda:** 1000 PD; PDF zaznacza, że przy jednoczesnym zakończeniu obu zadań osobna nagroda za Patherion może nie zostać przyznana.
+**Nagroda:** 1000 PD łącznie za „Patherion” i „Królową wiedźm”.
 
 ### Aury i kryształy {#aury-i-krysztaly}
 
@@ -24,7 +26,7 @@ Velario potrzebuje **20 skał krystalicznych i 10 kryształów kryształowego pe
 
 :::warning Ograniczona liczba pełzaczy
 
-Krystaliczne pełzacze się nie odradzają. Dodatkowe można znaleźć w dwóch ukrytych częściach nowej jaskini w Khorinis, dostępnej przez bimbrownię Vina. Jeżeli materiałów nadal brakuje, PDF podaje awaryjny kod `insert itat_crawlerkristall`.
+Krystaliczne pełzacze się nie odradzają. Dodatkowe można znaleźć w dwóch ukrytych częściach nowej jaskini w Khorinis, dostępnej przez bimbrownię Vino. Jeżeli wciąż brakuje ci kryształów, w ostateczności użyj kodu `insert itat_crawlerkristall`.
 
 :::
 
@@ -34,11 +36,11 @@ Krystaliczne pełzacze się nie odradzają. Dodatkowe można znaleźć w dwóch 
 
 <!-- source: main-pdf p.183; topic: TOPIC_MOD_FM_HEXEN -->
 
-Garan każe dołączyć do oddziału przy gospodarstwie i zniszczyć **5 obozów wiedźm**. Porozmawiaj z kapitanem i zabijaj wiedźmy, aż licznik spadnie do zera. Wrogów jest więcej niż wskazuje licznik; dodatkowe zabójstwa nie przeszkadzają. Śmierć całego towarzyszącego oddziału również nie blokuje zakończenia. Wróć do Garana.
+Garan każe dołączyć do oddziału przy gospodarstwie i zniszczyć **5 obozów wiedźm**. Porozmawiaj z kapitanem i zabijaj wiedźmy, aż licznik spadnie do zera. Wiedźm jest więcej, niż wskazuje licznik. Możesz zabić je wszystkie. Zadanie ukończysz nawet wtedy, gdy zginie cały oddział. Wróć do Garana.
 
 :::warning Aura ognia
 
-PDF odradza używanie aury ognia w tym zadaniu: może pozostać na stałe i ranić wszystkich w otoczeniu.
+**Nie używaj aury ognia.** Może pozostać aktywna na stałe i ranić każdego, kto się do ciebie zbliży.
 
 :::
 
@@ -50,7 +52,7 @@ PDF odradza używanie aury ognia w tym zadaniu: może pozostać na stałe i rani
 
 Garan wysyła cię przeciw królowej na dobrze strzeżoną wieżę na wyspie. Idź prosto z obozu, spróbuj otworzyć drzwi wieży i wróć do Garana, gdy pozostaną zamknięte. Tym razem pójdzie z tobą. Po jego wypowiedzi wejdź na górę. Królowa znajduje się na dachu. Po wydarzeniach na wieży zginie, a bohater wróci teleportacją do klasztoru. Porozmawiaj z Garanem.
 
-**Nagroda:** 1000 PD i Łzy Innosa.
+**Nagroda:** Łzy Innosa i 1000 PD łącznie z zadaniem „Patherion”.
 
 ## Najemnicy {#najemnicy}
 
@@ -60,11 +62,13 @@ Garan wysyła cię przeciw królowej na dobrze strzeżoną wieżę na wyspie. Id
 
 Sentenza twierdzi, że jego broń utkwiła w krwawym ogarze, który uciekł. Idź poza obóz, górną ścieżką przy jego jaskini. Znajdziesz zwłoki kopacza, a Sentenza rozpocznie rozmowę. To zasadzka, lecz Lee nadejdzie z pomocą. Pokonaj napastników.
 
-**Nagroda:** 300 PD i trochę rudy; PDF nie podaje jej liczby.
+**Nagroda:** 300 PD i 5 bryłek rudy.
 
 ## Magowie Wody {#magowie-wody}
 
-### Plaga rzadko przychodzi sama i Ścierwa {#plaga-rzadko-przychodzi-sama}
+<span id="plaga-rzadko-przychodzi-sama"></span>
+
+### Plaga rzadko przychodzi sama i Ścierwa {#plaga-rzadko-przychodzi-sama-i-scierwa}
 
 <!-- source: main-pdf p.193; topic: TOPIC_MOD_ADANOS_PLAGE, TOPIC_MOD_ADANOS_DRECKSVIECHER -->
 
@@ -72,50 +76,52 @@ Saturas wysyła cię do Relendel, aby zakończyć plagi chrząszczy, zajęcy i s
 
 **Chrząszcze — „Ścierwa”.** Już przy wejściu do Khoraty August skieruje cię do burmistrza. Ten wspomni o specjalnej broni, ale najpierw każe odwiedzić sąd. Porozmawiaj z sędzią, zabij chrząszcze i wróć do burmistrza. Dowiesz się o chemicznej maczudze. Odbierz jej plany w bibliotece, zleć wykonanie kowalowi Robertowi i ponownie odwiedź burmistrza. Przypomni sobie o istniejącym już tępicielu szkodników. Znajdziesz go w jednym z domów dzielnicy mieszkalnej. Wyjdź z nim poza Khoratę i zabij chrząszcze.
 
-**Zające.** Porozmawiaj z Deppenhansem przy gospodarstwie. Zające niszczą plony. Ich źródłem jest mroczny nowicjusz, który je przywołuje. Porozmawiaj z nim albo go zabij, a następnie zdaj relację Deppenhansowi.
+**Zające.** Porozmawiaj z Deppenhansem przy gospodarstwie. Zające przywoływane przez nowicjusza Mroku niszczą plony. Porozmawiaj z nim albo go zabij, a następnie zdaj relację Deppenhansowi.
 
-**Szczury.** Chodzi o problem Circa z zadania pobocznego Relendel dostępnego już w III rozdziale. Jeśli został rozwiązany wcześniej, nie trzeba go powtarzać.
+**Szczury.** Chodzi o problem Cirio z zadania pobocznego Relendel dostępnego już w III rozdziale. Jeśli został rozwiązany wcześniej, nie trzeba go powtarzać.
 
-Po uporaniu się z trzema plagami wróć do Saturasa. Główna solucja nie podaje wysokości nagrody.
+Po uporaniu się z trzema plagami wróć do Saturasa.
+
+**Nagroda:** 800 PD, +2 do przychylności Adanosa, Mikstura ducha, 5 eliksirów many, runa, 3 zwoje Gromu, 2 zwoje Gradu lodu i serce lodowego golema.
 
 ## Bandyci {#bandyci}
 
-### Stary człowiek z lasu {#stary-czlowiek-z-lasu}
+<span id="stary-czlowiek-z-lasu"></span>
+
+### Starzec z Lasu {#starzec-z-lasu}
 
 <!-- source: main-pdf p.194-195; topic: TOPIC_MOD_BDT_ALTERMANN -->
 <!-- illustration main-pdf p.194 -->
 <!-- embedded main-pdf p.195 -->
 
 <details>
-<summary>Ilustracje: Starzec z lasu: Vincent po lewej, jezioro z czarnym trollem po prawej; bohater po przemianie śledzi starca</summary>
+<summary>Ilustracje: Starzec z Lasu: Vincent po lewej, jezioro z czarnym trollem po prawej. Bohater po przemianie śledzi starca</summary>
 
-![Starzec z lasu: Vincent po lewej, jezioro z czarnym trollem po prawej; bohater po przemianie śledzi starca — ilustracja 1](/img/solucja/strona-195-1.webp)
-
-Napisy wewnątrz ilustracji pochodzą z niemieckiego oryginału.
+![Starzec z Lasu: Vincent po lewej, jezioro z czarnym trollem po prawej. Bohater po przemianie śledzi starca — ilustracja 1](/img/solucja/strona-195-1.webp)
 
 </details>
 
-Morgahard chce zdobyć skarb niewidomego leśnego czarodzieja. Bandyci nie zdołali go przechytrzyć, więc masz wykorzystać swoje kontakty. Idź do obozu myśliwych: za Starą Kopalnią prosto, a następnie ścieżką w dół. Wypytaj **4–5 różnych myśliwych**, w tym Dragomira, o starca.
+Morgahard chce zdobyć skarb niewidomego leśnego czarodzieja. Bandyci nie zdołali go przechytrzyć, więc masz wykorzystać swoje kontakty. Idź do obozu myśliwych: za Starą Kopalnią prosto, a następnie ścieżką w dół. Wypytaj o starca **pięciu różnych myśliwych**.
 
 <!-- source: additional-pdf 021 p.3; topic: Der alte Mann des Waldes -->
 
 :::tip Dokładna kolejność rozmów
 
-Uzupełnienie „Hinweise als Kampfmagier”, strona 3, precyzuje rozmówców: **Zelar → Baldur → Torgan → Dragomir → Nandor**. Po rozmowach w tej kolejności starzec pojawia się przy Vincencie nad dużym jeziorem. Sonor nie jest wymagany: został wysłany do Onara w zamian za Hocka i nie ma właściwej opcji dialogowej. Dodatek wprost koryguje wcześniejszą listę z Sonorem.
+Porozmawiaj kolejno z **Zelarem, Baldurem, Torganem, Dragomirem i Nandorem**. Po piątej rozmowie starzec pojawi się niedaleko Vincenta nad dużym jeziorem. Jeśli Sonor zastąpił Hocka u Onara, nie musisz go szukać.
 
 :::
 
-Przygotuj **2 zwoje przemiany w dzika**, kupując je u magów Przemiany albo innych sprzedawców zwojów. Początkowy opis PDF wspomina również wilka, ale uzupełnienie i kolejne kroki wymagają postaci dzika.
+Kup u Druidów lub innych sprzedawców **2 zwoje przemiany w dzika**. Oba przydadzą ci się do rozmów ze starcem.
 
 Udaj się do Vincenta w Relendel. Starzec pojawi się niedaleko po prawej stronie. Odwiedź go w postaci dzika. Poprosi o ochronę lasu podczas jego nieobecności. Zabij **3 kłusowników**, a wróci na miejsce.
 
-Następnie pomożesz mu powstrzymać otwarcie kopalni na północy. Idź nieco dalej w prawo, do kopacza i dwóch strażników. Starzec już tam czeka. Znów przemieniony w dzika porozmawiaj z nim i odwróć uwagę wszystkich trzech; starzec ich zabije. Stań za nim i zaczekaj, aż pójdzie po nagrodę. Zobaczysz, jak odsuwa wielki kamień skrywający kryjówkę.
+Następnie pomożesz mu powstrzymać otwarcie kopalni na północy. Idź nieco dalej w prawo, do kopacza i dwóch strażników. Starzec już tam czeka. Znów przemień się w dzika i porozmawiaj ze starcem. Odwróć uwagę kopacza i strażników, a starzec ich zabije. Stań za nim i zaczekaj, aż pójdzie po nagrodę. Zobaczysz, jak odsuwa wielki kamień skrywający kryjówkę.
 
 Odbierz podziękowanie i zajrzyj do środka. Nie ma tam oczekiwanego skarbu, tylko rośliny, w tym szczaw królewski. Zabierz je i wróć do Morgaharda. Nie będzie zachwycony i niczego nie wypłaci.
 
-**Nagroda według PDF:** brak PD, złoto i rośliny zdobyte w przebiegu zadania; bez dodatkowej zapłaty Morgaharda. [Galeria lokalizacji](/atlas/starzec-z-lasu/).
+**Nagroda:** złoto i rośliny zebrane w trakcie zadania. Za sam powrót do Morgaharda nie dostaniesz PD ani dodatkowej zapłaty. [Galeria lokalizacji](/atlas/starzec-z-lasu/).
 
-## Gildia złodziei {#gildia-zlodziei}
+## Gildia Złodziei {#gildia-zlodziei}
 
 ### Nowy dom {#nowy-dom}
 
@@ -123,7 +129,7 @@ Odbierz podziękowanie i zajrzyj do środka. Nie ma tam oczekiwanego skarbu, tyl
 
 **Zleca:** Attila po ukończeniu „Demonicznego”.
 
-Cassia chce przenieść gildię do Khoraty. Udaj się do gospody niedaleko domu maga Ognia i porozmawiaj z Jesperem przed wejściem. Udawaj, że kwatera jest przeklęta; przesadzanie w dialogu jest dozwolone. Następnie porozmawiaj z Cassią, podążaj za nią i zgłoś oddanie trzech pakunków.
+Cassia chce przenieść gildię do Khoraty. Udaj się do gospody niedaleko domu maga Ognia i porozmawiaj z Jesperem przed wejściem. Udawaj, że kwatera jest przeklęta. Możesz przy tym śmiało przesadzać. Następnie porozmawiaj z Cassią, podążaj za nią i powiedz jej, że przekazałeś wszystkie trzy pakunki.
 
 Otrzymaną runę od razu załóż. Zaczekaj, aż rzeźnik dołączy do pozostałych: **obaj mieszkańcy muszą znajdować się na dole z Cassią**. Skradając się z przygotowanym zaklęciem, zejdź na dół i jak najwcześniej namierz pochodnię. Używaj automatycznego celowania — wyłącz swobodne celowanie w ustawieniach.
 
@@ -133,11 +139,13 @@ Mieszkańcy mogą dostrzec bohatera i protestować, ale nie przekreśla to prób
 
 <!-- source: main-pdf p.196; topic: TOPIC_MOD_DIEB_LAGERHAUS -->
 
-Ramirez potrzebuje dużego worka zapasów z magazynu. Magazyn stoi na północ od rynku, przy magu Wody i fontannie; wejścia pilnuje strażnik. Uśpij go, ukradnij worek bez przyłapania i oddaj Ramirezowi.
+Ramirez potrzebuje dużego worka zapasów z magazynu. Magazyn stoi na północ od rynku, przy fontannie, obok której stoi mag Wody. Uśpij strażnika przy wejściu, niepostrzeżenie ukradnij worek i zanieś go Ramirezowi.
 
 **Nagroda:** 400 PD i jedzenie.
 
-### 5 wspaniałych łotrów {#piec-wspanialych-lotrow}
+<span id="piec-wspanialych-lotrow"></span>
+
+### 5 wspaniałych łotrów {#5-wspanialych-lotrow}
 
 <!-- source: main-pdf p.196-197; topic: TOPIC_MOD_DIEB_GLORIE -->
 
@@ -145,25 +153,25 @@ Cassia planuje wielki skok na ważne dokumenty. Prześpij się do następnego dn
 
 :::warning Ramirez może uznać cię za złodzieja
 
-Weź strój szybko, zanim Ramirez się obróci. PDF podaje też kradzież spoza domu, uśpienie Ramireza lub użycie pierścienia niewidzialności albo Amuletu Iluzji zapewniającego niewidzialność. Przy niewidzialności najpierw zaczekaj na dialog Ramireza, potem wejdź, zabierz rzeczy, wyjdź i zdejmij przedmiot.
+Zabierz strój, zanim Ramirez się odwróci. Możesz też spróbować sięgnąć po niego spoza domu, uśpić Ramireza lub skorzystać z pierścienia niewidzialności albo Amuletu Iluzji. Jeśli wybierzesz niewidzialność, zaczekaj najpierw, aż Ramirez się odezwie. Potem wejdź, zabierz rzeczy, wyjdź i zdejmij pierścień lub amulet.
 
 :::
 
 Spotkaj Cassię i przejdź z nią kawałek. Jej samoczynna rozmowa każe założyć **ubranie i brodę**. Idźcie do biblioteki. W środku porozmawiaj z Jesperem, potem podejdź do bibliotekarza. Zabierz dokumenty, gdy Jesper go zajmie, i wyjdź. Żyjący sędzia zatrzyma bohatera, ale Cassia odwróci jego uwagę. Jeśli został zabity w poprzednim zadaniu, ten fragment zostaje pominięty.
 
-Gdy Cassia przestanie prowadzić, odszukaj Attilę przy kryjówce i idź za nim. W odcinku z żyjącym sędzią wrócicie do krawca; Attila podłoży ubranie. Wróć do kryjówki, porozmawiaj kolejno z Jesperem i Cassią, przeczytaj otrzymaną notatkę i znów zagadnij Cassię.
+Gdy Cassia się zatrzyma, odszukaj Attilę przy kryjówce i idź za nim. Jeśli sędzia wciąż żyje, wrócicie do krawca, gdzie Attila podłoży ubranie. Wróć do kryjówki, porozmawiaj kolejno z Jesperem i Cassią, przeczytaj otrzymaną notatkę i znów zagadnij Cassię.
 
-Śledź namiestnika wychodzącego z domu o **23:00**. Doprowadzi cię do studni; poczekaj na wpis w dzienniku i zdaj relację Cassii. Złodzieje przygotują tunel. Wróć **następnego dnia**, porozmawiaj z Cassią i przeprowadź całą czwórkę przez nowe drzwi oraz tunel na sam dół. W skarbcu znajduje się ostatni ołtarz Beliara. Rozmowa Cassii kończy zadanie i cały wątek gildii złodziei.
+Śledź namiestnika wychodzącego z domu o **23:00**. Doprowadzi cię do studni. Poczekaj na wpis w dzienniku i zdaj relację Cassii. Złodzieje przygotują tunel. Wróć **następnego dnia**, porozmawiaj z Cassią i przeprowadź całą czwórkę przez nowe drzwi oraz tunel na sam dół. W skarbcu znajduje się ostatni ołtarz Beliara. Rozmowa z Cassią kończy zadanie i cały wątek Gildii Złodziei.
 
 :::warning Skarbiec i niedziałający dialog Cassii
 
 Nie podnoś przedmiotów w skarbcu: towarzysze uznają to za kradzież i zaatakują.
 
-Jeżeli Cassia nie odzywa się przed biblioteką, najpierw odejdź powoli kilka kroków od domu krawca — dialog powinien uruchomić się sam. Gdy to nie pomoże, PDF podaje naprawę w edytorze zapisów Spine: w bieżącym zapisie ustaw `INFO_MOD_CASSIA_REL_GLORIE3` na `1`, a następnie idź do Jespera. Zmienna oznacza, że niedziałający dialog został już usłyszany.
+Jeżeli Cassia nie odzywa się przed biblioteką, odejdź powoli kilka kroków od domu krawca. Rozmowa powinna zacząć się sama. Jeśli to nie pomoże, zrób kopię zapisu gry. W edytorze zapisów Spine ustaw `INFO_MOD_CASSIA_REL_GLORIE3` na `1`, żeby gra uznała rozmowę za odbytą. Wróć do gry i idź do Jespera.
 
 :::
 
-**Nagroda:** 1000 PD; zakończenie wątku gildii złodziei.
+**Nagroda:** 1000 PD. To ostatnie zadanie Gildii Złodziei.
 
 ## Piraci {#piraci}
 
@@ -179,9 +187,9 @@ Idź z nim do namiotu na wzgórzu nad drugim wyjściem z jaskini. Porozmawiaj z 
 
 Od Grega dowiesz się, że udrożniono korytarz w lewej jaskini. Przy wejściu czekają Francis i Malcolm. Po rozmowie wejdź, zabierz wszystkie rzeczy, **koniecznie amulet ze sztolni**, i opowiedz Francisowi o drobiazgach oraz amulecie. Greg poleci otworzyć pozostałe przejścia.
 
-Skip przekaże wezwanie od Samuela. Popłyń ze Skipem na statek i odszukaj Samuela w warzelni. Kobieta skłamała; porozmawiaj z nią, wyczerpując wszystkie opcje, a potem zabierz Brunhild ze Skipem z powrotem na wyspę. Zaprowadź ją do ciemniejszej ściany w jaskini. Sama nie da rady jej otworzyć.
+Skip przekaże wezwanie od Samuela. Popłyń ze Skipem na statek i odszukaj Samuela w warzelni. Dowiesz się, że Brunhild skłamała. W rozmowie z nią wyczerp wszystkie opcje, a potem razem ze Skipem zabierz ją z powrotem na wyspę. Zaprowadź ją do ciemniejszej ściany w jaskini. Sama nie da rady jej otworzyć.
 
-Przyprowadź Jonesa. Trzeba najpierw pozbyć się nawiedzającego to miejsce ducha; wybierz oferowane zaklęcie albo miecz, ponownie porozmawiaj z Jonesem i zaprowadź go do zwłok zombie w lewej jaskini. Dołączy także Greg. W połowie drogi mag Wody uprzedzi cię, by przygotować się do walki, i przywoła kapitana Silvera. Zabij ducha oraz wysłuchaj maga, Brunhild i Grega.
+Przyprowadź Jonesa. Najpierw musisz pozbyć się ducha, który nawiedza to miejsce. Wybierz zaklęcie albo miecz, ponownie porozmawiaj z Jonesem i zaprowadź go do zwłok zombie w lewej jaskini. Dołączy także Greg. W połowie drogi mag Wody uprzedzi cię, by przygotować się do walki, i przywoła kapitana Silvera. Zabij ducha oraz wysłuchaj maga, Brunhild i Grega.
 
 Przejście za ciemną ścianą jest teraz otwarte. Zabierz przedmioty, następnie użyj kamiennego przycisku w środkowym pomieszczeniu, gdzie pojawił się duch. Za odsuniętą ścianą zaczyna się droga do skarbu:
 
@@ -198,17 +206,21 @@ Zdaj relację Gregowi. Na jego polecenie porozmawiaj ze Skipem i wróć statkiem
 
 **Nagroda:** 1000 PD za zakończenie, ponadto 1000 PD za przeprawę opisaną wyżej, oraz wybrana zapłata. Wątek gildii piratów zostaje zakończony.
 
-## Magowie Przemiany {#magowie-przemiany}
+<span id="magowie-przemiany"></span>
+
+## Druidzi {#druidzi}
 
 ### Próba {#proba}
 
 <!-- source: main-pdf p.199-201; topic: TOPIC_MOD_FAICE_PRUEFUNG -->
 
-Faice wysyła cię na próby. Poproś Alberta o kamień, umieść go we właściwym miejscu i udaj się do Tsugetso. Tam porozmawiaj z Gennem.
+Faice wysyła cię na próby. Poproś Alberta o kamień, umieść go we właściwym miejscu i udaj się do Tugettso. Tam porozmawiaj z Gennem.
 
-**Pierwsza próba.** Wejdź do małej świątyni przed wioską. W środku są dwie dźwignie; w jednym z pomieszczeń odblokuj zamknięte drzwi. Dalsza dźwignia nie otworzy ściany całkowicie. Przejdź w postaci **owcy**, kolce pokonaj jako **krwiopijca**, a małą szczelinę przy kolejnym mechanizmie jako **chrząszcz**. Zabierz przedmioty ze skrzyni, użyj dźwigni i wróć do Genna.
+**Pierwsza próba.** Wejdź do małej świątyni przed wioską. W środku znajdziesz dwie dźwignie. W jednym z pomieszczeń odblokuj drzwi. Kolejna dźwignia odsunie ścianę tylko częściowo. Przejdź w postaci **owcy**, kolce pokonaj jako **krwiopijca**, a małą szczelinę przy kolejnym mechanizmie jako **chrząszcz**. Zabierz przedmioty ze skrzyni, użyj dźwigni i wróć do Genna.
 
-**Druga próba.** Asko z wioski chce pozbyć się watahy. Przemień się z dala od ludzi w **warga** i odnajdź wilki koło kamiennego kręgu. Przywódca wilków zażąda **20 kawałków surowego mięsa**. Odłóż nadmiar mięsa do skrzyni, aby mieć dokładnie 20 sztuk. Odbierz od niego nowy zwój, wróć w postaci warga i pozwól przywódcy rozpocząć rozmowę. Zabierze mięso i opuści dolinę. Zdaj mu relację.
+**Druga próba.** Asko z wioski chce pozbyć się watahy. Przemień się z dala od ludzi w **warga** i odnajdź wilki koło kamiennego kręgu. Przywódca wilków zażąda **co najmniej 20 kawałków surowego mięsa**. Jeśli musisz uzupełnić zapas, zbierz mięso i poproś **Asko** o kolejny zwój przemiany. Miej mięso przy sobie już w chwili przemiany w warga. Wróć do watahy i pozwól przywódcy rozpocząć rozmowę. Wilki odejdą. Zdaj raport Asko.
+
+Nadmiar mięsa nie przeszkadza w rozmowie. Możesz też zabić przywódcę i pięć wilków. Jeśli nie zaliczyłeś wcześniej próby Genna, po takim rozwiązaniu Asko zażąda rezygnacji z nagrody.
 
 **Trzecia próba.** Per każe przeczytać otrzymany tekst przy jaskini matriarchy goblinów. Po wizji cofnij się ścieżką: niżej stoi kobieta z dwoma ludźmi. Podejdź tak, aby uruchomiła się scena, i opowiedz o niej Perowi. Otrzymasz przemianę w chrząszcza, dzięki której przejdziesz przez barierę.
 
@@ -218,4 +230,4 @@ Po rozmowie z Perem wykonaj właściwą próbę: uruchom zwój tam, gdzie stała
 
 Genn uruchomi powrotny teleporter i odeśle cię do Faicego. Wybierz zbroję albo szatę.
 
-**Nagroda:** 1500 PD, 1000 sztuk złota, wybrany strój i możliwość nauki rozmawiania ze zwierzętami. Wątek magów Przemiany zostaje zakończony.
+**Nagroda:** 1500 PD, 1000 sztuk złota, wybrany strój i możliwość nauki rozmawiania ze zwierzętami. Wątek Druidów zostaje zakończony.

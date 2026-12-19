@@ -14,7 +14,7 @@ Zestawienie obejmuje receptury i notatki pokazane na wszystkich 24 stronach doda
 
 <!-- source: PDF 053 p.1; symbol: ItWr_Rezept_Blutkult / UseRezept_Blutkult; DE and PL: Content/Items/Neue_Items/IT_Rezepte.d:366,397-401; actual ingredients: PC_Kessel_Blutkult in Content/Story/Dialog_Mobsis/Kessel.d:13-47; product: ItFo_Blutkult; tongue: ItAt_WaranFireTongue -->
 
-Przygotuj **1 serce demona, 2 języki ognistego jaszczura, 3 muchomory, 2 mięsa zombie i 4 porcje krwi**. Danie powstaje w kotle. Tytuł przepisu brzmi „Demoniczny gulasz potępienia”, natomiast gotowy przedmiot nosi nazwę **Demoniczny gulasz potępionych**.
+Przygotuj **1 serce demona, 2 języki ognistego jaszczura, 3 muchomory, 2 mięsa zombie i 4 porcje krwi**. Danie powstaje w kotle. Tytuł przepisu brzmi „Demoniczny gulasz potępienia”, natomiast gotowy przedmiot nosi nazwę **Demoniczny gulasz potępienia**.
 
 ### Smoczy wywar spalania many {#smoczy-wywar}
 
@@ -66,7 +66,7 @@ Do warzenia używa się **stołu alchemicznego**, pustej menzurki i składników
 | Napój błyskawicznego uzdrowienia | 3 rośliny lecznicze, 1 woda |
 | Mikstura regeneracji | 1 mleko, 10 niebieskich bzów |
 | Eliksir życia | 1 korzeń leczniczy, 1 szczaw królewski |
-| Mikstura tymczasowej odporności na trucizny | 3 ruty zimowe, 2 pąki lecznicze, 1 bliźniaczy cierń |
+| Mikstura odporności na trucizny | 3 ruty zimowe, 2 pąki lecznicze, 1 bliźniaczy cierń |
 | Antidotum | 1 eliksir leczniczy, 1 pąk leczniczy, 2 rdesty polne |
 | Eliksir siły | 1 smoczy korzeń, 1 szczaw królewski |
 
@@ -114,17 +114,17 @@ Według kartki do butelki wody trzeba wlać **1 porcję rumu** i dodać **1 świ
 
 <!-- source: PDF 053 p.15; symbol: ItWr_ConstantinosZauberwasserliste / Use_ConstantinosZauberwasserliste; DE and PL: Content/Items/Neue_Items/New_Written.d:1002,1030-1035; product names: ItMi_Zauberwasser / ItMi_Zauberwasser_MIS -->
 
-Lista Constantina wymaga **10 wód, 2 słonych wód, 5 ognistych pokrzyw, 5 roślin leczniczych, 3 niebieskich bzów i 1 rdestu polnego**.
+Lista Constantino wymaga **10 wód, 2 słonych wód, 5 ognistych pokrzyw, 5 roślin leczniczych, 3 niebieskich bzów i 1 rdestu polnego**.
 
 ### Młot Lou i Podwójny Młot Lou {#mlot-lou}
 
 <!-- source: PDF 053 p.16; symbol: ITWr_Addon_Lou_Rezept / UseLouRezept; DE and PL: Content/Items/IT_Addon_Written.d:380,416-423; actual production: PC_PotionAlchemy_Booze_Lou, Content/Story/Dialog_Mobsis/Potion_Alchemy.d:2862; ingredients ItPl_SwampHerb x1, ItPl_Beet x2, ItAt_SharkTeeth x1, ItFo_Addon_Rum x1 -->
 
-**Młot Lou:** dokument wymienia butelkę wody, **2 buraki**, porządną porcję bagiennego ziela, zmielone kły błotnego węża i rum. Wszystko miesza się w butelce i gotuje. Przy stole alchemicznym przygotuj **1 bagienne ziele, 2 buraki, 1 zestaw kłów błotnego węża i 1 rum**. Kartka ostrzega przed wdychaniem oparów.
+**Młot Lou:** dokument wymienia butelkę wody, **2 buraki**, porządną porcję bagiennego ziela, zmielone kły węża błotnego i rum. Wszystko miesza się w butelce i gotuje. Przy stole alchemicznym przygotuj **1 bagienne ziele, 2 buraki, 1 zestaw kłów węża błotnego i 1 rum**. Kartka ostrzega przed wdychaniem oparów.
 
 <!-- source: PDF 053 p.17; symbol: ITWr_Addon_Lou_Rezept2 / UseLouRezept2; DE and PL: Content/Items/IT_Addon_Written.d:430,463-467; actual production: PC_PotionAlchemy_Booze_Schlaf, Content/Story/Dialog_Mobsis/Potion_Alchemy.d:2838-2851; ingredients ItPl_SwampHerb x1, ItPl_Beet x2, ItAt_SharkTeeth x1, ItFo_Addon_Rum x2 -->
 
-**Podwójny Młot Lou:** tekst zaleca ponownie przedestylować gotowy Młot Lou i powierzyć pracę doświadczonemu gorzelnikowi. Faktyczna czynność przy stole alchemicznym zużywa składniki od początku: **1 bagienne ziele, 2 buraki, 1 zestaw kłów błotnego węża i 2 rumy**. Gotowa butelka zwykłego Młota Lou nie jest składnikiem tej czynności. Ostrzeżenie na kartce mówi o ślepocie i śmierci niedoświadczonego wytwórcy.
+**Podwójny Młot Lou:** tekst zaleca ponownie przedestylować gotowy Młot Lou i powierzyć pracę doświadczonemu gorzelnikowi. Faktyczna czynność przy stole alchemicznym zużywa składniki od początku: **1 bagienne ziele, 2 buraki, 1 zestaw kłów węża błotnego i 2 rumy**. Gotowa butelka zwykłego Młota Lou nie jest składnikiem tej czynności. Ostrzeżenie na kartce mówi o ślepocie i śmierci niedoświadczonego wytwórcy.
 
 ### Notatki o truciznach {#notatki-o-truciznach}
 
@@ -146,7 +146,7 @@ Pokazane zapiski opisują mechanikę zatruć w grze:
 | --- | --- | --- |
 | Potrawka z chrząszcza | 2 ciemne grzyby, 1 owadzie mięso | 6, 21 |
 | Zupa grzybowa | 2 ciemne grzyby, 1 mięso kopacza | 21 |
-| Gulasz mięsny | 2 surowe mięsa, 1 burak, 1 leśna jagoda | 21 |
+| Gulasz mięsny | 2 surowe mięsa, 1 rzepę, 1 leśna jagoda | 21 |
 | Zupa rybna | 1 ryba | 21 |
 | Zupa z polnego pełzacza | 1 głowa polnego pełzacza, **2 wody**, 1 ryba | 21–22 |
 | Nalewka owocowa | 1 rum, 1 cukier, 3 leśne jagody | 21, 23 |

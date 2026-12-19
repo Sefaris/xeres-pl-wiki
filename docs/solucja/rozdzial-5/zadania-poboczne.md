@@ -1,12 +1,16 @@
 ---
-title: "Rozdział V — myśliwi i zadania poboczne"
-description: "Finał myśliwych w Smoczej Dolinie, zadania mieszkańców Khorinis oraz pochodzenie śnieżnych duchów w Gelato."
+title: "Rozdział V — Gońcy Leśni i zadania poboczne"
+description: "Finał wątku Gońców Leśnych w Smoczej Dolinie, zadania mieszkańców Khorinis oraz pochodzenie śnieżnych duchów w Gelato."
 slug: /solucja/rozdzial-5/zadania-poboczne
 ---
 
-Opracowanie głównej solucji PDF, strony 224–229. Pozostałe gildie poboczne poza asasynami i myśliwymi nie otrzymują w tym fragmencie nowych zadań.
+<!-- source: main-pdf p.224–229 -->
 
-## Myśliwi {#mysliwi}
+W tym rozdziale nowe zadania gildii pobocznych mają tylko asasyni i Gońcy Leśni.
+
+<span id="mysliwi"></span>
+
+## Gońcy Leśni {#goncy-lesni}
 
 Zapytaj Cyrco w obozie o nowego członka. Skieruje cię do Hocka, który ma wiadomość od Vatrasa.
 
@@ -22,14 +26,9 @@ Porozmawiaj z Jackiem i wspólnie zabijcie aligatory blokujące dostęp do słod
 
 <!-- source: main-pdf p.225; topic: TOPIC_MOD_JG_RELENDEL -->
 
-Cyrco potrzebuje **3 Umilaczy**. W Khoracie wykonaj „Szukany Umilacz” dla Kimona, a następnie odkup od niego trzy sztuki przez handel. Przy okazji wykonaj [Posiłek dla Augusta](#posilek-dla-augusta), aby zdobyć połowę runy.
+Cyrco poprosi cię o zdobycie Rozweselacza w Khoracie. Wykonaj „Szukany Rozweselacz” dla Kimona. Oddasz mu trzy fiolki, z których możesz następnie odkupić dwie dla Cyrco. W Khoracie wykonaj też [Posiłek dla Augusta](#posilek-dla-augusta). W zadaniu [Nędzarz](#nedzarz) zdobędziesz drugą połowę runy.
 
-Mając Umilacze i fragment runy, porozmawiaj z włóczęgą. Możesz:
-
-- oddać mu swój fragment, kupić drugi od handlarza osobliwościami Findera stojącego na prawo od handlarza bronią Hansa, a potem odkupić pierwszy od włóczęgi;
-- zachować swój fragment i po prostu kupić drugi u Findera.
-
-Z obiema połówkami zapytaj kupca Daniela o naprawę. Rozpocznie się „Zaklęcia runiczne”.
+**Nagroda:** kiedy po zabiciu Poszukiwacza w Smoczej Dolinie zdasz raport Cyrco, otrzymasz **250 PD** za dwie fiolki Rozweselacza albo **150 PD**, jeśli ich nie przyniesiesz.
 
 ### Posiłek dla Augusta {#posilek-dla-augusta}
 
@@ -37,7 +36,7 @@ Z obiema połówkami zapytaj kupca Daniela o naprawę. Rozpocznie się „Zaklę
 
 August potrzebuje **3 porcji peklowanej jagnięciny**, podpłomyka i ciemnego piwa.
 
-1. Mięso zamów u Petera, rzeźnika przy domu, obok którego stoi ork Jim. Poczekaj **2 godziny**. Jeśli po powrocie dostępna jest tylko opcja zakończenia rozmowy, zapisz i wczytaj grę.
+1. Mięso zamów u Rzeźnika przy domu, obok którego stoi ork Jim. Poczekaj **2 godziny** i wróć z co najmniej **30 sztukami złota**. Po udanych negocjacjach zapłacisz 20. Możesz też wykorzystać jagnięcinę kupioną wcześniej u karczmarza Petera. Jeśli po powrocie mimo upływu czasu i odpowiedniej ilości złota masz tylko opcję zakończenia rozmowy, zapisz i wczytaj grę.
 2. Podpłomyk kup za **10 sztuk złota** u piekarza: z rynku idź ku domowi maga Ognia, ale wcześniej skręć w lewo za domy.
 3. Browarnik pracuje za gospodą. Powiedz, że potrzebujesz ciemnego piwa, spróbuj napoju i kup butelkę.
 
@@ -45,19 +44,40 @@ Zanieś wszystko Augustowi.
 
 **Nagroda:** 100 PD, 50 sztuk złota i połowa runy.
 
+### Nędzarz {#nedzarz}
+
+<!-- source: PL August.d:516-605, Penner.d:319-481, GILDENSTORY_WALDI.d:200-208, Raritaetenhaendler.d:35-245; topic: TOPIC_MOD_JG_PENNER -->
+
+Po powrocie do Khoraty na prośbę Cyrco porozmawiaj z Augustem o jedzeniu. Gdy zaczepi cię **Menel**, bohater da mu 5 sztuk złota. Wykonaj [Posiłek dla Augusta](#posilek-dla-augusta) i wróć do Menela z połówką runy. Kiedy o nią poprosi, wpis o nędzarzu zostanie zamknięty. Odpowiedź decyduje o dostępie do kolejnego zadania.
+
+- **Chcesz znaleźć skarb pirata?** Wybierz „A po co ci ona?”. Oddasz fragment i odblokujesz [Ojca nędzarza](#ojciec-nedzarza). Najpierw odwiedź ojca, dopiero potem odzyskaj fragment od Menela.
+- **Chcesz zatrzymać fragment?** Odmów. Jeśli masz gin, dostaniesz **50 PD**. Ta droga omija zadanie z pirackim skarbem.
+
+Znajdź **Findera**, handlarza osobliwościami na prawo od handlarza bronią Hansa. Zakończ pierwszą rozmowę, poczekaj na komentarz bohatera o połowie runy i zagadaj ponownie. Za drugi fragment możesz dać **400 sztuk złota**, **200 i akwamaryn** albo **200, 3 chleby i 3 zupy rybne**. Jeśli nadal masz część od Augusta, pokaż ją Finderowi, a sprzeda swoją za **250 sztuk złota**.
+
+Jeśli pierwszą część ma Menel, wróć do niego z fragmentem Findera i **200 sztukami złota**. Po odkupieniu pierwszej połowy idź do Daniela z obiema częściami, żeby rozpocząć [Zaklęcia runiczne](#zaklecia-runiczne).
+
+### Ojciec nędzarza {#ojciec-nedzarza}
+
+<!-- source: PL Penner.d:414-435, PennerVater.d:65-133, IT_Misc.d:2482-2509; topic: TOPIC_MOD_JG_PENNERSVATER -->
+
+**Zanim odkupisz runę**, przygotuj chleb, kiełbasę, gulasz, wino, ser i jabłko. Wystarczy po jednej sztuce. Jeśli jednocześnie wykonujesz [Szukany Rozweselacz](/solucja/rozdzial-2/poboczne-jarkendar-khorata#szukany-rozweselacz), przygotuj **dwa zestawy jedzenia**. Ojciec pobiera osobny komplet przy każdym zleceniu. Od wejścia do doliny idź ścieżką w lewo. Przy martwym drzewie przypominającym dłoń skręć ponownie w lewo, ku skalnej ścianie. W jaskini mieszka stary pirat oznaczony jako **Ojciec**. Rozmowa o skarbie jest dostępna, dopóki Menel ma twój fragment runy.
+
+Przekaż staruszkowi jedzenie i posłuchaj wskazówki. Zanurkuj pod wodospadem w Relendel. Z dna podnieś **Skarb pirata** i otwórz go w ekwipunku. Dopiero otwarcie kończy zadanie. W środku są **2000 sztuk złota, 5 bryłek rudy i złoty pierścień**.
+
 ### Zaklęcia runiczne {#zaklecia-runiczne}
 
 <!-- source: main-pdf p.225-226; topic: TOPIC_MOD_JG_RUNENZAUBER -->
 
-Z dwiema połowami runy od Daniela możesz iść do Fuegosa, ale mag Ognia i tak odeśle cię do maga Wody Idrica. Idrico potrzebuje **posążka Adanosa**. Daniel wskaże Findera jako sprzedawcę.
+Z dwiema połówkami runy zapytaj Daniela o naprawę. Możesz odwiedzić maga Ognia Fuego albo od razu pójść do maga Wody Idrico w dzielnicy biedoty. Potrzebujesz **Posążka Adanosa**. Wróć do Daniela i wypytaj go o figurkę. Następnie odwiedź Findera i wybierz „Cześć raz jeszcze”. Potrzebujesz **200 sztuk złota**.
 
 :::warning Dokładnie jeden posążek
 
-Przy rozmowie z Idricem miej w ekwipunku tylko **1 posążek Adanosa**. Większa liczba blokuje naprawę opisaną w PDF.
+Przy rozmowie z Idrico miej w ekwipunku **dokładnie 1 posążek Adanosa**. Jeśli kupiłeś też drugi od Daniela za 150 sztuk złota, odłóż nadmiarowy egzemplarz przed rozmową.
 
 :::
 
-Oddaj przedmiot, zaczekaj do następnego dnia i odbierz runę. Użyj jej, aby przenieść się do Smoczej Doliny.
+Oddaj posążek, zaczekaj do następnego dnia i odbierz od Idrico naprawioną runę oraz **250 PD**. Użyj jej, aby przenieść się do Smoczej Doliny.
 
 ### Decyzja w Smoczej Dolinie {#decyzja-w-smoczej-dolinie}
 
@@ -83,9 +103,9 @@ Idź do Khorgora, porozmawiaj z nim i go zabij. Zabierz cały łup, **w tym gło
 
 <!-- source: main-pdf p.226; topic: TOPIC_MOD_JG_RAETSELWAND -->
 
-Kartka przy regałach przedstawia wartości odpowiadające wysuniętym przełącznikom. Na przykład wysunięty tylko **pierwszy z prawej** daje 1. Naciśnij **piąty przycisk, stojący nieco osobno**, i odczytaj żądaną liczbę. Ustaw pozostałe zgodnie z rysunkiem i zatwierdź piątym.
+Przeczytaj kartkę przy regałach. Naciśnij **piąty przycisk**, który stoi nieco na uboczu, i odczytaj liczbę. Cztery pozostałe przyciski mają od lewej do prawej wartości **8, 4, 2 i 1**. Dodają się tylko wartości wysuniętych przycisków.
 
-Wartości łączą się: dla 11 potrzebujesz układu odpowiadającego 1 oraz 10. Po kilku poprawnych odpowiedziach otworzy się tajna ściana.
+Dla **11** wysuń przyciski o wartościach **8, 2 i 1**, a ten o wartości 4 pozostaw wciśnięty. Na kartce takiemu układowi odpowiada `1011`. Zatwierdź wynik piątym przyciskiem i odczytaj następną liczbę. Po **trzech poprawnych odpowiedziach** otworzy się tajne przejście. Uważaj, bo za każdą pomyłkę stracisz niemal połowę maksymalnej liczby punktów życia.
 
 **Nagroda:** 250 PD i dalsze przejście.
 
@@ -99,7 +119,7 @@ Wodny smok umiera z pragnienia. Podejdź do jeziora dalej w dolinie, zabierz le�
 
 <!-- source: main-pdf p.227; topic: TOPIC_MOD_JG_SUCHENDER -->
 
-Smok chce odzyskać wolność. Zejdź do jaskini, porozmawiaj z Poszukiwaczem i odwróć jego uwagę, deklarując chęć dołączenia do jego organizacji. Przeczytaj pulpit, rozpoczynając „Śmierć wasalom”. Wykonaj czynności uwolnienia smoka, potem skonfrontuj Poszukiwacza i go zabij.
+Smok chce odzyskać wolność. Zejdź do jaskini, porozmawiaj z Poszukiwaczem i odwróć jego uwagę, deklarując chęć dołączenia do jego organizacji. Przeczytaj tekst na pulpicie, by rozpocząć zadanie „Śmierć wasalom”. Gdy uwolnisz smoka, wróć do Poszukiwacza, porozmawiaj z nim i zabij go.
 
 **Nagroda:** 650 PD.
 
@@ -107,7 +127,7 @@ Smok chce odzyskać wolność. Zejdź do jaskini, porozmawiaj z Poszukiwaczem i 
 
 <!-- source: main-pdf p.227; topic: TOPIC_MOD_JG_VASALLEN -->
 
-Po przeczytaniu pulpitu naciśnij wystającą książkę na **środkowym regale**, użyj odkrytej dźwigni i porozmawiaj ze smokiem na zewnątrz.
+Po przeczytaniu tekstu na pulpicie naciśnij wystającą książkę na **środkowym regale** i pociągnij za ukrytą dźwignię. Na zewnątrz smok zaatakuje strażników. Porozmawiaj ze smokiem, gdy zginie **wszystkich dziesięciu strażników**. Jeśli któryś przeżył, odszukaj go i zabij.
 
 **Nagroda:** 250 PD.
 
@@ -119,7 +139,7 @@ Po przeczytaniu pulpitu naciśnij wystającą książkę na **środkowym regale*
 
 Przeczytaj kartkę od Moe i o **północy** wejdź do kanałów od strony portu. Jeśli porwanie nie nastąpi, zapisz grę przed zbirami, pobiegnij do wejścia i wróć do nich.
 
-Obudzisz się w jaskini przed Cantharem, bez ubrań i wyposażenia. Uciekaj przez jaskinię do łóżek i skrzyń. Jedna skrzynia jest otwarta; zawiera **skórzany worek z całym twoim ekwipunkiem**. Otwórz go i uzbrój się, zabij zbirów, po czym porozmawiaj z Cantharem.
+Obudzisz się w jaskini przed Cantharem, bez ubrań i wyposażenia. Uciekaj przez jaskinię do łóżek i skrzyń. W otwartej skrzyni znajdziesz **skórzany worek z całym twoim ekwipunkiem**. Otwórz go i uzbrój się, zabij zbirów, po czym porozmawiaj z Cantharem.
 
 - **Oszczędź Canthara:** dowiesz się, że ma jeszcze zwierzchnika, którego poznasz w Khorinis.
 - **Zażądaj zakończenia sprawy:** Canthar popełni samobójstwo.
@@ -132,11 +152,18 @@ W obu wariantach **następnego dnia zaatakuje cię Garvell**.
 
 <!-- source: main-pdf p.228; topic: TOPIC_MOD_TELBOR_HAUSBESETZER -->
 
-Telbor chce usunięcia wiedźm, które zajęły gospodarstwo Akila. Porozmawiaj z nimi. Możesz je zabić albo przekonać do przeprowadzki; Telbor nie zgodzi się na pozostawienie ich na miejscu.
+Telbor chce odzyskać dom na farmie Akila. Jeśli chcesz rozwiązać sprawę siłą, powiedz Urieli „Opuśćcie ten dom i wynoście się stąd!”. Potem pokonaj całą czwórkę. Wystarczy ich powalić.
 
-Mag może przekonać wiedźmy, ucząc je **I lub II kręgu magii**. PDF sugeruje inne możliwości dla wojownika, lecz nie podaje ich przebiegu. Gdy odejdą albo zginą, zdaj relację Telborowi.
+Jeśli wolisz uniknąć walki, zapytaj Urielę o możliwość wspólnego zamieszkania na farmie i przekaż jej odpowiedź Telborowi. Kiedy odmówi, obiecaj, że jeszcze raz z nią porozmawiasz. **Jeśli odeślesz Telbora do miasta, zadanie zakończy się niepowodzeniem.**
 
-**Nagroda:** 300 PD, 100 sztuk złota.
+Zapytaj Urielę, czy jej ludzie mogliby zamieszkać gdzie indziej. Masz kilka możliwości.
+
+- Jeśli farma Bengara jest opuszczona, zaproponuj im przeprowadzkę właśnie tam.
+- Zapytaj Urielę o zdolności magiczne. Jeśli znasz co najmniej **II krąg magii**, możesz nauczyć Urielę pierwszych dwóch kręgów. Jeśli masz co najmniej **40% walki bronią jednoręczną lub dwuręczną**, możesz nauczyć jej syna walki mieczem. Wystarczy jedna lekcja, ale za każdą dostaniesz **100 PD**. Na koniec powiedz Urieli „Skończyłem was szkolić”.
+
+Za przekonanie grupy do przeprowadzki otrzymasz **300 PD**. Kiedy dom będzie pusty, wróć do Telbora.
+
+**Nagroda od Telbora:** 300 PD i 100 sztuk złota.
 
 ### I drobnica się liczy {#i-drobnica-sie-liczy}
 
@@ -148,7 +175,7 @@ Rosi każe zabić szczury w stodole i wspomni o zapasach. Zabij szkodniki, po cz
 
 Klucz otwiera skrzynię przy łóżkach w domu Sekoba. Znajdziesz tam m.in. **2 pakunki z inicjałami „EB”**. Zachowaj je do VI rozdziału i oddaj Estebanowi, gdy będzie z Dexterem przy wieży niedaleko gospodarstwa Onara, w dawnej siedzibie Dextera z podstawowej gry. Da **500 PD i Pierścień przebiegłości zapewniający +10 zręczności**.
 
-**Nagroda:** 60 PD, 30 sztuk złota, jedzenie i zawartość skrzyni; później dodatkowe 500 PD i pierścień od Estebana.
+**Nagroda:** 60 PD, 30 sztuk złota, jedzenie i zawartość skrzyni. Później dostaniesz dodatkowe 500 PD i pierścień od Estebana.
 
 ### Powrót do korzeni {#powrot-do-korzeni}
 
@@ -162,11 +189,17 @@ Lobart ma nowe problemy na polu. Wyrwij chwasty i wróć do gospodarza.
 
 ## Relendel {#relendel}
 
-### Przez płomienie, truciznę i krew — kontynuacja {#przez-plomienie-trucizne-i-krew}
+<span id="przez-plomienie-trucizne-i-krew"></span>
+
+### Przez płomienie, truciznę i krew — kontynuacja {#przez-plomienie-trucizne-i-krew-kontynuacja}
 
 <!-- source: main-pdf p.228; topic: TOPIC_MOD_BOTSCHEK_SEUCHENDOLCH -->
 
-PDF wskazuje dalszy ciąg zadania Botschka w V rozdziale, lecz w tym miejscu nie opisuje nowych kroków. Nie wymienia też nowych niezależnych zadań Jarkendaru ani Górniczej Doliny.
+Po zdobyciu trzeciego sztyletu wróć do Botscheka po ostatnią zagadkę. Na moczarach idź w prawo do zamkniętej bramy. Skręć w lewo i omiń ścieżkę do drewnianej chaty. Za drewnianymi drzwiami trzymaj się prawej ściany. Przy kopalni zabij Poszukiwacza i zabierz jego sztylet.
+
+Wróć do bramy i w każdą kamienną głowę orka włóż po jednym sztylecie. Za bramą pokonaj strażnika, zabierz **zielony kamień ogniskujący** i pokaż go Botschekowi. W zatopionej osadzie znajdź okrągły budynek pośrodku ruin. Umieść kamień na piedestale, żeby przywrócić barierę, a potem wróć do Botscheka.
+
+**Nagroda:** 300 PD, 400 sztuk złota i tablica Botscheka.
 
 ## Gelato {#gelato}
 
@@ -178,7 +211,7 @@ Gellit ostrzeże cię przed śnieżnymi duchami. Wypytaj Thysa o wygnaną osobę
 
 :::warning Przygotuj drogę powrotną
 
-Załóż pierścień dopiero, gdy masz działający teleport do Gelato albo obelisk teleportacyjny **z włożonymi runami**. Bez tego według PDF nie wydostaniesz się z miejsca docelowego.
+**Przed założeniem pierścienia** przygotuj działający teleport do Gelato albo obelisk teleportacyjny **z włożonymi runami**. Bez teleportacji możesz utknąć w świątyni.
 
 :::
 

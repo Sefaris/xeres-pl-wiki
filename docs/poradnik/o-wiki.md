@@ -4,7 +4,7 @@ description: "Autorzy, materiały źródłowe, zakres polskiego opracowania i po
 slug: /poradnik/o-wiki/
 ---
 
-Wiki opracowano z dostarczonej niemieckiej solucji i dodatków. Nazwy polskie weryfikowano w skryptach polskiej wersji moda, parując identyfikatory z wersją niemiecką.
+Wiki opracowano z dostarczonej niemieckiej solucji i dodatków. Nazwy połączono z ich odpowiednikami w niemieckich skryptach. Polska wersja zawiera też zlecenia pominięte w niemieckim poradniku. Jeśli pamiętasz tylko nazwę zadania, poszukaj jej w [słowniku](/slownik/zadania/). Link pod nazwą prowadzi do odpowiedniego miejsca w solucji.
 
 ## Materiały {#materialy}
 
@@ -16,7 +16,7 @@ Wiki opracowano z dostarczonej niemieckiej solucji i dodatków. Nazwy polskie we
 
 Przy zadaniach zachowano wymagania, warianty wyborów, nagrody oraz znane obejścia błędów. Jeśli źródło nie podaje rozstrzygnięcia, nie dopisujemy go jako pewnego. Różnic między głównym PDF-em a dodatkami nie rozstrzygamy wyłącznie na podstawie nazwy pliku.
 
-Przykładem potwierdzonej korekty jest lista rozmówców w zadaniu [starca z lasu](/atlas/starzec-z-lasu/): późniejszy dodatek wymienia Nandora i wyjaśnia przeniesienie Sonora. Tabele parametrów zachowują obserwacje autorów, które mogą zależeć od wersji gry, wyposażenia i umiejętności handlowych.
+Przykładem potwierdzonej korekty jest lista rozmówców w zadaniu [Starca z Lasu](/atlas/starzec-z-lasu/): późniejszy dodatek wymienia Nandora i wyjaśnia przeniesienie Sonora. Tabele parametrów zachowują obserwacje autorów, które mogą zależeć od wersji gry, wyposażenia i umiejętności handlowych.
 
 ## Ilustracje i opracowanie {#ilustracje}
 

@@ -21,11 +21,11 @@ Wartości zapisane przez autora niemieckiego dodatku. Pusta komórka źródła j
 | Smoczy korzeń | — | — | — | 1 | 500 | 75 | — |
 | Ciemne piwo | 3 | 1 | — | — | 40 | 18 | — |
 | Ciemny grzyb | 5 | — | — | — | 10 | 2 | — |
-| Grog prawdziwego marynarza | 1 | — | — | — | 10 | 2 | — |
+| Grog | 1 | — | — | — | 10 | 2 | — |
 | Gulasz | 20 | — | — | — | 8 | 1 | — |
 | Jabłko Eriki | 3 | — | — | 2 | 8 | 2 | — |
 | Rdest polny | 5 | — | — | — | 50 | 8 | — |
-| Burak | 2 | — | — | — | 3 | 1 | — |
+| Rzepa | 2 | — | — | — | 3 | 1 | — |
 | Ogniste ziele | — | 15 | — | — | 20 | 3 | — |
 | Ognista pokrzywa | — | 10 | — | — | 10 | 2 | — |
 | Ognisty korzeń | — | 20 | — | — | 40 | 6 | — |
@@ -33,11 +33,11 @@ Wartości zapisane przez autora niemieckiego dodatku. Pusta komórka źródła j
 | Potrawka rybna | 25 | — | — | — | 50 | 15 | — |
 | Zupa rybna | 10 | — | — | — | 20 | 3 | — |
 | Podpłomyk | 10 | — | — | — | 20 | 2 | — |
-| Mięso ścierwojada, który nie wykluł się z jaja | — | — | — | — | — | — | — |
+| Mięso niewyklutego ścierwojada | — | — | — | — | — | — | — |
 | Potrawka z chrząszcza | 25 | — | — | — | 5 | 8 | — |
 | Muchomor | 30 | — | — | — | 10 | 2 | — |
 | Smażone mięso | 12 | — | — | — | 2 | 1 | — |
-| Żółty Scherling | 20 | — | — | — | 60 | 9 | — |
+| Zasłonak żółtozłoty | 20 | — | — | — | 60 | 9 | — |
 | Peklowana jagnięcina | 12 | — | — | — | 12 | 2 | — |
 | Goblinie jagody | — | — | 1 | — | 250 | 38 | — |
 | Szpon harpii | brak | brak | brak | brak | 100 | 15 | — |

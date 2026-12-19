@@ -22,6 +22,48 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMI_AQUAMARINE`.
 
+### Almanach {#itwr_axtalmanach_pre}
+
+**Niemiecki:** Enthält das 1. Rätsel.
+
+**Identyfikator:** `ITWR_AXTALMANACH_PRE`.
+
+### Almanach {#itwr_axtalmanach_01}
+
+**Niemiecki:** Enthält das 2. Rätsel.
+
+**Identyfikator:** `ITWR_AXTALMANACH_01`.
+
+### Almanach {#itwr_axtalmanach_02}
+
+**Niemiecki:** Enthält das 3. Rätsel.
+
+**Identyfikator:** `ITWR_AXTALMANACH_02`.
+
+### Almanach {#itwr_axtalmanach_03}
+
+**Niemiecki:** Enthält das 4. Rätsel.
+
+**Identyfikator:** `ITWR_AXTALMANACH_03`.
+
+### Almanach {#itwr_axtalmanach_04}
+
+**Niemiecki:** Enthält das 5. Rätsel.
+
+**Identyfikator:** `ITWR_AXTALMANACH_04`.
+
+### Almanach {#itwr_axtalmanach_05}
+
+**Niemiecki:** Enthält das 6. Rätsel.
+
+**Identyfikator:** `ITWR_AXTALMANACH_05`.
+
+### Almanach {#itwr_axtalmanach_06}
+
+**Niemiecki:** Enthält das 7. Rätsel.
+
+**Identyfikator:** `ITWR_AXTALMANACH_06`.
+
 ### Almanach Opętanych {#itwr_dementorobsessionbook_mis}
 
 **Niemiecki:** Almanach der Bessenen.
@@ -39,6 +81,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Almanach aus Ryans Truhe.
 
 **Identyfikator:** `RYANS_ALMANACH`.
+
+### Amulet 'Długi oddech' {#itam_langeratem}
+
+**Niemiecki:** Amulett 'Langer Atem'.
+
+**Identyfikator:** `ITAM_LANGERATEM`.
 
 ### Amulet antymagii {#itam_cyrcominenamulett}
 
@@ -58,12 +106,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAM_PROT_POINT_01`.
 
-### Amulet 'Długi oddech' {#itam_langeratem}
-
-**Niemiecki:** Amulett 'Langer Atem'.
-
-**Identyfikator:** `ITAM_LANGERATEM`.
-
 ### Amulet drewnianej skóry {#itam_nek}
 
 **Niemiecki:** Amulett der Holzhaut.
@@ -76,7 +118,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAM_PROT_MAGE_01`.
 
-### Amulet Franka {#itam_addon_franco}
+### Amulet Franko {#itam_addon_franco}
 
 **Niemiecki:** Franco's Amulett.
 
@@ -220,6 +262,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAM_ADDON_HEALTH`.
 
+### Amulet wilka {#itam_wolfsamulett}
+
+**Niemiecki:** Amulett der Lebenskraft.
+
+**Identyfikator:** `ITAM_WOLFSAMULETT`.
+
 ### Amulet Wojownika {#itam_addon_str}
 
 **Niemiecki:** Amulett der Krieger.
@@ -242,7 +290,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Niemiecki:** Amulett der Lebenskraft.
 
-**Identyfikator:** `ITAM_HP_01`, `ITAM_WOLFSAMULETT`.
+**Identyfikator:** `ITAM_HP_01`.
 
 ### Andramo {#itmw_andramo}
 
@@ -268,11 +316,17 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITWR_GOLEMBOOK2`.
 
-### Aromat polnej bestii Dragomira {#itpo_feldraeubertrank}
+### Armia ciemności {#itru_armyofdarkness}
 
-**Niemiecki:** Dragomirs Feldräuberaroma.
+**Niemiecki:** Rune.
 
-**Identyfikator:** `ITPO_FELDRAEUBERTRANK`.
+**Identyfikator:** `ITRU_ARMYOFDARKNESS`.
+
+### Armia ciemności {#itsc_armyofdarkness}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_ARMYOFDARKNESS`.
 
 ### Athos {#itmw_1h_neok_athos_01}
 
@@ -403,12 +457,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITPL_HERKULESKRAUT`, `ITPL_HERKULESKRAUT_01`, `ITPL_HERKULESKRAUT_02`, `ITPL_HERKULESKRAUT_03`, `ITPL_HERKULESKRAUT_04`, `ITPL_HERKULESKRAUT_05`, `ITPL_HERKULESKRAUT_06`, `ITPL_HERKULESKRAUT_07`, `ITPL_HERKULESKRAUT_08`, `ITPL_HERKULESKRAUT_09`, `ITPL_HERKULESKRAUT_10`, `ITPL_HERKULESKRAUT_11`, `ITPL_HERKULESKRAUT_12`.
 
-### Bęben {#itmi_iedrum}
-
-**Niemiecki:** Drum.
-
-**Identyfikator:** `ITMI_IEDRUM`.
-
 ### Bełt {#itrw_bolt}
 
 **Niemiecki:** Bolzen.
@@ -421,7 +469,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITRW_SCHMETTERBOLT`, `PC_BOLT_SCHMETTER`.
 
-### Bełt odwrotnej przemiany {#itrw_rueckverwandlungsbolt}
+### Bełt odwrócenia przemiany {#itrw_rueckverwandlungsbolt}
 
 **Niemiecki:** Rückverwandlungsbolzen.
 
@@ -487,11 +535,11 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMW_ADDON_BETTY_GESCHAERFT`.
 
-### Biała tygrysia skóra {#itat_tigerfur}
+### Bęben {#itmi_iedrum}
 
-**Niemiecki:** weißes Tigerfell.
+**Niemiecki:** Drum.
 
-**Identyfikator:** `ITAT_TIGERFUR`.
+**Identyfikator:** `ITMI_IEDRUM`.
 
 ### Biała zbroja strażnika {#itar_pal_tiger}
 
@@ -511,6 +559,18 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITPL_ZWILLINGSDORN`.
 
+### Blok metalu {#itmi_metallblock}
+
+**Niemiecki:** Metallblock.
+
+**Identyfikator:** `ITMI_METALLBLOCK`.
+
+### Bloki dwuręczne {#itwr_zweihandbuch}
+
+**Niemiecki:** Der Doppelblock.
+
+**Identyfikator:** `ITWR_ZWEIHANDBUCH`.
+
 ### Błogosławione ostrze magiczne {#itmw_1h_blessed_02}
 
 **Niemiecki:** Gesegnete Erzklinge.
@@ -523,17 +583,17 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMW_1H_BLESSED_02_GESCHAERFT`.
 
-### Blok metalu {#itmi_metallblock}
+### Błyskawica {#itru_lightningflash}
 
-**Niemiecki:** Metallblock.
+**Niemiecki:** Rune.
 
-**Identyfikator:** `ITMI_METALLBLOCK`.
+**Identyfikator:** `ITRU_LIGHTNINGFLASH`.
 
-### Bloki dwuręczne {#itwr_zweihandbuch}
+### Błyskawica {#itsc_lightningflash}
 
-**Niemiecki:** Der Doppelblock.
+**Niemiecki:** Spruchrolle.
 
-**Identyfikator:** `ITWR_ZWEIHANDBUCH`.
+**Identyfikator:** `ITSC_LIGHTNINGFLASH`.
 
 ### Boska moc gwiazd {#itwr_astronomy_mis}
 
@@ -553,6 +613,18 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITWR_ADDON_PIRATES_01`.
 
+### Bryła lodu {#itru_icecube}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_ICECUBE`.
+
+### Bryła lodu {#itsc_icecube}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_ICECUBE`, `ITSC_ICECUBE_FAKE`.
+
 ### Bryła soli {#itmi_salznugget}
 
 **Niemiecki:** Salzbrocken.
@@ -571,7 +643,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMI_GOLDNUGGET_ADDON`.
 
-### Bryłki rudy dla lorda Andre {#itmi_erzpaketandre}
+### Bryłki rudy dla Lorda Andre {#itmi_erzpaketandre}
 
 **Niemiecki:** Erzbrocken für Lord Andre.
 
@@ -607,12 +679,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMW_MORGENSTERN`.
 
-### Burak {#itpl_beet_lobart_01}
-
-**Niemiecki:** Feldrübe.
-
-**Identyfikator:** `ITPL_BEET_LOBART_01`, `ITPL_BEET_LOBART_02`, `ITPL_BEET_LOBART_03`, `ITPL_BEET_LOBART_04`, `ITPL_BEET_LOBART_05`, `ITPL_BEET_LOBART_06`, `ITPL_BEET_LOBART_07`, `ITPL_BEET_LOBART_08`, `ITPL_BEET_LOBART_09`, `ITPL_BEET_LOBART_10`, `ITPL_BEET_LOBART_11`, `ITPL_BEET_LOBART_12`, `ITPL_BEET_LOBART_13`, `ITPL_BEET_LOBART_14`, `ITPL_BEET_LOBART_15`, `ITPL_BEET_LOBART_16`, `ITPL_BEET_LOBART_17`, `ITPL_BEET_LOBART_18`, `ITPL_BEET_LOBART_19`, `ITPL_BEET_LOBART_20`, `ITPL_BEET`.
-
 
 ## C {#litera-c}
 
@@ -628,17 +694,17 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITPO_PERM_DEX_SALANDRIL`.
 
-### Cenny posążek Innosa {#itmi_innosstatue_rel}
-
-**Niemiecki:** wertvolle Innosstatue.
-
-**Identyfikator:** `ITMI_INNOSSTATUE_REL`.
-
 ### Cenny posążek Innosa {#itmi_lostinnosstatue_daron}
 
 **Niemiecki:** Wertvolle Innos Statue.
 
 **Identyfikator:** `ITMI_LOSTINNOSSTATUE_DARON`.
+
+### Cenny posążek Innosa {#itmi_innosstatue_rel}
+
+**Niemiecki:** wertvolle Innosstatue.
+
+**Identyfikator:** `ITMI_INNOSSTATUE_REL`.
 
 ### Chemiczna maczuga {#itmw_chemo_unloaded}
 
@@ -651,6 +717,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Brot.
 
 **Identyfikator:** `ITFO_BREAD`.
+
+### Chlej {#itfo_trunken}
+
+**Niemiecki:** Trunken.
+
+**Identyfikator:** `ITFO_TRUNKEN`.
 
 ### Chromanin {#theriddle1}
 
@@ -760,11 +832,17 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `GRD_ARMOR_H`.
 
-### Ciężka zbroja Świątynna {#tpl_armor_h}
+### Ciężka zbroja strażnika świątynnego {#tpl_armor_h}
 
 **Niemiecki:** Schwere Templerrüstung.
 
 **Identyfikator:** `TPL_ARMOR_H`.
+
+### Ciężki magiczny miecz dwuręczny {#itmw_2h_special_02}
+
+**Niemiecki:** Schwerer Erz-Zweihänder.
+
+**Identyfikator:** `ITMW_2H_SPECIAL_02`.
 
 ### Ciężki magiczny miecz dwuręczny (naostrzony) {#itmw_2h_special_02_geschaerft}
 
@@ -844,41 +922,35 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMW_2H_SPECIAL_03_GESCHAERFT`.
 
-### Ciężkie magiczne ostrze bojowe spopielenia {#itmw_2h_special_03_feuer}
-
-**Niemiecki:** Schwere Erz-Schlachtklinge des Versengens.
-
-**Identyfikator:** `ITMW_2H_SPECIAL_03_FEUER`.
-
-### Ciężkie magiczne ostrze bojowe spopielenia (naostrzone) {#itmw_2h_special_03_feuer_geschaerft}
+### Ciężkie magiczne ostrze bojowe (ogień, naostrzone) {#itmw_2h_special_03_feuer_geschaerft}
 
 **Niemiecki:** Schwere Erz-Schlachtklinge des Versengens (geschärft).
 
 **Identyfikator:** `ITMW_2H_SPECIAL_03_FEUER_GESCHAERFT`.
 
-### Ciężkie magiczne ostrze bojowe wodnego ciosu {#itmw_2h_special_03_wasser}
+### Ciężkie magiczne ostrze bojowe (ogień) {#itmw_2h_special_03_feuer}
 
-**Niemiecki:** Schwere Erz-Schlachtklinge des Wasserhiebes.
+**Niemiecki:** Schwere Erz-Schlachtklinge des Versengens.
 
-**Identyfikator:** `ITMW_2H_SPECIAL_03_WASSER`.
+**Identyfikator:** `ITMW_2H_SPECIAL_03_FEUER`.
 
-### Ciężkie magiczne ostrze bojowe wodnego ciosu (naostrzone) {#itmw_2h_special_03_wasser_geschaerft}
+### Ciężkie magiczne ostrze bojowe (woda, naostrzone) {#itmw_2h_special_03_wasser_geschaerft}
 
 **Niemiecki:** Schwere Erz-Schlachtklinge des Wasserhiebes (geschärft).
 
 **Identyfikator:** `ITMW_2H_SPECIAL_03_WASSER_GESCHAERFT`.
+
+### Ciężkie magiczne ostrze bojowe (woda) {#itmw_2h_special_03_wasser}
+
+**Niemiecki:** Schwere Erz-Schlachtklinge des Wasserhiebes.
+
+**Identyfikator:** `ITMW_2H_SPECIAL_03_WASSER`.
 
 ### Cios łapą {#prankenhieb}
 
 **Niemiecki:** Prankenhieb.
 
 **Identyfikator:** `PRANKENHIEB`.
-
-### Ćwiekowana maczuga {#itmw_1h_mace_02}
-
-**Niemiecki:** Stachelkeule.
-
-**Identyfikator:** `ITMW_1H_MACE_02`.
 
 ### Cydr jabłkowy {#itfo_apfelmost}
 
@@ -909,24 +981,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Schwarzes Erz.
 
 **Identyfikator:** `ITMI_ZEITSPALT_ADDON`.
-
-### Czarna szata nowicjusza {#itar_nov_dmb_01}
-
-**Niemiecki:** Schwarze Novizenrobe.
-
-**Identyfikator:** `ITAR_NOV_DMB_01`, `ITAR_SNOV_L`.
-
-### Czarna wilcza skóra {#itat_blackwolffur}
-
-**Niemiecki:** Schwarzes Wolfsfell.
-
-**Identyfikator:** `ITAT_BLACKWOLFFUR`.
-
-### Czarna zbroja wojownika {#itar_smk_l}
-
-**Niemiecki:** Schwarze Kriegerrüstung.
-
-**Identyfikator:** `ITAR_SMK_L`.
 
 ### Czaszka {#itmi_skull}
 
@@ -976,6 +1030,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMI_ALCHEMY_ALCOHOL_01`.
 
+### Ćwiekowana maczuga {#itmw_1h_mace_02}
+
+**Niemiecki:** Stachelkeule.
+
+**Identyfikator:** `ITMW_1H_MACE_02`.
+
 
 ## D {#litera-d}
 
@@ -985,7 +1045,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITPO_ADANOSWOHLTAT`.
 
-### Demoniczny gulasz potępionych {#itfo_blutkult}
+### Demoniczny gulasz potępienia {#itfo_blutkult}
 
 **Niemiecki:** Dämoneneintopf der Verdammnis.
 
@@ -996,6 +1056,18 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Brett.
 
 **Identyfikator:** `ITMI_BRETT`.
+
+### Deszcz ognia {#itru_firerain}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_FIRERAIN`.
+
+### Deszcz ognia {#itsc_firerain}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_FIRERAIN`.
 
 ### Długi łuk {#itrw_bow_m_03}
 
@@ -1009,29 +1081,23 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMW_SCHWERT2`, `ITMW_LANGSCHWERT`.
 
-### Długi miecz magiczny (naostrzony) {#itmw_1h_special_01_geschaerft}
-
-**Niemiecki:** Erz-Langschwert (geschärft).
-
-**Identyfikator:** `ITMW_1H_SPECIAL_01_GESCHAERFT`.
-
 ### Długi miecz (naostrzony) {#itmw_schwert2_geschaerft}
 
 **Niemiecki:** Langschwert (geschärft).
 
 **Identyfikator:** `ITMW_SCHWERT2_GESCHAERFT`, `ITMW_LANGSCHWERT_GESCHAERFT`.
 
-### do przyzwania boskiego posłańca {#itwr_cronosabsorbkristall}
+### Długi miecz magiczny {#itmw_1h_special_01}
 
-**Niemiecki:** zur Beschwörung eines göttlichen Boten.
+**Niemiecki:** Erz-Langschwert.
 
-**Identyfikator:** `ITWR_CRONOSABSORBKRISTALL`.
+**Identyfikator:** `ITMW_1H_SPECIAL_01`.
 
-### Do sędziego {#itwr_leonhardrichter}
+### Długi miecz magiczny (naostrzony) {#itmw_1h_special_01_geschaerft}
 
-**Niemiecki:** An den Richter.
+**Niemiecki:** Erz-Langschwert (geschärft).
 
-**Identyfikator:** `ITWR_LEONHARDRICHTER`.
+**Identyfikator:** `ITMW_1H_SPECIAL_01_GESCHAERFT`.
 
 ### Dobry długi miecz {#itmw_schwert4}
 
@@ -1129,17 +1195,41 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITRW_HOLZARMBRUST`.
 
-### Drewniana ochrona {#itri_prot_point_01_mis}
+### Drzewce strzały {#pfeilstab}
 
-**Niemiecki:** Schutz des Holzes .
+**Niemiecki:** Pfeilschaft.
 
-**Identyfikator:** `ITRI_PROT_POINT_01_MIS`.
+**Identyfikator:** `PFEILSTAB`.
 
 ### Duch wina {#itwr_vinoskellergeister_mis}
 
 **Niemiecki:** Der Geist des Weines.
 
 **Identyfikator:** `ITWR_VINOSKELLERGEISTER_MIS`.
+
+### Duża burza ognista {#itru_pyrokinesis}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_PYROKINESIS`.
+
+### Duża burza ognista {#itsc_pyrokinesis}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_PYROKINESIS`.
+
+### Duża kula ognia {#itru_chargefireball}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_CHARGEFIREBALL`.
+
+### Duża kula ognia {#itsc_chargefireball}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_CHARGEFIREBALL`.
 
 ### Duża perła {#itmi_greatpearl}
 
@@ -1165,29 +1255,29 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMW_2H_SPECIAL_04_GESCHAERFT`.
 
-### Duże magiczne ostrze na smoki spopielenia {#itmw_2h_special_04_feuer}
-
-**Niemiecki:** Großer Erz-Drachentöter des Versengens.
-
-**Identyfikator:** `ITMW_2H_SPECIAL_04_FEUER`.
-
-### Duże magiczne ostrze na smoki spopielenia (naostrzone) {#itmw_2h_special_04_feuer_geschaerft}
+### Duże magiczne ostrze na smoki (ogień, naostrzone) {#itmw_2h_special_04_feuer_geschaerft}
 
 **Niemiecki:** Großer Erz-Drachentöter des Versengens (geschärft).
 
 **Identyfikator:** `ITMW_2H_SPECIAL_04_FEUER_GESCHAERFT`.
 
-### Duże magiczne ostrze na smoki wodnego ciosu {#itmw_2h_special_04_wasser}
+### Duże magiczne ostrze na smoki (ogień) {#itmw_2h_special_04_feuer}
 
-**Niemiecki:** Großer Erz-Drachentöter des Wasserhiebes.
+**Niemiecki:** Großer Erz-Drachentöter des Versengens.
 
-**Identyfikator:** `ITMW_2H_SPECIAL_04_WASSER`.
+**Identyfikator:** `ITMW_2H_SPECIAL_04_FEUER`.
 
-### Duże magiczne ostrze na smoki wodnego ciosu (naostrzone) {#itmw_2h_special_04_wasser_geschaerft}
+### Duże magiczne ostrze na smoki (woda, naostrzone) {#itmw_2h_special_04_wasser_geschaerft}
 
 **Niemiecki:** Großer Erz-Drachentöter des Wasserhiebes (geschärft).
 
 **Identyfikator:** `ITMW_2H_SPECIAL_04_WASSER_GESCHAERFT`.
+
+### Duże magiczne ostrze na smoki (woda) {#itmw_2h_special_04_wasser}
+
+**Niemiecki:** Großer Erz-Drachentöter des Wasserhiebes.
+
+**Identyfikator:** `ITMW_2H_SPECIAL_04_WASSER`.
 
 ### Dwór Irdorath {#itwr_xardasbookforpyrokar_mis}
 
@@ -1201,25 +1291,13 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMW_ECHSENZWEIHAENDER`.
 
-### Dwuręczny miecz paladyna {#itmw_2h_pal_sword}
-
-**Niemiecki:** Paladin-Zweihänder.
-
-**Identyfikator:** `ITMW_2H_PAL_SWORD`.
-
-### Dwuręczny miecz paladyna (naostrzony) {#itmw_2h_pal_sword_geschaerft}
-
-**Niemiecki:** Paladin-Zweihänder (geschärft).
-
-**Identyfikator:** `ITMW_2H_PAL_SWORD_GESCHAERFT`.
-
 ### Dynia {#itfo_kuerbis}
 
 **Niemiecki:** Kürbis.
 
 **Identyfikator:** `ITFO_KUERBIS`.
 
-### dyplom dla zwycięzcy turnieju straży miejskiej {#itwr_turnierurkunde}
+### Dyplom zwycięzcy turnieju straży {#itwr_turnierurkunde}
 
 **Niemiecki:** Urkunde für den Sieger des Miliz-Turniers.
 
@@ -1249,25 +1327,25 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITWR_ADDON_GREGSLOGBUCH_MIS`.
 
-### Dziennik najemnika – wpis 1 {#itwr_advent1}
+### Dziennik najemnika - wpis 1 {#itwr_advent1}
 
 **Niemiecki:** Eigenheiten der hofstädtischen Frauen.
 
 **Identyfikator:** `ITWR_ADVENT1`.
 
-### Dziennik najemnika – wpis 2 {#itwr_advent2}
+### Dziennik najemnika - wpis 2 {#itwr_advent2}
 
 **Niemiecki:** Eigenheiten der hofstädtischen Frauen.
 
 **Identyfikator:** `ITWR_ADVENT2`.
 
-### Dziennik najemnika – wpis 3 {#itwr_advent3}
+### Dziennik najemnika - wpis 3 {#itwr_advent3}
 
 **Niemiecki:** Eigenheiten der hofstädtischen Frauen.
 
 **Identyfikator:** `ITWR_ADVENT3`.
 
-### Dziennik najemnika – wpis 4 {#itwr_advent4}
+### Dziennik najemnika - wpis 4 {#itwr_advent4}
 
 **Niemiecki:** Eigenheiten der hofstädtischen Frauen.
 
@@ -1341,6 +1419,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** El Bastardo (geschärft).
 
 **Identyfikator:** `ITMW_ELBASTARDO_GESCHAERFT`, `ITMW_ELBASTARDO_STARK_GESCHAERFT`, `ITMW_ELBASTARDO_BONUS_GESCHAERFT`, `ITMW_ELBASTARDO_BONUSMEISTERSCHMIED_GESCHAERFT`, `ITMW_ELBASTARDO_STARKBONUS_GESCHAERFT`, `ITMW_ELBASTARDO_STARKMEISTERSCHMIED_GESCHAERFT`, `ITMW_ELBASTARDO_STARKBONUSMEISTERSCHMIED_GESCHAERFT`, `ITMW_ELBASTARDO_MEISTERSCHMIED_GESCHAERFT`.
+
+### Eliksir Dragomira o zapachu polnej bestii {#itpo_feldraeubertrank}
+
+**Niemiecki:** Dragomirs Feldräuberaroma.
+
+**Identyfikator:** `ITPO_FELDRAEUBERTRANK`.
 
 ### Eliksir ducha {#itpo_perm_mana}
 
@@ -1429,7 +1513,19 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMI_LEEPIPE`.
 
-### Fałszywa szata nowicjusza ognia {#itar_fake_nov_l}
+### Fala śmierci Uriziela {#itru_massdeath}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_MASSDEATH`.
+
+### Fala śmierci Uriziela {#itsc_massdeath}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_MASSDEATH`.
+
+### Fałszywa szata nowicjusza Ognia {#itar_fake_nov_l}
 
 **Niemiecki:** Gefälschte Feuer Novizenrobe.
 
@@ -1453,7 +1549,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMI_ORKSTATUETTE`.
 
-### Figurka orka z kamienia Stonehenge {#itmi_orkstatuette_stonehenge}
+### Figurka orka z kamienia z Kamiennego Kręgu {#itmi_orkstatuette_stonehenge}
 
 **Niemiecki:** Orkstatuette aus Stein des Stonehenges.
 
@@ -1537,6 +1633,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITPL_MUSHROOM_04`.
 
+### Futro przemiany {#itru_verwandlungsfell}
+
+**Niemiecki:** Verwandlung Warg.
+
+**Identyfikator:** `ITRU_VERWANDLUNGSFELL`.
+
 ### Futrzana zbroja {#itar_eisgebiet_01}
 
 **Niemiecki:** Fellrüstung.
@@ -1551,6 +1653,18 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Ast.
 
 **Identyfikator:** `ITMI_AST`.
+
+### Gejzer {#itru_geyser}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_GEYSER`.
+
+### Gejzer {#itsc_geyser}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_GEYSER`.
 
 ### Gin {#itfo_booze}
 
@@ -1672,11 +1786,41 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITSC_HAGEL`.
 
-### Grog prawdziwego marynarza {#itfo_addon_grog}
+### Grad lodu {#itru_icerain}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_ICERAIN`.
+
+### Grad lodu {#itsc_icerain}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_ICERAIN`.
+
+### Grog {#mod_realgrog}
+
+**Niemiecki:** Diesen Grog habe ich selbst gebraut.
+
+**Identyfikator:** `MOD_REALGROG`.
+
+### Grog {#itfo_addon_grog}
 
 **Niemiecki:** Echter Seemanns Grog.
 
 **Identyfikator:** `ITFO_ADDON_GROG`.
+
+### Grom {#itru_thunderstorm}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_THUNDERSTORM`.
+
+### Grom {#itsc_thunderstorm}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_THUNDERSTORM`.
 
 ### Gromowładny {#itrw_bow_war_03}
 
@@ -1738,6 +1882,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMI_KAMM`.
 
+### Gulasz {#itfo_addon_meatsoup}
+
+**Niemiecki:** Dampfende Fleischsuppe.
+
+**Identyfikator:** `ITFO_ADDON_MEATSOUP`.
+
 ### Gulasz {#itfo_stew}
 
 **Niemiecki:** Eintopf.
@@ -1759,7 +1909,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 ## H {#litera-h}
 
-### Habit kultu krwi {#ritual_magier}
+### Habit Kultu Krwi {#ritual_magier}
 
 **Niemiecki:** Blutkult-Kutte.
 
@@ -1840,18 +1990,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMW_INQUISITOR`.
 
-### instrukcja wykonania pancerza z bagiennego ziela {#itmi_bauanleitung}
-
-**Niemiecki:** Bauanleitung für Sumpfkrautrüstung.
-
-**Identyfikator:** `ITMI_BAUANLEITUNG`.
-
-### instrukcja wykonania stalowych kijów bojowych {#itwr_stahlkampfanleitung}
-
-**Niemiecki:** Bauanleitung für Stahlkampfstäbe.
-
-**Identyfikator:** `ITWR_STAHLKAMPFANLEITUNG`.
-
 
 ## J {#litera-j}
 
@@ -1879,6 +2017,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITPO_TIERGIFT`.
 
+### Jajo jadowitego smoka {#itat_dragonegg_giftdrache}
+
+**Niemiecki:** Ei des Giftdrachen.
+
+**Identyfikator:** `ITAT_DRAGONEGG_GIFTDRACHE`.
+
 ### Jajo jaszczura {#itmi_echsenegg}
 
 **Niemiecki:** Echsenei.
@@ -1897,17 +2041,23 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMI_SCAVENGEREGG`.
 
-### Jajo smoka jadowitego {#itat_dragonegg_giftdrache}
-
-**Niemiecki:** Ei des Giftdrachen.
-
-**Identyfikator:** `ITAT_DRAGONEGG_GIFTDRACHE`.
-
 ### Jajo topielca {#itmi_lurkeregg}
 
 **Niemiecki:** Lurkerei.
 
 **Identyfikator:** `ITMI_LURKEREGG`, `ITMI_LURKEREGG_MIS`.
+
+### Jak dbać o ogród? [1] {#itwr_lehrling01}
+
+**Niemiecki:** Gartenpflege - wie mache ich es richtig? [1].
+
+**Identyfikator:** `ITWR_LEHRLING01`.
+
+### Jak dbać o ogród? [2] {#itwr_lehrling02}
+
+**Niemiecki:** Gartenpflege - wie mache ich es richtig? [2].
+
+**Identyfikator:** `ITWR_LEHRLING02`.
 
 ### Jaskinie Khorinis {#itwr_map_caves_mis}
 
@@ -1915,17 +2065,17 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITWR_MAP_CAVES_MIS`.
 
-### Jaszczurzy miecz {#itmw_echsenschwertstr}
-
-**Niemiecki:** Echsenschwert.
-
-**Identyfikator:** `ITMW_ECHSENSCHWERTSTR`.
-
 ### Jaszczurzy miecz {#itmw_echsenschwertdex}
 
 **Niemiecki:** Echsendegen.
 
 **Identyfikator:** `ITMW_ECHSENSCHWERTDEX`.
+
+### Jaszczurzy miecz {#itmw_echsenschwertstr}
+
+**Niemiecki:** Echsenschwert.
+
+**Identyfikator:** `ITMW_ECHSENSCHWERTSTR`.
 
 ### Jedwab {#itmi_seide}
 
@@ -1959,120 +2109,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Wams des Königs.
 
 **Identyfikator:** `ITAR_KINGHOFSTAAT`.
-
-### Kamień {#effectitemprototype_addon}
-
-**Niemiecki:** Stein.
-
-**Identyfikator:** `EFFECTITEMPROTOTYPE_ADDON`.
-
-### Kamień duszy {#itat_soulstone}
-
-**Niemiecki:** Seelenstein.
-
-**Identyfikator:** `ITAT_SOULSTONE`.
-
-### Kamień duszy nieumarłego smoka {#itat_soulstone_ud}
-
-**Niemiecki:** Seelenstein vom untoten Drachen.
-
-**Identyfikator:** `ITAT_SOULSTONE_UD`.
-
-### Kamień duszy Urnola {#itat_soulstone_urnol}
-
-**Niemiecki:** Seelenstein von Urnol.
-
-**Identyfikator:** `ITAT_SOULSTONE_URNOL`.
-
-### Kamień duszy zmiennokształtnego {#itat_soulstone_formwandler}
-
-**Niemiecki:** Seelenstein vom Formwandler.
-
-**Identyfikator:** `ITAT_SOULSTONE_FORMWANDLER`.
-
-### Kamień ładujący {#itmi_tugettsostein}
-
-**Niemiecki:** Aufladestein.
-
-**Identyfikator:** `ITMI_TUGETTSOSTEIN`.
-
-### Kamień ogniskujący {#itmi_focus}
-
-**Niemiecki:** Fokusstein.
-
-**Identyfikator:** `ITMI_FOCUS`, `ITMI_FOCUS_PAT`, `ITMI_FOCUS_PAT_01`, `ITMI_FOCUS_PAT_02`, `ITMI_FOCUS_PAT_03`, `ITMI_FOCUS_PAT_04`, `ITMI_FOCUS_PAT_05`.
-
-### Kamień ogniskujący {#itmi_focus_moor}
-
-**Niemiecki:** Fokus.
-
-**Identyfikator:** `ITMI_FOCUS_MOOR`.
-
-### Kamień teleportacyjny {#itmi_teleportstein}
-
-**Niemiecki:** Teleportstein.
-
-**Identyfikator:** `ITMI_TELEPORTSTEIN`.
-
-### Kamień Wiedzy {#itmi_stoneofknowlegde_mis}
-
-**Niemiecki:** Stein des Wissens.
-
-**Identyfikator:** `ITMI_STONEOFKNOWLEGDE_MIS`.
-
-### Kamień z czarnej rudy {#itmi_beliarstein}
-
-**Niemiecki:** Stein aus schwarzem Erz.
-
-**Identyfikator:** `ITMI_BELIARSTEIN`.
-
-### Kamień z czarnej rudy (rozładowany) {#itmi_beliarstein_unloaded}
-
-**Niemiecki:** Stein aus schwarzem Erz (unaufgeladen).
-
-**Identyfikator:** `ITMI_BELIARSTEIN_UNLOADED`.
-
-### Kamień z górskiej fortecy {#itmi_focus_bergfestung}
-
-**Niemiecki:** Fokus aus der Bergfestung.
-
-**Identyfikator:** `ITMI_FOCUS_BERGFESTUNG`.
-
-### Kamień z kamiennego kręgu {#itmi_focus_stonehenge}
-
-**Niemiecki:** Fokus unter dem Stonehenge.
-
-**Identyfikator:** `ITMI_FOCUS_STONEHENGE`.
-
-### Kamień z kanionu trolli {#itmi_focus_troll}
-
-**Niemiecki:** Fokus aus der Trollschlucht.
-
-**Identyfikator:** `ITMI_FOCUS_TROLL`.
-
-### Kamień z morskiego klifu {#itmi_focus_meer}
-
-**Niemiecki:** Fokus von der Meeresklippe.
-
-**Identyfikator:** `ITMI_FOCUS_MEER`.
-
-### Kamień z morskiego klifu (fałszywy) {#itmi_focus_fake}
-
-**Niemiecki:** Fokus von der Meeresklippe (Fälschung).
-
-**Identyfikator:** `ITMI_FOCUS_FAKE`.
-
-### Kamień z poświęconej ziemi {#itmi_karrasblessedstone_mis}
-
-**Niemiecki:** Gestein aus gesegneter Erde.
-
-**Identyfikator:** `ITMI_KARRASBLESSEDSTONE_MIS`.
-
-### Kamień ze starego klasztoru {#itmi_focus_kloster}
-
-**Niemiecki:** Fokus aus der Klosterruine.
-
-**Identyfikator:** `ITMI_FOCUS_KLOSTER`.
 
 ### Kamienna tablica {#prototype_stoneplate}
 
@@ -2158,11 +2194,173 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITWR_HITPOINTSTONEPLATE3_ADDON`.
 
+### Kamień {#effectitemprototype_addon}
+
+**Niemiecki:** Stein.
+
+**Identyfikator:** `EFFECTITEMPROTOTYPE_ADDON`.
+
+### Kamień duszy {#itat_soulstone}
+
+**Niemiecki:** Seelenstein.
+
+**Identyfikator:** `ITAT_SOULSTONE`.
+
+### Kamień duszy nieumarłego smoka {#itat_soulstone_ud}
+
+**Niemiecki:** Seelenstein vom untoten Drachen.
+
+**Identyfikator:** `ITAT_SOULSTONE_UD`.
+
+### Kamień duszy Urnola {#itat_soulstone_urnol}
+
+**Niemiecki:** Seelenstein von Urnol.
+
+**Identyfikator:** `ITAT_SOULSTONE_URNOL`.
+
+### Kamień duszy zmiennokształtnego {#itat_soulstone_formwandler}
+
+**Niemiecki:** Seelenstein vom Formwandler.
+
+**Identyfikator:** `ITAT_SOULSTONE_FORMWANDLER`.
+
+### Kamień ładujący {#itmi_tugettsostein}
+
+**Niemiecki:** Aufladestein.
+
+**Identyfikator:** `ITMI_TUGETTSOSTEIN`.
+
+### Kamień ogniskujący {#itmi_focus_moor}
+
+**Niemiecki:** Fokus.
+
+**Identyfikator:** `ITMI_FOCUS_MOOR`.
+
+### Kamień ogniskujący {#itmi_focus}
+
+**Niemiecki:** Fokusstein.
+
+**Identyfikator:** `ITMI_FOCUS`, `ITMI_FOCUS_PAT`, `ITMI_FOCUS_PAT_01`, `ITMI_FOCUS_PAT_02`, `ITMI_FOCUS_PAT_03`, `ITMI_FOCUS_PAT_04`, `ITMI_FOCUS_PAT_05`.
+
+### Kamień teleportacyjny {#itmi_teleportstein}
+
+**Niemiecki:** Teleportstein.
+
+**Identyfikator:** `ITMI_TELEPORTSTEIN`.
+
+### Kamień Wiedzy {#itmi_stoneofknowlegde_mis}
+
+**Niemiecki:** Stein des Wissens.
+
+**Identyfikator:** `ITMI_STONEOFKNOWLEGDE_MIS`.
+
+### Kamień z czarnej rudy {#itmi_beliarstein}
+
+**Niemiecki:** Stein aus schwarzem Erz.
+
+**Identyfikator:** `ITMI_BELIARSTEIN`.
+
+### Kamień z czarnej rudy (rozładowany) {#itmi_beliarstein_unloaded}
+
+**Niemiecki:** Stein aus schwarzem Erz (unaufgeladen).
+
+**Identyfikator:** `ITMI_BELIARSTEIN_UNLOADED`.
+
+### Kamień z Górskiej Twierdzy {#itmi_focus_bergfestung}
+
+**Niemiecki:** Fokus aus der Bergfestung.
+
+**Identyfikator:** `ITMI_FOCUS_BERGFESTUNG`.
+
+### Kamień z Kamiennego Kręgu {#itmi_focus_stonehenge}
+
+**Niemiecki:** Fokus unter dem Stonehenge.
+
+**Identyfikator:** `ITMI_FOCUS_STONEHENGE`.
+
+### Kamień z Kanionu Trolli {#itmi_focus_troll}
+
+**Niemiecki:** Fokus aus der Trollschlucht.
+
+**Identyfikator:** `ITMI_FOCUS_TROLL`.
+
+### Kamień z morskiego klifu {#itmi_focus_meer}
+
+**Niemiecki:** Fokus von der Meeresklippe.
+
+**Identyfikator:** `ITMI_FOCUS_MEER`.
+
+### Kamień z morskiego klifu (fałszywy) {#itmi_focus_fake}
+
+**Niemiecki:** Fokus von der Meeresklippe (Fälschung).
+
+**Identyfikator:** `ITMI_FOCUS_FAKE`.
+
+### Kamień z poświęconej ziemi {#itmi_karrasblessedstone_mis}
+
+**Niemiecki:** Gestein aus gesegneter Erde.
+
+**Identyfikator:** `ITMI_KARRASBLESSEDSTONE_MIS`.
+
+### Kamień ze starego klasztoru {#itmi_focus_kloster}
+
+**Niemiecki:** Fokus aus der Klosterruine.
+
+**Identyfikator:** `ITMI_FOCUS_KLOSTER`.
+
 ### Kapelusz sędziego {#itar_richterhut}
 
 **Niemiecki:** Richterhut.
 
 **Identyfikator:** `ITAR_RICHTERHUT`.
+
+### Kartka {#itwr_leonhardrichter}
+
+**Niemiecki:** An den Richter.
+
+**Identyfikator:** `ITWR_LEONHARDRICHTER`.
+
+### Kartka {#itwr_henkerrechnung}
+
+**Niemiecki:** Rechnung des Henkers von Hans.
+
+**Identyfikator:** `ITWR_HENKERRECHNUNG`.
+
+### Kartka {#itwr_cirionotiz}
+
+**Niemiecki:** von Cirio an Richard.
+
+**Identyfikator:** `ITWR_CIRIONOTIZ`.
+
+### Kartka {#itwr_cirionotiz2}
+
+**Niemiecki:** von der Leiche eines Mannes.
+
+**Identyfikator:** `ITWR_CIRIONOTIZ2`.
+
+### Kartka {#itwr_blutkultmage}
+
+**Niemiecki:** von einem Magier des Blutkultes.
+
+**Identyfikator:** `ITWR_BLUTKULTMAGE`, `ITWR_BLUTKULTMAGE2`.
+
+### Kartka {#itwr_inubiszettel}
+
+**Niemiecki:** von Elena.
+
+**Identyfikator:** `ITWR_INUBISZETTEL`.
+
+### Kartka {#itwr_moeszettel}
+
+**Niemiecki:** von Moe.
+
+**Identyfikator:** `ITWR_MOESZETTEL`.
+
+### Kartka {#itwr_telborzettel}
+
+**Niemiecki:** von Telbor.
+
+**Identyfikator:** `ITWR_TELBORZETTEL`.
 
 ### Kartka {#itwr_plagegeisterformel}
 
@@ -2170,31 +2368,31 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITWR_PLAGEGEISTERFORMEL`, `ITWR_LANDSTREICHERSIEGELRING`, `ITWR_GARPNOTIZ`, `ITWR_OTGEHEIMKAMMER04`, `ITWR_OTGEHEIMKAMMER08`, `ITWR_AKAHASCH`, `ITWR_AKAHASCHNAGUR`, `ITWR_GORAXANDOKAI`, `ITWR_JGSUCHENDERNOTIZ`, `ITWR_KURGANNOTIZ`, `ITWR_ARGEZTAGEBUCH1`, `ITWR_YASINNOTIZ`, `ITWR_URSNOTIZ`, `ITWR_SERANOTIZ`, `ITWR_STREWAK_01`, `ITWR_STREWAK_02`, `ITWR_STREWAK_03`, `ITWR_KESSELPROBLEM`, `ITWR_PETUNIAZETTEL`, `ITWR_SCHNEEGEISTER`, `ITWR_THEODORUSBOTSCHAFT`, `ITWR_PERZETTEL`, `ITWR_RAETSELWAND`, `ITWR_ORKTEMPELZETTEL1`, `ITWR_ORKTEMPELZETTEL2`, `ITWR_ORKTEMPELZETTEL3`, `ITWR_BLUTKELCHZETTEL1`, `ITWR_BLUTKELCHZETTEL2`, `ITWR_BLUTKELCHZETTEL3`, `ITWR_MAHAMADRAETSEL1`, `ITWR_MAHAMADRAETSEL2`, `ITWR_MAHAMADRAETSEL3`, `ITWR_MAHAMADRAETSEL4`, `ITWR_GNOMZETTEL`, `ITWR_NOVIZEJGPASS`, `ITWR_DAEMONISCH`, `ITWR_DRAALVERMISSTENNOTIZ`, `ITWR_MOENOTIZ_DEAD`, `ITWR_CANTHARZETTEL_VALENTINO`, `ITWR_SOERENSPBRIEF`.
 
-### kartka Alissandra z jaskini goblinów {#itwr_al_zufluchtsnotiz}
+### Kartka Alissandro z jaskini goblinów {#itwr_al_zufluchtsnotiz}
 
 **Niemiecki:** Zettel von Alissandro aus der Goblinhöhle.
 
 **Identyfikator:** `ITWR_AL_ZUFLUCHTSNOTIZ`.
 
-### kartka od Fiska {#itwr_fisksnotiz}
+### Kartka od Fiska {#itwr_fisksnotiz}
 
 **Niemiecki:** Zettel von Fisk.
 
 **Identyfikator:** `ITWR_FISKSNOTIZ`.
 
-### Kartka od jaszczura {#itwr_echsenquest_01}
+### Kartka od jaszczuroczłeka {#itwr_echsenquest_01}
 
 **Niemiecki:** Zettel von einer Echse.
 
 **Identyfikator:** `ITWR_ECHSENQUEST_01`, `ITWR_ECHSENQUEST_02`, `ITWR_ECHSENQUEST_03`.
 
-### kartka od Lawrence'a {#itwr_erfinderlawrencefuerlutero}
+### Kartka od Lawrence'a {#itwr_erfinderlawrencefuerlutero}
 
 **Niemiecki:** Ein Zettel von Lawrence.
 
 **Identyfikator:** `ITWR_ERFINDERLAWRENCEFUERLUTERO`.
 
-### Kastet Trolliej Pięści {#itri_troll}
+### Kastet Trollowej Pięści {#itri_troll}
 
 **Niemiecki:** Trollfaust-Schlagring.
 
@@ -2272,17 +2470,17 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMW_SCHWERT`.
 
-### Kiepski długi miecz Hakona {#itmw_hakonschwert_01}
-
-**Niemiecki:** Grobes Langschwert von Hakon.
-
-**Identyfikator:** `ITMW_HAKONSCHWERT_01`, `ITMW_HAKONSCHWERT_02`.
-
 ### Kiepski długi miecz (naostrzony) {#itmw_schwert_geschaerft}
 
 **Niemiecki:** Grobes Langschwert (geschärft).
 
 **Identyfikator:** `ITMW_SCHWERT_GESCHAERFT`.
+
+### Kiepski długi miecz Hakona {#itmw_hakonschwert_01}
+
+**Niemiecki:** Grobes Langschwert von Hakon.
+
+**Identyfikator:** `ITMW_HAKONSCHWERT_01`, `ITMW_HAKONSCHWERT_02`.
 
 ### Kiepski krótki miecz {#itmw_shortsword2}
 
@@ -2302,6 +2500,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMW_1H_SLD_SWORD`.
 
+### Kiepski miecz (naostrzony) {#itmw_1h_sld_sword_geschaerft}
+
+**Niemiecki:** Grobes Schwert (geschärft).
+
+**Identyfikator:** `ITMW_1H_SLD_SWORD_GESCHAERFT`.
+
 ### Kiepski miecz dwuręczny {#itmw_2h_sld_sword}
 
 **Niemiecki:** Grober Zweihänder.
@@ -2313,12 +2517,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Grober Zweihänder (geschärft).
 
 **Identyfikator:** `ITMW_2H_SLD_SWORD_GESCHAERFT`.
-
-### Kiepski miecz (naostrzony) {#itmw_1h_sld_sword_geschaerft}
-
-**Niemiecki:** Grobes Schwert (geschärft).
-
-**Identyfikator:** `ITMW_1H_SLD_SWORD_GESCHAERFT`.
 
 ### Kiepski miecz półtoraręczny {#itmw_schwert3}
 
@@ -2432,7 +2630,13 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Niemiecki:** Schlüssel.
 
-**Identyfikator:** `ITKE_SEKTENTORKORB`, `ITKE_XR_NW_HOEHLE_01`, `ITKE_XERESKNAST`, `ITKE_PENNERVATERFREUDENSPENDER`, `ITKE_DARRION`, `ITKE_SEKOBSCHEUNE`, `ITKE_SANTINO`, `ITKE_ELENA`, `ITKE_RITUALSINSELDOOR`, `ITKE_MUFID`, `ITKE_KEITH`, `ITKE_TUGETTSOTEMPEL`, `ITKE_IRDORATH`, `ITKE_EISTURM01`, `ITKE_COSTA`, `ITKE_CANTHAR`, `ITKE_SUCHENDERJG`, `ITKE_ECHSENKEY`, `ITKE_ECHSENKEY2`, `ITKE_ANDRE`, `ITKE_REISLORDVONPOCK`, `ITKE_WETTSTREIT`, `ITKE_LEHMAR`, `ITKE_HSDM`, `ITKE_MAGICTEMPELKEY`, `ITKE_KEY_01`, `ITKE_RELMAGIER`, `ITKE_DRACHSKEY`, `ITKE_WILFRIEDSHOEHLE`, `ITKE_KEY_02`, `ITKE_KEY_03`, `ITKE_MONASTARYSECRETLIBRARY_MIS`, `ITKE_GDG_KELLER_01`, `ITKE_MOD_GUNNAR_DIEB`, `ITKE_STORAGE_01`.
+**Identyfikator:** `ITKE_GREG_ADDON_MIS`, `ITKE_SEKTENTORKORB`, `ITKE_CANYONLIBRARY_HIERARCHY_BOOKS_ADDON`, `ITKE_XR_NW_HOEHLE_01`, `ITKE_XERESKNAST`, `ITKE_PENNERVATERFREUDENSPENDER`, `ITKE_DARRION`, `ITKE_SEKOBSCHEUNE`, `ITKE_SANTINO`, `ITKE_ELENA`, `ITKE_RITUALSINSELDOOR`, `ITKE_MUFID`, `ITKE_KEITH`, `ITKE_TUGETTSOTEMPEL`, `ITKE_IRDORATH`, `ITKE_EISTURM01`, `ITKE_COSTA`, `ITKE_CANTHAR`, `ITKE_SUCHENDERJG`, `ITKE_ECHSENKEY`, `ITKE_ECHSENKEY2`, `ITKE_ANDRE`, `ITKE_REISLORDVONPOCK`, `ITKE_WETTSTREIT`, `ITKE_LEHMAR`, `ITKE_HSDM`, `ITKE_MAGICTEMPELKEY`, `ITKE_KEY_01`, `ITKE_RELMAGIER`, `ITKE_DRACHSKEY`, `ITKE_WILFRIEDSHOEHLE`, `ITKE_KEY_02`, `ITKE_KEY_03`, `ITKE_XARDAS`, `ITKE_DEXTER`, `ITKE_INNOS_MIS`, `ITKE_KLOSTERSCHATZ`, `ITKE_KLOSTERSTORE`, `ITKE_KDFPLAYER`, `ITKE_KLOSTERBIBLIOTHEK`, `ITKE_THIEFTREASURE`, `ITKE_FINGERS`, `ITKE_MONASTARYSECRETLIBRARY_MIS`, `ITKE_GDG_KELLER_01`, `ITKE_MOD_GUNNAR_DIEB`, `ITKE_STORAGE_01`.
+
+### Klucz {#itke_addon_buddler_01}
+
+**Niemiecki:** Truhenschlüssel.
+
+**Identyfikator:** `ITKE_ADDON_BUDDLER_01`, `ITKE_ADDON_SKINNER`.
 
 ### Klucz Akahascha {#itke_akahasch}
 
@@ -2452,7 +2656,13 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITKE_ADDON_BLOODWYN_01`.
 
-### Klucz do drugich drzwi. {#itke_erzbaronraum}
+### Klucz Bromora {#itke_bromor}
+
+**Niemiecki:** Der Zimmerschlüssel.
+
+**Identyfikator:** `ITKE_BROMOR`.
+
+### Klucz do drugich drzwi {#itke_erzbaronraum}
 
 **Niemiecki:** Für die zweite Tür.
 
@@ -2470,17 +2680,17 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITKE_LASTDOORTOUNDEADDRGDI_MIS`.
 
-### Klucz do kufra {#itke_bandit}
-
-**Niemiecki:** Truhenschlüssel.
-
-**Identyfikator:** `ITKE_BANDIT`, `ITKE_IGARAZCHEST_MIS`.
-
 ### Klucz do kufra {#itke_valentino}
 
 **Niemiecki:** Truhen Schlüssel.
 
 **Identyfikator:** `ITKE_VALENTINO`, `ITKE_BUERGER`, `ITKE_RICHTER`, `ITKE_SALANDRIL`, `ITKE_PALADINTRUHE`.
+
+### Klucz do kufra {#itke_bandit}
+
+**Niemiecki:** Truhenschlüssel.
+
+**Identyfikator:** `ITKE_BANDIT`, `ITKE_IGARAZCHEST_MIS`.
 
 ### Klucz do kufra czarnego maga {#itke_chestmasterdementor_mis}
 
@@ -2506,7 +2716,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITKE_OC_STORE`.
 
-### Klucz do pierwszych drzwi. {#itke_erzbaronflur}
+### Klucz do pierwszych drzwi {#itke_erzbaronflur}
 
 **Niemiecki:** Für die erste Tür.
 
@@ -2518,17 +2728,11 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITKE_HOTEL`, `ITKE_ORLAN_HOTELZIMMER`.
 
-### Klucz do pokoju właściciela {#itke_bromor}
+### Klucz do przełęczy {#itke_pass_mis}
 
-**Niemiecki:** Der Zimmerschlüssel.
+**Niemiecki:** Ein kleiner Schlüssel.
 
-**Identyfikator:** `ITKE_BROMOR`.
-
-### Klucz do skrzyni {#itke_addon_buddler_01}
-
-**Niemiecki:** Truhenschlüssel.
-
-**Identyfikator:** `ITKE_ADDON_BUDDLER_01`, `ITKE_ADDON_SKINNER`.
+**Identyfikator:** `ITKE_PASS_MIS`.
 
 ### Klucz do wieży {#itke_city_tower_01}
 
@@ -2590,23 +2794,35 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAT_TEETH`.
 
-### Kły błotnego węża {#itat_sharkteeth}
+### Kły arcydemona {#itat_erzdemontooth}
+
+**Niemiecki:** Zähne eines Erzdämons.
+
+**Identyfikator:** `ITAT_ERZDEMONTOOTH`.
+
+### Kły nieumarłego węża błotnego {#itat_undeadsharkteeth}
+
+**Niemiecki:** Zähne eines untoten Sumpfhais.
+
+**Identyfikator:** `ITAT_UNDEADSHARKTEETH`.
+
+### Kły węża błotnego {#itat_sharkteeth}
 
 **Niemiecki:** Zähne eines Sumpfhais.
 
 **Identyfikator:** `ITAT_SHARKTEETH`.
 
-### Kły lindwurmu {#itat_lindwurmteeth}
+### Kły wilka, który zagryzł własną matkę {#itat_teeth_wolf}
+
+**Niemiecki:** Zähne eines Wolfes, der seine eigene Mutter gerissen hat.
+
+**Identyfikator:** `ITAT_TEETH_WOLF`.
+
+### Kły żmija {#itat_lindwurmteeth}
 
 **Niemiecki:** Zähne eines Lindwurms.
 
 **Identyfikator:** `ITAT_LINDWURMTEETH`.
-
-### Kły nieumarłego błotnego węża {#itat_undeadsharkteeth}
-
-**Niemiecki:** Zähne eines untoten Sumpfhais.
-
-**Identyfikator:** `ITAT_UNDEADSHARKTEETH`.
 
 ### Kobiecy pancerz łowcy smoków {#itar_djg_babe}
 
@@ -2686,6 +2902,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMW_KRUMMSCHWERT_GESCHAERFT`.
 
+### Korzeń {#itru_greententacle}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_GREENTENTACLE`.
+
 ### Korzeń leczniczy {#itpl_health_herb_03}
 
 **Niemiecki:** Heilwurzel.
@@ -2703,36 +2925,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Sense (geschärft).
 
 **Identyfikator:** `ITMW_SENSE_02_GESCHAERFT`, `ITMW_SENSE_03_GESCHAERFT`, `ITMW_SENSE_01_GESCHAERFT`.
-
-### Kość goblina {#itat_goblinbone}
-
-**Niemiecki:** Knochen eines Goblins.
-
-**Identyfikator:** `ITAT_GOBLINBONE`.
-
-### Kość starożytnego władcy, który panował przez ponad tysiąc lat {#itat_skeletonbone_herrscher}
-
-**Niemiecki:** Knochen eines alten Herrschers, der über tausend Jahre herrschte.
-
-**Identyfikator:** `ITAT_SKELETONBONE_HERRSCHER`.
-
-### Kość szkieletu {#itat_skeletonbone}
-
-**Niemiecki:** Knochen eines Skeletts.
-
-**Identyfikator:** `ITAT_SKELETONBONE`.
-
-### Kość udowa {#itmw_matronenkeule}
-
-**Niemiecki:** Oberschenkelknochen.
-
-**Identyfikator:** `ITMW_MATRONENKEULE`.
-
-### Kościany łuk {#itrw_bow_h_01}
-
-**Niemiecki:** Knochenbogen.
-
-**Identyfikator:** `ITRW_BOW_H_01`.
 
 ### Kostium {#itar_gangster}
 
@@ -2764,17 +2956,11 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMW_ADANOS_STAB_TEIL2`.
 
-### Kostur Czarnego Maga {#itmw_beliarstab}
+### Kostur maga Mroku {#itmw_beliarstab}
 
 **Niemiecki:** Stab der Schwarzmagier.
 
 **Identyfikator:** `ITMW_BELIARSTAB`.
-
-### Kostur Czarnych Nowicjuszy {#itmw_1h_snov_mace}
-
-**Niemiecki:** Kampfstab der Schwarzen Novizen.
-
-**Identyfikator:** `ITMW_1H_SNOV_MACE`.
 
 ### Kostur Maga Ognia {#itmw_addon_stab01}
 
@@ -2787,6 +2973,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Stab der Wassermagier.
 
 **Identyfikator:** `ITMW_ADDON_STAB03`.
+
+### Kostur nowicjuszy Mroku {#itmw_1h_snov_mace}
+
+**Niemiecki:** Kampfstab der Schwarzen Novizen.
+
+**Identyfikator:** `ITMW_1H_SNOV_MACE`.
 
 ### Kostur nowicjuszy Ognia {#itmw_1h_nov_mace}
 
@@ -2830,11 +3022,35 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMW_HEILMAGIERSTAB`.
 
-### Kozia skóra {#itat_ziegenfur}
+### Kościany łuk {#itrw_bow_h_01}
 
-**Niemiecki:** Ziegenfell.
+**Niemiecki:** Knochenbogen.
 
-**Identyfikator:** `ITAT_ZIEGENFUR`.
+**Identyfikator:** `ITRW_BOW_H_01`.
+
+### Kość goblina {#itat_goblinbone}
+
+**Niemiecki:** Knochen eines Goblins.
+
+**Identyfikator:** `ITAT_GOBLINBONE`.
+
+### Kość starożytnego władcy {#itat_skeletonbone_herrscher}
+
+**Niemiecki:** Knochen eines alten Herrschers, der über tausend Jahre herrschte.
+
+**Identyfikator:** `ITAT_SKELETONBONE_HERRSCHER`.
+
+### Kość szkieletu {#itat_skeletonbone}
+
+**Niemiecki:** Knochen eines Skeletts.
+
+**Identyfikator:** `ITAT_SKELETONBONE`.
+
+### Kość udowa {#itmw_matronenkeule}
+
+**Niemiecki:** Oberschenkelknochen.
+
+**Identyfikator:** `ITMW_MATRONENKEULE`.
 
 ### Kradzież duszy {#itru_seelenraub}
 
@@ -2842,11 +3058,29 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITRU_SEELENRAUB`.
 
-### Kręgosłup bagiennego pełzacza {#itat_wirbelsaeule}
+### Kradzież energii {#itru_suckenergy}
 
-**Niemiecki:** Wirbelsäule eines Sumpfcrawlers.
+**Niemiecki:** Rune.
 
-**Identyfikator:** `ITAT_WIRBELSAEULE`.
+**Identyfikator:** `ITRU_SUCKENERGY`.
+
+### Kradzież energii {#itsc_suckenergy}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_SUCKENERGY`.
+
+### Kradzież many {#itru_manaentzug}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_MANAENTZUG`.
+
+### Kradzież many {#itsc_manaentzug}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_MANAENTZUG`.
 
 ### Krew wiedźmy {#itat_hexenblut}
 
@@ -2854,11 +3088,11 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAT_HEXENBLUT`, `ITPO_HEXENBLOOD`.
 
-### Królewska broń z magicznej rudy {#itmw_kgerzwaffe}
+### Kręgosłup bagiennego pełzacza {#itat_wirbelsaeule}
 
-**Niemiecki:** Königliche Erzwaffe.
+**Niemiecki:** Wirbelsäule eines Sumpfcrawlers.
 
-**Identyfikator:** `ITMW_KGERZWAFFE`.
+**Identyfikator:** `ITAT_WIRBELSAEULE`.
 
 ### Kronika Mędrców {#itpo_weisenchronik}
 
@@ -2872,6 +3106,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITWR_STADTHALTERCHRONIKEN`.
 
+### Królewska broń z magicznej rudy {#itmw_kgerzwaffe}
+
+**Niemiecki:** Königliche Erzwaffe.
+
+**Identyfikator:** `ITMW_KGERZWAFFE`.
+
 ### Krótki łuk {#itrw_bow_l_01}
 
 **Niemiecki:** Kurzbogen.
@@ -2884,6 +3124,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMW_SHORTSWORD3`, `ITMW_KURZSCHWERT`.
 
+### Krótki miecz (naostrzony) {#itmw_shortsword3_geschaerft}
+
+**Niemiecki:** Kurzschwert (geschärft).
+
+**Identyfikator:** `ITMW_SHORTSWORD3_GESCHAERFT`, `ITMW_KURZSCHWERT_GESCHAERFT`.
+
 ### Krótki miecz Adanosa {#itmw_adanoskurzschwert}
 
 **Niemiecki:** Adanos' Kurzschwert.
@@ -2895,12 +3141,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Adanos' Kurzschwert (geschärft).
 
 **Identyfikator:** `ITMW_ADANOSKURZSCHWERT_GESCHAERFT`.
-
-### Krótki miecz (naostrzony) {#itmw_shortsword3_geschaerft}
-
-**Niemiecki:** Kurzschwert (geschärft).
-
-**Identyfikator:** `ITMW_SHORTSWORD3_GESCHAERFT`, `ITMW_KURZSCHWERT_GESCHAERFT`.
 
 ### Krótki miecz straży {#itmw_shortsword1}
 
@@ -2998,7 +3238,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `RITUAL_KRIEGER`.
 
-### krwawe kozie mleko {#itfo_ziegenmilch_bloody}
+### Krwawe kozie mleko {#itfo_ziegenmilch_bloody}
 
 **Niemiecki:** blutige Ziegenmilch.
 
@@ -3028,7 +3268,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMI_ALVARKRISTALL`.
 
-### Kryształ absorpcji {#itmi_absorbkristall}
+### Kryształ Absorpcji {#itmi_absorbkristall}
 
 **Niemiecki:** Kristall der Absorption.
 
@@ -3052,7 +3292,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_PALADINKRISTALL`, `ITRU_KRISTALLPRISMA`.
 
-### Kryształ pryzm {#itmi_kristallprisma}
+### Kryształ pryzmatyczny {#itmi_kristallprisma}
 
 **Niemiecki:** Kristall der Prismen.
 
@@ -3076,17 +3316,23 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMI_CORAGONSTUHL`.
 
+### Krzyk umarłych {#itru_skull}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_SKULL`.
+
+### Krzyk umarłych {#itsc_skull}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_SKULL`.
+
 ### Księga Chromanina {#itwr_chromanin3}
 
 **Niemiecki:** Chromaninbuch.
 
 **Identyfikator:** `ITWR_CHROMANIN3`.
-
-### Księga czarnych magów {#itwr_beliarbook}
-
-**Niemiecki:** Buch der Schwarzmagier.
-
-**Identyfikator:** `ITWR_BELIARBOOK`.
 
 ### Księga dla Juana {#itwr_juanbook}
 
@@ -3094,11 +3340,17 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITWR_JUANBOOK`.
 
-### Księga Długów Lehmara. {#itwr_schuldenbuch}
+### Księga Długów Lehmara {#itwr_schuldenbuch}
 
 **Niemiecki:** Lehmar's Schuldenbuch.
 
 **Identyfikator:** `ITWR_SCHULDENBUCH`.
+
+### Księga kopacza {#itwr_buddlerbuch}
+
+**Niemiecki:** von Costa.
+
+**Identyfikator:** `ITWR_BUDDLERBUCH`.
 
 ### Księga runiczna Magów Ognia (1. krąg) {#itwr_addon_runemaking_kdf_circ1}
 
@@ -3136,7 +3388,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITWR_ADDON_RUNEMAKING_KDF_CIRC6`.
 
-### Księga runiczna Magów Wody {#itwr_addon_runemaking_kdw_circ1}
+### Księga runiczna Magów Wody (1. krąg) {#itwr_addon_runemaking_kdw_circ1}
 
 **Niemiecki:** Runenbuch der Wassermagier.
 
@@ -3196,11 +3448,35 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMI_BIERKRUG`.
 
+### Kula lodu {#itru_instanticeball}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_INSTANTICEBALL`.
+
+### Kula lodu {#itsc_instanticeball}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_INSTANTICEBALL`.
+
 ### Kula ognia {#mod_feuerball}
 
 **Niemiecki:** Feuerball.
 
 **Identyfikator:** `MOD_FEUERBALL`.
+
+### Kula ognia {#itru_instantfireball}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_INSTANTFIREBALL`.
+
+### Kula ognia {#itsc_instantfireball}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_INSTANTFIREBALL`.
 
 ### Kulista ryba {#itse_erzfisch}
 
@@ -3238,7 +3514,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITRW_DRAGOMIRSARMBRUST_MIS`.
 
-### Kusza jaszczura {#itrw_echsenarmbrust}
+### Kusza jaszczuroludzi {#itrw_echsenarmbrust}
 
 **Niemiecki:** Echsenarmbrust.
 
@@ -3250,7 +3526,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITRW_CROSSBOW_H_02`.
 
-### Kusza łowcy smoków (własnoręcznie wykonana) {#itrw_crossbow_h_02_eigen}
+### Kusza łowcy smoków (własnej roboty) {#itrw_crossbow_h_02_eigen}
 
 **Niemiecki:** Drachenjägerarmbrust (selbst gebaut).
 
@@ -3280,7 +3556,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITRW_SENGRATHSARMBRUST_MIS`.
 
-### Kwarc lodowcowy {#itmi_quartz}
+### Kwarcyt {#itmi_quartz}
 
 **Niemiecki:** Gletscher-Quartz.
 
@@ -3295,23 +3571,47 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMW_1H_BAU_MACE`.
 
-### Łamacz czaszek {#itmw_schaedelbrecher}
-
-**Niemiecki:** Schädelbrecher.
-
-**Identyfikator:** `ITMW_SCHAEDELBRECHER`.
-
-### Łamacz czaszek (naostrzony) {#itmw_schaedelbrecher_geschaerft}
-
-**Niemiecki:** Schädelbrecher (geschärft).
-
-**Identyfikator:** `ITMW_SCHAEDELBRECHER_GESCHAERFT`.
-
 ### Laska {#itmw_1h_vlk_mace}
 
 **Niemiecki:** Gehstock.
 
 **Identyfikator:** `ITMW_1H_VLK_MACE`, `ITMW_MALETHSGEHSTOCK_MIS`.
+
+### Leczenie ciężkich ran {#itru_fullheal}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_FULLHEAL`.
+
+### Leczenie ciężkich ran {#itsc_fullheal}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_FULLHEAL`.
+
+### Leczenie lekkich ran {#itru_lightheal}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_LIGHTHEAL`.
+
+### Leczenie lekkich ran {#itsc_lightheal}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_LIGHTHEAL`.
+
+### Leczenie średnich ran {#itru_mediumheal}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_MEDIUMHEAL`.
+
+### Leczenie średnich ran {#itsc_mediumheal}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_MEDIUMHEAL`.
 
 ### Leczenie z nałogu {#itpo_healrandolph_mis}
 
@@ -3379,7 +3679,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `GRD_ARMOR_L`.
 
-### Lekka zbroja Świątynna {#tpl_armor_l}
+### Lekka zbroja strażnika świątynnego {#tpl_armor_l}
 
 **Niemiecki:** Leichte Templerrüstung.
 
@@ -3396,6 +3696,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Leichter Zweihänder (geschärft).
 
 **Identyfikator:** `ITMW_ZWEIHAENDER1_GESCHAERFT`, `ITMW_2H_SWORD_LIGHT_01_GESCHAERFT`.
+
+### Lekki pancerz Gwardii Królewskiej {#itar_kg_01}
+
+**Niemiecki:** Leichte königliche Garderüstung.
+
+**Identyfikator:** `ITAR_KG_01`.
 
 ### Lekki pancerz łowcy smoków {#itar_djg_l}
 
@@ -3420,12 +3726,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Leichte Milizrüstung.
 
 **Identyfikator:** `ITAR_MIL_L`.
-
-### Lekki pancerz Straży Królewskiej {#itar_kg_01}
-
-**Niemiecki:** Leichte königliche Garderüstung.
-
-**Identyfikator:** `ITAR_KG_01`.
 
 ### Lekki topór bojowy {#itmw_streitaxt1}
 
@@ -3469,35 +3769,23 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITRI_RINGAUSDAUER`.
 
-### leżał na łożu króla {#itwr_dmbildnotiz}
+### List {#itwr_todeslistevoncanthar}
 
-**Niemiecki:** lag auf dem Bett des Königs.
+**Niemiecki:** Aus dem Inventar eines Schlägers.
 
-**Identyfikator:** `ITWR_DMBILDNOTIZ`.
+**Identyfikator:** `ITWR_TODESLISTEVONCANTHAR`.
 
-### Liść palmowy {#itmiwedel}
+### List {#itwr_rukhar_wacholder}
 
-**Niemiecki:** Palmwedel.
+**Niemiecki:** Aus Rukhars Inventar.
 
-**Identyfikator:** `ITMIWEDEL`.
+**Identyfikator:** `ITWR_RUKHAR_WACHOLDER`.
 
-### Liścik {#itwr_addon_william_01}
+### List {#itwr_straschiduosbrief}
 
-**Niemiecki:** Notiz.
+**Niemiecki:** aus Straschiduos Inventar.
 
-**Identyfikator:** `ITWR_ADDON_WILLIAM_01`.
-
-### List {#fakescroll}
-
-**Niemiecki:** Letter.
-
-**Identyfikator:** `FAKESCROLL`.
-
-### List {#itwr_andreabschied}
-
-**Niemiecki:** Zettel.
-
-**Identyfikator:** `ITWR_ANDREABSCHIED`, `ITWR_ANDRESCHWERT`, `ITWR_YASINERPRESSER`, `ITWR_LEEINKNEIPE`.
+**Identyfikator:** `ITWR_STRASCHIDUOSBRIEF`.
 
 ### List {#itwr_daemonisch_sp_01}
 
@@ -3505,25 +3793,67 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITWR_DAEMONISCH_SP_01`, `ITWR_DAEMONISCH_SP_02`, `ITWR_DAEMONISCH_SP_03`, `ITWR_MORGAHARDTIP`.
 
-### List Canthara do Sary. {#itwr_canthars_komprobrief_mis}
+### List {#itwr_deangekillt}
+
+**Niemiecki:** hatte der Golem bei sich.
+
+**Identyfikator:** `ITWR_DEANGEKILLT`.
+
+### List {#itwr_dmbildnotiz}
+
+**Niemiecki:** lag auf dem Bett des Königs.
+
+**Identyfikator:** `ITWR_DMBILDNOTIZ`.
+
+### List {#fakescroll}
+
+**Niemiecki:** Letter.
+
+**Identyfikator:** `FAKESCROLL`.
+
+### List {#itwr_erikaliebesbrief}
+
+**Niemiecki:** von Erika an Wendel.
+
+**Identyfikator:** `ITWR_ERIKALIEBESBRIEF`.
+
+### List {#itwr_sentenzaforcutter}
+
+**Niemiecki:** von Sentenza.
+
+**Identyfikator:** `ITWR_SENTENZAFORCUTTER`.
+
+### List {#itwr_torlofforsaturas}
+
+**Niemiecki:** von Torlof für Saturas.
+
+**Identyfikator:** `ITWR_TORLOFFORSATURAS`.
+
+### List {#itwr_andreabschied}
+
+**Niemiecki:** Zettel.
+
+**Identyfikator:** `ITWR_ANDREABSCHIED`, `ITWR_ANDRESCHWERT`, `ITWR_YASINERPRESSER`, `ITWR_LEEINKNEIPE`.
+
+### List Canthara do Sary {#itwr_canthars_komprobrief_mis}
 
 **Niemiecki:** Canthars Brief für die Händlerin Sarah.
 
 **Identyfikator:** `ITWR_CANTHARS_KOMPROBRIEF_MIS`.
 
-### List Diega do Gerbrandta. {#itwr_diegosletter_mis}
+### List Diego do Gerbrandta {#itwr_diegosletter_mis}
 
-**Niemiecki:** Diegos Brief an Gerbrandt..
+**Niemiecki:** Diegos Brief an Gerbrandt.
 
 **Identyfikator:** `ITWR_DIEGOSLETTER_MIS`.
 
-### List do Babo. {#itwr_babosletter_mis}
+### List do Babo {#itwr_babosletter_mis}
 
-**Niemiecki:** Brief an Babo..
+**Niemiecki:** Brief an Babo.
 
 **Identyfikator:** `ITWR_BABOSLETTER_MIS`.
 
-### list do Lariusa {#itwr_erfinderkolamsbrief}
+### List do Lariusa {#itwr_erfinderkolamsbrief}
 
 **Niemiecki:** Ein Brief an Larius.
 
@@ -3535,7 +3865,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITWR_PALADINLETTER_MIS`.
 
-### list do wynalazcy {#itwr_erfinderbrief}
+### List do wynalazcy {#itwr_erfinderbrief}
 
 **Niemiecki:** Ein Brief an den Erfinder.
 
@@ -3565,19 +3895,19 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITWR_NAMIBFORBELIAR`.
 
-### list od Alissandra {#itwr_buddlernachrichtvonal}
+### List od Alissandro {#itwr_buddlernachrichtvonal}
 
 **Niemiecki:** Brief von Alissandro.
 
 **Identyfikator:** `ITWR_BUDDLERNACHRICHTVONAL`.
 
-### list od Lorforna {#itwr_lorfornsbrief}
+### List od Lorforna {#itwr_lorfornsbrief}
 
 **Niemiecki:** Brief von Lorforn.
 
 **Identyfikator:** `ITWR_LORFORNSBRIEF`.
 
-### List Olego do lorda Andrego {#itwr_oleforandre}
+### List Olego do Lorda Andre {#itwr_oleforandre}
 
 **Niemiecki:** Oles Brief an Lord Andre.
 
@@ -3589,17 +3919,17 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITWR_XARDASERMAHNUNGFUERIDIOTEN_MIS`.
 
-### List polecający dla Lorda Andre {#itwr_martin_milizempfehlung_addon}
-
-**Niemiecki:** Empfehlungsschreiben für Lord Andre.
-
-**Identyfikator:** `ITWR_MARTIN_MILIZEMPFEHLUNG_ADDON`.
-
-### List polecający dla Pyrokara. {#itwr_permissiontowearinnoseye_mis}
+### List polecający dla Pyrokara {#itwr_permissiontowearinnoseye_mis}
 
 **Niemiecki:** Ermächtigungsschreiben für Pyrokar.
 
 **Identyfikator:** `ITWR_PERMISSIONTOWEARINNOSEYE_MIS`.
+
+### List polecający od Martina {#itwr_martin_milizempfehlung_addon}
+
+**Niemiecki:** Empfehlungsschreiben für Lord Andre.
+
+**Identyfikator:** `ITWR_MARTIN_MILIZEMPFEHLUNG_ADDON`.
 
 ### List polecający od Vatrasa {#itwr_vatras_kdfempfehlung_addon}
 
@@ -3613,7 +3943,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITWR_LUCIASLOVELETTER_ADDON`.
 
-### list przyczepiony do strzały {#al_pfeilnachricht}
+### List przyczepiony do strzały {#al_pfeilnachricht}
 
 **Niemiecki:** Ein Brief, der an einem Pfeil hing.
 
@@ -3625,11 +3955,23 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITWR_XARDASLETTERTOOPENBOOK_MIS`.
 
+### Lista {#itwr_wilfriedsliste}
+
+**Niemiecki:** Eine Liste aus Wilfrieds Höhle.
+
+**Identyfikator:** `ITWR_WILFRIEDSLISTE`.
+
 ### Lista {#itwr_gestathtrophylist}
 
 **Niemiecki:** Liste.
 
 **Identyfikator:** `ITWR_GESTATHTROPHYLIST`, `ITWR_KRAUTRUESTUNGLISTE`.
+
+### Lista {#itwr_hofstaatliste}
+
+**Niemiecki:** mit Dingen, die den Hofstaat schwächen.
+
+**Identyfikator:** `ITWR_HOFSTAATLISTE`.
 
 ### Lista {#itwr_eremiteinkaufsliste}
 
@@ -3637,13 +3979,13 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITWR_EREMITEINKAUFSLISTE`, `ITWR_STEINDERWEISEN`.
 
-### lista Alissandra {#itwr_alissandro_killlist}
+### Lista Alissandro {#itwr_alissandro_killlist}
 
 **Niemiecki:** Liste von Alissandro.
 
 **Identyfikator:** `ITWR_ALISSANDRO_KILLLIST`.
 
-### Lista Diega {#mod_diegosraubliste}
+### Lista Diego {#mod_diegosraubliste}
 
 **Niemiecki:** Liste von Diego.
 
@@ -3655,41 +3997,89 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_SKLAVENLISTE_DMR`.
 
-### Lista składników Constantina {#mod_constantinoszutatenliste}
-
-**Niemiecki:** Constantinos Zutatenliste.
-
-**Identyfikator:** `MOD_CONSTANTINOSZUTATENLISTE`.
-
-### Lista składników Constantina {#itwr_constantinoszauberwasserliste}
+### Lista składników Constantino {#itwr_constantinoszauberwasserliste}
 
 **Niemiecki:** Constantino's Zutatenliste.
 
 **Identyfikator:** `ITWR_CONSTANTINOSZAUBERWASSERLISTE`.
 
-### lista wypożyczeń biblioteki w Khoracie {#itwr_bibausleihliste}
+### Lista składników Constantino {#mod_constantinoszutatenliste}
+
+**Niemiecki:** Constantinos Zutatenliste.
+
+**Identyfikator:** `MOD_CONSTANTINOSZUTATENLISTE`.
+
+### Lista trujących roślin {#itwr_genngiftliste}
+
+**Niemiecki:** von Genn.
+
+**Identyfikator:** `ITWR_GENNGIFTLISTE`.
+
+### Lista wypożyczeń biblioteki w Khoracie {#itwr_bibausleihliste}
 
 **Niemiecki:** Die Ausleihliste der Bibliothek von Khorata.
 
 **Identyfikator:** `ITWR_BIBAUSLEIHLISTE`.
 
-### lista z jaskini Wilfrieda {#itwr_wilfriedsliste}
-
-**Niemiecki:** Eine Liste aus Wilfrieds Höhle.
-
-**Identyfikator:** `ITWR_WILFRIEDSLISTE`.
-
-### Lista ziół Constantina. {#itwr_kraeuterliste}
+### Lista ziół Constantino {#itwr_kraeuterliste}
 
 **Niemiecki:** Constantinos Kräuterliste.
 
 **Identyfikator:** `ITWR_KRAEUTERLISTE`.
+
+### Liścik {#itwr_addon_william_01}
+
+**Niemiecki:** Notiz.
+
+**Identyfikator:** `ITWR_ADDON_WILLIAM_01`.
+
+### Liść palmowy {#itmiwedel}
+
+**Niemiecki:** Palmwedel.
+
+**Identyfikator:** `ITMIWEDEL`.
+
+### Lodowa fala {#itru_icewave}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_ICEWAVE`.
+
+### Lodowa fala {#itsc_icewave}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_ICEWAVE`, `ITSC_ICEWAVE_FAKE`.
+
+### Lodowa lanca {#itru_icelance}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_ICELANCE`.
+
+### Lodowa lanca {#itsc_icelance}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_ICELANCE`, `ITSC_ICELANCE_FAKE`.
 
 ### Lodowa strzała {#itrw_icearrow}
 
 **Niemiecki:** Eispfeil.
 
 **Identyfikator:** `ITRW_ICEARROW`, `PC_ARROW_EIS`.
+
+### Lodowa strzała {#itru_icebolt}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_ICEBOLT`.
+
+### Lodowa strzała {#itsc_icebolt}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_ICEBOLT`, `ITSC_ICEBOLT_FAKE`.
 
 ### Lodowy bełt {#itrw_icebolt}
 
@@ -3701,25 +4091,61 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Niemiecki:** Eisschwert.
 
-**Identyfikator:** `ITMW_ICESWORD`, `ITMW_ICESWORD_GESCHAERFT`.
+**Identyfikator:** `ITMW_ICESWORD`.
 
-### Lodowy świat. {#itwr_map_eiswelt_thomas}
+### Lodowy miecz (naostrzony) {#itmw_icesword_geschaerft}
 
-**Niemiecki:** Eiswelt..
+**Niemiecki:** Eisschwert.
+
+**Identyfikator:** `ITMW_ICESWORD_GESCHAERFT`.
+
+### Lodowy świat {#itwr_map_eiswelt_thomas}
+
+**Niemiecki:** Eiswelt.
 
 **Identyfikator:** `ITWR_MAP_EISWELT_THOMAS`.
-
-### Łój kretoszczura {#itmi_moleratlubric_mis}
-
-**Niemiecki:** Moleratfett.
-
-**Identyfikator:** `ITMI_MOLERATLUBRIC_MIS`.
 
 ### Ludzka krew {#itat_menschenblut}
 
 **Niemiecki:** Menschenblut.
 
 **Identyfikator:** `ITAT_MENSCHENBLUT`, `ITPO_BLOOD`.
+
+### Lutnia {#itmi_ielaute}
+
+**Niemiecki:** Laute.
+
+**Identyfikator:** `ITMI_IELAUTE`, `ITMI_LUTE`.
+
+### Lutnia Zekiego {#itmi_lute_zeki}
+
+**Niemiecki:** Zeki's Laute.
+
+**Identyfikator:** `ITMI_LUTE_ZEKI`.
+
+### Łachy skazańca {#itar_prisoner}
+
+**Niemiecki:** Sträflingskleidung.
+
+**Identyfikator:** `ITAR_PRISONER`.
+
+### Łamacz czaszek {#itmw_schaedelbrecher}
+
+**Niemiecki:** Schädelbrecher.
+
+**Identyfikator:** `ITMW_SCHAEDELBRECHER`.
+
+### Łamacz czaszek (naostrzony) {#itmw_schaedelbrecher_geschaerft}
+
+**Niemiecki:** Schädelbrecher (geschärft).
+
+**Identyfikator:** `ITMW_SCHAEDELBRECHER_GESCHAERFT`.
+
+### Łój kretoszczura {#itmi_moleratlubric_mis}
+
+**Niemiecki:** Moleratfett.
+
+**Identyfikator:** `ITMI_MOLERATLUBRIC_MIS`.
 
 ### Łuk {#itrw_sld_bow}
 
@@ -3745,7 +4171,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITRW_BOW_H_02`.
 
-### Łuk jaszczura {#itrw_echsenbogen}
+### Łuk jaszczuroludzi {#itrw_echsenbogen}
 
 **Niemiecki:** Echsenbogen.
 
@@ -3822,18 +4248,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Wyverschuppen.
 
 **Identyfikator:** `ITAT_WYVERSCHUPPEN`.
-
-### Lutnia {#itmi_ielaute}
-
-**Niemiecki:** Laute.
-
-**Identyfikator:** `ITMI_IELAUTE`, `ITMI_LUTE`.
-
-### Lutnia Zekiego {#itmi_lute_zeki}
-
-**Niemiecki:** Zeki's Laute.
-
-**Identyfikator:** `ITMI_LUTE_ZEKI`.
 
 ### Łyżka {#itmi_scoop}
 
@@ -3916,78 +4330,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAR_FIREARMOR_ADDON`.
 
-### Magiczne kłujące ostrze bojowe {#itmw_1h_special_03_dex}
-
-**Niemiecki:** Erz-Schlachtstecher.
-
-**Identyfikator:** `ITMW_1H_SPECIAL_03_DEX`.
-
-### Magiczne kłujące ostrze bojowe (naostrzone) {#itmw_1h_special_03_dex_geschaerft}
-
-**Niemiecki:** Erz-Schlachtstecher (geschärft).
-
-**Identyfikator:** `ITMW_1H_SPECIAL_03_DEX_GESCHAERFT`.
-
-### Magiczne kłujące ostrze bojowe spopielenia {#itmw_1h_special_03_dex_feuer}
-
-**Niemiecki:** Erz-Schlachtstecher des Versengens.
-
-**Identyfikator:** `ITMW_1H_SPECIAL_03_DEX_FEUER`.
-
-### Magiczne kłujące ostrze bojowe spopielenia (naostrzone) {#itmw_1h_special_03_dex_feuer_geschaerft}
-
-**Niemiecki:** Erz-Schlachtstecher des Versengens (geschärft).
-
-**Identyfikator:** `ITMW_1H_SPECIAL_03_DEX_FEUER_GESCHAERFT`.
-
-### Magiczne kłujące ostrze bojowe wodnego ciosu {#itmw_1h_special_03_dex_wasser}
-
-**Niemiecki:** Erz-Schlachtstecher des Wasserhiebes.
-
-**Identyfikator:** `ITMW_1H_SPECIAL_03_DEX_WASSER`.
-
-### Magiczne kłujące ostrze bojowe wodnego ciosu (naostrzone) {#itmw_1h_special_03_dex_wasser_geschaerft}
-
-**Niemiecki:** Erz-Schlachtstecher des Wasserhiebes (geschärft).
-
-**Identyfikator:** `ITMW_1H_SPECIAL_03_DEX_WASSER_GESCHAERFT`.
-
-### Magiczne kłujące ostrze na smoki {#itmw_1h_special_04_dex}
-
-**Niemiecki:** Erz-Drachenstecher.
-
-**Identyfikator:** `ITMW_1H_SPECIAL_04_DEX`.
-
-### Magiczne kłujące ostrze na smoki (naostrzone) {#itmw_1h_special_04_dex_geschaerft}
-
-**Niemiecki:** Erz-Drachenstecher (geschärft).
-
-**Identyfikator:** `ITMW_1H_SPECIAL_04_DEX_GESCHAERFT`.
-
-### Magiczne kłujące ostrze na smoki spopielenia {#itmw_1h_special_04_dex_feuer}
-
-**Niemiecki:** Erz-Drachenstecher des Versengens.
-
-**Identyfikator:** `ITMW_1H_SPECIAL_04_DEX_FEUER`.
-
-### Magiczne kłujące ostrze na smoki spopielenia (naostrzone) {#itmw_1h_special_04_dex_feuer_geschaerft}
-
-**Niemiecki:** Erz-Drachenstecher des Versengens (geschärft).
-
-**Identyfikator:** `ITMW_1H_SPECIAL_04_DEX_FEUER_GESCHAERFT`.
-
-### Magiczne kłujące ostrze na smoki wodnego ciosu {#itmw_1h_special_04_dex_wasser}
-
-**Niemiecki:** Erz-Drachenstecher des Wasserhiebes.
-
-**Identyfikator:** `ITMW_1H_SPECIAL_04_DEX_WASSER`.
-
-### Magiczne kłujące ostrze na smoki wodnego ciosu (naostrzone) {#itmw_1h_special_04_dex_wasser_geschaerft}
-
-**Niemiecki:** Erz-Drachenstecher des Wasserhiebes (geschärft).
-
-**Identyfikator:** `ITMW_1H_SPECIAL_04_DEX_WASSER_GESCHAERFT`.
-
 ### Magiczne nasiono {#itmi_magicsamen}
 
 **Niemiecki:** Magischer Samen.
@@ -4006,29 +4348,29 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMW_1H_SPECIAL_03_GESCHAERFT`.
 
-### Magiczne ostrze bojowe spopielenia {#itmw_1h_special_03_feuer}
-
-**Niemiecki:** Erz-Schlachtklinge des Versengens.
-
-**Identyfikator:** `ITMW_1H_SPECIAL_03_FEUER`.
-
-### Magiczne ostrze bojowe spopielenia (naostrzone) {#itmw_1h_special_03_feuer_geschaerft}
+### Magiczne ostrze bojowe (ogień, naostrzone) {#itmw_1h_special_03_feuer_geschaerft}
 
 **Niemiecki:** Erz-Schlachtklinge des Versengens (geschärft).
 
 **Identyfikator:** `ITMW_1H_SPECIAL_03_FEUER_GESCHAERFT`.
 
-### Magiczne ostrze bojowe wodnego ciosu {#itmw_1h_special_03_wasser}
+### Magiczne ostrze bojowe (ogień) {#itmw_1h_special_03_feuer}
 
-**Niemiecki:** Erz-Schlachtklinge des Wasserhiebes.
+**Niemiecki:** Erz-Schlachtklinge des Versengens.
 
-**Identyfikator:** `ITMW_1H_SPECIAL_03_WASSER`.
+**Identyfikator:** `ITMW_1H_SPECIAL_03_FEUER`.
 
-### Magiczne ostrze bojowe wodnego ciosu (naostrzone) {#itmw_1h_special_03_wasser_geschaerft}
+### Magiczne ostrze bojowe (woda, naostrzone) {#itmw_1h_special_03_wasser_geschaerft}
 
 **Niemiecki:** Erz-Schlachtklinge des Wasserhiebes (geschärft).
 
 **Identyfikator:** `ITMW_1H_SPECIAL_03_WASSER_GESCHAERFT`.
+
+### Magiczne ostrze bojowe (woda) {#itmw_1h_special_03_wasser}
+
+**Niemiecki:** Erz-Schlachtklinge des Wasserhiebes.
+
+**Identyfikator:** `ITMW_1H_SPECIAL_03_WASSER`.
 
 ### Magiczne ostrze na smoki {#itmw_1h_special_04}
 
@@ -4042,29 +4384,29 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMW_1H_SPECIAL_04_GESCHAERFT`.
 
-### Magiczne ostrze na smoki spopielenia {#itmw_1h_special_04_feuer}
-
-**Niemiecki:** Erz-Drachentöter des Versengens.
-
-**Identyfikator:** `ITMW_1H_SPECIAL_04_FEUER`.
-
-### Magiczne ostrze na smoki spopielenia (naostrzone) {#itmw_1h_special_04_feuer_geschaerft}
+### Magiczne ostrze na smoki (ogień, naostrzone) {#itmw_1h_special_04_feuer_geschaerft}
 
 **Niemiecki:** Erz-Drachentöter des Versengens (geschärft).
 
 **Identyfikator:** `ITMW_1H_SPECIAL_04_FEUER_GESCHAERFT`.
 
-### Magiczne ostrze na smoki wodnego ciosu {#itmw_1h_special_04_wasser}
+### Magiczne ostrze na smoki (ogień) {#itmw_1h_special_04_feuer}
 
-**Niemiecki:** Erz-Drachentöter des Wasserhiebes.
+**Niemiecki:** Erz-Drachentöter des Versengens.
 
-**Identyfikator:** `ITMW_1H_SPECIAL_04_WASSER`.
+**Identyfikator:** `ITMW_1H_SPECIAL_04_FEUER`.
 
-### Magiczne ostrze na smoki wodnego ciosu (naostrzone) {#itmw_1h_special_04_wasser_geschaerft}
+### Magiczne ostrze na smoki (woda, naostrzone) {#itmw_1h_special_04_wasser_geschaerft}
 
 **Niemiecki:** Erz-Drachentöter des Wasserhiebes (geschärft).
 
 **Identyfikator:** `ITMW_1H_SPECIAL_04_WASSER_GESCHAERFT`.
+
+### Magiczne ostrze na smoki (woda) {#itmw_1h_special_04_wasser}
+
+**Niemiecki:** Erz-Drachentöter des Wasserhiebes.
+
+**Identyfikator:** `ITMW_1H_SPECIAL_04_WASSER`.
 
 ### Magiczny amulet Angara {#itam_mana_angar_mis}
 
@@ -4096,17 +4438,101 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITRW_ADDON_MAGICBOW`.
 
+### Magiczny miecz dwuręczny {#itmw_2h_special_01}
+
+**Niemiecki:** Erz-Zweihänder.
+
+**Identyfikator:** `ITMW_2H_SPECIAL_01`.
+
 ### Magiczny miecz dwuręczny (naostrzony) {#itmw_2h_special_01_geschaerft}
 
 **Niemiecki:** Erz-Zweihänder (geschärft).
 
 **Identyfikator:** `ITMW_2H_SPECIAL_01_GESCHAERFT`.
 
+### Magiczny miecz półtoraręczny {#itmw_1h_special_02}
+
+**Niemiecki:** Erz-Bastardschwert.
+
+**Identyfikator:** `ITMW_1H_SPECIAL_02`.
+
 ### Magiczny miecz półtoraręczny (naostrzony) {#itmw_1h_special_02_geschaerft}
 
 **Niemiecki:** Erz-Bastardschwert (geschärft).
 
 **Identyfikator:** `ITMW_1H_SPECIAL_02_GESCHAERFT`.
+
+### Magiczny rapier bojowy {#itmw_1h_special_03_dex}
+
+**Niemiecki:** Erz-Schlachtstecher.
+
+**Identyfikator:** `ITMW_1H_SPECIAL_03_DEX`.
+
+### Magiczny rapier bojowy (naostrzony) {#itmw_1h_special_03_dex_geschaerft}
+
+**Niemiecki:** Erz-Schlachtstecher (geschärft).
+
+**Identyfikator:** `ITMW_1H_SPECIAL_03_DEX_GESCHAERFT`.
+
+### Magiczny rapier bojowy (ogień, naostrzony) {#itmw_1h_special_03_dex_feuer_geschaerft}
+
+**Niemiecki:** Erz-Schlachtstecher des Versengens (geschärft).
+
+**Identyfikator:** `ITMW_1H_SPECIAL_03_DEX_FEUER_GESCHAERFT`.
+
+### Magiczny rapier bojowy (ogień) {#itmw_1h_special_03_dex_feuer}
+
+**Niemiecki:** Erz-Schlachtstecher des Versengens.
+
+**Identyfikator:** `ITMW_1H_SPECIAL_03_DEX_FEUER`.
+
+### Magiczny rapier bojowy (woda, naostrzony) {#itmw_1h_special_03_dex_wasser_geschaerft}
+
+**Niemiecki:** Erz-Schlachtstecher des Wasserhiebes (geschärft).
+
+**Identyfikator:** `ITMW_1H_SPECIAL_03_DEX_WASSER_GESCHAERFT`.
+
+### Magiczny rapier bojowy (woda) {#itmw_1h_special_03_dex_wasser}
+
+**Niemiecki:** Erz-Schlachtstecher des Wasserhiebes.
+
+**Identyfikator:** `ITMW_1H_SPECIAL_03_DEX_WASSER`.
+
+### Magiczny rapier na smoki {#itmw_1h_special_04_dex}
+
+**Niemiecki:** Erz-Drachenstecher.
+
+**Identyfikator:** `ITMW_1H_SPECIAL_04_DEX`.
+
+### Magiczny rapier na smoki (naostrzony) {#itmw_1h_special_04_dex_geschaerft}
+
+**Niemiecki:** Erz-Drachenstecher (geschärft).
+
+**Identyfikator:** `ITMW_1H_SPECIAL_04_DEX_GESCHAERFT`.
+
+### Magiczny rapier na smoki (ogień, naostrzony) {#itmw_1h_special_04_dex_feuer_geschaerft}
+
+**Niemiecki:** Erz-Drachenstecher des Versengens (geschärft).
+
+**Identyfikator:** `ITMW_1H_SPECIAL_04_DEX_FEUER_GESCHAERFT`.
+
+### Magiczny rapier na smoki (ogień) {#itmw_1h_special_04_dex_feuer}
+
+**Niemiecki:** Erz-Drachenstecher des Versengens.
+
+**Identyfikator:** `ITMW_1H_SPECIAL_04_DEX_FEUER`.
+
+### Magiczny rapier na smoki (woda, naostrzony) {#itmw_1h_special_04_dex_wasser_geschaerft}
+
+**Niemiecki:** Erz-Drachenstecher des Wasserhiebes (geschärft).
+
+**Identyfikator:** `ITMW_1H_SPECIAL_04_DEX_WASSER_GESCHAERFT`.
+
+### Magiczny rapier na smoki (woda) {#itmw_1h_special_04_dex_wasser}
+
+**Niemiecki:** Erz-Drachenstecher des Wasserhiebes.
+
+**Identyfikator:** `ITMW_1H_SPECIAL_04_DEX_WASSER`.
 
 ### Magiczny wytrych {#itke_lockpick_mage}
 
@@ -4119,6 +4545,30 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** magischer Dietrich (nicht aufgeladen).
 
 **Identyfikator:** `ITKE_LOCKPICK_MAGE_UNLOADED`.
+
+### Mała błyskawica {#itru_zap}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_ZAP`.
+
+### Mała błyskawica {#itsc_zap}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_ZAP`.
+
+### Mała burza ognista {#itru_firestorm}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_FIRESTORM`.
+
+### Mała burza ognista {#itsc_firestorm}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_FIRESTORM`.
 
 ### Mała kosa {#itmw_sense}
 
@@ -4144,6 +4594,24 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMI_REINERERZROHLING_SMALL`.
 
+### Mapa {#itwr_map_perlenkram_02}
+
+**Niemiecki:** Auf der Karte sind gesegnete Orte eingezeichnet.
+
+**Identyfikator:** `ITWR_MAP_PERLENKRAM_02`.
+
+### Mapa {#itwr_map_perlenkram}
+
+**Niemiecki:** Auf der Karte sind verfluchte Orte eingezeichnet.
+
+**Identyfikator:** `ITWR_MAP_PERLENKRAM`.
+
+### Mapa {#itwr_map_wettstreit_01}
+
+**Niemiecki:** Auf der Karte sind zwei Kreuze.
+
+**Identyfikator:** `ITWR_MAP_WETTSTREIT_01`, `ITWR_MAP_WETTSTREIT_02`.
+
 ### Mapa {#itmi_karte}
 
 **Niemiecki:** Karte.
@@ -4162,13 +4630,13 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITWR_MAP_OLDWORLD`, `ITWR_MAPTOGOBBOHOEHLE`.
 
-### Mapa kolonii {#itwrworldmap}
+### Mapa Kolonii {#itwrworldmap}
 
 **Niemiecki:** Karte der Kolonie.
 
 **Identyfikator:** `ITWRWORLDMAP`, `ITWR_EREMITENCAMP`, `ITWRWORLDMAPZUFLUCHTEN`.
 
-### Mapa kolonii (uzupełniona) {#itwrworldmap_orc}
+### Mapa Kolonii (uzupełniona) {#itwrworldmap_orc}
 
 **Niemiecki:** Karte der Kolonie (ergänzt).
 
@@ -4216,6 +4684,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITWR_MAP_SHRINE_MIS`.
 
+### Mapa terenów Khorinis {#itwr_lageplanorks}
+
+**Niemiecki:** Es sind einige Stellen markiert.
+
+**Identyfikator:** `ITWR_LAGEPLANORKS`.
+
 ### Mapa terenów Khorinis {#itwr_map_newworld}
 
 **Niemiecki:** Landkarte Khorinis.
@@ -4258,7 +4732,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMI_SPRENGSTOFF`.
 
-### Maź podobna do umilacza {#itpo_freudenspendersuppe}
+### Maź podobna do Rozweselacza {#itpo_freudenspendersuppe}
 
 **Niemiecki:** Freudenspender-ähnliche Pampe.
 
@@ -4288,29 +4762,23 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITSC_NEBEL`.
 
-### miał go przy sobie golem {#itwr_deangekillt}
-
-**Niemiecki:** hatte der Golem bei sich.
-
-**Identyfikator:** `ITWR_DEANGEKILLT`.
-
 ### Miażdżydeska {#itmw_addon_pir2haxe}
 
 **Niemiecki:** Plankenbrecher.
 
 **Identyfikator:** `ITMW_ADDON_PIR2HAXE`.
 
-### Miażdżydeska Bonesa {#itmw_bonesaxt}
-
-**Niemiecki:** Bones' Plankenbrecher.
-
-**Identyfikator:** `ITMW_BONESAXT`.
-
 ### Miażdżydeska (naostrzona) {#itmw_addon_pir2haxe_geschaerft}
 
 **Niemiecki:** Plankenbrecher (geschärft).
 
 **Identyfikator:** `ITMW_ADDON_PIR2HAXE_GESCHAERFT`.
+
+### Miażdżydeska Bonesa {#itmw_bonesaxt}
+
+**Niemiecki:** Bones' Plankenbrecher.
+
+**Identyfikator:** `ITMW_BONESAXT`.
 
 ### Miąższ kokosa {#itfo_kokosnussfleisch}
 
@@ -4328,7 +4796,19 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Niemiecki:** Schwert.
 
-**Identyfikator:** `ITMW_1H_QUANTARIE_SCHWERT_01`.
+**Identyfikator:** `ITMW_1H_COMMON_01`, `ITMW_1H_COMMON_01_STARK`, `ITMW_1H_COMMON_01_BONUS`, `ITMW_1H_COMMON_01_BONUSMEISTERSCHMIED`, `ITMW_1H_COMMON_01_MEISTERSCHMIED`, `ITMW_1H_COMMON_01_STARKBONUS`, `ITMW_1H_COMMON_01_STARKBONUSMEISTERSCHMIED`, `ITMW_1H_COMMON_01_STARKMEISTERSCHMIED`, `ITMW_1H_QUANTARIE_SCHWERT_01`.
+
+### Miecz (naostrzony) {#itmw_1h_vlk_sword_geschaerft}
+
+**Niemiecki:** Degen (geschärft).
+
+**Identyfikator:** `ITMW_1H_VLK_SWORD_GESCHAERFT`.
+
+### Miecz (naostrzony) {#itmw_1h_common_01_geschaerft}
+
+**Niemiecki:** Schwert (geschärft).
+
+**Identyfikator:** `ITMW_1H_COMMON_01_GESCHAERFT`, `ITMW_1H_COMMON_01_STARK_GESCHAERFT`, `ITMW_1H_COMMON_01_BONUS_GESCHAERFT`, `ITMW_1H_COMMON_01_BONUSMEISTERSCHMIED_GESCHAERFT`, `ITMW_1H_COMMON_01_MEISTERSCHMIED_GESCHAERFT`, `ITMW_1H_COMMON_01_STARKBONUS_GESCHAERFT`, `ITMW_1H_COMMON_01_STARKBONUSMEISTERSCHMIED_GESCHAERFT`, `ITMW_1H_COMMON_01_STARKMEISTERSCHMIED_GESCHAERFT`, `ITMW_1H_QUANTARIE_SCHWERT_01_GESCHAERFT`.
 
 ### Miecz 06 {#itmw_quantarie_xr_06}
 
@@ -4420,7 +4900,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `SCARS_SCHWERT`, `ULTIMA_SCHWERT1`, `ULTIMA_SCHWERT2`.
 
-### Miecz Bonnesa {#bonne_schwert_01}
+### Miecz Bonnego {#bonne_schwert_01}
 
 **Niemiecki:** Bonnes Schwert.
 
@@ -4438,19 +4918,31 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMW_ZWEIHAENDER2_GESCHAERFT`, `ITMW_ZWEIHAENDER_GESCHAERFT`.
 
+### Miecz dwuręczny paladyna {#itmw_2h_pal_sword}
+
+**Niemiecki:** Paladin-Zweihänder.
+
+**Identyfikator:** `ITMW_2H_PAL_SWORD`.
+
+### Miecz dwuręczny paladyna (naostrzony) {#itmw_2h_pal_sword_geschaerft}
+
+**Niemiecki:** Paladin-Zweihänder (geschärft).
+
+**Identyfikator:** `ITMW_2H_PAL_SWORD_GESCHAERFT`.
+
 ### Miecz dwuręczny Roda {#itmw_2h_rod}
 
 **Niemiecki:** Rod's Zweihänder.
 
 **Identyfikator:** `ITMW_2H_ROD`.
 
-### Miecz dwuręczny Strażnika {#itmw_xrschwert_02}
+### Miecz dwuręczny strażnika Wody {#itmw_xrschwert_02}
 
 **Niemiecki:** Hüter - Zweihänder.
 
 **Identyfikator:** `ITMW_XRSCHWERT_02`.
 
-### Miecz dwuręczny Strażnika (naostrzony) {#itmw_xrschwert_02_geschaerft}
+### Miecz dwuręczny strażnika Wody (naostrzony) {#itmw_xrschwert_02_geschaerft}
 
 **Niemiecki:** Hüter - Zweihänder (geschärft).
 
@@ -4521,18 +5013,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Hüterklinge (geschärft).
 
 **Identyfikator:** `ITMW_HUETERKLINGE_1H_GESCHAERFT`, `ITMW_HUETERKLINGE_2H_GESCHAERFT`.
-
-### Miecz (naostrzony) {#itmw_1h_common_01_geschaerft}
-
-**Niemiecki:** Schwert (geschärft).
-
-**Identyfikator:** `ITMW_1H_COMMON_01_GESCHAERFT`, `ITMW_1H_COMMON_01_STARK_GESCHAERFT`, `ITMW_1H_COMMON_01_BONUS_GESCHAERFT`, `ITMW_1H_COMMON_01_BONUSMEISTERSCHMIED_GESCHAERFT`, `ITMW_1H_COMMON_01_MEISTERSCHMIED_GESCHAERFT`, `ITMW_1H_COMMON_01_STARKBONUS_GESCHAERFT`, `ITMW_1H_COMMON_01_STARKBONUSMEISTERSCHMIED_GESCHAERFT`, `ITMW_1H_COMMON_01_STARKMEISTERSCHMIED_GESCHAERFT`, `ITMW_1H_QUANTARIE_SCHWERT_01_GESCHAERFT`.
-
-### Miecz (naostrzony) {#itmw_1h_vlk_sword_geschaerft}
-
-**Niemiecki:** Degen (geschärft).
-
-**Identyfikator:** `ITMW_1H_VLK_SWORD_GESCHAERFT`.
 
 ### Miecz ofiarny {#itmw_opferschwert}
 
@@ -4612,18 +5092,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMW_SCHWERT_02_GESCHAERFT`.
 
-### Miecz Śmierci {#itmw_1h_sword_long_05}
-
-**Niemiecki:** Todbringer.
-
-**Identyfikator:** `ITMW_1H_SWORD_LONG_05`, `ITMW_TODBRINGER`.
-
-### Miecz Śmierci (naostrzony) {#itmw_1h_sword_long_05_geschaerft}
-
-**Niemiecki:** Todbringer (geschärft).
-
-**Identyfikator:** `ITMW_1H_SWORD_LONG_05_GESCHAERFT`, `ITMW_TODBRINGER_GESCHAERFT`.
-
 ### Miecz Strażnika {#itmw_1h_sword_03}
 
 **Niemiecki:** Gardeschwert.
@@ -4648,12 +5116,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMW_MILIZSCHWERT_GESCHAERFT`.
 
-### Miecz Świstaka {#whistlers_schwert}
-
-**Niemiecki:** Whistlers Schwert.
-
-**Identyfikator:** `WHISTLERS_SCHWERT`.
-
 ### Miecz Szponów {#itmw_klauenschwert}
 
 **Niemiecki:** Klauenschwert.
@@ -4665,6 +5127,24 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Klauenschwert (geschärft).
 
 **Identyfikator:** `ITMW_KLAUENSCHWERT_GESCHAERFT`.
+
+### Miecz Śmierci {#itmw_1h_sword_long_05}
+
+**Niemiecki:** Todbringer.
+
+**Identyfikator:** `ITMW_1H_SWORD_LONG_05`, `ITMW_TODBRINGER`.
+
+### Miecz Śmierci (naostrzony) {#itmw_1h_sword_long_05_geschaerft}
+
+**Niemiecki:** Todbringer (geschärft).
+
+**Identyfikator:** `ITMW_1H_SWORD_LONG_05_GESCHAERFT`, `ITMW_TODBRINGER_GESCHAERFT`.
+
+### Miecz Świstaka {#whistlers_schwert}
+
+**Niemiecki:** Whistlers Schwert.
+
+**Identyfikator:** `WHISTLERS_SCHWERT`.
 
 ### Miecz Thorusa {#thorus_schwert}
 
@@ -4720,36 +5200,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMW_1H_SWORD_LONG_04_GESCHAERFT`.
 
-### Mięso bagiennego szczura {#itfo_addon_krokofleisch_mission}
-
-**Niemiecki:** Sumpfrattenfleisch.
-
-**Identyfikator:** `ITFO_ADDON_KROKOFLEISCH_MISSION`.
-
-### Mięso błotnego węża {#itfo_swampsharkfleisch}
-
-**Niemiecki:** Sumpfhaifleisch.
-
-**Identyfikator:** `ITFO_SWAMPSHARKFLEISCH`.
-
-### Mięso kopacza {#itpl_mushroom_02}
-
-**Niemiecki:** Buddlerfleisch.
-
-**Identyfikator:** `ITPL_MUSHROOM_02`.
-
-### Mięso ścierwojada, który nie wykluł się z jaja {#itfo_muttonraw_scav}
-
-**Niemiecki:** Fleisch eines Scavengers, der nicht aus einem Ei geschlüpft ist.
-
-**Identyfikator:** `ITFO_MUTTONRAW_SCAV`.
-
-### Mięso zombie {#itfomuttonzombie}
-
-**Niemiecki:** Zombiefleisch.
-
-**Identyfikator:** `ITFOMUTTONZOMBIE`.
-
 ### Mieszanka trucizn {#itpo_mischgift}
 
 **Niemiecki:** Mischgift.
@@ -4761,6 +5211,42 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Kräutermischung.
 
 **Identyfikator:** `ITPO_ONARSTRANK`.
+
+### Miękkie futro {#itmi_kuschelfell}
+
+**Niemiecki:** Kuschelfell.
+
+**Identyfikator:** `ITMI_KUSCHELFELL`.
+
+### Mięso bagiennego szczura {#itfo_addon_krokofleisch_mission}
+
+**Niemiecki:** Sumpfrattenfleisch.
+
+**Identyfikator:** `ITFO_ADDON_KROKOFLEISCH_MISSION`.
+
+### Mięso kopacza {#itpl_mushroom_02}
+
+**Niemiecki:** Buddlerfleisch.
+
+**Identyfikator:** `ITPL_MUSHROOM_02`.
+
+### Mięso niewyklutego ścierwojada {#itfo_muttonraw_scav}
+
+**Niemiecki:** Fleisch eines Scavengers, der nicht aus einem Ei geschlüpft ist.
+
+**Identyfikator:** `ITFO_MUTTONRAW_SCAV`.
+
+### Mięso węża błotnego {#itfo_swampsharkfleisch}
+
+**Niemiecki:** Sumpfhaifleisch.
+
+**Identyfikator:** `ITFO_SWAMPSHARKFLEISCH`.
+
+### Mięso zombie {#itfomuttonzombie}
+
+**Niemiecki:** Zombiefleisch.
+
+**Identyfikator:** `ITFOMUTTONZOMBIE`.
 
 ### Mikstura Dextera {#itpo_kalomstrank}
 
@@ -4786,13 +5272,19 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `NEORASTRANKVONMILTEN`.
 
+### Mikstura odporności na trucizny {#itpo_giftneutralisierer}
+
+**Niemiecki:** Trank der temporären Giftimmunität.
+
+**Identyfikator:** `ITPO_GIFTNEUTRALISIERER`.
+
 ### Mikstura posłuszeństwa zębacza {#itpo_folgsamkeitsnapper}
 
 **Niemiecki:** Trank der Folgsamkeit des Snappers.
 
 **Identyfikator:** `ITPO_FOLGSAMKEITSNAPPER`.
 
-### Mikstura próby ognia {#itpo_feuertest_01}
+### Mikstura Próby Ognia {#itpo_feuertest_01}
 
 **Niemiecki:** Trank der Feuertaufe.
 
@@ -4834,12 +5326,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITPO_GIFT`, `ITPO_KAMALGIFT`.
 
-### Mikstura tymczasowej odporności na trucizny {#itpo_giftneutralisierer}
-
-**Niemiecki:** Trank der temporären Giftimmunität.
-
-**Identyfikator:** `ITPO_GIFTNEUTRALISIERER`.
-
 ### Mikstura uzdrowienia {#itpo_genesung}
 
 **Niemiecki:** Trank der Genesung.
@@ -4858,17 +5344,17 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITPO_DRAGONEGGDRINKNEORAS_MIS`.
 
-### Miód {#itfo_honey}
-
-**Niemiecki:** Honig.
-
-**Identyfikator:** `ITFO_HONEY`.
-
 ### Miotła {#itmi_broom}
 
 **Niemiecki:** Besen.
 
 **Identyfikator:** `ITMI_BROOM`.
+
+### Miód {#itfo_honey}
+
+**Niemiecki:** Honig.
+
+**Identyfikator:** `ITFO_HONEY`.
 
 ### Mitrida {#itpl_mithrida}
 
@@ -4957,29 +5443,23 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 ## N {#litera-n}
 
-### Na mapie zaznaczono błogosławione miejsca {#itwr_map_perlenkram_02}
+### Nalewka odwrócenia przemiany {#itmi_rueckverwandlungstinktur}
 
-**Niemiecki:** Auf der Karte sind gesegnete Orte eingezeichnet.
+**Niemiecki:** Rückverwandlungstinktur.
 
-**Identyfikator:** `ITWR_MAP_PERLENKRAM_02`.
-
-### Na mapie zaznaczono dwa krzyże {#itwr_map_wettstreit_01}
-
-**Niemiecki:** Auf der Karte sind zwei Kreuze.
-
-**Identyfikator:** `ITWR_MAP_WETTSTREIT_01`, `ITWR_MAP_WETTSTREIT_02`.
-
-### Na mapie zaznaczono przeklęte miejsca {#itwr_map_perlenkram}
-
-**Niemiecki:** Auf der Karte sind verfluchte Orte eingezeichnet.
-
-**Identyfikator:** `ITWR_MAP_PERLENKRAM`.
+**Identyfikator:** `ITMI_RUECKVERWANDLUNGSTINKTUR`.
 
 ### Nalewka owocowa {#itfo_rumtopf}
 
 **Niemiecki:** Rumtopf.
 
 **Identyfikator:** `ITFO_RUMTOPF`.
+
+### NAME_SPL_TELEPORT_3 {#itru_teleport_3}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_TELEPORT_3`.
 
 ### Napój błyskawicznego uzdrowienia {#itpo_health_05}
 
@@ -4999,6 +5479,18 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAM_HALSKETTEDEREHRE`.
 
+### Natłuszczony worek z ziołami {#itmi_sumpfkraeuter_molerat}
+
+**Niemiecki:** Beutel mit Sumpfkräuter überzogen mit Moleratfett.
+
+**Identyfikator:** `ITMI_SUMPFKRAEUTER_MOLERAT`.
+
+### Necronomicon {#itwr_beliarbook}
+
+**Niemiecki:** Buch der Schwarzmagier.
+
+**Identyfikator:** `ITWR_BELIARBOOK`.
+
 ### Negocjator Lestera {#streitschlichter}
 
 **Niemiecki:** Lesters Streitschlichter .
@@ -5011,7 +5503,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMI_ADDON_STONE_03`.
 
-### Niebieska zbroja strażnika {#itar_hueter_s}
+### Niebieska zbroja strażnika Wody {#itar_hueter_s}
 
 **Niemiecki:** Blaue Wächterrüstung.
 
@@ -5029,29 +5521,23 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMI_IEDUDELBLAU`.
 
-### Nieuszkodzona biała tygrysia skóra {#itat_tigerfur_rein}
+### Niepamięć {#itru_charm}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_CHARM`.
+
+### Niepamięć {#itsc_charm}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_CHARM`.
+
+### Nieuszkodzona skóra białego tygrysa {#itat_tigerfur_rein}
 
 **Niemiecki:** unbeschädigtes weißes Tigerfell.
 
 **Identyfikator:** `ITAT_TIGERFUR_REIN`.
-
-### Nieuszkodzona czarna wilcza skóra {#itat_blackwolffur_rein}
-
-**Niemiecki:** unbeschädigtes schwarzes Wolfsfell.
-
-**Identyfikator:** `ITAT_BLACKWOLFFUR_REIN`.
-
-### Nieuszkodzona kozia skóra {#itat_ziegenfur_rein}
-
-**Niemiecki:** unbeschädigtes Ziegenfell.
-
-**Identyfikator:** `ITAT_ZIEGENFUR_REIN`.
-
-### Nieuszkodzona owcza skóra {#itat_sheepfur_rein}
-
-**Niemiecki:** unbeschädigtes Schafsfell.
-
-**Identyfikator:** `ITAT_SHEEPFUR_REIN`.
 
 ### Nieuszkodzona skóra cieniostwora {#itat_shadowfur_rein}
 
@@ -5065,6 +5551,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAT_TROLLBLACKFUR_REIN`.
 
+### Nieuszkodzona skóra czarnego wilka {#itat_blackwolffur_rein}
+
+**Niemiecki:** unbeschädigtes schwarzes Wolfsfell.
+
+**Identyfikator:** `ITAT_BLACKWOLFFUR_REIN`.
+
 ### Nieuszkodzona skóra dzika {#itat_addon_keilerfur_rein}
 
 **Niemiecki:** unbeschädigtes Keilerfell.
@@ -5076,6 +5568,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** unbeschädigtes Steinpumafell.
 
 **Identyfikator:** `ITAT_STONEPUMAFUR_REIN`.
+
+### Nieuszkodzona skóra kozy {#itat_ziegenfur_rein}
+
+**Niemiecki:** unbeschädigtes Ziegenfell.
+
+**Identyfikator:** `ITAT_ZIEGENFUR_REIN`.
 
 ### Nieuszkodzona skóra lodowego cieniostwora {#itat_iceshadowfur_rein}
 
@@ -5089,6 +5587,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAT_ORCDOGFUR_REIN`.
 
+### Nieuszkodzona skóra owcy {#itat_sheepfur_rein}
+
+**Niemiecki:** unbeschädigtes Schafsfell.
+
+**Identyfikator:** `ITAT_SHEEPFUR_REIN`.
+
 ### Nieuszkodzona skóra pumy {#itat_pumafur_rein}
 
 **Niemiecki:** unbeschädigtes Pumafell.
@@ -5101,29 +5605,59 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAT_TROLLFUR_REIN`.
 
+### Nieuszkodzona skóra trolla jaskiniowego {#itat_trollhoehlefur_rein}
+
+**Niemiecki:** unbeschädigtes Höhlentrollfell.
+
+**Identyfikator:** `ITAT_TROLLHOEHLEFUR_REIN`.
+
 ### Nieuszkodzona skóra warga {#itat_wargfur_rein}
 
 **Niemiecki:** unbeschädigtes Wargfell.
 
 **Identyfikator:** `ITAT_WARGFUR_REIN`.
 
-### Nieuszkodzona wilcza skóra {#itat_wolffur_rein}
+### Nieuszkodzona skóra wilka {#itat_wolffur_rein}
 
 **Niemiecki:** unbeschädigtes Wolfsfell.
 
 **Identyfikator:** `ITAT_WOLFFUR_REIN`.
 
-### Niewielki klucz {#itke_pass_mis}
+### Niewidzialność {#itru_unsichtbarkeit}
 
-**Niemiecki:** Ein kleiner Schlüssel.
+**Niemiecki:** Rune.
 
-**Identyfikator:** `ITKE_PASS_MIS`.
+**Identyfikator:** `ITRU_UNSICHTBARKEIT`.
 
-### Niewielki klucz do kufra. {#itke_rune_mis}
+### Niewidzialność {#itsc_unsichtbarkeit}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_UNSICHTBARKEIT`.
+
+### Niewielki klucz do kufra {#itke_rune_mis}
 
 **Niemiecki:** Ein kleiner Truhenschlüssel.
 
 **Identyfikator:** `ITKE_RUNE_MIS`.
+
+### Niewykończona mapa {#itmi_karte_roh}
+
+**Niemiecki:** Rohfassung der Karte.
+
+**Identyfikator:** `ITMI_KARTE_ROH`.
+
+### Niewykończona szkatułka {#itmi_schmuckkasten_roh}
+
+**Niemiecki:** Rohfassung des Schmuckkästchen.
+
+**Identyfikator:** `ITMI_SCHMUCKKASTEN_ROH`.
+
+### Niewykończony kufel {#itmi_bierkrug_roh}
+
+**Niemiecki:** Rohfassung des Bierkrugs.
+
+**Identyfikator:** `ITMI_BIERKRUG_ROH`.
 
 ### Nikczemność Beliara {#itri_beliarbosheit}
 
@@ -5137,19 +5671,25 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITWR_EIVARZETTEL`, `ITWR_TIERZAEHMUNG`, `ITWR_BESAENFTIGUNGBELIARS`, `ITWR_JUANNOTIZ`, `MOD_SAMUELSGROGREZEPT`, `ITWR_RITUALPLATZ`, `MOD_BILLSRUMREZEPT`.
 
-### notatka Dragomira {#itwr_dragomirsnotiz}
+### Notatka {#itwr_snorresnotiz}
+
+**Niemiecki:** von Snorre.
+
+**Identyfikator:** `ITWR_SNORRESNOTIZ`.
+
+### Notatka Dragomira {#itwr_dragomirsnotiz}
 
 **Niemiecki:** Notiz.
 
 **Identyfikator:** `ITWR_DRAGOMIRSNOTIZ`.
 
-### notatka Eleny {#itwr_elenanotiz}
+### Notatka Eleny {#itwr_elenanotiz}
 
 **Niemiecki:** Notiz von Elena.
 
 **Identyfikator:** `ITWR_ELENANOTIZ`.
 
-### notatka Lutero {#itwr_erfinderluteronotiz}
+### Notatka Lutero {#itwr_erfinderluteronotiz}
 
 **Niemiecki:** Eine Notiz von Lutero.
 
@@ -5167,23 +5707,17 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITWR_EROLNOTIZ2`.
 
-### Nóż na wilki {#itmw_addon_knife01}
-
-**Niemiecki:** Wolfsmesser.
-
-**Identyfikator:** `ITMW_ADDON_KNIFE01`.
-
 ### Nóż na wilki {#itmw_1h_sword_l_03}
 
 **Niemiecki:** Wolfsklinge.
 
 **Identyfikator:** `ITMW_1H_SWORD_L_03`.
 
-### Nóż na wilki (naostrzony) {#itmw_addon_knife01_geschaerft}
+### Nóż na wilki {#itmw_addon_knife01}
 
-**Niemiecki:** Wolfsmesser (geschärft).
+**Niemiecki:** Wolfsmesser.
 
-**Identyfikator:** `ITMW_ADDON_KNIFE01_GESCHAERFT`.
+**Identyfikator:** `ITMW_ADDON_KNIFE01`.
 
 ### Nóż na wilki (naostrzony) {#itmw_1h_sword_l_03_geschaerft}
 
@@ -5191,8 +5725,20 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMW_1H_SWORD_L_03_GESCHAERFT`.
 
+### Nóż na wilki (naostrzony) {#itmw_addon_knife01_geschaerft}
+
+**Niemiecki:** Wolfsmesser (geschärft).
+
+**Identyfikator:** `ITMW_ADDON_KNIFE01_GESCHAERFT`.
+
 
 ## O {#litera-o}
+
+### Obelisk teleportacyjny {#itru_teleportobelisk}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_TELEPORTOBELISK`.
 
 ### Obłęd {#itru_wahnsinn}
 
@@ -5206,155 +5752,47 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMI_STRANDBILD`.
 
+### Obudzenie golema {#itru_sumgol}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_SUMGOL`, `ITRU_SUMGOL_FAKE`.
+
+### Obudzenie golema {#itsc_sumgol}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_SUMGOL`, `ITSC_SUMGOL_FAKE`.
+
+### Obudzenie lodowego golema {#itru_sumicegol}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_SUMICEGOL`.
+
+### Obudzenie lodowego golema {#itsc_sumicegol}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_SUMICEGOL`.
+
+### Obudzenie ognistego golema {#itru_sumfiregol}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_SUMFIREGOL`.
+
+### Obudzenie ognistego golema {#itsc_sumfiregol}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_SUMFIREGOL`.
+
 ### Oczyszczenie umysłu {#itwr_feuermagiermeditation}
 
 **Niemiecki:** Reinigung des Geistes.
 
 **Identyfikator:** `ITWR_FEUERMAGIERMEDITATION`.
-
-### od Baltrama {#itwr_anschlagtafel_baltram}
-
-**Niemiecki:** von Baltram.
-
-**Identyfikator:** `ITWR_ANSCHLAGTAFEL_BALTRAM`.
-
-### od Bospera {#itwr_anschlagtafel_bosper}
-
-**Niemiecki:** von Bosper.
-
-**Identyfikator:** `ITWR_ANSCHLAGTAFEL_BOSPER`.
-
-### od Ciria do Richarda {#itwr_cirionotiz}
-
-**Niemiecki:** von Cirio an Richard.
-
-**Identyfikator:** `ITWR_CIRIONOTIZ`.
-
-### od Constantina {#itwr_anschlagtafel_constantino}
-
-**Niemiecki:** von Constantino.
-
-**Identyfikator:** `ITWR_ANSCHLAGTAFEL_CONSTANTINO`.
-
-### od Costy {#itwr_buddlerbuch}
-
-**Niemiecki:** von Costa.
-
-**Identyfikator:** `ITWR_BUDDLERBUCH`.
-
-### od Eleny {#itwr_inubiszettel}
-
-**Niemiecki:** von Elena.
-
-**Identyfikator:** `ITWR_INUBISZETTEL`.
-
-### od Eriki do Wendela {#itwr_erikaliebesbrief}
-
-**Niemiecki:** von Erika an Wendel.
-
-**Identyfikator:** `ITWR_ERIKALIEBESBRIEF`.
-
-### od Genna {#itwr_genngiftliste}
-
-**Niemiecki:** von Genn.
-
-**Identyfikator:** `ITWR_GENNGIFTLISTE`.
-
-### od Hakona {#itwr_anschlagtafel_hakon}
-
-**Niemiecki:** von Hakon.
-
-**Identyfikator:** `ITWR_ANSCHLAGTAFEL_HAKON`.
-
-### od Harada {#itwr_anschlagtafel_harad}
-
-**Niemiecki:** von Harad.
-
-**Identyfikator:** `ITWR_ANSCHLAGTAFEL_HARAD`.
-
-### od Ignaza {#itwr_anschlagtafel_ignaz}
-
-**Niemiecki:** von Ignaz.
-
-**Identyfikator:** `ITWR_ANSCHLAGTAFEL_IGNAZ`.
-
-### od Jory {#itwr_anschlagtafel_jora}
-
-**Niemiecki:** von Jora.
-
-**Identyfikator:** `ITWR_ANSCHLAGTAFEL_JORA`.
-
-### od Lobarta {#itwr_anschlagtafel_lobart}
-
-**Niemiecki:** von Lobart.
-
-**Identyfikator:** `ITWR_ANSCHLAGTAFEL_LOBART`.
-
-### od lorda Hagena dla Laresa {#itwr_hagenlares}
-
-**Niemiecki:** von Lord Hagen für Lares.
-
-**Identyfikator:** `ITWR_HAGENLARES`.
-
-### od Lutera {#itwr_anschlagtafel_lutero}
-
-**Niemiecki:** von Lutero.
-
-**Identyfikator:** `ITWR_ANSCHLAGTAFEL_LUTERO`.
-
-### od maga Kultu Krwi {#itwr_blutkultmage}
-
-**Niemiecki:** von einem Magier des Blutkultes.
-
-**Identyfikator:** `ITWR_BLUTKULTMAGE`, `ITWR_BLUTKULTMAGE2`.
-
-### od Moe {#itwr_moeszettel}
-
-**Niemiecki:** von Moe.
-
-**Identyfikator:** `ITWR_MOESZETTEL`.
-
-### od Sentenzy {#itwr_sentenzaforcutter}
-
-**Niemiecki:** von Sentenza.
-
-**Identyfikator:** `ITWR_SENTENZAFORCUTTER`.
-
-### od Snorre'a {#itwr_snorresnotiz}
-
-**Niemiecki:** von Snorre.
-
-**Identyfikator:** `ITWR_SNORRESNOTIZ`.
-
-### od Telbora {#itwr_telborzettel}
-
-**Niemiecki:** von Telbor.
-
-**Identyfikator:** `ITWR_TELBORZETTEL`.
-
-### od Thorbena {#itwr_anschlagtafel_thorben}
-
-**Niemiecki:** von Thorben.
-
-**Identyfikator:** `ITWR_ANSCHLAGTAFEL_THORBEN`.
-
-### od Torlofa dla Saturasa {#itwr_torlofforsaturas}
-
-**Niemiecki:** von Torlof für Saturas.
-
-**Identyfikator:** `ITWR_TORLOFFORSATURAS`.
-
-### od Zurisa {#itwr_anschlagtafel_zuris}
-
-**Niemiecki:** von Zuris.
-
-**Identyfikator:** `ITWR_ANSCHLAGTAFEL_ZURIS`.
-
-### od zwłok mężczyzny {#itwr_cirionotiz2}
-
-**Niemiecki:** von der Leiche eines Mannes.
-
-**Identyfikator:** `ITWR_CIRIONOTIZ2`.
 
 ### Odchody ścierwojada {#itmi_scavengerdung}
 
@@ -5386,6 +5824,72 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITWR_ANSCHLAG`, `ITWR_ANSCHLAG_BENGAR`, `ITWR_ANSCHLAG_LOBART`, `ITWR_ANSCHLAG_ONAR`, `ITWR_ANSCHLAG_KLOSTER`, `ITWR_ANSCHLAG_CITY`.
 
+### Ogłoszenie od Baltrama {#itwr_anschlagtafel_baltram}
+
+**Niemiecki:** von Baltram.
+
+**Identyfikator:** `ITWR_ANSCHLAGTAFEL_BALTRAM`.
+
+### Ogłoszenie od Bospera {#itwr_anschlagtafel_bosper}
+
+**Niemiecki:** von Bosper.
+
+**Identyfikator:** `ITWR_ANSCHLAGTAFEL_BOSPER`.
+
+### Ogłoszenie od Constantino {#itwr_anschlagtafel_constantino}
+
+**Niemiecki:** von Constantino.
+
+**Identyfikator:** `ITWR_ANSCHLAGTAFEL_CONSTANTINO`.
+
+### Ogłoszenie od Hakona {#itwr_anschlagtafel_hakon}
+
+**Niemiecki:** von Hakon.
+
+**Identyfikator:** `ITWR_ANSCHLAGTAFEL_HAKON`.
+
+### Ogłoszenie od Harada {#itwr_anschlagtafel_harad}
+
+**Niemiecki:** von Harad.
+
+**Identyfikator:** `ITWR_ANSCHLAGTAFEL_HARAD`.
+
+### Ogłoszenie od Ignaza {#itwr_anschlagtafel_ignaz}
+
+**Niemiecki:** von Ignaz.
+
+**Identyfikator:** `ITWR_ANSCHLAGTAFEL_IGNAZ`.
+
+### Ogłoszenie od Jory {#itwr_anschlagtafel_jora}
+
+**Niemiecki:** von Jora.
+
+**Identyfikator:** `ITWR_ANSCHLAGTAFEL_JORA`.
+
+### Ogłoszenie od Lobarta {#itwr_anschlagtafel_lobart}
+
+**Niemiecki:** von Lobart.
+
+**Identyfikator:** `ITWR_ANSCHLAGTAFEL_LOBART`.
+
+### Ogłoszenie od Lutero {#itwr_anschlagtafel_lutero}
+
+**Niemiecki:** von Lutero.
+
+**Identyfikator:** `ITWR_ANSCHLAGTAFEL_LUTERO`.
+
+### Ogłoszenie od Thorbena {#itwr_anschlagtafel_thorben}
+
+**Niemiecki:** von Thorben.
+
+**Identyfikator:** `ITWR_ANSCHLAGTAFEL_THORBEN`.
+
+### Ogłoszenie od Zurisa {#itwr_anschlagtafel_zuris}
+
+**Niemiecki:** von Zuris.
+
+**Identyfikator:** `ITWR_ANSCHLAGTAFEL_ZURIS`.
+
 ### Ognista fala {#itsc_firewave}
 
 **Niemiecki:** Feuerwelle.
@@ -5403,6 +5907,18 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Feuerpfeil.
 
 **Identyfikator:** `ITRW_ADDON_FIREARROW`, `PC_ARROW_FEUER`.
+
+### Ognista strzała {#itru_firebolt}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_FIREBOLT`.
+
+### Ognista strzała {#itsc_firebolt}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_FIREBOLT`.
 
 ### Ogniste ziele {#itpl_mana_herb_02}
 
@@ -5438,25 +5954,19 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Niemiecki:** Feuerschwert.
 
-**Identyfikator:** `ITMW_FEUERSCHWERT`, `ITMW_FEUERSCHWERT_GESCHAERFT`.
+**Identyfikator:** `ITMW_FEUERSCHWERT`.
+
+### Ognisty miecz (naostrzony) {#itmw_feuerschwert_geschaerft}
+
+**Niemiecki:** Feuerschwert.
+
+**Identyfikator:** `ITMW_FEUERSCHWERT_GESCHAERFT`.
 
 ### Ognisty młot {#itmw_feurigerhammer}
 
 **Niemiecki:** Feuriger Hammer.
 
 **Identyfikator:** `ITMW_FEURIGERHAMMER`.
-
-### Ognisty pierścień {#itri_prot_fire_02}
-
-**Niemiecki:** Feuerring.
-
-**Identyfikator:** `ITRI_PROT_FIRE_02`.
-
-### Ognisty pierścień Parlana {#itri_feuerring_parlan}
-
-**Niemiecki:** Feuerring von Parlan.
-
-**Identyfikator:** `ITRI_FEUERRING_PARLAN`.
 
 ### Oko Innosa {#itmi_innoseye_mis}
 
@@ -5470,9 +5980,9 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMI_POWEREYE`.
 
-### Okólnik do obywateli Khoraty. {#itwr_anselmrundschreiben}
+### Okólnik do obywateli Khoraty {#itwr_anselmrundschreiben}
 
-**Niemiecki:** Ein Rundschreiben an die Bürger Khoratas..
+**Niemiecki:** Ein Rundschreiben an die Bürger Khoratas.
 
 **Identyfikator:** `ITWR_ANSELMRUNDSCHREIBEN`.
 
@@ -5494,29 +6004,29 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMW_ORKSCHLAECHTER_GESCHAERFT`.
 
-### Orkowa Zguba spopielenia {#itmw_orkschlaechter_feuer}
-
-**Niemiecki:** Orkschlächter des Versengens.
-
-**Identyfikator:** `ITMW_ORKSCHLAECHTER_FEUER`.
-
-### Orkowa Zguba spopielenia (naostrzona) {#itmw_orkschlaechter_feuer_geschaerft}
+### Orkowa Zguba (ogień, naostrzona) {#itmw_orkschlaechter_feuer_geschaerft}
 
 **Niemiecki:** Orkschlächter des Versengens (geschärft).
 
 **Identyfikator:** `ITMW_ORKSCHLAECHTER_FEUER_GESCHAERFT`.
 
-### Orkowa Zguba wodnego ciosu {#itmw_orkschlaechter_wasser}
+### Orkowa Zguba (ogień) {#itmw_orkschlaechter_feuer}
 
-**Niemiecki:** Orkschlächter des Wasserhiebes.
+**Niemiecki:** Orkschlächter des Versengens.
 
-**Identyfikator:** `ITMW_ORKSCHLAECHTER_WASSER`.
+**Identyfikator:** `ITMW_ORKSCHLAECHTER_FEUER`.
 
-### Orkowa Zguba wodnego ciosu (naostrzona) {#itmw_orkschlaechter_wasser_geschaerft}
+### Orkowa Zguba (woda, naostrzona) {#itmw_orkschlaechter_wasser_geschaerft}
 
 **Niemiecki:** Orkschlächter des Wasserhiebes (geschärft).
 
 **Identyfikator:** `ITMW_ORKSCHLAECHTER_WASSER_GESCHAERFT`.
+
+### Orkowa Zguba (woda) {#itmw_orkschlaechter_wasser}
+
+**Niemiecki:** Orkschlächter des Wasserhiebes.
+
+**Identyfikator:** `ITMW_ORKSCHLAECHTER_WASSER`.
 
 ### Orkowe piwo {#itfo_orkbier}
 
@@ -5542,42 +6052,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMW_2H_ORCSWORD_02_GESCHAERFT`.
 
-### Orkowy przeszywacz {#itmw_orkpickser}
-
-**Niemiecki:** Orkpiekser.
-
-**Identyfikator:** `ITMW_ORKPICKSER`.
-
-### Orkowy przeszywacz (naostrzony) {#itmw_orkpickser_geschaerft}
-
-**Niemiecki:** Orkpiekser (geschärft).
-
-**Identyfikator:** `ITMW_ORKPICKSER_GESCHAERFT`.
-
-### Orkowy przeszywacz spopielenia {#itmw_orkpickser_feuer}
-
-**Niemiecki:** Orkpiekser des Versengens.
-
-**Identyfikator:** `ITMW_ORKPICKSER_FEUER`.
-
-### Orkowy przeszywacz spopielenia (naostrzony) {#itmw_orkpickser_feuer_geschaerft}
-
-**Niemiecki:** Orkpiekser des Versengens (geschärft).
-
-**Identyfikator:** `ITMW_ORKPICKSER_FEUER_GESCHAERFT`.
-
-### Orkowy przeszywacz wodnego ciosu {#itmw_orkpickser_wasser}
-
-**Niemiecki:** Orkpiekser des Wasserhiebes.
-
-**Identyfikator:** `ITMW_ORKPICKSER_WASSER`.
-
-### Orkowy przeszywacz wodnego ciosu (naostrzony) {#itmw_orkpickser_wasser_geschaerft}
-
-**Niemiecki:** Orkpiekser des Wasserhiebes (geschärft).
-
-**Identyfikator:** `ITMW_ORKPICKSER_WASSER_GESCHAERFT`.
-
 ### Ornament {#itmi_ornament_addon}
 
 **Niemiecki:** Ornament.
@@ -5595,6 +6069,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Steinbrecher.
 
 **Identyfikator:** `ITMW_STEINBRECHER`.
+
+### Osłabienie {#itsc_schwaechen}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_SCHWAECHEN`.
 
 ### Osobliwości dworskich kobiet {#itwr_hsbook}
 
@@ -5680,6 +6160,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `GOETTERSCHWERT`.
 
+### Oswajanie potworów {#itru_zaehmen}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_ZAEHMEN`.
+
 ### Oswojenie kozy {#itsc_ziegezaehmen}
 
 **Niemiecki:** Ziege zähmen.
@@ -5710,12 +6196,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAT_MEATBUGFLESH`.
 
-### Owcza skóra {#itat_sheepfur}
-
-**Niemiecki:** Schafsfell.
-
-**Identyfikator:** `ITAT_SHEEPFUR`.
-
 ### Ozdobna szata {#itar_governor}
 
 **Niemiecki:** Prunkgewand.
@@ -5727,6 +6207,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Prunkschwert.
 
 **Identyfikator:** `ITMW_PRUNKSCHWERT`.
+
+### Ozdobny pierścień {#itmi_portalring_addon}
+
+**Niemiecki:** Dieser Ring öffnet das Portal.
+
+**Identyfikator:** `ITMI_PORTALRING_ADDON`.
 
 
 ## P {#litera-p}
@@ -5772,12 +6258,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Nagelpaket.
 
 **Identyfikator:** `ITMI_NAGELPAKET`.
-
-### Paczka magii {#itmi_magicpaket}
-
-**Niemiecki:** Magie-Paket.
-
-**Identyfikator:** `ITMI_MAGICPAKET`.
 
 ### Paczka nawozu {#itmi_duengerpaket}
 
@@ -5851,6 +6331,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMI_ERZPAKETFRAZER`.
 
+### Paczka stali {#itmi_addon_steel_paket}
+
+**Niemiecki:** Stahl - Paket.
+
+**Identyfikator:** `ITMI_ADDON_STEEL_PAKET`.
+
 ### Paczka Thekli {#itmi_theklaspaket}
 
 **Niemiecki:** Theklas Päckchen.
@@ -5881,6 +6367,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMI_WAFFENBUENDEL`.
 
+### Paczka z magicznymi przedmiotami {#itmi_magicpaket}
+
+**Niemiecki:** Magie-Paket.
+
+**Identyfikator:** `ITMI_MAGICPAKET`.
+
 ### Paczka z magicznymi strzałami {#itmi_pfeilpaketzelar}
 
 **Niemiecki:** Paket mit magischen Pfeilen.
@@ -5893,6 +6385,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMI_FAKEFREUDENSPENDERSPOREN`.
 
+### Paczka z Rozweselaczem {#itmi_freudenspenderpaket}
+
+**Niemiecki:** Paket Freudenspender.
+
+**Identyfikator:** `ITMI_FREUDENSPENDERPAKET`.
+
 ### Paczka z rudą {#itmi_estebanpaket_02}
 
 **Niemiecki:** Paket mit Erz.
@@ -5904,12 +6402,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** das Warenpaket eines Händlers.
 
 **Identyfikator:** `PACKET_LISE`.
-
-### Paczka z umilaczem {#itmi_freudenspenderpaket}
-
-**Niemiecki:** Paket Freudenspender.
-
-**Identyfikator:** `ITMI_FREUDENSPENDERPAKET`.
 
 ### Paczka z zarodnikami grzybów {#itmi_freudenspendersporen}
 
@@ -5929,17 +6421,11 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMI_PAT_NAHRUNG`.
 
-### Pąk leczniczy {#itpl_heilknospe}
+### Paleta {#itmi_palette}
 
-**Niemiecki:** Heilknospe.
+**Niemiecki:** Palette.
 
-**Identyfikator:** `ITPL_HEILKNOSPE`.
-
-### Pakiet stali {#itmi_addon_steel_paket}
-
-**Niemiecki:** Stahl - Paket.
-
-**Identyfikator:** `ITMI_ADDON_STEEL_PAKET`.
+**Identyfikator:** `ITMI_PALETTE`.
 
 ### Pałasz bandytów {#itmw_addon_bandittrader}
 
@@ -5958,12 +6444,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** DrumStick.
 
 **Identyfikator:** `ITMI_IEDRUMSTICK`.
-
-### Paleta {#itmi_palette}
-
-**Niemiecki:** Palette.
-
-**Identyfikator:** `ITMI_PALETTE`.
 
 ### Pałka {#itmw_1h_mace_l_03}
 
@@ -6025,13 +6505,13 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAR_CORANGAR`.
 
-### Pancerz Diega {#itar_diego}
+### Pancerz Diego {#itar_diego}
 
 **Niemiecki:** Diegos Rüstung.
 
 **Identyfikator:** `ITAR_DIEGO`.
 
-### Pancerz Diega 2 {#itar_diego2}
+### Pancerz Diego 2 {#itar_diego2}
 
 **Niemiecki:** Diegos Rüstung 2.
 
@@ -6042,6 +6522,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Templerfanatikerrüstung.
 
 **Identyfikator:** `ITAR_TEMPLERFANATIKER`.
+
+### Pancerz Gwardii Królewskiej {#ssld_armor}
+
+**Niemiecki:** Königliche Garderüstung.
+
+**Identyfikator:** `SSLD_ARMOR`.
 
 ### Pancerz łowcy orków {#itar_sld_h}
 
@@ -6067,29 +6553,17 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAR_PAL_M`, `ITAR_PAL_ZOMBIE`, `ITAR_PAL_M_2`.
 
-### Pancerz Straży Królewskiej {#ssld_armor}
-
-**Niemiecki:** Königliche Garderüstung.
-
-**Identyfikator:** `SSLD_ARMOR`.
-
 ### Papier {#itwr_paper}
 
 **Niemiecki:** Papier.
 
 **Identyfikator:** `ITWR_PAPER`.
 
-### Parujący gulasz {#itfo_addon_meatsoup}
+### Paraliż {#itsc_laehmen}
 
-**Niemiecki:** Dampfende Fleischsuppe.
+**Niemiecki:** Spruchrolle.
 
-**Identyfikator:** `ITFO_ADDON_MEATSOUP`.
-
-### Pas Czarnego Nowicjusza {#itbe_addon_snov_01}
-
-**Niemiecki:** Schwarzer Novizengürtel.
-
-**Identyfikator:** `ITBE_ADDON_SNOV_01`.
+**Identyfikator:** `ITSC_LAEHMEN`.
 
 ### Pas Honoru {#itbe_guertelderehre}
 
@@ -6120,6 +6594,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Söldnergürtel.
 
 **Identyfikator:** `ITBE_ADDON_SLD_01`.
+
+### Pas nowicjusza Mroku {#itbe_addon_snov_01}
+
+**Niemiecki:** Schwarzer Novizengürtel.
+
+**Identyfikator:** `ITBE_ADDON_SNOV_01`.
 
 ### Pas Nowicjusza Ognia {#itbe_addon_nov_01}
 
@@ -6193,7 +6673,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITBE_ADDON_DEX_10`.
 
-### Paski kretoszczura {#itmi_moleratstreifen}
+### Paski skóry kretoszczura {#itmi_moleratstreifen}
 
 **Niemiecki:** Moleratstreifen.
 
@@ -6235,17 +6715,11 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAT_LURKERCLAW`, `ITMW_LURKERKLAUE`.
 
-### Pędzel {#itmi_pinsel}
+### Pąk leczniczy {#itpl_heilknospe}
 
-**Niemiecki:** Pinsel.
+**Niemiecki:** Heilknospe.
 
-**Identyfikator:** `ITMI_PINSEL`.
-
-### Pęk kluczy {#itke_bunch}
-
-**Niemiecki:** Schlüsselbund.
-
-**Identyfikator:** `ITKE_BUNCH`.
+**Identyfikator:** `ITPL_HEILKNOSPE`.
 
 ### Peklowana jagnięcina {#itfo_lammpoekelfleisch}
 
@@ -6269,13 +6743,25 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Niemiecki:** Reines Mana.
 
-**Identyfikator:** `ITPO_MANA_ADDON_04`, `ITWR_ADDON_MANA_04`.
+**Identyfikator:** `ITPO_MANA_ADDON_04`.
+
+### Pełnia many - przepis {#itwr_addon_mana_04}
+
+**Niemiecki:** Reines Mana.
+
+**Identyfikator:** `ITWR_ADDON_MANA_04`.
 
 ### Pełnia życia {#itpo_health_addon_04}
 
 **Niemiecki:** Reine Lebensenergie.
 
-**Identyfikator:** `ITPO_HEALTH_ADDON_04`, `ITWR_ADDON_HEALTH_04`.
+**Identyfikator:** `ITPO_HEALTH_ADDON_04`.
+
+### Pełnia życia - przepis {#itwr_addon_health_04}
+
+**Niemiecki:** Reine Lebensenergie.
+
+**Identyfikator:** `ITWR_ADDON_HEALTH_04`.
 
 ### Perła {#itmi_addon_whitepearl}
 
@@ -6288,6 +6774,18 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Wasserperle.
 
 **Identyfikator:** `ITMI_WASSERPERLE`.
+
+### Pędzel {#itmi_pinsel}
+
+**Niemiecki:** Pinsel.
+
+**Identyfikator:** `ITMI_PINSEL`.
+
+### Pęk kluczy {#itke_bunch}
+
+**Niemiecki:** Schlüsselbund.
+
+**Identyfikator:** `ITKE_BUNCH`.
 
 ### Piante {#itpl_piante}
 
@@ -6307,23 +6805,11 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITRW_BOW_WAR_04`.
 
-### Pielęgnacja ogrodu - jak robić to dobrze? [1] {#itwr_lehrling01}
+### Pierścień {#mod_xardasbeamring}
 
-**Niemiecki:** Gartenpflege - wie mache ich es richtig? [1].
+**Niemiecki:** Dieser Ring bringt mich zum Rat.
 
-**Identyfikator:** `ITWR_LEHRLING01`.
-
-### Pielęgnacja ogrodu - jak robić to dobrze? [2] {#itwr_lehrling02}
-
-**Niemiecki:** Gartenpflege - wie mache ich es richtig? [2].
-
-**Identyfikator:** `ITWR_LEHRLING02`.
-
-### Pieprzna szynka {#itfo_pfefferbacon}
-
-**Niemiecki:** gepfefferter Schinken.
-
-**Identyfikator:** `ITFO_PFEFFERBACON`.
+**Identyfikator:** `MOD_XARDASBEAMRING`.
 
 ### Pierścień alchemika {#itri_alchemist}
 
@@ -6348,6 +6834,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Ring der Wärme.
 
 **Identyfikator:** `ITRI_WAERMERING`.
+
+### Pierścień Constantino {#itri_prot_point_01_mis}
+
+**Niemiecki:** Schutz des Holzes .
+
+**Identyfikator:** `ITRI_PROT_POINT_01_MIS`.
 
 ### Pierścień Dragona {#itri_dragonring}
 
@@ -6384,6 +6876,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Garunhs Ring.
 
 **Identyfikator:** `ITRI_GARUNH`.
+
+### Pierścień gildii {#itri_addon_bandittrader}
+
+**Niemiecki:** Gravierter Ring.
+
+**Identyfikator:** `ITRI_ADDON_BANDITTRADER`.
 
 ### Pierścień gwiezdnej mocy {#itri_mana_02}
 
@@ -6481,6 +6979,18 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITRI_PROT_FIRE_01`.
 
+### Pierścień ognia {#itri_prot_fire_02}
+
+**Niemiecki:** Feuerring.
+
+**Identyfikator:** `ITRI_PROT_FIRE_02`.
+
+### Pierścień ognia Parlana {#itri_feuerring_parlan}
+
+**Niemiecki:** Feuerring von Parlan.
+
+**Identyfikator:** `ITRI_FEUERRING_PARLAN`.
+
 ### Pierścień orkowych przywódców {#itri_orcelitering}
 
 **Niemiecki:** Ring der orkischen Kriegsherren.
@@ -6559,6 +7069,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITRI_TALENTRING`.
 
+### Pierścień Tengrona {#itri_tengron}
+
+**Niemiecki:** Ring.
+
+**Identyfikator:** `ITRI_TENGRON`.
+
 ### Pierścień trafienia krytycznego {#itri_kritischertreffer}
 
 **Niemiecki:** Ring des kritischen Treffers.
@@ -6571,7 +7087,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITRI_ADDON_HEALTH_01`, `ITRI_ADDON_HEALTH_02`.
 
-### Pierścień Valentina {#itri_valentinosring}
+### Pierścień Valentino {#itri_valentinosring}
 
 **Niemiecki:** Valentinos Ring.
 
@@ -6594,6 +7110,18 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Ring der Krieger.
 
 **Identyfikator:** `ITRI_ADDON_STR_01`, `ITRI_ADDON_STR_02`.
+
+### Pierścień wojownika orków {#itri_orcwarrior_arena_ring}
+
+**Niemiecki:** Den Ring hatte der Orkkämpfer bei sich.
+
+**Identyfikator:** `ITRI_ORCWARRIOR_ARENA_RING`.
+
+### Pierścień z akwamarynem {#rangerring_prototype}
+
+**Niemiecki:** Erkennungszeichen des 'Rings des Wassers'.
+
+**Identyfikator:** `RANGERRING_PROTOTYPE`.
 
 ### Pierścień z czarnej rudy {#itri_schwarzeserz}
 
@@ -6619,29 +7147,23 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITRI_DEX_01`.
 
-### Pierścień żelaznej skóry {#itri_prot_edge_01}
-
-**Niemiecki:** Ring der Eisenhaut.
-
-**Identyfikator:** `ITRI_PROT_EDGE_01`.
-
 ### Pierścień zmiany {#itri_wechsel}
 
 **Niemiecki:** Wechselring.
 
 **Identyfikator:** `ITRI_WECHSEL`.
 
-### Pierścień znaleziony przy wojowniku orków {#itri_orcwarrior_arena_ring}
-
-**Niemiecki:** Den Ring hatte der Orkkämpfer bei sich.
-
-**Identyfikator:** `ITRI_ORCWARRIOR_ARENA_RING`.
-
 ### Pierścień zręczności {#itri_dex_02}
 
 **Niemiecki:** Ring der Geschicklichkeit.
 
 **Identyfikator:** `ITRI_DEX_02`.
+
+### Pierścień żelaznej skóry {#itri_prot_edge_01}
+
+**Niemiecki:** Ring der Eisenhaut.
+
+**Identyfikator:** `ITRI_PROT_EDGE_01`.
 
 ### Pierścień życia {#itri_hp_01}
 
@@ -6661,13 +7183,25 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITRI_HP_02`.
 
+### Pięść wichru {#itru_windfist}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_WINDFIST`.
+
+### Pięść wichru {#itsc_windfist}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_WINDFIST`.
+
 ### Pigułka wyroczni {#itmi_orakelpille}
 
 **Niemiecki:** Orakelpille.
 
 **Identyfikator:** `ITMI_ORAKELPILLE`.
 
-### Pika bojowa Wodnego Kręgu {#itmw_rangerstaff_addon}
+### Pika bojowa Kręgu Wody {#itmw_rangerstaff_addon}
 
 **Niemiecki:** Kampfstab des 'Rings des Wassers'.
 
@@ -6678,6 +7212,18 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Säge.
 
 **Identyfikator:** `ITMI_SAW`.
+
+### Piorun kulisty {#itru_thunderball}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_THUNDERBALL`.
+
+### Piorun kulisty {#itsc_thunderball}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_THUNDERBALL`.
 
 ### Pióro do pisania {#itmi_feder}
 
@@ -6709,17 +7255,17 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMW_PIRATENSAEBEL`.
 
-### Piracki kordelas Grega {#itmw_piratensaebel_greg_gut}
-
-**Niemiecki:** Gregs Piratensäbel.
-
-**Identyfikator:** `ITMW_PIRATENSAEBEL_GREG_GUT`.
-
 ### Piracki kordelas (naostrzony) {#itmw_piratensaebel_geschaerft}
 
 **Niemiecki:** Piratensäbel (geschärft).
 
 **Identyfikator:** `ITMW_PIRATENSAEBEL_GESCHAERFT`.
+
+### Piracki kordelas Grega {#itmw_piratensaebel_greg_gut}
+
+**Niemiecki:** Gregs Piratensäbel.
+
+**Identyfikator:** `ITMW_PIRATENSAEBEL_GREG_GUT`.
 
 ### Pirackie ubranie {#itar_pir_l_addon}
 
@@ -6745,13 +7291,31 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITFO_CORAGONSBEER`, `ITFO_BEER`.
 
+### Plan Nowego Obozu {#itwrncmap}
+
+**Niemiecki:** Übersicht Neues Lager.
+
+**Identyfikator:** `ITWRNCMAP`.
+
+### Plan Obozu na Bagnie {#itwrpsimap}
+
+**Niemiecki:** Übersicht Sumpflager.
+
+**Identyfikator:** `ITWRPSIMAP`.
+
+### Plan Starego Obozu {#itwrocmap}
+
+**Niemiecki:** Übersicht Altes Lager.
+
+**Identyfikator:** `ITWROCMAP`.
+
 ### Plan: Amulet Mgły Adanosa {#itwr_bauplan_adanosamulett}
 
 **Niemiecki:** Bauplan: Adanos' Amulett des Nebels.
 
 **Identyfikator:** `ITWR_BAUPLAN_ADANOSAMULETT`.
 
-### Plan: Amulet życia {#itwr_bauplan_wolfsamulett}
+### Plan: Amulet wilka {#itwr_bauplan_wolfsamulett}
 
 **Niemiecki:** Bauplan: Amulett des Wolfes.
 
@@ -6781,29 +7345,17 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITWR_BAUPLAN_SNAPPERBOGEN`.
 
-### Plan: Miecz z magicznej rudy spopielenia {#itwr_bauplan_erzschwert_feuer}
+### Plan: Miecz z magicznej rudy (ogień) {#itwr_bauplan_erzschwert_feuer}
 
 **Niemiecki:** Bauplan: Erzschwert des Versengens.
 
 **Identyfikator:** `ITWR_BAUPLAN_ERZSCHWERT_FEUER`.
 
-### Plan: Miecz z magicznej rudy wodnego ciosu {#itwr_bauplan_erzschwert_wasser}
+### Plan: Miecz z magicznej rudy (woda) {#itwr_bauplan_erzschwert_wasser}
 
 **Niemiecki:** Bauplan: Erzschwert des Wasserhiebes.
 
 **Identyfikator:** `ITWR_BAUPLAN_ERZSCHWERT_WASSER`.
-
-### Plan Nowego Obozu {#itwrncmap}
-
-**Niemiecki:** Übersicht Neues Lager.
-
-**Identyfikator:** `ITWRNCMAP`.
-
-### Plan obozu na bagnie {#itwrpsimap}
-
-**Niemiecki:** Übersicht Sumpflager.
-
-**Identyfikator:** `ITWRPSIMAP`.
 
 ### Plan: Pas Mrozu Adanosa {#itwr_bauplan_adanosbelt}
 
@@ -6847,29 +7399,11 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITWR_BAUPLAN_RINGGEWANDTHEIT`.
 
-### Plan Starego Obozu {#itwrocmap}
-
-**Niemiecki:** Übersicht Altes Lager.
-
-**Identyfikator:** `ITWROCMAP`.
-
 ### Plan: Sztylet Beliara {#itwr_bauplan_beliardolch}
 
 **Niemiecki:** Bauplan: Dolch Beliars.
 
 **Identyfikator:** `ITWR_BAUPLAN_BELIARDOLCH`.
-
-### Plan: Ulepszenie lekkiej zbroi łowcy smoków {#itwr_bauplan_djg_m}
-
-**Niemiecki:** Bauplan: Leichte Drachenjägerrüstung verbessern.
-
-**Identyfikator:** `ITWR_BAUPLAN_DJG_M`.
-
-### Plan: Ulepszenie średniej zbroi łowcy smoków {#itwr_bauplan_djg_h}
-
-**Niemiecki:** Bauplan: Mittlere Drachenjägerrüstung verbessern.
-
-**Identyfikator:** `ITWR_BAUPLAN_DJG_H`.
 
 ### Płaszcz {#itar_tarnung}
 
@@ -6919,7 +7453,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITSC_FACKEL`.
 
-### Pocisk nieprzytomności {#itru_concussionbolt}
+### Pocisk ogłuszający {#itru_concussionbolt}
 
 **Niemiecki:** Concussionbolt.
 
@@ -7015,7 +7549,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMW_1H_MACE_L_01_GESCHAERFT`.
 
-### pokwitowanie Kimona {#itwr_kimonsbeleg}
+### Pokwitowanie Kimona {#itwr_kimonsbeleg}
 
 **Niemiecki:** Beleg von Kimon.
 
@@ -7026,12 +7560,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Weidenbeere.
 
 **Identyfikator:** `ITPL_PLANEBERRY`.
-
-### Północny miecz {#itmw_nordschwert}
-
-**Niemiecki:** Nordschwert.
-
-**Identyfikator:** `ITMW_NORDSCHWERT`.
 
 ### Połowa zwoju {#itwr_sektisteleport1}
 
@@ -7045,6 +7573,18 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMI_BROKENRUNE01`, `ITMI_BROKENRUNE02`, `ITMI_BROKENRUNE03`.
 
+### Pomniejsze uleczenie {#itru_pallightheal}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_PALLIGHTHEAL`.
+
+### Pomniejsze uleczenie {#itsc_pallightheal}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_PALLIGHTHEAL`.
+
 ### Ponzola {#itpl_ponzola}
 
 **Niemiecki:** Ponzola.
@@ -7057,7 +7597,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMI_STATUE_GENN`.
 
-### Portret nagiej kobiety. {#itwr_babospinup_mis}
+### Portret nagiej kobiety {#itwr_babospinup_mis}
 
 **Niemiecki:** Ein Bild von einer nackten Frau.
 
@@ -7087,41 +7627,23 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMI_BELIARSTATUE`.
 
-### Posążek Innosa {#itmi_innosstatue}
-
-**Niemiecki:** Innosstatue.
-
-**Identyfikator:** `ITMI_INNOSSTATUE`, `ITMI_INNOSSTATUE_EDDA`.
-
 ### Posążek Innosa {#itmi_eddasstatue}
 
 **Niemiecki:** Innos Statue.
 
 **Identyfikator:** `ITMI_EDDASSTATUE`.
 
-### Postrzępiona księga o poświęceniu miecza {#itwr_innosklinge}
+### Posążek Innosa {#itmi_innosstatue}
 
-**Niemiecki:** Zerfleddertes Buch über die Schwertweihe.
+**Niemiecki:** Innosstatue.
 
-**Identyfikator:** `ITWR_INNOSKLINGE`.
+**Identyfikator:** `ITMI_INNOSSTATUE`, `ITMI_INNOSSTATUE_EDDA`.
 
 ### Potęga Kultu Eris {#itwr_eriskult}
 
 **Niemiecki:** Die Macht des Eriskultes.
 
 **Identyfikator:** `ITWR_ERISKULT`.
-
-### Potęga run {#itmw_zweihaender3}
-
-**Niemiecki:** Runenmacht.
-
-**Identyfikator:** `ITMW_ZWEIHAENDER3`.
-
-### Potęga run (naostrzona) {#itmw_zweihaender3_geschaerft}
-
-**Niemiecki:** Runenmacht (geschärft).
-
-**Identyfikator:** `ITMW_ZWEIHAENDER3_GESCHAERFT`.
 
 ### Potrawka rybna {#itfo_fishragout}
 
@@ -7141,23 +7663,29 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMW_2H_EMINEM_GOLDSCHWERT_01`.
 
-### Pozłacany miecz Erola {#itmw_2h_eminem_goldschwert_01_erol}
-
-**Niemiecki:** Erols vergoldetes Schwert.
-
-**Identyfikator:** `ITMW_2H_EMINEM_GOLDSCHWERT_01_EROL`.
-
 ### Pozłacany miecz (naostrzony) {#itmw_2h_eminem_goldschwert_01_geschaerft}
 
 **Niemiecki:** Vergoldetes Schwert (geschärft).
 
 **Identyfikator:** `ITMW_2H_EMINEM_GOLDSCHWERT_01_GESCHAERFT`.
 
+### Pozłacany miecz Erola {#itmw_2h_eminem_goldschwert_01_erol}
+
+**Niemiecki:** Erols vergoldetes Schwert.
+
+**Identyfikator:** `ITMW_2H_EMINEM_GOLDSCHWERT_01_EROL`.
+
 ### Pożółkła notatka {#itwr_erolnotiz1}
 
 **Niemiecki:** Vergilbte Notiz.
 
 **Identyfikator:** `ITWR_EROLNOTIZ1`.
+
+### Północny miecz {#itmw_nordschwert}
+
+**Niemiecki:** Nordschwert.
+
+**Identyfikator:** `ITMW_NORDSCHWERT`.
 
 ### Prawo Kruka {#rabenrecht}
 
@@ -7195,19 +7723,25 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITRW_PRAEZISIONSBOLT`, `PC_BOLT_PRAEZISION`.
 
-### Próbka z błotnego węża {#itmi_sumpfhaiprobe}
-
-**Niemiecki:** Sumpfhaiprobe.
-
-**Identyfikator:** `ITMI_SUMPFHAIPROBE`.
-
 ### Propozycja Lee dla paladynów {#itwr_passage_mis}
 
 **Niemiecki:** Friedensangebot an die Paladine.
 
 **Identyfikator:** `ITWR_PASSAGE_MIS`.
 
-### Prywatna fiolka Sabiny z umilaczem {#itmi_freudenspender_sabine}
+### Propozycja pokoju {#itwr_hagenlares}
+
+**Niemiecki:** von Lord Hagen für Lares.
+
+**Identyfikator:** `ITWR_HAGENLARES`.
+
+### Próbka z węża błotnego {#itmi_sumpfhaiprobe}
+
+**Niemiecki:** Sumpfhaiprobe.
+
+**Identyfikator:** `ITMI_SUMPFHAIPROBE`.
+
+### Prywatna fiolka Sabine z Rozweselaczem {#itmi_freudenspender_sabine}
 
 **Niemiecki:** Sabines privates Freudenspender-Fläschchen.
 
@@ -7218,6 +7752,42 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Magieprisma.
 
 **Identyfikator:** `ITMI_MAGIEPRISMA`, `ITMI_MAGIEPRISMA_FAKE`.
+
+### Przebijacz orków {#itmw_orkpickser}
+
+**Niemiecki:** Orkpiekser.
+
+**Identyfikator:** `ITMW_ORKPICKSER`.
+
+### Przebijacz orków (naostrzony) {#itmw_orkpickser_geschaerft}
+
+**Niemiecki:** Orkpiekser (geschärft).
+
+**Identyfikator:** `ITMW_ORKPICKSER_GESCHAERFT`.
+
+### Przebijacz orków (ogień, naostrzony) {#itmw_orkpickser_feuer_geschaerft}
+
+**Niemiecki:** Orkpiekser des Versengens (geschärft).
+
+**Identyfikator:** `ITMW_ORKPICKSER_FEUER_GESCHAERFT`.
+
+### Przebijacz orków (ogień) {#itmw_orkpickser_feuer}
+
+**Niemiecki:** Orkpiekser des Versengens.
+
+**Identyfikator:** `ITMW_ORKPICKSER_FEUER`.
+
+### Przebijacz orków (woda, naostrzony) {#itmw_orkpickser_wasser_geschaerft}
+
+**Niemiecki:** Orkpiekser des Wasserhiebes (geschärft).
+
+**Identyfikator:** `ITMW_ORKPICKSER_WASSER_GESCHAERFT`.
+
+### Przebijacz orków (woda) {#itmw_orkpickser_wasser}
+
+**Niemiecki:** Orkpiekser des Wasserhiebes.
+
+**Identyfikator:** `ITMW_ORKPICKSER_WASSER`.
 
 ### Przemiana w chrząszcza {#itsc_trfmeatbug}
 
@@ -7291,11 +7861,17 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITSC_TRFSHEEP`.
 
-### Przemiana w warga {#itru_verwandlungsfell}
+### Przemiana w szkielet {#itsc_trfskeleton}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_TRFSKELETON`.
+
+### Przemiana w warga {#itsc_trfwarg}
 
 **Niemiecki:** Verwandlung Warg.
 
-**Identyfikator:** `ITRU_VERWANDLUNGSFELL`, `ITSC_TRFWARG`.
+**Identyfikator:** `ITSC_TRFWARG`.
 
 ### Przemiana w zająca {#itru_trfrabbit}
 
@@ -7321,6 +7897,24 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITWR_ADDON_MCELIXIER_01`, `ITWR_TOFUREZEPT`.
 
+### Przepis na bandycki topór {#itwr_addon_axtanleitung}
+
+**Niemiecki:** Anleitung Banditenaxt.
+
+**Identyfikator:** `ITWR_ADDON_AXTANLEITUNG`.
+
+### Przepis na Młot Lou {#itwr_addon_lou_rezept}
+
+**Niemiecki:** Rezept für Lou's Hammer.
+
+**Identyfikator:** `ITWR_ADDON_LOU_REZEPT`.
+
+### Przepis na podwójny Młot Lou {#itwr_addon_lou_rezept2}
+
+**Niemiecki:** Rezept für Lou's Doppelhammer.
+
+**Identyfikator:** `ITWR_ADDON_LOU_REZEPT2`.
+
 ### Przepis: Armia ciemności {#itwr_scroll_armyofdarkness}
 
 **Niemiecki:** Rezept: Armee der Finsternis.
@@ -7332,12 +7926,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Rezept: Aura der Flammen.
 
 **Identyfikator:** `ITWR_SCROLL_AURAFLAMMEN`.
-
-### Przepis: Błyskawica {#itwr_scroll_zap}
-
-**Niemiecki:** Rezept: Blitz.
-
-**Identyfikator:** `ITWR_SCROLL_ZAP`.
 
 ### Przepis: Błyskawica {#itwr_scroll_lightningflash}
 
@@ -7398,12 +7986,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Rezept: Fleischeintopf.
 
 **Identyfikator:** `ITWR_REZEPT_FLEISCHEINTOPF`.
-
-### Przepis: Gulasz rybny {#itwr_rezept_fischragout}
-
-**Niemiecki:** Rezept: Fischragout.
-
-**Identyfikator:** `ITWR_REZEPT_FISCHRAGOUT`.
 
 ### Przepis: Kradzież energii {#itwr_scroll_suckenergy}
 
@@ -7471,29 +8053,17 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITWR_SCROLL_ICEBOLT`.
 
+### Przepis: Mała błyskawica {#itwr_scroll_zap}
+
+**Niemiecki:** Rezept: Blitz.
+
+**Identyfikator:** `ITWR_SCROLL_ZAP`.
+
 ### Przepis: Mała burza ognista {#itwr_scroll_firestorm}
 
 **Niemiecki:** Rezept: Kleiner Feuersturm.
 
 **Identyfikator:** `ITWR_SCROLL_FIRESTORM`.
-
-### Przepis na bandycki topór {#itwr_addon_axtanleitung}
-
-**Niemiecki:** Anleitung Banditenaxt.
-
-**Identyfikator:** `ITWR_ADDON_AXTANLEITUNG`.
-
-### Przepis na Młot Lou {#itwr_addon_lou_rezept}
-
-**Niemiecki:** Rezept für Lou's Hammer.
-
-**Identyfikator:** `ITWR_ADDON_LOU_REZEPT`.
-
-### Przepis na podwójny Młot Lou {#itwr_addon_lou_rezept2}
-
-**Niemiecki:** Rezept für Lou's Doppelhammer.
-
-**Identyfikator:** `ITWR_ADDON_LOU_REZEPT2`.
 
 ### Przepis: Nalewka owocowa {#itwr_rezept_rumtopf}
 
@@ -7513,7 +8083,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITWR_SCROLL_FIREBOLT`.
 
-### Przepis: Orcze piwo {#itwr_rezept_orkbier}
+### Przepis: Orkowe piwo {#itwr_rezept_orkbier}
 
 **Niemiecki:** Rezept: Orkbier.
 
@@ -7530,6 +8100,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Rezept: Folgsamkeit des Snappers.
 
 **Identyfikator:** `ITWR_REZEPT_FOLGSAMKEITSNAPPER`.
+
+### Przepis: Potrawka rybna {#itwr_rezept_fischragout}
+
+**Niemiecki:** Rezept: Fischragout.
+
+**Identyfikator:** `ITWR_REZEPT_FISCHRAGOUT`.
 
 ### Przepis: Potrawka z chrząszcza {#itwr_rezept_fleischwanzenragout}
 
@@ -7561,7 +8137,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITWR_SCROLL_ZERFLEISCHEN`.
 
-### Przepis: Smoczy wywar spalania many {#itwr_drachensudmanaverbrennung}
+### Przepis: Smoczy wywar spalający manę {#itwr_drachensudmanaverbrennung}
 
 **Niemiecki:** Rezept: Drachensud der Manaverbrennung.
 
@@ -7579,6 +8155,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITWR_SCROLL_SUMMONZOMBIE`.
 
+### Przepis: Szał Beliara {#itwr_scroll_beliarsrage}
+
+**Niemiecki:** Rezept: Beliars Zorn.
+
+**Identyfikator:** `ITWR_SCROLL_BELIARSRAGE`.
+
 ### Przepis: Światło {#itwr_scroll_light}
 
 **Niemiecki:** Rezept: Licht.
@@ -7590,12 +8172,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Rezept: Heilige Geschosse.
 
 **Identyfikator:** `ITWR_REZEPT_IWAN`.
-
-### Przepis: Szał Beliara {#itwr_scroll_beliarsrage}
-
-**Niemiecki:** Rezept: Beliars Zorn.
-
-**Identyfikator:** `ITWR_SCROLL_BELIARSRAGE`.
 
 ### Przepis: Tchnienie śmierci {#itwr_scroll_breathofdeath}
 
@@ -7675,29 +8251,11 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMI_BRETT_SAEGE`.
 
-### Przypalona biała tygrysia skóra {#itat_tigerfur_feuer}
+### Przypalona skóra białego tygrysa {#itat_tigerfur_feuer}
 
 **Niemiecki:** versengtes weißes Tigerfell.
 
 **Identyfikator:** `ITAT_TIGERFUR_FEUER`.
-
-### Przypalona czarna wilcza skóra {#itat_blackwolffur_feuer}
-
-**Niemiecki:** versengtes schwarzes Wolfsfell.
-
-**Identyfikator:** `ITAT_BLACKWOLFFUR_FEUER`.
-
-### Przypalona kozia skóra {#itat_ziegenfur_feuer}
-
-**Niemiecki:** versengtes Ziegenfell.
-
-**Identyfikator:** `ITAT_ZIEGENFUR_FEUER`.
-
-### Przypalona owcza skóra {#itat_sheepfur_feuer}
-
-**Niemiecki:** versengtes Schafsfell.
-
-**Identyfikator:** `ITAT_SHEEPFUR_FEUER`.
 
 ### Przypalona skóra cieniostwora {#itat_shadowfur_feuer}
 
@@ -7711,6 +8269,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAT_TROLLBLACKFUR_FEUER`.
 
+### Przypalona skóra czarnego wilka {#itat_blackwolffur_feuer}
+
+**Niemiecki:** versengtes schwarzes Wolfsfell.
+
+**Identyfikator:** `ITAT_BLACKWOLFFUR_FEUER`.
+
 ### Przypalona skóra dzika {#itat_addon_keilerfur_feuer}
 
 **Niemiecki:** versengtes Keilerfell.
@@ -7722,6 +8286,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** versengtes Steinpumafell.
 
 **Identyfikator:** `ITAT_STONEPUMAFUR_FEUER`.
+
+### Przypalona skóra kozy {#itat_ziegenfur_feuer}
+
+**Niemiecki:** versengtes Ziegenfell.
+
+**Identyfikator:** `ITAT_ZIEGENFUR_FEUER`.
 
 ### Przypalona skóra lodowego cieniostwora {#itat_iceshadowfur_feuer}
 
@@ -7735,6 +8305,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAT_ORCDOGFUR_FEUER`.
 
+### Przypalona skóra owcy {#itat_sheepfur_feuer}
+
+**Niemiecki:** versengtes Schafsfell.
+
+**Identyfikator:** `ITAT_SHEEPFUR_FEUER`.
+
 ### Przypalona skóra pumy {#itat_pumafur_feuer}
 
 **Niemiecki:** versengtes Pumafell.
@@ -7747,23 +8323,23 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAT_TROLLFUR_FEUER`.
 
+### Przypalona skóra trolla jaskiniowego {#itat_trollhoehlefur_feuer}
+
+**Niemiecki:** versengtes Höhlentrollfell.
+
+**Identyfikator:** `ITAT_TROLLHOEHLEFUR_FEUER`.
+
 ### Przypalona skóra warga {#itat_wargfur_feuer}
 
 **Niemiecki:** versengtes Wargfell.
 
 **Identyfikator:** `ITAT_WARGFUR_FEUER`.
 
-### Przypalona wilcza skóra {#itat_wolffur_feuer}
+### Przypalona skóra wilka {#itat_wolffur_feuer}
 
 **Niemiecki:** versengtes Wolfsfell.
 
 **Identyfikator:** `ITAT_WOLFFUR_FEUER`.
-
-### Przytulne futro {#itmi_kuschelfell}
-
-**Niemiecki:** Kuschelfell.
-
-**Identyfikator:** `ITMI_KUSCHELFELL`.
 
 ### Przywołanie Quarhodrona {#itwr_addon_summonancientghost}
 
@@ -7771,11 +8347,77 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITWR_ADDON_SUMMONANCIENTGHOST`.
 
+### Przyzwanie anioła {#itru_engel}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_ENGEL`.
+
+### Przyzwanie anioła {#itsc_engel}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_ENGEL`.
+
 ### Przyzwanie bagiennego golema {#itsc_sumswampgolem}
 
 **Niemiecki:** Sumpfgolem beschwören.
 
 **Identyfikator:** `ITSC_SUMSWAMPGOLEM`.
+
+### Przyzwanie demona {#itru_sumdemon}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_SUMDEMON`.
+
+### Przyzwanie demona {#itsc_sumdemon}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_SUMDEMON`.
+
+### Przyzwanie ducha {#itru_summongeist}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_SUMMONGEIST`.
+
+### Przyzwanie goblińskiego wojownika {#itru_sumgobkrieger}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_SUMGOBKRIEGER`.
+
+### Przyzwanie goblińskiego wojownika {#itsc_sumgobkrieger}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_SUMGOBKRIEGER`.
+
+### Przyzwanie lodowego goblina {#itru_sumgobeis}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_SUMGOBEIS`.
+
+### Przyzwanie lodowego goblina {#itsc_sumgobeis}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_SUMGOBEIS`.
+
+### Przyzwanie nieumarłego węża błotnego {#itru_sumudswampshark}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_SUMUDSWAMPSHARK`.
+
+### Przyzwanie nieumarłego węża błotnego {#itsc_sumudswampshark}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_SUMUDSWAMPSHARK`.
 
 ### Przyzwanie owcy dla trolla {#itsc_sumkrautschaf}
 
@@ -7788,6 +8430,36 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Minecrawler rufen.
 
 **Identyfikator:** `ITSC_SUMCRAWLER`.
+
+### Przyzwanie smoka {#itru_sumdragon}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_SUMDRAGON`.
+
+### Przyzwanie szczurów {#itsc_summonrats}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_SUMMONRATS`.
+
+### Przyzwanie wilka {#itru_sumwolf}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_SUMWOLF`.
+
+### Przyzwanie wilka {#itsc_sumwolf}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_SUMWOLF`.
+
+### Przyzwanie zająca {#itsc_sumrabbit}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_SUMRABBIT`.
 
 ### Puchar {#itmi_turnierpokal}
 
@@ -7816,12 +8488,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 ## R {#litera-r}
 
-### rachunek kata Hansa {#itwr_henkerrechnung}
-
-**Niemiecki:** Rechnung des Henkers von Hans.
-
-**Identyfikator:** `ITWR_HENKERRECHNUNG`.
-
 ### Rapier {#itmw_rapier}
 
 **Niemiecki:** Rapier.
@@ -7840,23 +8506,29 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITPL_TEMP_HERB`.
 
-### Rębiczerep {#itmw_spicker}
-
-**Niemiecki:** Schädelspicker.
-
-**Identyfikator:** `ITMW_SPICKER`.
-
 ### Receptura {#itwr_rezept_megadrink_mis}
 
 **Niemiecki:** Rezept.
 
 **Identyfikator:** `ITWR_REZEPT_MEGADRINK_MIS`.
 
-### Receptura esencji magicznej. {#itwr_manarezept}
+### Receptura {#itwr_cronosabsorbkristall}
+
+**Niemiecki:** zur Beschwörung eines göttlichen Boten.
+
+**Identyfikator:** `ITWR_CRONOSABSORBKRISTALL`.
+
+### Receptura esencji magicznej {#itwr_manarezept}
 
 **Niemiecki:** Rezept der magischen Essenz.
 
 **Identyfikator:** `ITWR_MANAREZEPT`.
+
+### Rębiczerep {#itmw_spicker}
+
+**Niemiecki:** Schädelspicker.
+
+**Identyfikator:** `ITMW_SPICKER`.
 
 ### Ręka Strażnika {#itmw_1h_sword_broad_04}
 
@@ -7869,6 +8541,84 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Gardistenhand (geschärft).
 
 **Identyfikator:** `ITMW_1H_SWORD_BROAD_04_GESCHAERFT`.
+
+### Rogowa muszla {#itmi_addon_shell_02}
+
+**Niemiecki:** Hornmuschel.
+
+**Identyfikator:** `ITMI_ADDON_SHELL_02`.
+
+### Roślina lecznicza {#itpl_health_herb_01}
+
+**Niemiecki:** Heilpflanze.
+
+**Identyfikator:** `ITPL_HEALTH_HERB_01`.
+
+### Roślina ryżu {#itpl_riceplant}
+
+**Niemiecki:** Reispflanze.
+
+**Identyfikator:** `ITPL_RICEPLANT`.
+
+### Rozcięty skórzany mieszek {#itse_wilfriedsbeutel}
+
+**Niemiecki:** Ein aufgeschlitzter Lederbeutel.
+
+**Identyfikator:** `ITSE_WILFRIEDSBEUTEL`.
+
+### Rozcinacz światów {#weltenspalter}
+
+**Niemiecki:** Weltenspalter.
+
+**Identyfikator:** `WELTENSPALTER`.
+
+### Rozdrabniacz {#itmi_stomper}
+
+**Niemiecki:** Krautstampfer.
+
+**Identyfikator:** `ITMI_STOMPER`.
+
+### Rozkazy {#itwr_ravenskidnappermission_addon}
+
+**Niemiecki:** Befehle.
+
+**Identyfikator:** `ITWR_RAVENSKIDNAPPERMISSION_ADDON`.
+
+### Rozstawienie strażników {#al_aufstellung}
+
+**Niemiecki:** Aufstellung der Gardisten.
+
+**Identyfikator:** `AL_AUFSTELLUNG`.
+
+### Rozszarpanie {#itru_zerfleischen}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_ZERFLEISCHEN`.
+
+### Rozszarpanie {#itsc_zerfleischen}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_ZERFLEISCHEN`.
+
+### Rozszczepienie duszy {#itru_soulsplit}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_SOULSPLIT`.
+
+### Rozszczepienie duszy {#itsc_soulsplit}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_SOULSPLIT`.
+
+### Rozweselacz {#itmi_freudenspender}
+
+**Niemiecki:** Freudenspender.
+
+**Identyfikator:** `ITMI_FREUDENSPENDER`.
 
 ### Róg cieniostwora {#itat_shadowhorn}
 
@@ -7906,53 +8656,11 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAT_WATERSHADOWHORN`.
 
-### Rogowa muszla {#itmi_addon_shell_02}
+### Rój owadów {#itru_swarm}
 
-**Niemiecki:** Hornmuschel.
+**Niemiecki:** Rune.
 
-**Identyfikator:** `ITMI_ADDON_SHELL_02`.
-
-### Roślina lecznicza {#itpl_health_herb_01}
-
-**Niemiecki:** Heilpflanze.
-
-**Identyfikator:** `ITPL_HEALTH_HERB_01`.
-
-### Roślina ryżu {#itpl_riceplant}
-
-**Niemiecki:** Reispflanze.
-
-**Identyfikator:** `ITPL_RICEPLANT`.
-
-### Rozcięty skórzany mieszek. {#itse_wilfriedsbeutel}
-
-**Niemiecki:** Ein aufgeschlitzter Lederbeutel.
-
-**Identyfikator:** `ITSE_WILFRIEDSBEUTEL`.
-
-### Rozcinacz światów {#weltenspalter}
-
-**Niemiecki:** Weltenspalter.
-
-**Identyfikator:** `WELTENSPALTER`.
-
-### Rozdrabniacz {#itmi_stomper}
-
-**Niemiecki:** Krautstampfer.
-
-**Identyfikator:** `ITMI_STOMPER`.
-
-### Rozkazy {#itwr_ravenskidnappermission_addon}
-
-**Niemiecki:** Befehle.
-
-**Identyfikator:** `ITWR_RAVENSKIDNAPPERMISSION_ADDON`.
-
-### rozstawienie strażników {#al_aufstellung}
-
-**Niemiecki:** Aufstellung der Gardisten.
-
-**Identyfikator:** `AL_AUFSTELLUNG`.
+**Identyfikator:** `ITRU_SWARM`.
 
 ### Rubinowe ostrze {#itmw_rubinklinge}
 
@@ -7972,17 +8680,17 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAR_REDHAIR`.
 
+### Runa {#itmi_speziellerune}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITMI_SPEZIELLERUNE`, `ITRU_SUMMONZOMBIEARMY`.
+
 ### Runa {#itmi_runeblank}
 
 **Niemiecki:** Runenstein.
 
 **Identyfikator:** `ITMI_RUNEBLANK`.
-
-### Runa {#itmi_speziellerune}
-
-**Niemiecki:** Rune.
-
-**Identyfikator:** `ITMI_SPEZIELLERUNE`.
 
 ### Runa duchów {#itmi_geisterrune}
 
@@ -8002,6 +8710,24 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMI_RUNEBLANK_GREG`.
 
+### Runa mocy {#itmw_zweihaender3}
+
+**Niemiecki:** Runenmacht.
+
+**Identyfikator:** `ITMW_ZWEIHAENDER3`.
+
+### Runa mocy (naostrzona) {#itmw_zweihaender3_geschaerft}
+
+**Niemiecki:** Runenmacht (geschärft).
+
+**Identyfikator:** `ITMW_ZWEIHAENDER3_GESCHAERFT`.
+
+### Runa Ostrza Lodu {#itru_eisklinge}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_EISKLINGE`.
+
 ### Ruta zimowa {#itpl_winterrute}
 
 **Niemiecki:** Winterrute.
@@ -8020,11 +8746,11 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITPL_HEALTH_HERB_01_REISFRESSER`.
 
-### Rzeźbiony pierścień {#itri_addon_bandittrader}
+### Rzepa {#itpl_beet_lobart_01}
 
-**Niemiecki:** Gravierter Ring.
+**Niemiecki:** Feldrübe.
 
-**Identyfikator:** `ITRI_ADDON_BANDITTRADER`.
+**Identyfikator:** `ITPL_BEET_LOBART_01`, `ITPL_BEET_LOBART_02`, `ITPL_BEET_LOBART_03`, `ITPL_BEET_LOBART_04`, `ITPL_BEET_LOBART_05`, `ITPL_BEET_LOBART_06`, `ITPL_BEET_LOBART_07`, `ITPL_BEET_LOBART_08`, `ITPL_BEET_LOBART_09`, `ITPL_BEET_LOBART_10`, `ITPL_BEET_LOBART_11`, `ITPL_BEET_LOBART_12`, `ITPL_BEET_LOBART_13`, `ITPL_BEET_LOBART_14`, `ITPL_BEET_LOBART_15`, `ITPL_BEET_LOBART_16`, `ITPL_BEET_LOBART_17`, `ITPL_BEET_LOBART_18`, `ITPL_BEET_LOBART_19`, `ITPL_BEET_LOBART_20`, `ITPL_BEET`.
 
 
 ## S {#litera-s}
@@ -8037,7 +8763,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 ### Sakwa pełna złota! {#itmi_malethsbanditgold}
 
-**Niemiecki:** Ein Beutel voll Gold!.
+**Niemiecki:** Ein Beutel voll Gold!
 
 **Identyfikator:** `ITMI_MALETHSBANDITGOLD`.
 
@@ -8046,18 +8772,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Salpeter.
 
 **Identyfikator:** `ITMI_SALPETER`.
-
-### Ścięgno smoczego zębacza {#itat_drachensnappersehne}
-
-**Niemiecki:** Drachensnappersehne.
-
-**Identyfikator:** `ITAT_DRACHENSNAPPERSEHNE`.
-
-### Ścięgno smoka {#itat_dragonsehne}
-
-**Niemiecki:** Drachensehne.
-
-**Identyfikator:** `ITAT_DRAGONSEHNE`.
 
 ### Sekstans {#itmi_sextant}
 
@@ -8070,6 +8784,18 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Gregs Sextant.
 
 **Identyfikator:** `ITMI_SEXTANT_GREG`.
+
+### Sen {#itru_sleep}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_SLEEP`.
+
+### Sen {#itsc_sleep}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_SLEEP`.
 
 ### Ser {#itfo_cheese}
 
@@ -8191,11 +8917,11 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMI_PIRATENSCHATZ`.
 
-### Skóra błotnego węża {#itat_sharkskin}
+### Skóra białego tygrysa {#itat_tigerfur}
 
-**Niemiecki:** Haut eines Sumpfhais.
+**Niemiecki:** weißes Tigerfell.
 
-**Identyfikator:** `ITAT_SHARKSKIN`.
+**Identyfikator:** `ITAT_TIGERFUR`.
 
 ### Skóra cieniostwora {#itat_shadowfur}
 
@@ -8215,11 +8941,23 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAT_TROLLBLACKFUR`.
 
+### Skóra czarnego wilka {#itat_blackwolffur}
+
+**Niemiecki:** Schwarzes Wolfsfell.
+
+**Identyfikator:** `ITAT_BLACKWOLFFUR`.
+
 ### Skóra dzika {#itat_addon_keilerfur}
 
 **Niemiecki:** Keilerfell.
 
 **Identyfikator:** `ITAT_ADDON_KEILERFUR`, `ITAT_ADDON_KEILERFUR01`.
+
+### Skóra gada {#itat_lurkerskin}
+
+**Niemiecki:** Die Haut eines Reptils.
+
+**Identyfikator:** `ITAT_LURKERSKIN`.
 
 ### Skóra kamiennej pumy {#itat_stonepumafur}
 
@@ -8233,11 +8971,11 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAT_NIGHTMAREFUR`.
 
-### Skóra lindwurmu {#itat_lindwurmhaut}
+### Skóra kozy {#itat_ziegenfur}
 
-**Niemiecki:** Die Haut eines Lindwurms.
+**Niemiecki:** Ziegenfell.
 
-**Identyfikator:** `ITAT_LINDWURMHAUT`.
+**Identyfikator:** `ITAT_ZIEGENFUR`.
 
 ### Skóra lodowego cieniostwora {#itat_iceshadowfur}
 
@@ -8251,7 +8989,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAT_LURKERSKIN_YOUNG`.
 
-### Skóra nieumarłego błotnego węża {#itat_undeadsharkskin}
+### Skóra nieumarłego węża błotnego {#itat_undeadsharkskin}
 
 **Niemiecki:** Haut eines untoten Sumpfhais.
 
@@ -8275,6 +9013,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAT_ORCDOGFUR`.
 
+### Skóra owcy {#itat_sheepfur}
+
+**Niemiecki:** Schafsfell.
+
+**Identyfikator:** `ITAT_SHEEPFUR`.
+
 ### Skóra pumy {#itat_pumafur}
 
 **Niemiecki:** Pumafell.
@@ -8286,12 +9030,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Fell eines silbernen Trolls.
 
 **Identyfikator:** `ITAT_TROLLSILBERFUR`.
-
-### Skóra topielca {#itat_lurkerskin}
-
-**Niemiecki:** Die Haut eines Reptils.
-
-**Identyfikator:** `ITAT_LURKERSKIN`.
 
 ### Skóra topielca {#itat_talbinslurkerskin}
 
@@ -8305,11 +9043,23 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAT_TROLLFUR`.
 
+### Skóra trolla jaskiniowego {#itat_trollhoehlefur}
+
+**Niemiecki:** Höhlentrollfell.
+
+**Identyfikator:** `ITAT_TROLLHOEHLEFUR`.
+
 ### Skóra warga {#itat_wargfur}
 
 **Niemiecki:** Wargfell.
 
 **Identyfikator:** `ITAT_WARGFUR`, `ITAT_WARGFUR_URS`.
+
+### Skóra węża błotnego {#itat_sharkskin}
+
+**Niemiecki:** Haut eines Sumpfhais.
+
+**Identyfikator:** `ITAT_SHARKSKIN`.
 
 ### Skóra wilka {#itat_wolffur}
 
@@ -8335,7 +9085,19 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAT_WASSERSNAPPERHAUT`.
 
-### Skórzana sakwa Gorna. {#itmi_gornstreasure_mis}
+### Skóra żmija {#itat_lindwurmhaut}
+
+**Niemiecki:** Die Haut eines Lindwurms.
+
+**Identyfikator:** `ITAT_LINDWURMHAUT`.
+
+### Skóry wilków {#itmi_wolfsfelle}
+
+**Niemiecki:** Wolfsfelle.
+
+**Identyfikator:** `ITMI_WOLFSFELLE`.
+
+### Skórzana sakwa Gorna {#itmi_gornstreasure_mis}
 
 **Niemiecki:** Gorn's Lederbeutel.
 
@@ -8353,17 +9115,17 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMI_KEROLOTHSGELDBEUTEL_MIS`, `ITMI_KEROLOTHSGELDBEUTELLEER_MIS`.
 
+### Skórzany mieszek {#itse_goldpocket25}
+
+**Niemiecki:** Ein Lederbeutel.
+
+**Identyfikator:** `ITSE_GOLDPOCKET25`, `ITSE_GOLDPOCKET50`, `ITSE_GOLDPOCKET100`, `ITMI_LEDERBEUTEL_DIEBE`, `ITSE_HEROPOCKET`, `ITMI_MAGIERBEUTEL_IR`, `ITSE_HANNASBEUTEL`, `ITMI_HEREKBEUTEL`, `ITSE_GOLEMCHEST_MIS`.
+
 ### Skórzany mieszek {#itmi_pocket_old}
 
 **Niemiecki:** Lederbeutel.
 
 **Identyfikator:** `ITMI_POCKET_OLD`, `ITMI_POCKET`.
-
-### Skórzany mieszek. {#itse_goldpocket25}
-
-**Niemiecki:** Ein Lederbeutel.
-
-**Identyfikator:** `ITSE_GOLDPOCKET25`, `ITSE_GOLDPOCKET50`, `ITSE_GOLDPOCKET100`, `ITMI_LEDERBEUTEL_DIEBE`, `ITSE_HEROPOCKET`, `ITMI_KOBOLDGOLD`, `ITMI_MAGIERBEUTEL_IR`, `ITSE_HANNASBEUTEL`, `ITMI_HEREKBEUTEL`, `ITSE_GOLEMCHEST_MIS`.
 
 ### Skórzany mieszek Gor Na Kosha {#itmi_gornakoshsbeutel}
 
@@ -8431,23 +9193,17 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMI_ERZKISTE`, `ITMI_KISTE`.
 
-### Skrzynia ze skarbem {#itmi_bdtkiste_01}
-
-**Niemiecki:** Schatzkiste.
-
-**Identyfikator:** `ITMI_BDTKISTE_01`, `ITMI_BDTKISTE_02`, `ITMI_RIESENSCHATZ`.
-
 ### Skrzynia ze skarbem {#itse_addon_francischest}
 
 **Niemiecki:** Eine Schatzkiste.
 
 **Identyfikator:** `ITSE_ADDON_FRANCISCHEST`.
 
-### Śledź {#itfo_smellyfish}
+### Skrzynia ze skarbem {#itmi_bdtkiste_01}
 
-**Niemiecki:** Ein Hering.
+**Niemiecki:** Schatzkiste.
 
-**Identyfikator:** `ITFO_SMELLYFISH`.
+**Identyfikator:** `ITMI_BDTKISTE_01`, `ITMI_BDTKISTE_02`, `ITMI_RIESENSCHATZ`.
 
 ### Słona woda {#itmi_salzwasser}
 
@@ -8467,7 +9223,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITPL_SALZWASSERSPRIESSLING`.
 
-### Słowa pieśni. {#itwr_manowar}
+### Słowa pieśni {#itwr_manowar}
 
 **Niemiecki:** Ein Liedtext.
 
@@ -8508,18 +9264,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Gebratenes Fleisch.
 
 **Identyfikator:** `ITFO_MUTTON`.
-
-### Śmierdzący ser {#itmi_stinkecheese}
-
-**Niemiecki:** Stinkekäse.
-
-**Identyfikator:** `ITMI_STINKECHEESE`.
-
-### Śmiertelna kula {#itru_deathball}
-
-**Niemiecki:** Deathball.
-
-**Identyfikator:** `ITRU_DEATHBALL`.
 
 ### Smocza krew {#itat_dragonblood}
 
@@ -8563,7 +9307,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITRW_BOW_H_04`.
 
-### Smoczy łuk (własnoręcznie wykonany) {#itrw_bow_h_04_eigen}
+### Smoczy łuk (własnej roboty) {#itrw_bow_h_04_eigen}
 
 **Niemiecki:** Drachenbogen (selbst gebaut).
 
@@ -8605,7 +9349,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAR_BDT_XL`.
 
-### specjalny amulet {#itam_megaamulett}
+### Specjalny amulet {#itam_megaamulett}
 
 **Niemiecki:** besonderes Amulett.
 
@@ -8653,6 +9397,24 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMI_NUGGET_BIG`.
 
+### Sprint {#itsc_sprint}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_SPRINT`.
+
+### Spuchnięcie {#itru_inflate}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_INFLATE`.
+
+### Spuchnięcie {#itsc_inflate}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_INFLATE`.
+
 ### Srebrne naczynie {#itmi_silverchalice}
 
 **Niemiecki:** Silberne Schale.
@@ -8695,17 +9457,11 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMI_CORAGONSSILBER`.
 
-### Średni pancerz bandyty {#itar_bdt_m}
+### Stalowy kij bojowy - plan {#itwr_stahlkampfanleitung}
 
-**Niemiecki:** Mittlere Banditenrüstung.
+**Niemiecki:** Bauanleitung für Stahlkampfstäbe.
 
-**Identyfikator:** `ITAR_BDT_M`, `ITAR_BDT_M_01`, `ITAR_BDT_L_01`.
-
-### Średni pancerz łowcy smoków {#itar_djg_m}
-
-**Niemiecki:** Mittlere Drachenjägerrüstung.
-
-**Identyfikator:** `ITAR_DJG_M`.
+**Identyfikator:** `ITWR_STAHLKAMPFANLEITUNG`.
 
 ### Stalowy kilof {#itmw_stahlhacke}
 
@@ -8755,12 +9511,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAR_PAL_SKEL`.
 
-### Stara, skórzana torba Diega. {#itse_diegostreasure_mis}
-
-**Niemiecki:** Diegos alter Lederbeutel.
-
-**Identyfikator:** `ITSE_DIEGOSTREASURE_MIS`.
-
 ### Stara szata nowicjusza {#itar_untoternovize}
 
 **Niemiecki:** Alte Novizenrobe.
@@ -8773,7 +9523,13 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAR_MAYAZOMBIE_ADDON`, `ITAR_RYANSWACHE`.
 
-### stary amulet {#itam_gardeinnos}
+### Stara, skórzana torba Diego {#itse_diegostreasure_mis}
+
+**Niemiecki:** Diegos alter Lederbeutel.
+
+**Identyfikator:** `ITSE_DIEGOSTREASURE_MIS`.
+
+### Stary amulet {#itam_gardeinnos}
 
 **Niemiecki:** altes Amulett.
 
@@ -8833,23 +9589,53 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAR_UNTOTERKRIEGER`.
 
-### Stół {#itmi_matteofesttisch}
-
-**Niemiecki:** Tisch.
-
-**Identyfikator:** `ITMI_MATTEOFESTTISCH`.
-
 ### Stopiony miecz {#itmi_schmelzschwert}
 
 **Niemiecki:** geschmolzenes Schwert.
 
 **Identyfikator:** `ITMI_SCHMELZSCHWERT`.
 
+### Stół {#itmi_matteofesttisch}
+
+**Niemiecki:** Tisch.
+
+**Identyfikator:** `ITMI_MATTEOFESTTISCH`.
+
+### Strach {#itru_fear}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_FEAR`.
+
+### Strach {#itsc_fear}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_FEAR`.
+
 ### Strąk sojowy {#itmi_sojaschote}
 
 **Niemiecki:** So-Ja-Schote.
 
 **Identyfikator:** `ITMI_SOJASCHOTE`.
+
+### Strona dziennika {#wilfriedstagebuchseite}
+
+**Niemiecki:** Tagebuchseite von Wilfried.
+
+**Identyfikator:** `WILFRIEDSTAGEBUCHSEITE`.
+
+### Strona dziennika 7 {#itwr_patherionnachricht1}
+
+**Niemiecki:** Tagebuchseite 7.
+
+**Identyfikator:** `ITWR_PATHERIONNACHRICHT1`.
+
+### Strona dziennika 8 {#itwr_patherionnachricht2}
+
+**Niemiecki:** Tagebuchseite 8.
+
+**Identyfikator:** `ITWR_PATHERIONNACHRICHT2`.
 
 ### Strój Cienia {#stt_armor_m}
 
@@ -8899,55 +9685,55 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAR_VLK_L`, `ITAR_VLK_M`, `ITAR_VLK_H`, `ITAR_BUERGERNEW_01`, `ITAR_BUERGERNEW_02`.
 
-### Strój obywatela {#itar_buergerinnew_01}
-
-**Niemiecki:** Bürgerinkleidung.
-
-**Identyfikator:** `ITAR_BUERGERINNEW_01`.
-
 ### Strój obywatela 01 {#itar_vlk_01}
 
 **Niemiecki:** Bürger Kleidung 01.
 
 **Identyfikator:** `ITAR_VLK_01`, `ITAR_VLK_02`, `ITAR_VLK_04`, `ITAR_VLK_09`, `ITAR_VLK_10`.
 
-### Strój obywatela 1 {#itar_vlkbabe_l}
+### Strój obywatelki {#itar_buergerinnew_01}
+
+**Niemiecki:** Bürgerinkleidung.
+
+**Identyfikator:** `ITAR_BUERGERINNEW_01`.
+
+### Strój obywatelki 1 {#itar_vlkbabe_l}
 
 **Niemiecki:** Bürgerin Kleidung 1.
 
 **Identyfikator:** `ITAR_VLKBABE_L`.
 
-### Strój obywatela 2 {#itar_vlkbabe_m}
+### Strój obywatelki 2 {#itar_vlkbabe_m}
 
 **Niemiecki:** Bürgerin Kleidung 2.
 
 **Identyfikator:** `ITAR_VLKBABE_M`.
 
-### Strój obywatela 3 {#itar_vlkbabe_h}
+### Strój obywatelki 3 {#itar_vlkbabe_h}
 
 **Niemiecki:** Bürgerin Kleidung 3.
 
 **Identyfikator:** `ITAR_VLKBABE_H`.
 
-### Strój obywatela 5 {#itar_vlkbabe_l_5}
+### Strój obywatelki 5 {#itar_vlkbabe_l_5}
 
 **Niemiecki:** Bürgerin Kleidung 5.
 
 **Identyfikator:** `ITAR_VLKBABE_L_5`.
 
-### Strój obywatela 6 {#itar_vlkbabe_m_6}
+### Strój obywatelki 6 {#itar_vlkbabe_m_6}
 
 **Niemiecki:** Bürgerin Kleidung 6.
 
 **Identyfikator:** `ITAR_VLKBABE_M_6`.
 
-### Strój obywatela 7 {#itar_vlkbabe_l_7}
+### Strój obywatelki 7 {#itar_vlkbabe_l_7}
 
 **Niemiecki:** Bürgerin Kleidung 7.
 
 **Identyfikator:** `ITAR_VLKBABE_L_7`.
 
-### Strój obywatela 8 {#itar_buergerinkleid8}
+### Strój obywatelki 8 {#itar_buergerinkleid8}
 
 **Niemiecki:** Bürgerin Kleidung 8.
 
@@ -8959,7 +9745,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAR_BAECKER`.
 
-### Strój ryżowych farmerów {#itar_bau_reis}
+### Strój plantatora ryżu {#itar_bau_reis}
 
 **Niemiecki:** Kleidung der Reisbauern.
 
@@ -8977,35 +9763,11 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAR_GELEHRTERNEU`.
 
-### Strój więźnia {#itar_prisoner}
-
-**Niemiecki:** Sträflingskleidung.
-
-**Identyfikator:** `ITAR_PRISONER`.
-
 ### Strój zombie-pirata {#itar_pir_zombie}
 
 **Niemiecki:** Zombiepiratenkleidung.
 
 **Identyfikator:** `ITAR_PIR_ZOMBIE`.
-
-### Strona dziennika 7 {#itwr_patherionnachricht1}
-
-**Niemiecki:** Tagebuchseite 7.
-
-**Identyfikator:** `ITWR_PATHERIONNACHRICHT1`.
-
-### Strona dziennika 8 {#itwr_patherionnachricht2}
-
-**Niemiecki:** Tagebuchseite 8.
-
-**Identyfikator:** `ITWR_PATHERIONNACHRICHT2`.
-
-### strona z dziennika Wilfrieda {#wilfriedstagebuchseite}
-
-**Niemiecki:** Tagebuchseite von Wilfried.
-
-**Identyfikator:** `WILFRIEDSTAGEBUCHSEITE`.
 
 ### Strzała {#itrw_arrow}
 
@@ -9019,7 +9781,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITRW_SCHMETTERARROW`, `PC_ARROW_SCHMETTER`.
 
-### Strzała odwrotnej przemiany {#itrw_rueckverwandlungsarrow}
+### Strzała odwrócenia przemiany {#itrw_rueckverwandlungsarrow}
 
 **Niemiecki:** Rückverwandlungspfeil.
 
@@ -9061,6 +9823,36 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITRW_WIDERHAKENARROW`, `PC_ARROW_WIDERHAKEN`.
 
+### Stworzenie Strażnika {#itru_summonguardian}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_SUMMONGUARDIAN`.
+
+### Stworzenie Strażnika {#itsc_summonguardian}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_SUMMONGUARDIAN`.
+
+### Stworzenie zombie {#itru_summonzombie}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_SUMMONZOMBIE`.
+
+### Stworzenie zombie {#itsc_summonzombie}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_SUMMONZOMBIE`.
+
+### Sugestia {#itsc_beeinflussung}
+
+**Niemiecki:** Beeinflussung.
+
+**Identyfikator:** `ITSC_BEEINFLUSSUNG`.
+
 ### Suknia dla Gritty {#itar_grittaskleid}
 
 **Niemiecki:** Kleid für Gritta.
@@ -9079,29 +9871,11 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAR_BAUBABE_M`.
 
-### Surowa forma szkatułki {#itmi_schmuckkasten_roh}
-
-**Niemiecki:** Rohfassung des Schmuckkästchen.
-
-**Identyfikator:** `ITMI_SCHMUCKKASTEN_ROH`.
-
 ### Surowa stal {#itmiswordraw}
 
 **Niemiecki:** Rohstahl.
 
 **Identyfikator:** `ITMISWORDRAW`.
-
-### Surowa wersja kufla {#itmi_bierkrug_roh}
-
-**Niemiecki:** Rohfassung des Bierkrugs.
-
-**Identyfikator:** `ITMI_BIERKRUG_ROH`.
-
-### Surowa wersja mapy {#itmi_karte_roh}
-
-**Niemiecki:** Rohfassung der Karte.
-
-**Identyfikator:** `ITMI_KARTE_ROH`.
 
 ### Surowe mięso {#itfo_muttonraw}
 
@@ -9115,83 +9889,17 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITFO_STOCKFISH`.
 
-### Świeca {#itmi_kerze}
+### Szał Beliara {#itru_beliarsrage}
 
-**Niemiecki:** Kerze.
+**Niemiecki:** Rune.
 
-**Identyfikator:** `ITMI_KERZE`.
+**Identyfikator:** `ITRU_BELIARSRAGE`.
 
-### Święcona woda {#itmi_holywater2}
+### Szał Beliara {#itsc_beliarsrage}
 
-**Niemiecki:** Heiliges Wasser.
+**Niemiecki:** Spruchrolle.
 
-**Identyfikator:** `ITMI_HOLYWATER2`.
-
-### Święcona woda Ur-Shaka {#urshaks_weihwasser}
-
-**Niemiecki:** Ur Shaks Weihwasser.
-
-**Identyfikator:** `URSHAKS_WEIHWASSER`.
-
-### Święta aura Innosa. {#itam_amulettofdeath_mis}
-
-**Niemiecki:** Innos göttlich Aura.
-
-**Identyfikator:** `ITAM_AMULETTOFDEATH_MIS`.
-
-### Święta fala {#itsc_holywave}
-
-**Niemiecki:** Heilige Welle.
-
-**Identyfikator:** `ITSC_HOLYWAVE`.
-
-### Święta strzała {#itrw_holyarrow}
-
-**Niemiecki:** Heiliger Pfeil.
-
-**Identyfikator:** `ITRW_HOLYARROW`, `PC_ARROW_HOLY`.
-
-### Święte bronie {#itwr_heiligewaffen}
-
-**Niemiecki:** Heilige Waffen.
-
-**Identyfikator:** `ITWR_HEILIGEWAFFEN`.
-
-### Święty bełt {#itrw_holybolt}
-
-**Niemiecki:** Heiliger Bolzen.
-
-**Identyfikator:** `ITRW_HOLYBOLT`, `PC_BOLT_HOLY`.
-
-### Święty deszcz {#itsc_holyrain}
-
-**Niemiecki:** Heiliger Regen.
-
-**Identyfikator:** `ITSC_HOLYRAIN`.
-
-### Święty Kat {#itmw_2h_blessed_03}
-
-**Niemiecki:** Heiliger Vollstrecker.
-
-**Identyfikator:** `ITMW_2H_BLESSED_03`.
-
-### Święty Kat (naostrzony) {#itmw_2h_blessed_03_geschaerft}
-
-**Niemiecki:** Heiliger Vollstrecker (geschärft).
-
-**Identyfikator:** `ITMW_2H_BLESSED_03_GESCHAERFT`.
-
-### Święty młot {#holy_hammer_mis}
-
-**Niemiecki:** Heiliger Hammer.
-
-**Identyfikator:** `HOLY_HAMMER_MIS`.
-
-### Symbol przynależności do Wodnego Kręgu {#rangerring_prototype}
-
-**Niemiecki:** Erkennungszeichen des 'Rings des Wassers'.
-
-**Identyfikator:** `RANGERRING_PROTOTYPE`.
+**Identyfikator:** `ITSC_BELIARSRAGE`.
 
 ### Szarfa Ognia {#itbe_addon_kdf_01}
 
@@ -9211,17 +9919,17 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `NOV_ARMOR_L`, `ITAR_ZOMBIENOVIZE`.
 
-### Szata czarnoksiężnika {#schwarzmagierrobe}
-
-**Niemiecki:** Schwarzmagierrobe.
-
-**Identyfikator:** `SCHWARZMAGIERROBE`.
-
 ### Szata druida {#itar_druidewaldmagier}
 
 **Niemiecki:** Druidenrobe.
 
 **Identyfikator:** `ITAR_DRUIDEWALDMAGIER`.
+
+### Szata druida {#itar_naturmagier2}
+
+**Niemiecki:** Verwandlungsmagierrobe.
+
+**Identyfikator:** `ITAR_NATURMAGIER2`.
 
 ### Szata fanatycznego guru {#itar_gurufanatiker}
 
@@ -9271,17 +9979,29 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAR_LESTER`.
 
-### Szata maga przemiany {#itar_naturmagier2}
+### Szata maga Mroku {#schwarzmagierrobe}
 
-**Niemiecki:** Verwandlungsmagierrobe.
+**Niemiecki:** Schwarzmagierrobe.
 
-**Identyfikator:** `ITAR_NATURMAGIER2`.
+**Identyfikator:** `SCHWARZMAGIERROBE`.
+
+### Szata maga Ognia {#itar_kdf_l}
+
+**Niemiecki:** Feuerrobe.
+
+**Identyfikator:** `ITAR_KDF_L`.
 
 ### Szata Maga Wody {#itar_kdw_l_addon}
 
 **Niemiecki:** Wassermagierrobe.
 
 **Identyfikator:** `ITAR_KDW_L_ADDON`.
+
+### Szata magini Ognia {#itar_kdf_f}
+
+**Niemiecki:** Feuerrobe.
+
+**Identyfikator:** `ITAR_KDF_F`.
 
 ### Szata mocy {#itar_gewanddermacht}
 
@@ -9295,6 +10015,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAR_KDF_VERYHIGH`.
 
+### Szata nowicjusza Mroku {#itar_nov_dmb_01}
+
+**Niemiecki:** Schwarze Novizenrobe.
+
+**Identyfikator:** `ITAR_NOV_DMB_01`, `ITAR_SNOV_L`.
+
 ### Szata nowicjusza Ognia {#itar_nov_l}
 
 **Niemiecki:** Feuer Novizenrobe.
@@ -9306,12 +10032,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Wasser-Novizenrobe.
 
 **Identyfikator:** `ITAR_WASSERNOVIZE1`.
-
-### Szata ognia {#itar_kdf_f}
-
-**Niemiecki:** Feuerrobe.
-
-**Identyfikator:** `ITAR_KDF_F`, `ITAR_KDF_L`.
 
 ### Szata ognia Martina {#itar_martinikdfh_01}
 
@@ -9329,7 +10049,13 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Niemiecki:** Richterrobe.
 
-**Identyfikator:** `ITAR_JUDGE`, `ITAR_KDW_H`.
+**Identyfikator:** `ITAR_JUDGE`.
+
+### Szata sędziego Wody {#itar_kdw_h}
+
+**Niemiecki:** Richterrobe.
+
+**Identyfikator:** `ITAR_KDW_H`.
 
 ### Szata szamana {#itar_eisschamane}
 
@@ -9409,6 +10135,18 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITWRTEMPLEMAP`.
 
+### Szkodzenie złu {#itru_palrepelevil}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_PALREPELEVIL`.
+
+### Szkodzenie złu {#itsc_palrepelevil}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_PALREPELEVIL`.
+
 ### Sznaps Rudolfa {#itfo_boozerudolf}
 
 **Niemiecki:** Rudolfs Schnaps.
@@ -9427,6 +10165,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMW_ASSASSINENKRALLE_GESCHAERFT`.
 
+### Szpon Beliara {#beliarweaponprototype_1h}
+
+**Niemiecki:** Die Klaue Beliars.
+
+**Identyfikator:** `BELIARWEAPONPROTOTYPE_1H`, `BELIARWEAPONPROTOTYPE_2H`.
+
 ### Szpon harpii {#itpl_harpienkralle}
 
 **Niemiecki:** Harpienkralle.
@@ -9439,41 +10183,35 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMW_1H_VLK_DAGGER`.
 
-### Sztylet Beliara {#itmw_beliardolch}
-
-**Niemiecki:** Beliars Dolch.
-
-**Identyfikator:** `ITMW_BELIARDOLCH`.
-
-### Sztylet Delirium {#delirium_dolch}
-
-**Niemiecki:** Deliriumdolch.
-
-**Identyfikator:** `DELIRIUM_DOLCH`.
-
-### Sztylet, który napił się krwi czterech królów {#itmw_1h_vlk_dagger_blut}
-
-**Niemiecki:** Dolch, der das Blut von 4 Königen getrunken hat.
-
-**Identyfikator:** `ITMW_1H_VLK_DAGGER_BLUT`.
-
 ### Sztylet (naostrzony) {#itmw_1h_vlk_dagger_geschaerft}
 
 **Niemiecki:** Dolch (geschärft).
 
 **Identyfikator:** `ITMW_1H_VLK_DAGGER_GESCHAERFT`.
 
-### Sztylet ostrza {#itmw_klingendolch}
+### Sztylet Beliara {#itmw_beliardolch}
+
+**Niemiecki:** Beliars Dolch.
+
+**Identyfikator:** `ITMW_BELIARDOLCH`.
+
+### Sztylet bojowy {#itmw_klingendolch}
 
 **Niemiecki:** Klingendolch.
 
 **Identyfikator:** `ITMW_KLINGENDOLCH`.
 
-### Sztylet ostrza (naostrzony) {#itmw_klingendolch_geschaerft}
+### Sztylet bojowy (naostrzony) {#itmw_klingendolch_geschaerft}
 
 **Niemiecki:** Klingendolch (geschärft).
 
 **Identyfikator:** `ITMW_KLINGENDOLCH_GESCHAERFT`.
+
+### Sztylet Delirium {#delirium_dolch}
+
+**Niemiecki:** Deliriumdolch.
+
+**Identyfikator:** `DELIRIUM_DOLCH`.
 
 ### Sztylet rytualny choroby {#itmw_ritualdolch_seuche}
 
@@ -9511,11 +10249,11 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMW_ECHSENKRIEGERDOLCH`.
 
-### Szybki śledź {#itfo_addon_schnellerhering}
+### Sztylet, który napił się krwi czterech królów {#itmw_1h_vlk_dagger_blut}
 
-**Niemiecki:** Sieht gefährlich aus!.
+**Niemiecki:** Dolch, der das Blut von 4 Königen getrunken hat.
 
-**Identyfikator:** `ITFO_ADDON_SCHNELLERHERING`.
+**Identyfikator:** `ITMW_1H_VLK_DAGGER_BLUT`.
 
 ### Szybki śledź {#itwr_addon_piratentod}
 
@@ -9523,34 +10261,214 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITWR_ADDON_PIRATENTOD`.
 
+### Szybki śledź {#itfo_addon_schnellerhering}
+
+**Niemiecki:** Sieht gefährlich aus!
+
+**Identyfikator:** `ITFO_ADDON_SCHNELLERHERING`.
+
 ### Szynka {#itfo_bacon}
 
 **Niemiecki:** Schinken.
 
 **Identyfikator:** `ITFO_BACON`.
 
+### Szynka w pieprzu {#itfo_pfefferbacon}
+
+**Niemiecki:** gepfefferter Schinken.
+
+**Identyfikator:** `ITFO_PFEFFERBACON`.
+
+### Ścięgno smoczego zębacza {#itat_drachensnappersehne}
+
+**Niemiecki:** Drachensnappersehne.
+
+**Identyfikator:** `ITAT_DRACHENSNAPPERSEHNE`.
+
+### Ścięgno smoka {#itat_dragonsehne}
+
+**Niemiecki:** Drachensehne.
+
+**Identyfikator:** `ITAT_DRAGONSEHNE`.
+
+### Śledź {#itfo_smellyfish}
+
+**Niemiecki:** Ein Hering.
+
+**Identyfikator:** `ITFO_SMELLYFISH`.
+
+### Śmierdzący ser {#itmi_stinkecheese}
+
+**Niemiecki:** Stinkekäse.
+
+**Identyfikator:** `ITMI_STINKECHEESE`.
+
+### Śmiertelna fala {#itru_deathwave}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_DEATHWAVE`.
+
+### Śmiertelna kula {#itru_deathball}
+
+**Niemiecki:** Deathball.
+
+**Identyfikator:** `ITRU_DEATHBALL`.
+
+### Średni pancerz bandyty {#itar_bdt_m}
+
+**Niemiecki:** Mittlere Banditenrüstung.
+
+**Identyfikator:** `ITAR_BDT_M`, `ITAR_BDT_M_01`, `ITAR_BDT_L_01`.
+
+### Średni pancerz łowcy smoków {#itar_djg_m}
+
+**Niemiecki:** Mittlere Drachenjägerrüstung.
+
+**Identyfikator:** `ITAR_DJG_M`.
+
+### Średnie uleczenie {#itru_palmediumheal}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_PALMEDIUMHEAL`.
+
+### Średnie uleczenie {#itsc_palmediumheal}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_PALMEDIUMHEAL`.
+
+### Światło {#itru_light}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_LIGHT`.
+
+### Światło {#itsc_light}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_LIGHT`.
+
+### Świeca {#itmi_kerze}
+
+**Niemiecki:** Kerze.
+
+**Identyfikator:** `ITMI_KERZE`.
+
+### Święcona woda Ur-Shaka {#urshaks_weihwasser}
+
+**Niemiecki:** Ur Shaks Weihwasser.
+
+**Identyfikator:** `URSHAKS_WEIHWASSER`.
+
+### Święta Aura Innosa {#itam_amulettofdeath_mis}
+
+**Niemiecki:** Innos göttlich Aura.
+
+**Identyfikator:** `ITAM_AMULETTOFDEATH_MIS`.
+
+### Święta fala {#itsc_holywave}
+
+**Niemiecki:** Heilige Welle.
+
+**Identyfikator:** `ITSC_HOLYWAVE`.
+
+### Święta strzała {#itrw_holyarrow}
+
+**Niemiecki:** Heiliger Pfeil.
+
+**Identyfikator:** `ITRW_HOLYARROW`, `PC_ARROW_HOLY`.
+
+### Święta strzała {#itru_palholybolt}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_PALHOLYBOLT`.
+
+### Święta strzała {#itsc_palholybolt}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_PALHOLYBOLT`.
+
+### Święte bronie {#itwr_heiligewaffen}
+
+**Niemiecki:** Heilige Waffen.
+
+**Identyfikator:** `ITWR_HEILIGEWAFFEN`.
+
+### Święty bełt {#itrw_holybolt}
+
+**Niemiecki:** Heiliger Bolzen.
+
+**Identyfikator:** `ITRW_HOLYBOLT`, `PC_BOLT_HOLY`.
+
+### Święty deszcz {#itsc_holyrain}
+
+**Niemiecki:** Heiliger Regen.
+
+**Identyfikator:** `ITSC_HOLYRAIN`.
+
+### Święty Kat {#itmw_2h_blessed_03}
+
+**Niemiecki:** Heiliger Vollstrecker.
+
+**Identyfikator:** `ITMW_2H_BLESSED_03`.
+
+### Święty Kat (naostrzony) {#itmw_2h_blessed_03_geschaerft}
+
+**Niemiecki:** Heiliger Vollstrecker (geschärft).
+
+**Identyfikator:** `ITMW_2H_BLESSED_03_GESCHAERFT`.
+
+### Święty młot {#holy_hammer_mis}
+
+**Niemiecki:** Heiliger Hammer.
+
+**Identyfikator:** `HOLY_HAMMER_MIS`.
+
+### Święty płomień {#itru_pallight}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_PALLIGHT`.
+
+### Święty płomień {#itsc_pallight}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_PALLIGHT`.
+
+### Święty pocisk {#itru_masterofdisaster}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_MASTEROFDISASTER`.
+
 
 ## T {#litera-t}
 
-### Tajemnice czarodziejstwa, tom V – Obdarzeni magią nieumarli {#itwr_magicsecretsband5}
+### Tajemnice czarodziejstwa V {#itwr_magicsecretsband5}
 
 **Niemiecki:** Geheimnise der Zauberei Band V – magisch begabte Untote.
 
 **Identyfikator:** `ITWR_MAGICSECRETSBAND5`.
 
-### Tajemnice czarodziejstwa, tom VI – Iluzja i kamuflaż {#itwr_magicsecretsband6}
+### Tajemnice czarodziejstwa VI {#itwr_magicsecretsband6}
 
 **Niemiecki:** Geheimnisse der Zauberei Band VI – Täuschung und Tarnung.
 
 **Identyfikator:** `ITWR_MAGICSECRETSBAND6`.
 
-### Tajemnice gatunków, tom VII – Magiczne stworzenia {#itwr_magicmonsterband7}
+### Tajemnice gatunków VII {#itwr_magicmonsterband7}
 
 **Niemiecki:** Geheimnisse der Arten Band VII – magische Geschöpfe.
 
 **Identyfikator:** `ITWR_MAGICMONSTERBAND7`.
 
-### Tajemnice łowiectwa, tom V – Trucizny {#itwr_geheimnissederjagd5}
+### Tajemnice łowiectwa, tom V - Trucizny {#itwr_geheimnissederjagd5}
 
 **Niemiecki:** Geheimnisse der Jagd Band V – Gifte.
 
@@ -9598,6 +10516,18 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAR_SHIELD_01`.
 
+### Tchnienie śmierci {#itru_breathofdeath}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_BREATHOFDEATH`, `ITRU_ARGEZVISION`.
+
+### Tchnienie śmierci {#itsc_breathofdeath}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_BREATHOFDEATH`.
+
 ### Telekineza {#itsc_telekinese}
 
 **Niemiecki:** Telekinese.
@@ -9610,7 +10540,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITSC_TELEPORT_EISGEBIET`.
 
-### Teleport do obozu łowców {#itru_teleportwaldis}
+### Teleport do obozu Gońców Leśnych {#itru_teleportwaldis}
 
 **Niemiecki:** Teleport zum Waldläuferlager.
 
@@ -9628,11 +10558,17 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITRU_TELEPORTUW`.
 
-### Teleport na cmentarzysko orków {#itsc_teleportorkfriedhof}
+### Teleport na Cmentarzysko Orków {#itsc_teleportorkfriedhof}
 
 **Niemiecki:** Teleport zum Orkfriedhof.
 
 **Identyfikator:** `ITSC_TELEPORTORKFRIEDHOF`.
+
+### Teleportacja {#itru_palteleportsecret}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_PALTELEPORTSECRET`.
 
 ### Teleportacja {#itru_brokenrune}
 
@@ -9640,29 +10576,197 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITRU_BROKENRUNE`, `ITRU_TELEPORTWALDIPLATTFORM`, `ITSC_TELEPORTBERGWELT`, `ITSC_ARGEZTOSATURAS`, `ITSC_TELEPORTGENN`, `ITSC_TELEPORTTORGAN`, `ITSC_TELEPORTBELIAROUT`, `ITSC_TELEPORTOUTOFOT`, `ITSC_TELEPORTEISSH`, `ITSC_TELEPORTVORAL`.
 
+### Teleportacja do farmy w Relendel {#itru_teleportrelbauernhof}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_TELEPORTRELBAUERNHOF`.
+
+### Teleportacja do Górskiej Twierdzy {#itru_teleportbergfestung}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_TELEPORTBERGFESTUNG`.
+
+### Teleportacja do kaplicy {#itru_teleport_pat_01}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_TELEPORT_PAT_01`.
+
+### Teleportacja do Khorinis {#itru_teleportpatback}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_TELEPORTPATBACK`.
+
+### Teleportacja do klasztoru {#itru_teleportmonastery}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_TELEPORTMONASTERY`.
+
+### Teleportacja do klasztoru w Patherionie {#itru_teleport_pat_02}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_TELEPORT_PAT_02`.
+
+### Teleportacja do majątku ziemskiego {#itru_teleportfarm}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_TELEPORTFARM`.
+
+### Teleportacja do miasta portowego {#itru_teleportseaport}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_TELEPORTSEAPORT`.
+
+### Teleportacja do Nowego Obozu {#itru_teleportnewcamp}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_TELEPORTNEWCAMP`.
+
+### Teleportacja do obozu bandytów {#itru_teleportbanditenlager}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_TELEPORTBANDITENLAGER`.
+
+### Teleportacja do Obozu na Bagnie {#itru_teleportpsicamp}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_TELEPORTPSICAMP`.
+
+### Teleportacja do obozu rabusiów {#itru_teleportrelraeuber}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_TELEPORTRELRAEUBER`.
+
+### Teleportacja do Patherionu {#itru_teleport_pat}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_TELEPORT_PAT`.
+
+### Teleportacja do przełęczy Górniczej Doliny {#itru_teleportpassow}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_TELEPORTPASSOW`.
+
+### Teleportacja do przełęczy Khorinis {#itru_teleportpassnw}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_TELEPORTPASSNW`.
+
+### Teleportacja do przełęczy w Relendel {#itru_teleportrelpass}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_TELEPORTRELPASS`.
+
+### Teleportacja do ruin klasztoru {#itru_teleportklosterruine}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_TELEPORTKLOSTERRUINE`.
+
+### Teleportacja do Słonecznego Kręgu {#itru_teleportsonnenkreis}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_TELEPORTSONNENKREIS`.
+
+### Teleportacja do Starego Obozu {#itru_teleportoldcamp}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_TELEPORTOLDCAMP`.
+
+### Teleportacja do starej wieży Xardasa {#itru_teleportowdemontower}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_TELEPORTOWDEMONTOWER`.
+
+### Teleportacja do tawerny {#itru_teleporttaverne}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_TELEPORTTAVERNE`.
+
+### Teleportacja do Twierdzy Beliara {#itru_teleportbeliarfestung}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_TELEPORTBELIARFESTUNG`.
+
+### Teleportacja do wieży demonów {#itru_teleportdemontower}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_TELEPORTDEMONTOWER`.
+
+### Teleportacja do wioski w Gelato {#itru_teleportgelato}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_TELEPORTGELATO`.
+
+### Teleportacja do Xardasa {#itru_teleportxardas}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_TELEPORTXARDAS`.
+
+### Teleportacja do zamku {#itru_teleportoc}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_TELEPORTOC`.
+
 ### Teleportacja do zamku {#itru_teleportgdg}
 
 **Niemiecki:** Teleport zur Burg.
 
 **Identyfikator:** `ITRU_TELEPORTGDG`.
 
-### Ten grog uwarzyłem sam {#mod_realgrog}
+### Teleportacja na bagno {#itru_teleportrelmoor}
 
-**Niemiecki:** Diesen Grog habe ich selbst gebraut.
+**Niemiecki:** Rune.
 
-**Identyfikator:** `MOD_REALGROG`.
+**Identyfikator:** `ITRU_TELEPORTRELMOOR`.
 
-### Ten pierścień otwiera portal {#itmi_portalring_addon}
+### Teleportacja na królewski dwór {#itru_teleportrelhofstaat}
 
-**Niemiecki:** Dieser Ring öffnet das Portal.
+**Niemiecki:** Rune.
 
-**Identyfikator:** `ITMI_PORTALRING_ADDON`.
+**Identyfikator:** `ITRU_TELEPORTRELHOFSTAAT`.
 
-### Ten pierścień przenosi mnie do rady {#mod_xardasbeamring}
+### Teleportacja na rynek w Khoracie {#itru_teleportkhorata}
 
-**Niemiecki:** Dieser Ring bringt mich zum Rat.
+**Niemiecki:** Rune.
 
-**Identyfikator:** `MOD_XARDASBEAMRING`.
+**Identyfikator:** `ITRU_TELEPORTKHORATA`.
+
+### Teleportacja nad wielkie jezioro {#itru_teleportrelsee}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_TELEPORTRELSEE`.
+
+### Teleportacja sekciarzy {#itwr_sektisteleport3}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITWR_SEKTISTELEPORT3`.
 
 ### Tłuszcz trolla {#itmi_trollfett}
 
@@ -9681,6 +10785,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Beil.
 
 **Identyfikator:** `ITMW_1H_VLK_AXE`.
+
+### Topór (naostrzony) {#itmw_1h_vlk_axe_geschaerft}
+
+**Niemiecki:** Beil (geschärft).
+
+**Identyfikator:** `ITMW_1H_VLK_AXE_GESCHAERFT`.
 
 ### Topór berserkera {#itmw_berserkeraxt}
 
@@ -9766,12 +10876,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMW_SCHIFFSAXT_GESCHAERFT`.
 
-### Topór (naostrzony) {#itmw_1h_vlk_axe_geschaerft}
-
-**Niemiecki:** Beil (geschärft).
-
-**Identyfikator:** `ITMW_1H_VLK_AXE_GESCHAERFT`.
-
 ### Topór obosieczny {#itmw_doppelaxt}
 
 **Niemiecki:** Doppelaxt.
@@ -9844,6 +10948,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITFO_ADDON_ZUCKER`.
 
+### Torebka pieprzu {#itfo_addon_pfeffer_01}
+
+**Niemiecki:** Roter Tränen- Pfeffer.
+
+**Identyfikator:** `ITFO_ADDON_PFEFFER_01`.
+
 ### Trąba {#itmi_iedrumscheit}
 
 **Niemiecki:** Drumscheit.
@@ -9874,31 +10984,49 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITPO_PFLANZENGIFT`.
 
+### Trujące pole {#itru_giftteppich}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_GIFTTEPPICH`.
+
 ### Trujące wnętrzności pradawnego giganta {#itat_gigantheart}
 
 **Niemiecki:** Giftige Eingeweide des Gigants der Vorzeit.
 
 **Identyfikator:** `ITAT_GIGANTHEART`.
 
-### Trunek {#itfo_trunken}
+### Trzęsienie ziemi {#itsc_earthquake}
 
-**Niemiecki:** Trunken.
+**Niemiecki:** Spruchrolle.
 
-**Identyfikator:** `ITFO_TRUNKEN`.
+**Identyfikator:** `ITSC_EARTHQUAKE`.
 
-### Trzon strzały {#pfeilstab}
+### Tworzenie szkieletu {#itru_sumskel}
 
-**Niemiecki:** Pfeilschaft.
+**Niemiecki:** Rune.
 
-**Identyfikator:** `PFEILSTAB`.
+**Identyfikator:** `ITRU_SUMSKEL`.
 
-### Tynktura odwrotnej przemiany {#itmi_rueckverwandlungstinktur}
+### Tworzenie szkieletu {#itsc_sumskel}
 
-**Niemiecki:** Rückverwandlungstinktur.
+**Niemiecki:** Spruchrolle.
 
-**Identyfikator:** `ITMI_RUECKVERWANDLUNGSTINKTUR`.
+**Identyfikator:** `ITSC_SUMSKEL`.
 
-### TypowyList {#standardbrief}
+### Tworzenie szkieletu-goblina {#itru_sumgobskel}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_SUMGOBSKEL`.
+
+### Tworzenie szkieletu-goblina {#itsc_sumgobskel}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_SUMGOBSKEL`.
+
+### Typowy list {#standardbrief}
 
 **Niemiecki:** StandardBrief.
 
@@ -9922,7 +11050,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMI_HONIGTABAK`.
 
-### Tytoń ziela {#itmi_sumpftabak}
+### Tytoń ziołowy {#itmi_sumpftabak}
 
 **Niemiecki:** Krauttabak.
 
@@ -9937,13 +11065,13 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAR_PIR_H_ADDON`.
 
-### Ubranie montera {#itar_monteur}
+### Ubranie Monteur {#itar_monteur}
 
 **Niemiecki:** Kleidung vom Monteur.
 
 **Identyfikator:** `ITAR_MONTEUR`.
 
-### Ubranie Wendla {#itar_wendel}
+### Ubranie Wendela {#itar_wendel}
 
 **Niemiecki:** Wendels Kleidung.
 
@@ -9955,41 +11083,53 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITWR_MINENANTEIL_MIS`.
 
-### Uleczenie z opętania {#itpo_healbesessenheit}
-
-**Niemiecki:** Heilung von Besessenheit.
-
-**Identyfikator:** `ITPO_HEALBESESSENHEIT`.
-
 ### Uleczenie z opętania {#itpo_healobsession_mis}
 
 **Niemiecki:** Heilung der Besessenheit.
 
 **Identyfikator:** `ITPO_HEALOBSESSION_MIS`.
 
-### Ulepszona czarna szata nowicjusza {#itar_snov_s}
+### Uleczenie z opętania {#itpo_healbesessenheit}
 
-**Niemiecki:** Verbesserte schwarze Novizenrobe.
+**Niemiecki:** Heilung von Besessenheit.
 
-**Identyfikator:** `ITAR_SNOV_S`.
+**Identyfikator:** `ITPO_HEALBESESSENHEIT`.
 
-### Ulepszona czarna zbroja wojownika {#itar_skr_s}
+### Ulepszenie lekkiej zbroi łowcy smoków {#itwr_bauplan_djg_m}
 
-**Niemiecki:** Verbesserte schwarze Kriegerrüstung.
+**Niemiecki:** Bauplan: Leichte Drachenjägerrüstung verbessern.
 
-**Identyfikator:** `ITAR_SKR_S`.
+**Identyfikator:** `ITWR_BAUPLAN_DJG_M`.
 
-### Ulepszona szata czarnoksiężnika {#itar_kds_s}
+### Ulepszenie średniej zbroi łowcy smoków {#itwr_bauplan_djg_h}
+
+**Niemiecki:** Bauplan: Mittlere Drachenjägerrüstung verbessern.
+
+**Identyfikator:** `ITWR_BAUPLAN_DJG_H`.
+
+### Ulepszona szata maga Mroku {#itar_kds_s}
 
 **Niemiecki:** Verbesserte Schwarzmagierrobe.
 
 **Identyfikator:** `ITAR_KDS_S`.
+
+### Ulepszona szata maga Ognia {#itar_kdf_l_feuer}
+
+**Niemiecki:** Verbesserte Feuerrobe.
+
+**Identyfikator:** `ITAR_KDF_L_FEUER`.
 
 ### Ulepszona Szata Maga Wody {#itar_kdw_l_s}
 
 **Niemiecki:** Verbesserte Wassermagierrobe.
 
 **Identyfikator:** `ITAR_KDW_L_S`.
+
+### Ulepszona szata nowicjusza Mroku {#itar_snov_s}
+
+**Niemiecki:** Verbesserte schwarze Novizenrobe.
+
+**Identyfikator:** `ITAR_SNOV_S`.
 
 ### Ulepszona szata nowicjusza Ognia {#itar_nov_m}
 
@@ -10003,19 +11143,13 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAR_WNOV_S`.
 
-### Ulepszona szata ognia {#itar_kdf_l_feuer}
-
-**Niemiecki:** Verbesserte Feuerrobe.
-
-**Identyfikator:** `ITAR_KDF_L_FEUER`.
-
 ### Ulepszona szata przywoływacza demonów {#itar_dmb_s}
 
 **Niemiecki:** Verbesserte Dämonenbeschwörerrobe.
 
 **Identyfikator:** `ITAR_DMB_S`.
 
-### Ulepszona szata sędziego {#itar_kdw_m}
+### Ulepszona szata sędziego Wody {#itar_kdw_m}
 
 **Niemiecki:** Verbesserte Richterrobe.
 
@@ -10026,6 +11160,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Verbesserte Milizrüstung.
 
 **Identyfikator:** `ITAR_MIL_S2`.
+
+### Ulepszona zbroja wojownika Mroku {#itar_skr_s}
+
+**Niemiecki:** Verbesserte schwarze Kriegerrüstung.
+
+**Identyfikator:** `ITAR_SKR_S`.
 
 ### Ulepszona zbroja wojownika Wody {#itar_wkr_s}
 
@@ -10051,7 +11191,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAR_RIT_S`.
 
-### Ulotka Mattea {#matteoflugblaetter}
+### Ulotka Matteo {#matteoflugblaetter}
 
 **Niemiecki:** Matteos Flugblatt.
 
@@ -10062,12 +11202,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Ulu-Mulu.
 
 **Identyfikator:** `ULUMULU`.
-
-### Umilacz {#itmi_freudenspender}
-
-**Niemiecki:** Freudenspender.
-
-**Identyfikator:** `ITMI_FREUDENSPENDER`.
 
 ### Uriziel {#uriziel_2h}
 
@@ -10129,12 +11263,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITWR_ADDON_HINWEIS_02`, `ITWR_ADDON_HINWEIS_01`.
 
-### Węgiel {#itmi_coal}
-
-**Niemiecki:** Kohle.
-
-**Identyfikator:** `ITMI_COAL`.
-
 ### Weksel {#itwr_pfandbrief_mis}
 
 **Niemiecki:** Pfandbrief.
@@ -10147,11 +11275,11 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAR_WOLLMUETZE_MALE`, `ITAR_WOLLMUETZE_FEMALE`.
 
-### Wiadomość {#itwr_truhennotizjg}
+### Węgiel {#itmi_coal}
 
-**Niemiecki:** Nachricht.
+**Niemiecki:** Kohle.
 
-**Identyfikator:** `ITWR_TRUHENNOTIZJG`, `ITWR_BANDITLETTER_MIS`.
+**Identyfikator:** `ITMI_COAL`.
 
 ### Wiadomość {#itwr_vatrasmessage_open}
 
@@ -10165,13 +11293,19 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITWR_KDWLETTER`, `ITWR_GILBERTLETTER`.
 
-### wiadomość do Dextera {#itwr_alibotschaft}
+### Wiadomość {#itwr_truhennotizjg}
+
+**Niemiecki:** Nachricht.
+
+**Identyfikator:** `ITWR_TRUHENNOTIZJG`, `ITWR_BANDITLETTER_MIS`.
+
+### Wiadomość do Dextera {#itwr_alibotschaft}
 
 **Niemiecki:** Botschaft an Dexter.
 
 **Identyfikator:** `ITWR_ALIBOTSCHAFT`.
 
-### wiadomość Nandora dla Dragomira {#itwr_nandortodragomir}
+### Wiadomość Nandora dla Dragomira {#itwr_nandortodragomir}
 
 **Niemiecki:** Nachricht von Nandor für Dragomir.
 
@@ -10189,23 +11323,23 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_MATTHEUSBOTSCHAFT`.
 
-### Wiadomość od Silvestra {#itwr_silvestro_mis}
+### Wiadomość od Silvestro {#itwr_silvestro_mis}
 
 **Niemiecki:** Silvestro's Notiz .
 
 **Identyfikator:** `ITWR_SILVESTRO_MIS`.
-
-### Wiadomość od Xardasa {#mod_xardasbriefankarras}
-
-**Niemiecki:** Xardas' Botschaft.
-
-**Identyfikator:** `MOD_XARDASBRIEFANKARRAS`.
 
 ### Wiadomość od Xardasa {#itwr_xardasletterforheroot}
 
 **Niemiecki:** Botschaft von Xardas.
 
 **Identyfikator:** `ITWR_XARDASLETTERFORHEROOT`.
+
+### Wiadomość od Xardasa {#mod_xardasbriefankarras}
+
+**Niemiecki:** Xardas' Botschaft.
+
+**Identyfikator:** `MOD_XARDASBRIEFANKARRAS`.
 
 ### Wiadomość od Xardasa (otwarta) {#mod_xardasbriefankarras_geoeffnet}
 
@@ -10285,6 +11419,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAT_BIGORCDOGFUR`.
 
+### Wielka szata uzdrowiciela {#itar_heilrobe_big}
+
+**Niemiecki:** Hohe Heilmagierrobe.
+
+**Identyfikator:** `ITAR_HEILROBE_BIG`.
+
 ### Wielka, stara maczeta {#itmw_addon_hacker_2h_02}
 
 **Niemiecki:** Alte Riesenmachete.
@@ -10296,12 +11436,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Alte Riesenmachete (geschärft).
 
 **Identyfikator:** `ITMW_ADDON_HACKER_2H_02_GESCHAERFT`.
-
-### Wielka szata uzdrowiciela {#itar_heilrobe_big}
-
-**Niemiecki:** Hohe Heilmagierrobe.
-
-**Identyfikator:** `ITAR_HEILROBE_BIG`.
 
 ### Wielki topór {#itmw_bartaxt}
 
@@ -10321,17 +11455,23 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITWR_DOMINIQUESRUF`.
 
+### Większe uleczenie {#itru_palfullheal}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_PALFULLHEAL`.
+
+### Większe uleczenie {#itsc_palfullheal}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_PALFULLHEAL`.
+
 ### Wilcza głowa {#wolfskopf}
 
 **Niemiecki:** Wolfskopf.
 
 **Identyfikator:** `WOLFSKOPF`.
-
-### Wilcze skóry {#itmi_wolfsfelle}
-
-**Niemiecki:** Wolfsfelle.
-
-**Identyfikator:** `ITMI_WOLFSFELLE`.
 
 ### Wilczy kieł {#itmw_shortsword4}
 
@@ -10375,6 +11515,18 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMI_PADDEL`.
 
+### Wir {#itru_whirlwind}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_WHIRLWIND`.
+
+### Wir {#itsc_whirlwind}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_WHIRLWIND`.
+
 ### Woda {#itfo_water}
 
 **Niemiecki:** Wasser.
@@ -10399,6 +11551,18 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMI_WATEROFLIFE`.
 
+### Wodna pięść {#itru_waterfist}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_WATERFIST`.
+
+### Wodna pięść {#itsc_waterfist}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_WATERFIST`.
+
 ### Worek chmielu {#itmi_hopfensack}
 
 **Niemiecki:** Hopfensack.
@@ -10417,17 +11581,17 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMI_MEHLSACK_BRONKO`, `MEHLSACK`.
 
-### Worek z bagiennym zielem {#itmi_sumpfkraeuter}
+### Worek wypchany jedzeniem {#itmi_fresssack}
+
+**Niemiecki:** prall gefüllter Sack mit Essen.
+
+**Identyfikator:** `ITMI_FRESSSACK`.
+
+### Worek z bagiennymi ziołami {#itmi_sumpfkraeuter}
 
 **Niemiecki:** Beutel mit Sumpfkräutern.
 
 **Identyfikator:** `ITMI_SUMPFKRAEUTER`.
-
-### Worek z bagiennym zielem, natarty tłuszczem kretoszczura {#itmi_sumpfkraeuter_molerat}
-
-**Niemiecki:** Beutel mit Sumpfkräuter überzogen mit Moleratfett.
-
-**Identyfikator:** `ITMI_SUMPFKRAEUTER_MOLERAT`.
 
 ### Worek z odłamkami {#itmi_argezbruchstuecke}
 
@@ -10435,7 +11599,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMI_ARGEZBRUCHSTUECKE`.
 
-### Worek z piórami vengerów {#itmi_federbeutel}
+### Worek z piórami wojadów {#itmi_federbeutel}
 
 **Niemiecki:** Beutel mit Vengerfedern.
 
@@ -10446,12 +11610,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Kornsack.
 
 **Identyfikator:** `ITMI_KORNBALLEN`.
-
-### Wpływ {#itsc_beeinflussung}
-
-**Niemiecki:** Beeinflussung.
-
-**Identyfikator:** `ITSC_BEEINFLUSSUNG`.
 
 ### Wydzielina krwiopijcy {#itfo_potion_blutfliege}
 
@@ -10477,11 +11635,11 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITWR_ADDON_FRANCISABRECHNUNG_MIS`.
 
-### Wypchany jedzeniem worek {#itmi_fresssack}
+### Wypchany skórzany mieszek {#itmi_koboldgold}
 
-**Niemiecki:** prall gefüllter Sack mit Essen.
+**Niemiecki:** Ein Lederbeutel.
 
-**Identyfikator:** `ITMI_FRESSSACK`.
+**Identyfikator:** `ITMI_KOBOLDGOLD`.
 
 ### Wytrych {#itke_lockpick}
 
@@ -10495,32 +11653,14 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITFO_BRUEHE`.
 
+### Wzmocniona woda święcona {#itmi_holywater2}
+
+**Niemiecki:** Heiliges Wasser.
+
+**Identyfikator:** `ITMI_HOLYWATER2`.
+
 
 ## Z {#litera-z}
-
-### z dobytku Straschiduosa {#itwr_straschiduosbrief}
-
-**Niemiecki:** aus Straschiduos Inventar.
-
-**Identyfikator:** `ITWR_STRASCHIDUOSBRIEF`.
-
-### z dobytku zabijaki {#itwr_todeslistevoncanthar}
-
-**Niemiecki:** Aus dem Inventar eines Schlägers.
-
-**Identyfikator:** `ITWR_TODESLISTEVONCANTHAR`.
-
-### z ekwipunku Rukhara {#itwr_rukhar_wacholder}
-
-**Niemiecki:** Aus Rukhars Inventar.
-
-**Identyfikator:** `ITWR_RUKHAR_WACHOLDER`.
-
-### z rzeczami osłabiającymi dwór {#itwr_hofstaatliste}
-
-**Niemiecki:** mit Dingen, die den Hofstaat schwächen.
-
-**Identyfikator:** `ITWR_HOFSTAATLISTE`.
 
 ### Zaczarowany chleb {#itmw_brot}
 
@@ -10533,12 +11673,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** verzauberter Kamm.
 
 **Identyfikator:** `ITMI_MAGICKAMM`.
-
-### Żądło {#itat_sting}
-
-**Niemiecki:** Stachel.
-
-**Identyfikator:** `ITAT_STING`, `ITAT_FLEISCHFLYSTING`.
 
 ### Zaklęcie chwytania duchów {#itsc_geisterspell}
 
@@ -10588,9 +11722,9 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITWR_HSAUFZEICHNUNG`.
 
-### Zapomniana dolina budowniczych {#itwr_map_addonworld}
+### Zapomniana dolina Budowniczych {#itwr_map_addonworld}
 
-**Niemiecki:** Das vergessene Tal der Erbauer..
+**Niemiecki:** Das vergessene Tal der Erbauer.
 
 **Identyfikator:** `ITWR_MAP_ADDONWORLD`, `ITWR_MAP_EREMIT`.
 
@@ -10642,6 +11776,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMW_1H_MISC_AXE_GESCHAERFT`.
 
+### Zasłonak żółtozłoty {#gelberscherling}
+
+**Niemiecki:** Gelber Scherling.
+
+**Identyfikator:** `GELBERSCHERLING`.
+
 ### Zatrucie {#itsc_poison}
 
 **Niemiecki:** Vergiftung.
@@ -10653,54 +11793,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** vergifteter Wacholder.
 
 **Identyfikator:** `ITFO_GIFTBOOZE`.
-
-### Zawiera czwartą zagadkę {#itwr_axtalmanach_03}
-
-**Niemiecki:** Enthält das 4. Rätsel.
-
-**Identyfikator:** `ITWR_AXTALMANACH_03`.
-
-### Zawiera drugą zagadkę {#itwr_axtalmanach_01}
-
-**Niemiecki:** Enthält das 2. Rätsel.
-
-**Identyfikator:** `ITWR_AXTALMANACH_01`.
-
-### Zawiera piątą zagadkę {#itwr_axtalmanach_04}
-
-**Niemiecki:** Enthält das 5. Rätsel.
-
-**Identyfikator:** `ITWR_AXTALMANACH_04`.
-
-### Zawiera pierwszą zagadkę {#itwr_axtalmanach_pre}
-
-**Niemiecki:** Enthält das 1. Rätsel.
-
-**Identyfikator:** `ITWR_AXTALMANACH_PRE`.
-
-### Zawiera siódmą zagadkę {#itwr_axtalmanach_06}
-
-**Niemiecki:** Enthält das 7. Rätsel.
-
-**Identyfikator:** `ITWR_AXTALMANACH_06`.
-
-### Zawiera szóstą zagadkę {#itwr_axtalmanach_05}
-
-**Niemiecki:** Enthält das 6. Rätsel.
-
-**Identyfikator:** `ITWR_AXTALMANACH_05`.
-
-### Zawiera trzecią zagadkę {#itwr_axtalmanach_02}
-
-**Niemiecki:** Enthält das 3. Rätsel.
-
-**Identyfikator:** `ITWR_AXTALMANACH_02`.
-
-### Zaznaczono kilka miejsc {#itwr_lageplanorks}
-
-**Niemiecki:** Es sind einige Stellen markiert.
-
-**Identyfikator:** `ITWR_LAGEPLANORKS`.
 
 ### Zbroja 1 {#itar_armor_01}
 
@@ -10750,17 +11842,29 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAR_RAVEN_ADDON`, `ITMI_DEMONARMOR`.
 
+### Zbroja gońca leśnego {#itar_waldlaeufer_01}
+
+**Niemiecki:** Waldläuferrüstung.
+
+**Identyfikator:** `ITAR_WALDLAEUFER_01`.
+
 ### Zbroja Gwardii Innosa {#itar_gardeinnos}
 
 **Niemiecki:** Rüstung der Garde Innos'.
 
 **Identyfikator:** `ITAR_GARDEINNOS`.
 
-### Zbroja jaszczura {#itar_echsi_01}
+### Zbroja jaszczuroludzi {#itar_echsi_01}
 
 **Niemiecki:** Echsenrüstung.
 
 **Identyfikator:** `ITAR_ECHSI_01`, `ITAR_ECHSI_02`.
+
+### Zbroja Kręgu Wody {#itar_ranger_addon}
+
+**Niemiecki:** Rüstung des 'Rings des Wassers'.
+
+**Identyfikator:** `ITAR_RANGER_ADDON`.
 
 ### Zbroja królewskiego arcyksięcia {#itar_erzbaron_blau}
 
@@ -10774,17 +11878,11 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `KHORATAHAENDLER_01`.
 
-### Zbroja leśnego strażnika {#itar_waldlaeufer_01}
+### Zbroja magiczna {#erzruestung}
 
-**Niemiecki:** Waldläuferrüstung.
+**Niemiecki:** Magische Erzrüstung.
 
-**Identyfikator:** `ITAR_WALDLAEUFER_01`.
-
-### Zbroja łotrzyka {#itar_gauner}
-
-**Niemiecki:** Gaunerrüstung.
-
-**Identyfikator:** `ITAR_GAUNER`.
+**Identyfikator:** `ERZRUESTUNG`.
 
 ### Zbroja magnata {#itar_orebaron_addon}
 
@@ -10810,11 +11908,11 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAR_HUM_DHT2S_ARMOR`.
 
-### Zbroja strażnika {#itar_hueter}
+### Zbroja rzezimieszka {#itar_gauner}
 
-**Niemiecki:** Hüterrüstung.
+**Niemiecki:** Gaunerrüstung.
 
-**Identyfikator:** `ITAR_HUETER`.
+**Identyfikator:** `ITAR_GAUNER`.
 
 ### Zbroja Strażnika {#grd_armor_m}
 
@@ -10822,11 +11920,17 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `GRD_ARMOR_M`.
 
-### Zbroja strażnika Kruka {#itar_thorus_addon}
+### Zbroja strażnika świątynnego {#tpl_armor_m}
 
-**Niemiecki:** Rüstung von Raven's Garde.
+**Niemiecki:** Templerrüstung.
 
-**Identyfikator:** `ITAR_THORUS_ADDON`.
+**Identyfikator:** `TPL_ARMOR_M`, `ITAR_ZOMBIE_TEMPLER`.
+
+### Zbroja strażnika Wody {#itar_hueter}
+
+**Niemiecki:** Hüterrüstung.
+
+**Identyfikator:** `ITAR_HUETER`.
 
 ### Zbroja strażników Khoraty {#khoratawache_01}
 
@@ -10840,17 +11944,17 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAR_EISGEBIET_MILIZ`.
 
-### Zbroja Świątynna {#tpl_armor_m}
+### Zbroja wojownika Mroku {#itar_thorus_addon}
 
-**Niemiecki:** Templerrüstung.
+**Niemiecki:** Rüstung von Raven's Garde.
 
-**Identyfikator:** `TPL_ARMOR_M`, `ITAR_ZOMBIE_TEMPLER`.
+**Identyfikator:** `ITAR_THORUS_ADDON`.
 
-### Zbroja Wodnego Kręgu {#itar_ranger_addon}
+### Zbroja wojownika Mroku {#itar_smk_l}
 
-**Niemiecki:** Rüstung des 'Rings des Wassers'.
+**Niemiecki:** Schwarze Kriegerrüstung.
 
-**Identyfikator:** `ITAR_RANGER_ADDON`.
+**Identyfikator:** `ITAR_SMK_L`.
 
 ### Zbroja wojownika Wody {#itar_wkr_h}
 
@@ -10870,11 +11974,11 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAR_SUMPFKRAUT`.
 
-### Zbroja z owczej skóry {#itar_schaf}
+### Zbroja z bagiennego ziela - plan {#itmi_bauanleitung}
 
-**Niemiecki:** Schaffellrüstung.
+**Niemiecki:** Bauanleitung für Sumpfkrautrüstung.
 
-**Identyfikator:** `ITAR_SCHAF`.
+**Identyfikator:** `ITMI_BAUANLEITUNG`.
 
 ### Zbroja z pancerzy pełzaczy {#itar_djg_crawler}
 
@@ -10882,17 +11986,35 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITAR_DJG_CRAWLER`.
 
-### Zbroja z utwardzonej skóry błotnego węża {#itar_swampshark}
-
-**Niemiecki:** Rüstung aus gehärteter Sumpfhaihaut.
-
-**Identyfikator:** `ITAR_SWAMPSHARK`.
-
 ### Zbroja z utwardzonej skóry topielca {#itar_lurker}
 
 **Niemiecki:** Rüstung aus gehärteter Lurkerhaut.
 
 **Identyfikator:** `ITAR_LURKER`.
+
+### Zbroja z utwardzonej skóry węża błotnego {#itar_swampshark}
+
+**Niemiecki:** Rüstung aus gehärteter Sumpfhaihaut.
+
+**Identyfikator:** `ITAR_SWAMPSHARK`.
+
+### Zbroja ze skóry cieniostwora {#itar_schattenlaeufer}
+
+**Niemiecki:** Schattenläuferfellrüstung.
+
+**Identyfikator:** `ITAR_SCHATTENLAEUFER`.
+
+### Zbroja ze skóry owcy {#itar_schaf}
+
+**Niemiecki:** Schaffellrüstung.
+
+**Identyfikator:** `ITAR_SCHAF`.
+
+### Zbroja ze skóry zębacza {#snapperlederruestung}
+
+**Niemiecki:** Rüstung aus Snapperleder.
+
+**Identyfikator:** `SNAPPERLEDERRUESTUNG`.
 
 ### Zdobiona szata Guru {#gur_armor_h}
 
@@ -10900,41 +12022,11 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `GUR_ARMOR_H`.
 
-### Zębate ziele {#itpl_speed_herb_01}
-
-**Niemiecki:** Snapperkraut.
-
-**Identyfikator:** `ITPL_SPEED_HERB_01`.
-
 ### Zebrane doświadczenie {#itwr_addon_xpbook}
 
 **Niemiecki:** Gesammelte Erfahrungen.
 
 **Identyfikator:** `ITWR_ADDON_XPBOOK`.
-
-### Zęby arcydemona {#itat_erzdemontooth}
-
-**Niemiecki:** Zähne eines Erzdämons.
-
-**Identyfikator:** `ITAT_ERZDEMONTOOTH`.
-
-### Zęby wilka, który zagryzł własną matkę {#itat_teeth_wolf}
-
-**Niemiecki:** Zähne eines Wolfes, der seine eigene Mutter gerissen hat.
-
-**Identyfikator:** `ITAT_TEETH_WOLF`.
-
-### Żelazne ostrze {#itmw_1h_eminem_eisenklinge_02}
-
-**Niemiecki:** Eisenklinge.
-
-**Identyfikator:** `ITMW_1H_EMINEM_EISENKLINGE_02`, `ITMW_1H_EMINEM_EISENKLINGE_01`.
-
-### Żelazne ostrze (naostrzone) {#itmw_1h_eminem_eisenklinge_02_geschaerft}
-
-**Niemiecki:** Eisenklinge (geschärft).
-
-**Identyfikator:** `ITMW_1H_EMINEM_EISENKLINGE_02_GESCHAERFT`, `ITMW_1H_EMINEM_EISENKLINGE_01_GESCHAERFT`.
 
 ### Zemsta Beliara {#itmw_beliarsrache}
 
@@ -10966,17 +12058,17 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMI_TRAUMRUF`.
 
+### Zębate ziele {#itpl_speed_herb_01}
+
+**Niemiecki:** Snapperkraut.
+
+**Identyfikator:** `ITPL_SPEED_HERB_01`.
+
 ### Zgniłe jabłko {#itfo_apple_matteo_schlecht}
 
 **Niemiecki:** fauler Apfel.
 
 **Identyfikator:** `ITFO_APPLE_MATTEO_SCHLECHT`.
-
-### Ziarna czerwonego pieprzu {#itfo_addon_pfeffer_01}
-
-**Niemiecki:** Roter Tränen- Pfeffer.
-
-**Identyfikator:** `ITFO_ADDON_PFEFFER_01`.
 
 ### Ziele lecznicze {#itpl_health_herb_02}
 
@@ -11008,17 +12100,17 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMI_ADDON_STONE_04`.
 
-### Zielony nowicjusz {#itmi_addon_joint_01}
-
-**Niemiecki:** Grüner Novize.
-
-**Identyfikator:** `ITMI_ADDON_JOINT_01`.
-
 ### Zielony nowicjusz {#itwr_addon_joint_01}
 
 **Niemiecki:** Der grüne Novize.
 
 **Identyfikator:** `ITWR_ADDON_JOINT_01`.
+
+### Zielony nowicjusz {#itmi_addon_joint_01}
+
+**Niemiecki:** Grüner Novize.
+
+**Identyfikator:** `ITMI_ADDON_JOINT_01`.
 
 ### Zlecenie sędziego {#itwr_richterkomprobrief_mis}
 
@@ -11086,12 +12178,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMI_GOLDDRACHE`.
 
-### Złoty świecznik {#itmi_goldcandleholder}
-
-**Niemiecki:** Goldener Kerzenständer.
-
-**Identyfikator:** `ITMI_GOLDCANDLEHOLDER`.
-
 ### Złoty sztylet {#itmw_francisdagger_mis}
 
 **Niemiecki:** Guter Dolch.
@@ -11104,13 +12190,37 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMW_FRANCISDAGGER_MIS_GESCHAERFT`.
 
+### Złoty świecznik {#itmi_goldcandleholder}
+
+**Niemiecki:** Goldener Kerzenständer.
+
+**Identyfikator:** `ITMI_GOLDCANDLEHOLDER`.
+
 ### Złoty talerz {#itmi_goldplate}
 
 **Niemiecki:** Goldener Teller.
 
 **Identyfikator:** `ITMI_GOLDPLATE`, `ITMI_GOLDPLATE_MIS`.
 
-### Zmodyfikowany piorun {#itsc_modifiedzap}
+### Złudzenie {#itru_beliarcity}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_BELIARCITY`.
+
+### Zmniejszenie potwora {#itru_shrink}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_SHRINK`.
+
+### Zmniejszenie potwora {#itsc_shrink}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_SHRINK`.
+
+### Zmodyfikowana błyskawica {#itsc_modifiedzap}
 
 **Niemiecki:** Modifizierter Blitz.
 
@@ -11121,6 +12231,36 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Zeichen der Bruderschaft.
 
 **Identyfikator:** `ITMI_ZEICHENDERBRUDERSCHAFT`.
+
+### Zniszczenie ożywieńca {#itru_harmundead}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_HARMUNDEAD`.
+
+### Zniszczenie ożywieńca {#itsc_harmundead}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_HARMUNDEAD`.
+
+### Zniszczenie zła {#itru_paldestroyevil}
+
+**Niemiecki:** Rune.
+
+**Identyfikator:** `ITRU_PALDESTROYEVIL`.
+
+### Zniszczenie zła {#itsc_paldestroyevil}
+
+**Niemiecki:** Spruchrolle.
+
+**Identyfikator:** `ITSC_PALDESTROYEVIL`.
+
+### Zniszczona księga o święceniu miecza {#itwr_innosklinge}
+
+**Niemiecki:** Zerfleddertes Buch über die Schwertweihe.
+
+**Identyfikator:** `ITWR_INNOSKLINGE`.
 
 ### Zniszczona szata ognia {#itar_untotermagier}
 
@@ -11140,30 +12280,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITRI_SKINNERSRING`.
 
-### Żołądek owcy {#itmi_schafsmagen}
-
-**Niemiecki:** Schafsmagen.
-
-**Identyfikator:** `ITMI_SCHAFSMAGEN`.
-
-### Żółta kamienna tablica {#itmi_addon_stone_05}
-
-**Niemiecki:** Gelbe Steintafel.
-
-**Identyfikator:** `ITMI_ADDON_STONE_05`.
-
-### Żółte dudy {#itmi_iedudelgelb}
-
-**Niemiecki:** Gelber Dudelsack.
-
-**Identyfikator:** `ITMI_IEDUDELGELB`.
-
-### Żółty Scherling {#gelberscherling}
-
-**Niemiecki:** Gelber Scherling.
-
-**Identyfikator:** `GELBERSCHERLING`.
-
 ### Zupa grzybowa {#itfo_pilzsuppe}
 
 **Niemiecki:** Pilzsuppe.
@@ -11182,30 +12298,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITFO_FANGHEUSCHRECKENSUPPE`.
 
-### Żuwaczka Dalmy {#itat_dalmazange}
-
-**Niemiecki:** Zange der Dalma.
-
-**Identyfikator:** `ITAT_DALMAZANGE`.
-
-### Żuwaczki pająka {#itat_spidermandibles}
-
-**Niemiecki:** Spinnenzangen.
-
-**Identyfikator:** `ITAT_SPIDERMANDIBLES`.
-
-### Żuwaczki pełzacza {#itat_crawlermandibles}
-
-**Niemiecki:** Minecrawlerzangen.
-
-**Identyfikator:** `ITAT_CRAWLERMANDIBLES`.
-
-### Żuwaczki polnej bestii {#itat_bugmandibles}
-
-**Niemiecki:** Feldräuberzangen.
-
-**Identyfikator:** `ITAT_BUGMANDIBLES`.
-
 ### Zwietrzała kamienna tablica {#itwr_verwittertesteintafel}
 
 **Niemiecki:** Verwitterte Steintafel.
@@ -11217,12 +12309,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Ein Bündel Papiere.
 
 **Identyfikator:** `ITWR_BABOSDOCS_MIS`.
-
-### Zwój {#itwr_sektisteleport3}
-
-**Niemiecki:** Spruchrolle.
-
-**Identyfikator:** `ITWR_SEKTISTELEPORT3`.
 
 ### Zwój czarnego maga {#itwr_lastdoortoundeaddrgdi_mis}
 
@@ -11259,3 +12345,63 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Normaler Bolzen.
 
 **Identyfikator:** `PC_BOLT_NORMAL`.
+
+### Żądło {#itat_sting}
+
+**Niemiecki:** Stachel.
+
+**Identyfikator:** `ITAT_STING`, `ITAT_FLEISCHFLYSTING`.
+
+### Żelazne ostrze {#itmw_1h_eminem_eisenklinge_02}
+
+**Niemiecki:** Eisenklinge.
+
+**Identyfikator:** `ITMW_1H_EMINEM_EISENKLINGE_02`, `ITMW_1H_EMINEM_EISENKLINGE_01`.
+
+### Żelazne ostrze (naostrzone) {#itmw_1h_eminem_eisenklinge_02_geschaerft}
+
+**Niemiecki:** Eisenklinge (geschärft).
+
+**Identyfikator:** `ITMW_1H_EMINEM_EISENKLINGE_02_GESCHAERFT`, `ITMW_1H_EMINEM_EISENKLINGE_01_GESCHAERFT`.
+
+### Żołądek owcy {#itmi_schafsmagen}
+
+**Niemiecki:** Schafsmagen.
+
+**Identyfikator:** `ITMI_SCHAFSMAGEN`.
+
+### Żółta kamienna tablica {#itmi_addon_stone_05}
+
+**Niemiecki:** Gelbe Steintafel.
+
+**Identyfikator:** `ITMI_ADDON_STONE_05`.
+
+### Żółte dudy {#itmi_iedudelgelb}
+
+**Niemiecki:** Gelber Dudelsack.
+
+**Identyfikator:** `ITMI_IEDUDELGELB`.
+
+### Żuwaczka Dalmy {#itat_dalmazange}
+
+**Niemiecki:** Zange der Dalma.
+
+**Identyfikator:** `ITAT_DALMAZANGE`.
+
+### Żuwaczki pająka {#itat_spidermandibles}
+
+**Niemiecki:** Spinnenzangen.
+
+**Identyfikator:** `ITAT_SPIDERMANDIBLES`.
+
+### Żuwaczki pełzacza {#itat_crawlermandibles}
+
+**Niemiecki:** Minecrawlerzangen.
+
+**Identyfikator:** `ITAT_CRAWLERMANDIBLES`.
+
+### Żuwaczki polnej bestii {#itat_bugmandibles}
+
+**Niemiecki:** Feldräuberzangen.
+
+**Identyfikator:** `ITAT_BUGMANDIBLES`.

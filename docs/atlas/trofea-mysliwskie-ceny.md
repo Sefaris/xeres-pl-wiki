@@ -21,7 +21,7 @@ Wartości zapisane przez autora niemieckiego dodatku. Pusta komórka źródła j
 | Skóra cieniostwora — nieuszkodzona | 330 | 5 | — |
 | Skóra czarnego trolla | 350 | 158 | — |
 | Skóra srebrnego trolla | 1000 | 450 | — |
-| Biała tygrysia skóra | 1000 | 450 | — |
+| Skóra białego tygrysa | 1000 | 450 | — |
 | Eliksir płomieni | 200 | 60 | — |
 | Język ognistego jaszczura | 300 | 135 | — |
 | Skrzydła | 20 | 9 | — |
@@ -30,8 +30,8 @@ Wartości zapisane przez autora niemieckiego dodatku. Pusta komórka źródła j
 | Wielka skóra orkowego psa — nadpalona | 8 | 1 | — |
 | Skóra młodego topielca | 25 | 4 | 11 |
 | Skóra topielca | 25 | 11 | 4 |
-| Skóra błotnego węża | 200 | 90 | — |
-| Skóra nieumarłego błotnego węża | 200 | 90 | — |
+| Skóra węża błotnego | 200 | 90 | — |
+| Skóra nieumarłego węża błotnego | 200 | 90 | — |
 | Serce demona | 300 | 45 | — |
 | Serce lodowego smoka | — | — | — |
 | Serce lodowego golema | 300 | 45 | — |
@@ -60,10 +60,10 @@ Wartości zapisane przez autora niemieckiego dodatku. Pusta komórka źródła j
 | Żuwaczki pełzacza | 15 | 7 | — |
 | Skóra pumy | 100 | 15 | — |
 | Skóra topielca | 25 | 4 | — |
-| Owcza skóra | 10 | 2 | — |
-| Owcza skóra — nieuszkodzona | 13 | 3 | — |
-| Czarna wilcza skóra | 15 | 2 | — |
-| Czarna wilcza skóra — nadpalona | 5 | 1 | — |
+| Skóra owcy | 10 | 2 | — |
+| Skóra owcy — nieuszkodzona | 13 | 3 | — |
+| Skóra czarnego wilka | 15 | 2 | — |
+| Skóra czarnego wilka — nadpalona | 5 | 1 | — |
 | Żuwaczki pająka | 15 | 7 | — |
 | Żądło | 25 | 11 | — |
 | Skóra kamiennej pumy | 100 | 45 | — |
@@ -81,12 +81,12 @@ Wartości zapisane przez autora niemieckiego dodatku. Pusta komórka źródła j
 | Skóra wilka — nieuszkodzona | 13 | 2 | — |
 | Skóra wilka — nadpalona | 3 | 1 | — |
 | Kły | 15 | 7 | — |
-| Kły lindwurmu | 3000 | 1350 | — |
-| Kły błotnego węża | 300 | 135 | — |
-| Kły nieumarłego błotnego węża | 300 | 135 | — |
+| Kły żmija | 3000 | 1350 | — |
+| Kły węża błotnego | 300 | 135 | — |
+| Kły nieumarłego węża błotnego | 300 | 135 | — |
 | Żuwaczka Dalmy | 300 | 135 | — |
-| Kozia skóra | 10 | 4 | — |
-| Kozia skóra — nadpalona | 3 | 1 | — |
+| Skóra kozy | 10 | 4 | — |
+| Skóra kozy — nadpalona | 3 | 1 | — |
 
 
 

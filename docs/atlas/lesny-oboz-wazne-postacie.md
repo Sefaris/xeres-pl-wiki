@@ -8,7 +8,7 @@ slug: /atlas/lesny-oboz-wazne-postacie/
 
 **Khorinis:** Bret, Dragomir (kusze), Gaan, Grimbald (trofea), Grom, Nandor, Rangar (dawny strażnik miejski), Ruga (dawny strażnik, nauka kusz) i Wild.
 
-**Górnicza Dolina:** Baldur; Cyrco, naczelny leśnik i druid; Elsbeth w wewnętrznej części obozu; Ferd; Ferros, kowal i nauczyciel siły; Gandal, nauczyciel łuków; Hungar, handlarz żywnością; Klinger, nauczyciel broni jednoręcznej; Sonor; Torgan, nauczyciel trofeów; Woron, handlarz bronią i pasami ochronnymi; Wulfgar, druid, handlarz magicznym wyposażeniem i nauczyciel mocy magicznej; Zelar.
+**Górnicza Dolina:** Baldur; Cyrco, druid i przywódca Gońców Leśnych; Elsbeth w wewnętrznej części obozu; Ferd; Ferros, kowal i nauczyciel siły; Gandal, nauczyciel łuków; Hungar, handlarz żywnością; Klinger, nauczyciel broni jednoręcznej; Sonor; Torgan, nauczyciel trofeów; Woron, handlarz bronią i pasami ochronnymi; Wulfgar, druid, handlarz magicznym wyposażeniem i nauczyciel mocy magicznej; Zelar.
 
 ## Oryginalny dodatek {#oryginalny-dodatek}
 

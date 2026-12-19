@@ -37,7 +37,7 @@ Polecenie sprawdza zachowanie spisu treści, buduje wiki i kontroluje linki, zas
 - `docs/` — polskie opracowanie, główna solucja, poradniki, atlas i słownik.
 - `static/img/` — ilustracje i mapy; `static/materialy/` — oryginalne PDF-y.
 - `sidebars.js` — układ menu; `site-profile.js` — profil moda i domena.
-- `provenance/` — powiązania nazw, źródła i diagnostyka. `tools/extract-sources.py` odtwarza ekstrakcję przy dostępnych katalogach źródłowych obok repozytorium; wymaga Pythona i pypdf. Nie nadpisuje ręcznie opracowanych stron.
+- [Dokumentacja źródeł](provenance/README.md) opisuje powiązania nazw i wyniki weryfikacji. Narzędzie `tools/extract-sources.py` odświeża dane bez nadpisywania stron wiki. Tryb `--scripts-only` wymaga Pythona. Do przetwarzania PDF-ów potrzebna jest też biblioteka `pypdf`.
 
 Zwykłe teksty zapisuj jako `.md`; `.mdx` jest potrzebne przy komponentach. Zachowuj frontmatter, jawne adresy i kotwice. Przy poprawianiu nazw sprawdź parę identyfikatorów w skryptach DE/PL. Nie usuwaj wariantów ani ostrzeżeń opisanych w źródle.
 

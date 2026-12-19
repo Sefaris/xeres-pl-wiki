@@ -4,9 +4,9 @@ description: "Zadania główne, gildie i zadania poboczne rozdziału V Powrotu X
 slug: /solucja/rozdzial-5/
 ---
 
-Opis rozdziału podzielono według głównego wątku, gildii i zadań pobocznych. Wybierz część odpowiadającą swojej postaci.
+Zanim wypłyniesz na Irdorath, wybierz kapitana i zbierz załogę. Po powrocie sprawdź, jakie zadania czekają na ciebie w twojej gildii.
 
 - [Rozdział V — Uriziel i Irdorath](/solucja/rozdzial-5/glowny-watek)
 - [Rozdział V — gildie główne](/solucja/rozdzial-5/gildie-glowne)
 - [Rozdział V — asasyni](/solucja/rozdzial-5/asasyni)
-- [Rozdział V — myśliwi i zadania poboczne](/solucja/rozdzial-5/zadania-poboczne)
+- [Rozdział V — Gońcy Leśni i zadania poboczne](/solucja/rozdzial-5/zadania-poboczne)

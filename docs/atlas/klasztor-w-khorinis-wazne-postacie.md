@@ -16,7 +16,7 @@ slug: /atlas/klasztor-w-khorinis-wazne-postacie/
 | Talamon | Przyjęcie do kapłanów zakonu, ulepszanie szat nowicjuszy i magów |
 | Ulthar | Tworzenie run kręgów I–VI |
 
-Spis obejmuje również Agona, Babo, Darona, Dyriana, Garwiga, Hyglasa, Igaraza (w PDF literówka „Igarez”), Katara, Miltena, Opolosa, Pedra, Serpentesa, Theodora, Ulfa i pięciu bezimiennych nowicjuszy. Oryginalny PDF zawiera identyfikatory przywoływania tych postaci; identyfikatory w dostarczonych skryptach można porównać w słowniku źródłowym repozytorium.
+Spis obejmuje również Agona, Babo, Darona, Dyriana, Garwiga, Hyglasa, Igaraza (w PDF literówka „Igarez”), Katara, Miltena, Opolosa, Pedro, Serpentesa, Theodora, Ulfa i pięciu bezimiennych nowicjuszy. Oryginalny PDF zawiera identyfikatory przywoływania tych postaci; identyfikatory w dostarczonych skryptach można porównać w słowniku źródłowym repozytorium.
 
 ## Oryginalny dodatek {#oryginalny-dodatek}
 

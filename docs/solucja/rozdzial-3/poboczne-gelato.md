@@ -4,17 +4,15 @@ description: "Śledztwo w sprawie Serry i Alvara oraz bezpieczna eskorta do kami
 slug: /solucja/rozdzial-3/poboczne-gelato
 ---
 
-Zadania ze stron 176–178 głównej niemieckiej solucji. Nazwy porównano z polskimi skryptami.
-
 ## Pomoc niewinnym {#pomoc-niewinnym}
 
 <!-- source: main-pdf p.176–177; topic: TOPIC_MOD_EIS_UNSCHULDIG -->
 
 **Warunek:** „Zajrzeć do pustelnika” i dwa dni przerwy.
 
-Serra chce, byś zaniósł paczkę do domu. Idź za obiema kobietami; na miejscu dostaniesz **50 PD i 100 złota**. Serra oskarży Alvara o nękanie i poprosi o jego dziennik jako dowód. Zabierz książkę ze stołu w domu Alvara, przeczytaj — nic podejrzanego — i mimo to oddaj Serrze.
+Serra chce, byś zaniósł paczkę do domu. Idź za obiema kobietami. Na miejscu dostaniesz **50 PD i 100 złota**. Serra oskarży Alvara o nękanie i poprosi o jego dziennik jako dowód. Zabierz dziennik ze stołu w domu Alvara i przeczytaj go. Choć nie znajdziesz w nim nic podejrzanego, oddaj go Serrze.
 
-Mieszkaniec towarzyszący Thysowi powie, że Alvar nie żyje. Serra zachowuje się podejrzanie. Podziel się obawami z Thysem, który każe zbadać ciało. Leży na zboczu **nieco na północny wschód od osady**. Po oględzinach wróć do Thysa (**300 PD**). Z pancerza zginął kryształ; znajdź go przy pomocy **Amuletu szukającego ognika**.
+**Najwcześniej następnego dnia** mieszkaniec wioski powie ci, że Alvar nie żyje. Wróć do Serry. Gdy zrzuci winę na śnieżne duchy, wybierz **„Doskonale wiecie, co się stało”**. Odpowiedź „Rozumiem” kończy zadanie od razu i pomija dalszą część śledztwa. Podziel się obawami z Thysem, który każe zbadać ciało. Leży na zboczu **nieco na północny wschód od osady**. Po oględzinach wróć do Thysa (**300 PD**). Z pancerza zginął kryształ. Znajdź go przy pomocy **Amuletu szukającego ognika**.
 
 <!-- verification: PL Content/Items/MissionItems_Addon.d:875, ItAm_Addon_WispDetector description. -->
 
@@ -34,8 +32,10 @@ Wróć do Thysa i oskarż wiedźmy. Nieznajomy pojawi się ponownie i zabije obi
 
 <!-- source: main-pdf p.177–178; topic: TOPIC_MOD_EIS_GELEIT -->
 
-Po uratowaniu kobiety przed Richardem w „Problemie ze szczurami” znajdziesz ją w hotelu w Gelato. Chce wrócić do Relendel, ale boi się samotnej drogi do kamiennego kręgu. Eskortuj ją; po drodze nie ma szczególnych wydarzeń. Przy kręgu podziękuje i zaprosi do Khoraty, kończąc zadanie.
+Po zadaniu „Problem ze szczurami” odwiedź byłą żonę Richarda w hotelu w Gelato. Chce wrócić do Relendel, ale boi się sama iść do kamiennego kręgu. Odprowadź ją tam. Na miejscu podziękuje ci za pomoc i zaprosi do Khoraty.
 
-Następnie pojawi się trzech wyrzutków proszących o chleb i wodę. Daj im jedzenie za **200 PD** albo wybierz jedną z dwóch pozostałych odpowiedzi i walcz. Kobietę odnajdziesz później w domu po prawej w mieszkalnej dzielnicy Khoraty. Podaruje ci pierścień.
+Przy kręgu zaczepi cię trzech wyrzutków. Daj im **3 bochenki chleba i 3 butelki wina**, żeby uniknąć walki i zdobyć **200 PD**. Obie pozostałe odpowiedzi prowadzą do walki.
+
+Gdy dotrzesz do Khoraty, odwiedź byłą żonę Richarda w domu po prawej stronie dzielnicy mieszkalnej. Dostaniesz **Pierścień zdolności** (+3 do zręczności).
 
 **Nagroda:** 150 PD, 100 złota, pierścień oraz ewentualnie 200 PD za pomoc wyrzutkom lub doświadczenie za walkę.

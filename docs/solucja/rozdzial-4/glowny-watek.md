@@ -1,10 +1,10 @@
 ---
 title: "Rozdział IV — główny wątek"
-description: "Uriziel, Rada Magów, Bitwa z jaszczurami i oczyszczenie Khorinis z wpływu Urnola w Powrocie Xeresa."
+description: "Uriziel, Rada Magów, Bitwa jaszczuroludzi i oczyszczenie Khorinis z wpływu Urnola w Powrocie Xeresa."
 slug: /solucja/rozdzial-4/glowny-watek
 ---
 
-Opracowanie głównej solucji PDF, strony 179–182. Rozdział kończy się po zgłoszeniu Xardasowi zdobycia trzech boskich broni.
+Rozdział kończy się, gdy powiadomisz Xardasa o zdobyciu trzech boskich broni.
 
 ## Uriziel {#uriziel}
 
@@ -12,11 +12,11 @@ Opracowanie głównej solucji PDF, strony 179–182. Rozdział kończy się po z
 
 **Zleca:** Xardas.
 
-Idź do miasta orków. Dźwignia otwierająca kratę znajduje się po jej lewej stronie. Porozmawiaj z nieumarłym szamanem orków, zabij go i zabierz fragmenty Uriziela. Xardas postanowi zwołać [Radę Magów](#rada-magow). Podczas obrad dowiesz się, że do naprawy miecza potrzebne są trzy boskie bronie.
+Idź do Miasta Orków. Dźwignia otwierająca kratę znajduje się po jej lewej stronie. Porozmawiaj z nieumarłym szamanem orków, zabij go i zabierz fragmenty Uriziela. Xardas postanowi zwołać [Radę Magów](#rada-magow). Podczas obrad dowiesz się, że do naprawy miecza potrzebne są trzy boskie bronie.
 
-Po obradach podążaj za Xardasem na rozmowę w cztery oczy. Rozpocznie się zadanie [Demoniczne](#demoniczne). Szpon Beliara masz już z wcześniejszego etapu gry. Jeśli Święty młot został skradziony dla czarnych magów, odbierz go od Xardasa; w przeciwnym razie przynieś go z klasztoru.
+Po obradach podążaj za Xardasem na rozmowę w cztery oczy. Rozpocznie się zadanie [Demoniczne](#demoniczne). Szpon Beliara masz już z wcześniejszego etapu gry. Jeśli Święty młot został skradziony dla magów Mroku, odbierz go od Xardasa. W przeciwnym razie przynieś go z klasztoru.
 
-Saturas skieruje cię po trzecią broń do Jarkendaru. Udaj się do miasta jaszczurów. Jeżeli w II rozdziale oszczędzono jaszczury, wykonaj [Bitwę z jaszczurami](#bitwa-z-jaszczurami), aby uzyskać dostęp do górnej części miasta.
+Saturas skieruje cię po trzecią broń do Jarkendaru. Udaj się do miasta jaszczuroludzi. Jeżeli w II rozdziale oszczędzono jaszczuroludzi, wykonaj [Bitwę jaszczuroludzi](#bitwa-jaszczuroludzi), aby uzyskać dostęp do górnej części miasta.
 
 Przed drzwiami świątyni pojawi się zmutowany golem. Osłab go do chwili uruchomienia krótkiej sceny unieruchamiającej bohatera. Następnie ustaw się tak, aby golem szarżował w drzwi i je rozbił. Dopiero wtedy go dobij.
 
@@ -24,10 +24,10 @@ W świątyni:
 
 1. Dobiegnij do przycisków po lewej. Wciśnij kolejno **Budowniczowie** (trzy postacie), **pułapki** (kolce), **słońce** (okrąg).
 2. W sali z kamiennymi strażnikami i wieloma przejściami wybierz skrajne prawe drzwi, patrząc od wejścia.
-3. Przejdź przez podłogę z zapadniami. Według PDF ich układ może być losowy. Można szybko przeskoczyć je z akrobatyką albo ostrożnie badać przejście, idąc z Shiftem. Przydadzą się też otrzymane wcześniej od Lestera **5 zwojów przyzwania zajęcy**, jeśli ich nie pominięto.
+3. Przejdź przez podłogę z zapadniami. Ich układ może się różnić. Jeśli znasz akrobatykę, przeskocz nad nimi. Możesz też ostrożnie zbadać przejście, idąc z wciśniętym Shiftem. Możesz też sprawdzić drogę za pomocą **5 zwojów przyzwania zajęcy**, jeśli udało ci się je wcześniej zdobyć od Lestera.
 4. Przy trzech kamiennych drzwiach otwórz lewe i prawe. Zabij przeciwników, opróżnij skrzynie i zabierz leżące obok nich części Kostura Adanosa. Dopiero potem przejdź środkiem.
 5. Pułapkę w sali z kolcami uruchom strzałą, bełtem lub przywołanym wewnątrz stworzeniem. Drzwi zamkną się, kolce zadziałają, a po zakończeniu cyklu będzie można przejść.
-6. Porozmawiaj z Argezem i złóż kostur z części. Najłatwiej zacząć układankę od dołu. Wybierz jeden z dwóch oferowanych wariantów broni i poczekaj kilka sekund na naprawę.
+6. Porozmawiaj z Argezem i wykonaj zadanie [Kiepskie miejsce na złamany sztych](#kiepskie-miejsce-na-zlamany-sztych).
 7. Wyjdź przez przednie kamienne drzwi, naciśnij przycisk i opuść świątynię.
 
 :::warning Przejście do następnego rozdziału
@@ -35,6 +35,14 @@ W świątyni:
 Zgłoszenie Xardasowi, że masz wszystkie trzy boskie bronie, rozpoczyna rozdział V.
 
 :::
+
+### Kiepskie miejsce na złamany sztych {#kiepskie-miejsce-na-zlamany-sztych}
+
+<!-- source: main-pdf p.179-180; topic: TOPIC_MOD_ARGEZ_ORT -->
+
+Po zebraniu obu fragmentów Kostura Adanosa pokaż je Argezowi w świątyni. Dostaniesz **Worek z odłamkami**. W układance odtwórz kształt czubka ostrza, najlepiej zaczynając od dołu. Po dopasowaniu części porozmawiaj ponownie z Argezem i wybierz, czy wolisz magicznie wzmocniony kostur, czy wersję bojową. Poczekaj kilka sekund, aż Argez skończy naprawę.
+
+**Nagroda:** 400 PD i wybrana wersja Kostura Adanosa.
 
 ## Rada Magów {#rada-magow}
 
@@ -44,19 +52,21 @@ Zgłoszenie Xardasowi, że masz wszystkie trzy boskie bronie, rozpoczyna rozdzia
 
 Xardas zwołuje przywódców gildii i daje pierścień umożliwiający dotarcie na obrady. Zadziała on dopiero po osiągnięciu **najwyższej rangi własnej gildii**. Załóż pierścień, aby przenieść się do podziemi klasztoru, i porozmawiaj tam z Xardasem. Zadanie nie ma osobnej nagrody.
 
-## Bitwa z jaszczurami {#bitwa-z-jaszczurami}
+<span id="bitwa-z-jaszczurami"></span>
+
+## Bitwa jaszczuroludzi {#bitwa-jaszczuroludzi}
 
 <!-- source: main-pdf p.180; topic: TOPIC_MOD_ECHSEN_SCHLACHT -->
 
-**Zleca:** Albi, jeśli jaszczury przeżyły wydarzenia II rozdziału.
+**Zleca:** Albi, jeśli jaszczuroludzie przeżyli wydarzenia II rozdziału.
 
-Zdobądź **5 zębów błotnego węża**, po jednym dla każdego czarnego wojownika. Pozyskiwania zębów uczy m.in. Tarrok w Górskiej Fortecy; według solucji wystarczy zabić dwa błotne węże. Rozdaj zęby pięciu czarnym jaszczurom: trzy są w obozie, jeden przed obozem, a ostatni pilnuje wejścia na bagna przy palisadzie.
+Zdobądź **5 kłów węża błotnego**, po jednym dla każdego z pięciu czarnych jaszczuroludzi. Wyrywania kłów uczy m.in. Tarrok w Górskiej Twierdzy. Z jednego węża pozyskasz **3 kły**, więc wystarczy zabić dwa. Trzech wojowników znajdziesz w obozie, jednego przed obozem, a ostatniego przy palisadzie na drodze na bagna.
 
-Po wyjściu z obozu skręć w prawo i idź na północ. Przy jaskini stoi jaszczur, który cię przepuści. Zabij bagiennego pełzacza i zabierz jego kręgosłup. Zanieś go Albiemu, a następnie spotkaj się z nim nocą przy jego chacie. Zostaniesz kandydatem i dostaniesz Sztylet wojownika; jego używanie nie jest wymagane.
+Po wyjściu z obozu skręć w prawo i idź na północ. Przy jaskini stoi jaszczuroczłek, który cię przepuści. Zabij bagiennego pełzacza i zabierz jego kręgosłup. Zanieś go Albiemu, a następnie spotkaj się z nim nocą przy jego chacie. Zostaniesz kandydatem i dostaniesz Sztylet wojownika. Nie musisz go używać.
 
-Przebij się przez południowe bagna, od platformy ogniskującej prosto do świątyni. Otwórz drzwi i zaczekaj na wpis w dzienniku. Wróć do miasta jaszczurów i zabij wszystkie golemy przy jego początku oraz przy wejściu do obozu. To liczna grupa, więc przygotuj się do walki. Zgłoś wykonanie zadania Albiemu.
+Przebij się przez południowe bagna, od platformy ogniskującej prosto do świątyni. Otwórz drzwi i zaczekaj na wpis w dzienniku. Wróć do miasta jaszczuroludzi i zabij wszystkie golemy przy jego początku oraz przy wejściu do obozu. To liczna grupa, więc przygotuj się do walki. Zgłoś wykonanie zadania Albiemu.
 
-**Nagroda:** 1000 PD i dostęp do górnej części miasta jaszczurów.
+**Nagroda:** 1000 PD i dostęp do górnej części miasta jaszczuroludzi.
 
 ## Demoniczne {#demoniczne}
 
@@ -64,19 +74,21 @@ Przebij się przez południowe bagna, od platformy ogniskującej prosto do świ�
 
 **Zleca:** Xardas po obradach Rady Magów.
 
-Urnol zatruwa życie mieszkańców Khorinis. Wykonaj cztery etapy w podanej kolejności, aby ograniczyć ryzyko błędów opisanych w PDF.
+Urnol zatruwa życie mieszkańców Khorinis. Trzymaj się poniższej kolejności, żeby uniknąć problemów z dalszym przebiegiem zadania.
 
-### Zbieranie informacji {#demoniczne-informacje}
+<span id="demoniczne-informacje"></span>
+
+### Zbieranie informacji {#zbieranie-informacji}
 
 Porozmawiaj z następującymi osobami i sprawdź wskazane miejsca:
 
 | Obszar | Rozmówcy i tropy |
 | --- | --- |
-| Klasztor | Milten, Babo, Ulthar i Opolos; dowiesz się m.in., jak powstaje wino klasztorne. |
+| Klasztor | Milten, Babo, Ulthar i Opolos. Dowiesz się m.in., jak powstaje wino klasztorne. |
 | Khorinis i okolice murów | Diego, Kardif, Coragon, strażnik wschodniej bramy, Brian przy jaskini teleportacyjnej niedaleko tej bramy, nieumarli paladyni w małym lesie przy murach przed jaskinią Wilfrieda oraz Tengron w więzieniu. |
 | Gospoda Orlana | Orlan i dostępni rozmówcy w gospodzie. |
 | Gospodarstwo Sekoba | Sekob, Rosi i Bronko. |
-| Gospodarstwo Onara | Lares, Gorn i Thekla; przebite ciało w opuszczonym obozie myśliwskim na północ od gospodarstwa; Pepe, który uciekł do obozu Groma. |
+| Gospodarstwo Onara | Lares, Gorn i Thekla. Na północ od gospodarstwa, w opuszczonym obozie myśliwskim, znajdziesz przebite ciało. Pepe uciekł do obozu Groma. |
 
 :::warning Rupert dopiero później
 
@@ -86,7 +98,9 @@ Brian opowie o Rupercie, lecz na tym etapie jeszcze do niego nie idź.
 
 Po zebraniu wystarczającej liczby wiadomości wróć do Xardasa. Dostaniesz wodę święconą, wiedzę o sporządzaniu lekarstwa na opętanie i polecenie oczyszczenia gospód.
 
-### Oczyszczenie trzech gospód {#demoniczne-gospody}
+<span id="demoniczne-gospody"></span>
+
+### Oczyszczenie trzech gospód {#oczyszczenie-trzech-gospod}
 
 Przy stole alchemicznym przygotuj „Uleczenie z opętania” z **wody święconej i rdestu polnego** albo zaopatrz się w dostateczną ilość wina klasztornego. Obie metody pozwalają oczyścić posiłki lub napoje.
 
@@ -96,9 +110,11 @@ Przy stole alchemicznym przygotuj „Uleczenie z opętania” z **wody święcon
 
 Po oczyszczeniu wszystkich trzech miejsc wróć do Xardasa.
 
-### Obozy dręczycieli dusz {#demoniczne-obozy}
+<span id="demoniczne-obozy"></span>
 
-Xardas wyjaśni, że dręczycieli dusz można ranić **zaklęciem światła**. Przy aktywnym świetle tracą życie automatycznie; trzeba jedynie przeżyć wystarczająco długo. Runy znajdziesz przy nieumarłych paladynach w lesie przy murach. Można też kupić zwoje lub użyć pierścienia Ursa, który należało dostarczyć Fercowi; po oddaniu odzyskasz go, pokonując Ferca.
+### Obozy dręczycieli dusz {#obozy-dreczycieli-dusz}
+
+Xardas wyjaśni, że dręczycieli dusz można ranić **zaklęciem światła**. Dopóki działa zaklęcie, dręczyciele tracą życie. Wystarczy, że przetrwasz ich ataki. Runy znajdziesz przy nieumarłych paladynach w lesie przy murach. Możesz też kupić zwoje lub użyć pierścienia Ursa przeznaczonego dla Ferco. Jeśli już oddałeś mu pierścień, pokonaj Ferco, by go odzyskać.
 
 Odwiedź **nocą** trzy obozy. Po zabiciu całej grupy każde miejsce powinno zostać potwierdzone wpisem w dzienniku:
 
@@ -112,10 +128,12 @@ W ostatnim obozie jest także zombie. Koniecznie zabierz i przeczytaj jego kartk
 
 :::
 
-### Zdemaskowanie Urnola {#demoniczne-urnol}
+<span id="demoniczne-urnol"></span>
 
-Kartka wskazuje osobę zwabiającą mieszkańców do dręczycieli dusz. Według PDF jej tożsamość może się zmieniać; często jest to Till. Spotkaj wskazaną osobę w gospodzie Kardifa. Zostaniesz uśpiony, a sprawca ucieknie.
+### Zdemaskowanie Urnola {#zdemaskowanie-urnola}
 
-Po wyjściu Diego wskaże kierunek ucieczki. Idź do jaskini na końcu prawej ścieżki w lesie przed południową bramą Khorinis, do której wcześniej prowadził Rupert. Sprawca rozmawia tam z kobietą. Ta ujawnia, że jest Urnolem, i zabija wspólnika. Porozmawiaj z demonem; uzna swój plan za udaremniony i przeniesie się do Górniczej Doliny. Zdaj relację Xardasowi.
+Przeczytaj kartkę, żeby ustalić, kto zwabia mieszkańców do dręczycieli dusz. Może to być **Ulf, Till albo Valentino**. Odszukaj wskazanego sprawcę w gospodzie Kardifa. Zostaniesz uśpiony, a sprawca ucieknie.
+
+Po wyjściu Diego wskaże kierunek ucieczki. Idź do jaskini na końcu prawej ścieżki w lesie przed południową bramą Khorinis, do której wcześniej prowadził Rupert. Sprawca rozmawia tam z kobietą. Ta ujawnia, że jest Urnolem, i zabija wspólnika. Porozmawiaj z demonem. Uzna, że pokrzyżowałeś mu plany, i przeniesie się do Górniczej Doliny. Zdaj relację Xardasowi.
 
 **Nagroda:** 400 PD na zakończenie oraz dodatkowe PD zdobywane na poszczególnych etapach.

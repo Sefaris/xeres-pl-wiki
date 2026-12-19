@@ -1,28 +1,34 @@
 ---
 title: "Rozdział I — praktyki u mistrzów"
-description: "Pierwsze zadania czeladnika Harada, Bospera, Constantina, Thorbena i Mattea."
+description: "Pierwsze zadania czeladnika. Mistrzami w Khorinis są Harad, Bosper, Constantino, Thorben i Matteo."
 slug: /solucja/rozdzial-1/praktyki
 ---
 
-Zadania są dostępne po wyborze mistrza. Opis przebiegu opiera się na niemieckiej solucji, s. 53–55.
+Zadania są dostępne po wyborze mistrza.
 
-## Harad: Sztuka miecza {#sztuka-miecza}
+<span id="sztuka-miecza"></span>
+
+## Harad: Sztuka miecza {#harad-sztuka-miecza}
 
 <!-- source: main-pdf p.53-54; topic: TOPIC_MOD_LEHRLING_HARAD_ONE -->
 
-Harad wręcza gotowy miecz i wysyła cię do najemników. Pokaż broń Torlofowi. Chce przetestować ją w walce, a twoim przeciwnikiem zostaje Hock. Pokonaj go. Torlof zamówi próbną dostawę; przekaż tę wiadomość Haradowi.
+Harad wręcza gotowy miecz i wysyła cię do najemników. Pokaż broń Torlofowi. Chce przetestować ją w walce, a twoim przeciwnikiem zostaje Hock. **Walcz mieczem od Harada.** Użycie innej broni może zakończyć próbę niepowodzeniem. Po zwycięstwie porozmawiaj z Torlofem i przekaż Haradowi wiadomość o próbnej dostawie.
 
-**Nagroda:** **100 PD** za oddanie zadania, **400 PD** za zwycięstwo nad Hockiem, lepsze kowalstwo i **+5 punktów walki bronią jednoręczną**.
+Jeśli wygrasz pojedynek, Harad da ci **100 PD** i zgodzi się dalej uczyć cię kowalstwa. Za pokonanie Hocka zdobędziesz dodatkowo około **400 PD**, zależnie od jego poziomu. Za sam raport nie dostaniesz premii do walki bronią jednoręczną.
 
-## Bosper: Strzały w nogi {#strzaly-w-nogi}
+<span id="strzaly-w-nogi"></span>
+
+## Bosper: Strzały w nogi {#bosper-strzaly-w-nogi}
 
 <!-- source: main-pdf p.54; topic: TOPIC_MOD_LEHRLING_BOSPER_ONE -->
 
-Przynieś **5 nieuszkodzonych skór dzików**. Strzelaj z łuku lub kuszy w nogi zwierząt. Autor solucji przy niskiej początkowej celności wyłączał swobodne celowanie i włączał automatyczne. Dziki znajdziesz m.in. koło tawerny w okolicy gospodarstwa Onara, w lasku u Bengara i dwa za wielką farmą, a także w innych lasach Khorinis.
+Przynieś **5 nieuszkodzonych skór dzików**. Strzelaj z łuku lub kuszy w nogi zwierząt. Jeśli masz kłopot z trafieniem, spróbuj przełączyć celowanie ze swobodnego na automatyczne. Szukaj dzików w pobliżu tawerny przy drodze na farmę Onara, w lasku u Bengara i w innych lasach Khorinis. Dwa znajdziesz też za wielką farmą.
 
-**Nagroda:** **100 PD, 50 sztuk złota** i możliwość wytwarzania nowych strzał. W dialogu możesz zamiast strzał wybrać naukę bełtów; wybór zapisuje się w dzienniku. Do produkcji nadal potrzebujesz grotów i drzewców strzał, lecz przy kowadle możesz wykonać bełty.
+Za dostawę otrzymasz **100 PD i 50 sztuk złota**. Bosper uczy wytwarzania **strzał i bełtów z zadziorami**. W dzienniku pojawi się opis obu rodzajów amunicji. Trafiają rzadziej, ale powodują krwawienie.
 
-## Constantino: Podstawowe wprowadzenie {#podstawowe-wprowadzenie}
+<span id="podstawowe-wprowadzenie"></span>
+
+## Constantino: Podstawowe wprowadzenie {#constantino-podstawowe-wprowadzenie}
 
 <!-- source: main-pdf p.54; topic: TOPIC_MOD_LEHRLING_CONSTANTINO_ONE -->
 
@@ -31,24 +37,28 @@ Uwarz **2 esencje lecznicze i 2 esencje many**. Kolejność dodawania składnik�
 1. Przy stole alchemicznym wybierz miksturę leczenia: najpierw rozgnieć **rdest polny**, dodaj wodę, na końcu roślinę leczniczą.
 2. Wybierz miksturę many: najpierw rozgnieć **rdest polny**, dodaj wodę, na końcu ognistą pokrzywę.
 
-Po wykonaniu po dwóch sztuk oddaj je Constantinowi. Będzie narzekał, ale zaliczy zadanie. **Nagroda: 100 PD** i nauka warzenia mikstur leczenia oraz many.
+Pokaż cztery mikstury Constantino. Trzeba je uwarzyć samodzielnie. Kupienie gotowych esencji nie wystarczy. Mistrz da ci **100 PD**, a mikstury zachowasz. Od tej pory możesz uczyć się warzenia mikstur leczenia i many.
 
-## Thorben: Krzesło dla Coragona {#krzeslo-dla-coragona}
+<span id="krzeslo-dla-coragona"></span>
+
+## Thorben: Krzesło dla Coragona {#thorben-krzeslo-dla-coragona}
 
 <!-- source: main-pdf p.54-55; topic: TOPIC_MOD_LEHRLING_THORBEN_ONE -->
 
-Przy warsztacie przytnij **5 desek**, które dostajesz automatycznie. Następnie kliknij lewym przyciskiem stojący przy warsztacie mebel i wybierz budowę krzesła. Jeśli Elvrich przeszkadza, wyciągnij broń i zaraz ją schowaj. Oddaj pracę Thorbenowi. **Nagroda: 100 PD i +3 zręczności**.
+Przytnij przy warsztacie **5 desek** od Thorbena. Kliknij lewym przyciskiem myszy na stojący obok mebel i wybierz budowę krzesła. Jeśli Elvrich przeszkadza, wyciągnij broń i zaraz ją schowaj. Gotowe krzesło oddaj Thorbenowi. Dostaniesz **100 PD, +3 do siły i +3 do zręczności**.
 
-## Matteo: Dobre do garnuszka {#dobre-do-garnuszka}
+<span id="dobre-do-garnuszka"></span>
+
+## Matteo: Dobre do garnuszka {#matteo-dobre-do-garnuszka}
 
 <!-- source: main-pdf p.55; topic: TOPIC_MOD_LEHRLING_MATTEO_ONE -->
 
-Matteo każe oddzielić dobre jabłka od zgniłych. Owoce leżą w koszu na ladzie obok niego. Zbierz je i oddaj mistrzowi. **Nagroda: +5 umiejętności handlu**.
+Matteo każe oddzielić dobre jabłka od zgniłych. Zbierz **20 jabłek** ze sklepu. Podczas zbierania bohater sortuje je automatycznie. Gdy w ekwipunku będziesz mieć **10 chrupiących i 10 zgniłych jabłek**, oddaj je mistrzowi za **100 PD**.
 
 :::warning Położenie jabłek
 
-Przy niektórych ustawieniach renderera jabłka pojawiają się obok kosza, na ladzie, co utrudnia ich zaznaczenie.
+Najpierw zajrzyj do kosza na ladzie obok Matteo. W zależności od ustawień renderera część jabłek może leżeć obok kosza lub **za ladą**. Jeśli brakuje ci owoców, obejdź ladę i sprawdź podłogę po stronie kupca.
 
 :::
 
-Solucja podaje ponadto bonus do handlu za samo rozpoczęcie praktyki u Mattea, ale nie rozstrzyga, czy wynosi on 5, czy 10 punktów.
+Premię **+5 do handlu** dostajesz już w chwili rozpoczęcia praktyki u Matteo.

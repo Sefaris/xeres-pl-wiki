@@ -8,7 +8,7 @@ slug: /atlas/wazne-miejsca-w-patherionie/
 
 W klasztorze Patherionu galeria pokazuje bibliotekę, przedpokój i dwa laboratoria, wieżę z Furgasem, Gizarem i wyrocznią na szczycie, salę ćwiczeń oraz portal w wieży prowadzący do kopalni i ogrodu ziół. Są także wnętrze i otoczenie klasztoru, stragany, kaplica początkowa, droga przez jaskinię do klasztoru i budynki mieszkalne.
 
-Przy poszukiwaniu kamieni ogniskujących oznaczono miejsca Wiary, Przebiegłości (wraz z wejściem do jaskini) i Rozumu przy **nieśmiertelnej wiedźmie**. Ostatnia strona przedstawia obozy czarnych magów oznaczone numerami 1–5, z dwoma widokami piątego.
+Przy poszukiwaniu kamieni ogniskujących oznaczono miejsca Wiary, Przebiegłości (wraz z wejściem do jaskini) i Rozumu przy **nieśmiertelnej wiedźmie**. Ostatnia strona przedstawia obozy Magów Mroku oznaczone numerami 1–5, z dwoma widokami piątego.
 
 ## Ilustracje z gry {#ilustracje}
 

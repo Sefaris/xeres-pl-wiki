@@ -13,7 +13,7 @@ Tabela obejmuje pierścienie i amulety, które autor znalazł lub wytworzył. Kr
 | Pierścień wody Adanosa | — | — | +10 | — | — | — | — | — |
 | Pierścień artysty | -17 | -10 | -20 | +20 | — | — | — | — |
 | Pierścień trolliej pięści (nazwa opisowa z PDF) | +200 | — | — | — | — | — | — | — |
-| Kastet Trolliej Pięści | +100 | — | — | — | — | — | — | — |
+| Kastet Trollowej Pięści | +100 | — | — | — | — | — | — | — |
 | Zniszczony pierścień orków | -25 | — | — | -60 | — | — | — | — |
 | Złocisty pierścień orków | -25 | — | — | -60 | — | — | — | — |
 | Pierścień dzika | 20 | -10 | -10 | 20 | — | — | — | — |
@@ -36,7 +36,7 @@ Tabela obejmuje pierścienie i amulety, które autor znalazł lub wytworzył. Kr
 - Pierścień artysty jest opisany maksymą o graniu na lirze i napinaniu łuku zamiast władania metalową bronią. Autor zaznacza możliwość wielokrotnego uzyskania.
 - Pierścień powrotu przywołuje goblińskie szkielety z pokonanych przeciwników. Pierścień trafienia krytycznego i pierścień Dragona są wymienione bez liczbowego opisu efektu.
 - Pierścień przypalenia od Ursa zadaje przeciwnikom dodatkowe obrażenia.
-- Pierścień alchemika od Vina pozwala przygotować małe mikstury życia i many bez wcześniejszego nauczenia się tych przepisów. Pierścień zasłony daje niewidzialność.
+- Pierścień alchemika od Vino pozwala przygotować małe mikstury życia i many bez wcześniejszego nauczenia się tych przepisów. Pierścień zasłony daje niewidzialność.
 - Dodatek wymienia też pierścień Garunha, pierścień bandytów oraz pierścień rozpoznania (opisowa nazwa z PDF, bez pewnej pary skryptowej), bez parametrów w tabeli.
 - Pierścień Nikczemność Beliara odbiera przeciwnikowi krew, powodując utratę życia.
 - Pierścień mola książkowego daje +10% doświadczenia oraz kary do siły i zręczności widoczne w tabeli.

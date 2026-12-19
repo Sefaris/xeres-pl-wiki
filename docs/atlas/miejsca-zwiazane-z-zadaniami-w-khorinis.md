@@ -6,11 +6,11 @@ slug: /atlas/miejsca-zwiazane-z-zadaniami-w-khorinis/
 
 <!-- source: appendix 050, Xeres PDFs/Zusatzarbeit von New Visitor/Questrelevante Orte in Khorinis.pdf; pages 1-8 -->
 
-**Bimbrownia Vina i kryształowe jaskinie.** Z teleportu trafisz do bimbrowni. Galeria pokazuje królową pająków, dolną jaskinię z kryształowym golemem (serce kamiennego golema i 6 sztuk Skały krystalicznej), drogę do górnej jaskini i pieca. Środkowe koło rozpala ogień, lewe podstawia wagonik, prawe wlewa do niego stopiony materiał. Miedziany golem ma serce kamiennego golema i 16 bloków metalu. Dolne wyjście prowadzi ku morzu i wrakowi przy górze Canthara.
+**Bimbrownia Vino i kryształowe jaskinie.** Z teleportu trafisz do bimbrowni. Galeria pokazuje królową pająków, dolną jaskinię z kryształowym golemem (serce kamiennego golema i 6 sztuk Skały krystalicznej), drogę do górnej jaskini i pieca. Środkowe koło rozpala ogień, lewe podstawia wagonik, prawe wlewa do niego stopiony materiał. Miedziany golem ma serce kamiennego golema i 16 bloków metalu. Dolne wyjście prowadzi ku morzu i wrakowi przy górze Canthara.
 
 **Pozostałe miejsca:** Edgor, minotaur z lewym pierścieniem honoru, wykopaliska Magów Wody, podziemia pod Słonecznym Kręgiem i runa kręgu, jaskinia smoka/goblinów koło Nandora, Grimbald i czarny troll, jaskinia Sagitty i obóz Nandora.
 
-Sagitta ma na początku między innymi 1 bliźniaczy cierń, 3 pąki lecznicze, 1 truciznę roślinną i 2 antidota. U Nandora pokazano pąk, orkowe piwo (**+5 many i +40 życia**), skórę gada, zęby i dynie. Dalsze zdjęcia obejmują krąg w ciemnym lesie, namiot porwanego Valentina w wątku Canthara, drogę do Relendel, amulet oszustwa w kierunku minotaura, gałęzie, złodzieja złotego kompasu, słonowodny pęd w kanałach i na wyspie oraz kryształ absorpcji w jaskini smoka i przeklętą bestię.
+Sagitta ma na początku między innymi 1 bliźniaczy cierń, 3 pąki lecznicze, 1 truciznę roślinną i 2 antidota. U Nandora pokazano pąk, orkowe piwo (**+5 many i +40 życia**), skórę gada, zęby i dynie. Dalsze zdjęcia obejmują krąg w ciemnym lesie, namiot porwanego Valentino w wątku Canthara, drogę do Relendel, amulet oszustwa w kierunku minotaura, gałęzie, złodzieja złotego kompasu, słonowodny pęd w kanałach i na wyspie oraz Kryształ Absorpcji w jaskini smoka i przeklętą bestię.
 
 ## Ilustracje z gry {#ilustracje}
 

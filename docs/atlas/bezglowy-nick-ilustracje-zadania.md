@@ -6,7 +6,7 @@ slug: /atlas/bezglowy-nick-ilustracje-zadania/
 
 <!-- source: appendix 062, Xeres PDFs/Zusatzarbeit von New Visitor/Verwandlungsmagier Quest Der Kopflose Nick.pdf; pages 1-4 -->
 
-Przyjmij zadanie Anora i idź do dawnego teleportu koło Starej Wieży. Spotkasz **Bezgłowego Nicka**, który prosi o pomoc. Za mostem w pobliżu Górskiej Fortecy usuń zębacze; **żaden z nich nie ma głowy Nicka**.
+Przyjmij zadanie Anora i idź do dawnego teleportu koło Starej Wieży. Spotkasz **Bezgłowego Nicka**, który prosi o pomoc. Za mostem w pobliżu Górskiej Twierdzy usuń zębacze; **żaden z nich nie ma głowy Nicka**.
 
 Wejdź do jaskini i porozmawiaj z minotaurem Bradem. Głowę znajdziesz w jego ekwipunku. Wróć do Nicka przy teleporcie i oddaj mu głowę. Nagroda podana w dodatku: **250 sztuk złota**.
 

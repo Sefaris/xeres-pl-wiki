@@ -10,13 +10,13 @@ Galeria prowadzi po Relendel i Khoracie:
 
 - Droga na bagna, trzy worki zboża w domu, gdzie śpi Deppenhans, oraz zakopany skarb Erharda przy farmie: **11 bryłek złota i 3 bryłki magicznej rudy**.
 - Gospoda Botschka, bliźniaczy cierń przy farmie, jezioro ze skarbem ojca nędzarza, jego jaskinia i droga do rybaka Hendrika.
-- Cmentarz, Froppi z orkiem (autor nie ustalił zadania), mikstura dająca +10 życia oraz pąki lecznicze koło farmy i w jaskini Fluffy'ego.
+- Cmentarz, Froppi z orkiem (autor nie ustalił zadania), mikstura dająca +10 życia oraz pąki lecznicze koło farmy i w jaskini Puszka.
 - Runy do obozu rabusiów, farmy, jeziora koło Vincenta i bagien. Czarny troll Vigor opisany jest jako postać, której znaczenia autor jeszcze nie znał.
 - **Pas honoru +2% PD** nad jeziorem przy wodospadzie i miejsce pojawienia się starca w zadaniach bandytów.
 - Kamienny krąg, widok na wejście do ojca nędzarza, teleport związany z zaklęciem ochronnym na bagnach, Turgor i Vincent oraz droga do jaj topielców.
 - Bliźniacze ciernie przy trzcinach i myśliwym na dworze, tajna biblioteka ratusza i ukryta piwnica winna otwierana przełącznikiem na piętrze.
 - Leonhard, pusta jaskinia, narkoman (nieustalone znaczenie), punkt rozpoczynający polowanie na ścierwojady z Ivanem, runa przełęczy, ruchoma skrzynia Deppenhansa, pracownik żniw i jedwab koło farmy.
-- **Prawy pierścień honoru**: od wejścia na bagna ścieżką w prawo pod górę, do jaskini przy martwym smoku. W jaskini ojca nędzarza pokazano mięso ścierwojada, który nie wykluł się z jaja. Na wyspie snu dworu idź ku duchowi morza, podążając za białymi kulami.
+- **Prawy pierścień honoru**: od wejścia na bagna ścieżką w prawo pod górę, do jaskini przy martwym smoku. W jaskini ojca nędzarza pokazano mięso niewyklutego ścierwojada. Na wyspie snu dworu idź ku duchowi morza, podążając za białymi kulami.
 
 ## Ilustracje z gry {#ilustracje}
 

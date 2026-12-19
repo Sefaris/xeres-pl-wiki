@@ -6,7 +6,7 @@ slug: /atlas/rosliny-w-khorinis/
 
 <!-- source: appendix 036, Xeres PDFs/Zusatzarbeit von New Visitor/Pflanzenstandorte in Khorinis.pdf; pages 1-7 -->
 
-Galeria przedstawia wybrane miejsca roślin potrzebnych do początkowych zadań Constantina i Sagitty; autor wyraźnie zaznacza, że **nie jest to pełny spis roślin w Khorinis**.
+Galeria przedstawia wybrane miejsca roślin potrzebnych do początkowych zadań Constantino i Sagitty; autor wyraźnie zaznacza, że **nie jest to pełny spis roślin w Khorinis**.
 
 - **Pąki lecznicze:** przed jaskinią bandytów przy farmie Akila, u Nandora i w drodze do jego obozu, przed wieżą Xardasa oraz w pobliżu farmy Akila.
 - **Bliźniaczy cierń:** przy wieży Xardasa (zejście z górnej platformy — zapisz grę), przy kapliczce na farmie Lobarta, na cmentarzu z zombie koło Akila, przy kapliczkach koło Akila i latarni, w dolinie pod wieżą Xardasa oraz w drodze do minotaura.

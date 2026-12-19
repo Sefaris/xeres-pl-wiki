@@ -39,10 +39,10 @@ Wartości zapisane przez autora niemieckiego dodatku. Pusta komórka źródła j
 | Smoczy łuk | — | — | — |
 | Kusza łowcy smoków | 3900 | 1755 | — |
 | Smocza Zguba | 4400 | 1980 | — |
-| Łuk zębacza | 100 | 450 | Wolf 800 |
+| Łuk zębacza | 100 | 450 | Wilk 800 |
 | Pogromca smoków | 2700 | 810 | — |
 | Mroczny krótki miecz | 700 | 210 | 105 |
-| Łuk jaszczura | 100 | 45 | 15 |
+| Łuk jaszczuroludzi | 100 | 45 | 15 |
 | Jaszczurzy miecz | — | — | — |
 | Dobry miecz półtoraręczny | 2200 | 990 | — |
 | Dobry krótki miecz | 750 | 225 | — |
@@ -61,7 +61,7 @@ Wartości zapisane przez autora niemieckiego dodatku. Pusta komórka źródła j
 | Magiczne ostrze na smoki | — | — | — |
 | Długi miecz magiczny | 750 | 225 | — |
 | Magiczne ostrze bojowe | 2250 | 338 | — |
-| Magiczne ostrze bojowe wodnego ciosu (naostrzone) | 2250 | 338 | — |
+| Magiczne ostrze bojowe (woda, naostrzone) | 2250 | 338 | — |
 | Sługa Wiatru pokryty rudą | 25 | 11 | 4 |
 | Magiczny miecz dwuręczny | 900 | 270 | — |
 | Łuk jesionowy | 1600 | 720 | — |
@@ -102,7 +102,7 @@ Wartości zapisane przez autora niemieckiego dodatku. Pusta komórka źródła j
 | Kusza myśliwska | 500 | 225 | — |
 | Łuk myśliwski | 400 | 180 | — |
 | Kostur nowicjuszy Ognia | 500 | 225 | — |
-| Kostur Czarnych Nowicjuszy | 500 | 225 | — |
+| Kostur nowicjuszy Mroku | 500 | 225 | — |
 | Kostur ognia (nazwa opisowa z PDF) | 500 | 225 | — |
 | Kostur wody (nazwa opisowa z PDF) | 500 | 225 | — |
 | Katana | 1000 | 150 | — |
@@ -151,7 +151,7 @@ Wartości zapisane przez autora niemieckiego dodatku. Pusta komórka źródła j
 | Orkowa Zguba | 2000 | 300 | — |
 | Orkowa Zguba (naostrzona) | 2000 | 300 | — |
 | Pałka Oruna | 330 | 148 | — |
-| Dwuręczny miecz paladyna | 800 | 360 | — |
+| Miecz dwuręczny paladyna | 800 | 360 | — |
 | Miecz paladyna | 2700 | 1215 | 405 |
 | Strzała | 1 | 1 | — |
 | Strzała z grotem ze złota i rudy | 1 | 1 | — |
@@ -177,7 +177,7 @@ Wartości zapisane przez autora niemieckiego dodatku. Pusta komórka źródła j
 | Zardzewiały krótki miecz | 30 | 14 | — |
 | Rubinowe ostrze (naostrzone) | 2600 | 780 | — |
 | Rubinowe ostrze | 2200 | 990 | — |
-| Strzała odwrotnej przemiany | 1 | 1 | — |
+| Strzała odwrócenia przemiany | 1 | 1 | — |
 | Potęga run | 2300 | 1035 | 345 |
 | Miecz runiczny | 2200 | 990 | — |
 | Rębiczerep | 1400 | 630 | — |

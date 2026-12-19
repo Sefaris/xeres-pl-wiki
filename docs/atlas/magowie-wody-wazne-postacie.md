@@ -19,7 +19,7 @@ slug: /atlas/magowie-wody-wazne-postacie/
 | Neku | Zwiadowca w Jarkendarze |
 | Cavalorn | Łuki |
 
-Spis wymienia także Saturasa, Merdariona, Everalda i Vanasa.
+Spis wymienia także Saturasa, Merdariona, Everaldo i Vanasa.
 
 Runy według kręgów: **I** — błyskawica, lekkie leczenie, światło; **II** — lodowa kula, lodowa lanca; **III** — średnie leczenie, gejzer, kulisty piorun, bryła lodu, burza; **IV** — wodna pięść i uderzenie pioruna; **V** — lodowa fala i silne leczenie; **VI** — deszcz lodu i zmniejszenie potwora.
 

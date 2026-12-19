@@ -4,7 +4,7 @@ description: "Zadania główne, gildie i zadania poboczne rozdziału I Powrotu X
 slug: /solucja/rozdzial-1/
 ---
 
-Opis rozdziału podzielono według głównego wątku, gildii i zadań pobocznych. Wybierz część odpowiadającą swojej postaci.
+Po ucieczce ze Świątyni Śniącego czeka cię wybór mistrza i gildii. Zanim zdecydujesz, u kogo zaczniesz naukę, sprawdź, jakie zadania zleca każdy z mistrzów.
 
 - [Rozdział I — główny wątek](/solucja/rozdzial-1/glowne)
 - [Rozdział I — gildie główne](/solucja/rozdzial-1/gildie)

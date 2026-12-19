@@ -1,30 +1,30 @@
 ---
-title: "Rozdział IV — czarni magowie i czarni wojownicy"
-description: "Gwardia Innosa, oblężenie twierdzy Beliara, ratowanie piratów i poszukiwanie Miecza Innosa w Powrocie Xeresa."
+title: "Rozdział IV — Magowie Mroku i Wojownicy Mroku"
+description: "Gwardia Innosa, oblężenie Twierdzy Beliara, ratowanie piratów i poszukiwanie Miecza Innosa w Powrocie Xeresa."
 slug: /solucja/rozdzial-4/czarni-magowie
 ---
 
-Opracowanie głównej solucji PDF, strony 183–192. Ten ciąg zadań prowadzi do najwyższej rangi gildii i umożliwia udział w Radzie Magów.
+Za wykonanie tych zadań zdobędziesz najwyższą rangę w gildii i zyskasz wstęp na obrady Rady Magów.
 
 ## Ulepszanie zbroi {#ulepszanie-zbroi}
 
 <!-- source: main-pdf p.183; topic: TOPIC_MOD_RUESTUNGSUPGADSE -->
 
-**Zleca:** Eduard czarnym wojownikom albo Myxir czarnym magom.
+**Zleca:** Eduard wojownikom Mroku albo Myxir magom Mroku.
 
 Potrzebna jest **Skóra koszmaru**. Koszmar pojawia się na skalistym wzgórzu niedaleko wykopalisk magów Wody w Khorinis — tam, gdzie w podstawowej grze był magiczny golem, a w Powrocie Xeresa młody troll. Po zabiciu koszmaru na ścieżce tuż za bohaterem pojawi się jego szkielet. Pokonaj go i zanieś skórę zleceniodawcy.
 
-**Nagroda:** ulepszona zbroja czarnego wojownika albo szata czarnoksiężnika.
+**Nagroda:** ulepszona zbroja wojownika Mroku albo ulepszona szata maga Mroku.
 
 ## Poszukiwania {#poszukiwania}
 
 <!-- source: main-pdf p.183-184; topic: TOPIC_MOD_BEL_SUCHE -->
 
-**Warunek:** przynależność do czarnych wojowników lub czarnych magów.
+**Warunek:** przynależność do wojowników Mroku lub magów Mroku.
 
-Na początku rozdziału Xardas wysyła cię do Myxira. Ten potrzebuje amuletu posiadanego przez Ignaza. Ignaz wyjawi, że okradła go grupa dziwnych nowicjuszy, po czym umrze. Trzech nieumarłych nowicjuszy znajdziesz przy słonecznym kręgu. Jeden z nich opowiada o Gwardii Innosa i upadku Beliara. Zabij wszystkich, zabierz amulet i oddaj Myxirowi. Zaniepokojony mag natychmiast wyśle cię do Xardasa.
+Na początku rozdziału Xardas wysyła cię do Myxira. Ten potrzebuje amuletu posiadanego przez Ignaza. Ignaz wyjawi, że okradła go grupa dziwnych nowicjuszy, po czym umrze. Trzech nieumarłych nowicjuszy znajdziesz przy Słonecznym Kręgu. Jeden z nich opowiada o Gwardii Innosa i upadku Beliara. Zabij wszystkich, zabierz amulet i oddaj Myxirowi. Zaniepokojony mag natychmiast wyśle cię do Xardasa.
 
-**Nagroda:** +1 przychylności Beliara; PD jedynie za przeciwników.
+**Nagroda:** +1 przychylności Beliara. PD dostaniesz tylko za pokonanych przeciwników.
 
 ## Gwardia Innosa {#gwardia-innosa}
 
@@ -32,21 +32,21 @@ Na początku rozdziału Xardas wysyła cię do Myxira. Ten potrzebuje amuletu po
 
 Gwardia Innosa jest odpowiednikiem pokonanej wcześniej Gwardii Beliara z wątku Topora Zagłady. Zadanie obejmuje oblężenie, pomoc najemników i poszukiwanie Miecza Innosa.
 
-Po „Poszukiwaniach” idź do Xardasa. Relacji nie zdaje się zwykłą opcją dialogową: rozmowę uruchamia wejście w odpowiednie miejsce. Od drzwi trzymaj się prawej strony i idź ku Xardasowi po **zewnętrznej czerwonej linii symbolu na podłodze**.
+Po „Poszukiwaniach” wróć do Xardasa. Od drzwi trzymaj się prawej strony i idź w jego kierunku po **zewnętrznej czerwonej linii symbolu na podłodze**. Rozmowa rozpocznie się sama, gdy staniesz we właściwym miejscu.
 
 :::warning Automatyczna scena
 
-Nie klikaj, nie przyspieszaj dialogu i nie próbuj wykonywać innych czynności do zakończenia teleportacji do twierdzy Beliara. PDF ostrzega, że ingerencja może zawiesić grę i wymusić jej zamknięcie w Menedżerze zadań.
+Do końca teleportacji do Twierdzy Beliara nie klikaj, nie przewijaj dialogu i nie wykonuj innych czynności. Gra może się zawiesić tak, że trzeba będzie ją zamknąć w Menedżerze zadań.
 
 :::
 
-W twierdzy automatycznie rozpocznie się [Oblężenie](#oblezenie). Po bitwie spotkasz pierwszego gwardzistę, Argibasta, i poznasz plany odnalezienia miecza. Relacja u Xardasa rozpocznie [Miecz Innosa](#miecz-innosa). „Gwardia Innosa” zakończy się automatycznie podczas późniejszego spotkania z Bshydalem; nie ma własnej nagrody.
+W twierdzy automatycznie rozpocznie się [Oblężenie](#oblezenie). Po bitwie spotkasz pierwszego gwardzistę, Argibasta, i poznasz plany odnalezienia miecza. Zdaj relację Xardasowi, by rozpocząć zadanie [Miecz Innosa](#miecz-innosa). „Gwardia Innosa” zakończy się automatycznie podczas późniejszego spotkania z Bshydalem. Za to zadanie nie dostaniesz osobnej nagrody.
 
 ## Oblężenie {#oblezenie}
 
 <!-- source: main-pdf p.184-185; topic: TOPIC_MOD_BEL_BELAGERUNG -->
 
-Po teleportacji zabij wszystkich nieumarłych nowicjuszy i magów walczących z wyznawcami Beliara. Sprawdź również korytarze po obu stronach dziedzińca. Dopiero po śmierci wszystkich przeciwników Kruk będzie miał odpowiedni dialog. Gdy przeciwnik utknie, PDF zaleca teleportację poza twierdzę i powrót, aby odtworzyć jego położenie.
+Po teleportacji zabij wszystkich nieumarłych nowicjuszy i magów walczących z wyznawcami Beliara. Sprawdź również korytarze po obu stronach dziedzińca. Dopiero po śmierci wszystkich przeciwników Kruk będzie miał odpowiedni dialog. Jeśli któryś z przeciwników utknie, teleportuj się poza twierdzę i wróć. Powinien znów znaleźć się na swoim miejscu.
 
 Kruk chce przerwać oblężenie i przygotować kontratak. Wykonaj pięć zadań:
 
@@ -88,7 +88,7 @@ Eduard potrzebuje czarnej rudy. Kruk za **2 zwykłe bryłki rudy** da 150 PD i n
 
 Pokaż kamień Fahimowi za 100 PD, naładuj nim ołtarz w kaplicy i jeszcze raz porozmawiaj ze zleceniodawcą.
 
-**Nagroda:** 700 PD na zakończenie, ponadto 300 PD od Fahima, 150 PD od Kruka i 200 PD od Eduarda, 1000 sztuk złota, +1 przychylności Beliara; pozostają 2 sztuki czarnej rudy albo 4 po odkupieniu zużytych.
+**Nagroda:** 700 PD na zakończenie, ponadto 300 PD od Fahima, 150 PD od Kruka i 200 PD od Eduarda, 1000 sztuk złota, +1 przychylności Beliara. Zostaną ci 2 sztuki czarnej rudy lub 4, jeśli odkupisz te zużyte w trakcie zadania.
 
 ### Morderca w nocy {#morderca-w-nocy}
 
@@ -102,11 +102,11 @@ Abdi zleca wyjaśnienie nocnych morderstw. Blizna i Eduard wskażą na demona. Z
 
 <!-- source: main-pdf p.186-187; topic: TOPIC_MOD_BEL_DURCHBRUCH -->
 
-Gomez każe usunąć **cztery grupy** nieumarłych nowicjuszy i magów z lasu przed twierdzą Beliara. Trzymaj się lewej strony lasu, trasą wcześniejszego polowania z Gomezem. Ostatnia, większa grupa stoi za lasem, na początku zejścia ku Wolnej Kopalni. Zabij wszystkich i wróć do Gomeza.
+Gomez każe usunąć **cztery grupy** nieumarłych nowicjuszy i magów z lasu przed Twierdzą Beliara. Trzymaj się lewej strony lasu, trasą wcześniejszego polowania z Gomezem. Ostatnia, większa grupa stoi za lasem, na początku zejścia ku Wolnej Kopalni. Zabij wszystkich i wróć do Gomeza.
 
 :::info Wydajność
 
-PDF odnotowuje w tym lesie częste, chwilowe zatrzymania obrazu.
+W tym lesie obraz może się na chwilę zatrzymywać.
 
 :::
 
@@ -116,49 +116,49 @@ PDF odnotowuje w tym lesie częste, chwilowe zatrzymania obrazu.
 
 <!-- source: main-pdf p.187; topic: TOPIC_MOD_BEL_SOELDNER -->
 
-Kruk potrzebuje wsparcia przeciw armii Gwardii na placu pod Wolną Kopalnią. Przejdź przez las i porozmawiaj przy kopalni z łowcą smoków Bullkiem. Żąda **10 000 sztuk złota** jako dowodu zaufania. Odbierz pieniądze od Kruka i dostarcz je Bullkowi za 250 PD, po czym zgłoś Krukowi uzyskanie pomocy.
+Kruk potrzebuje wsparcia przeciw armii Gwardii na placu pod Wolną Kopalnią. Przejdź przez las i porozmawiaj przy kopalni z łowcą smoków Bullko. Żąda **10 000 sztuk złota** jako dowodu zaufania. Odbierz pieniądze od Kruka i dostarcz je Bullko za 250 PD, po czym zgłoś Krukowi uzyskanie pomocy.
 
 Nastąpi automatyczna teleportacja na pole bitwy, rozmowa i bieg do Argibasta. Zabij gwardzistę, następnie wróć do Kruka na pobojowisku. Pozostali nieumarli zostali już pokonani. Otrzymasz 1000 PD i polecenie udania się do Xardasa. Rozmowa z nim daje 250 PD i rozpoczyna „Miecz Innosa”.
 
-**Nagroda:** 250 PD za zadanie, dodatkowo 250 PD od Bullka, 1000 PD od Kruka i 250 PD od Xardasa, +1 przychylności Beliara.
+**Nagroda:** 250 PD za zadanie, dodatkowo 250 PD od Bullko, 1000 PD od Kruka i 250 PD od Xardasa, +1 przychylności Beliara.
 
 ## Miecz Innosa {#miecz-innosa}
 
 <!-- source: main-pdf p.187-189; topic: TOPIC_MOD_BEL_INNOSSCHWERT -->
 
-Xardas każe odnaleźć odpowiednik Topora Zagłady przed Gwardią. Trop prowadzi do Jarkendaru. Przy wykopaliskach w Khorinis trwa walka wodnych wojowników z nieumarłymi. Wykonaj [Ocal wyznawców Adanosa](#ocal-wyznawcow-adanosa) i [Dojście do świątyni](#dojscie-do-swiatyni).
+Xardas każe odnaleźć odpowiednik Topora Zagłady przed Gwardią. Trop prowadzi do Jarkendaru. Przy wykopaliskach w Khorinis trwa walka wojowników Wody z nieumarłymi. Wykonaj [Ocal wyznawców Adanosa](#ocal-wyznawcow-adanosa) i [Dojście do świątyni](#dojscie-do-swiatyni).
 
 W sali portalu zabij drugiego gwardzistę, Danae, i przejdź do Jarkendaru. Josephina wydaje się nieśmiertelna i pokona bohatera. Przed śmiertelnym ciosem Myxir uratuje cię, przenosząc do obozu piratów.
 
 :::warning Wyzwolenie sceny z Josephiną
 
-Jeżeli teleportacja nie nastąpi, stań **za Josephiną, w drzwiach do następnego pomieszczenia**. Właśnie tam znajduje się opisany w PDF punkt uruchamiający ratunek.
+Jeżeli teleportacja nie nastąpi, stań **za Josephiną, w drzwiach do następnego pomieszczenia**. To powinno uruchomić scenę ratunku.
 
 :::
 
 Myxir opowie o okupacji Jarkendaru, specjalnej broni przebijającej pancerze Gwardii oraz bibliotece Budowniczych. Otrzymasz „Wyzwolenie” i „Sztylet Beliara”. Najpierw ukończ [Wyzwolenie](#wyzwolenie), ponieważ obozu nie można jeszcze opuścić.
 
-Następnie idź do biblioteki w kanionie i wybierz prawy korytarz. Josephina powie, że wkrótce zdobędzie miecz, i zniknie. Zejdź na sam dół i przeczytaj pulpit. Zagadka wskazuje **platformę teleportacyjną przed świątynią Adanosa w górnej części miasta jaszczurów**.
+Następnie idź do biblioteki w kanionie i wybierz prawy korytarz. Josephina powie, że wkrótce zdobędzie miecz, i zniknie. Zejdź na sam dół i przeczytaj pulpit. Zagadka wskazuje **platformę teleportacyjną przed świątynią Adanosa w górnej części miasta jaszczuroludzi**.
 
-:::warning Dostęp do miasta jaszczurów
+:::warning Dostęp do miasta jaszczuroludzi
 
-Po pokojowym rozwiązaniu wątku jaszczurów w II rozdziale straż może jeszcze nie wpuszczać na górę: zadania Albiego odblokowujące dostęp pojawiają się później w głównym wątku. PDF podaje przejście obok straży w postaci zająca lub owcy, zabicie strażników albo awaryjne przeniesienie się kodem. Przemiana pozwala zachować jaszczury przy życiu.
+Jeśli w II rozdziale udało ci się pokojowo zakończyć wątek jaszczuroludzi, straż może jeszcze nie wpuszczać cię na górę. Zadania Albiego, które otwierają drogę do świątyni, pojawią się później. Żeby ominąć strażników i zachować ich przy życiu, **przemień się w zająca lub owcę**. Możesz też zabić strażników albo w ostateczności przenieść się za bramę kodem.
 
 :::
 
-Z platformą można rozmawiać jak z postacią. Złóż na niej **1 bryłkę rudy i 1 wodę święconą**, następnie rzuć **Piorun** (niemieckie „Blitz”). Inne zaklęcia elektryczne, np. kula piorunów czy grom, nie zastępują tej konkretnej czarodziejskiej formuły. Portal otworzy się tylko na chwilę.
+Podejdź do platformy i rozpocznij rozmowę tak jak z postacią. Złóż na niej **1 bryłkę rudy i 1 butelkę wody święconej**. Rzuć **Piorun**. Inne zaklęcia elektryczne, takie jak kula piorunów czy grom, nie zadziałają. Portal otworzy się tylko na chwilę.
 
 Poproś Saturasa o pomoc. Przygotuje zmodyfikowany zwój. Aby móc go odebrać, zapisz i wczytaj grę albo zmień świat. Użyj zmodyfikowanego zaklęcia na platformie i przejdź przez portal.
 
-Na końcu wielkiej sali znajdziesz skrzynię, martwą Josephinę i przywódcę Krwawego Kultu, Bshydala. Z dialogu wynika, że kult wykorzystał Gwardię do zdobycia miecza. Niezależnie od odpowiedzi Bshydal zajrzy do skrzyni, uzna cię za winnego braku broni i zaatakuje wraz z **dwoma krwawymi golemami**.
+Na końcu wielkiej sali znajdziesz skrzynię, martwą Josephinę i przywódcę Kultu Krwi, Bshydala. Z dialogu wynika, że kult wykorzystał Gwardię do zdobycia miecza. Niezależnie od odpowiedzi Bshydal zajrzy do skrzyni, uzna cię za winnego braku broni i zaatakuje wraz z **dwoma krwawymi golemami**.
 
-Zabij całą trójkę. Ze skrzyni zabierz **Wodę życia i zwój teleportacji**. Bshydal odrodzi się jako olbrzym, ponieważ przejął moce Gwardii. Pomogą ci dwaj równie wielcy kamienni strażnicy. Po jego śmierci zwrócą się jednak przeciw bohaterowi. Użyj znalezionego zwoju i uciekaj. Według PDF olbrzymy nie trafiają bohatera stojącego bezpośrednio przed nimi.
+Zabij całą trójkę. Ze skrzyni zabierz **Wodę życia i zwój teleportacji**. Bshydal odrodzi się jako olbrzym, ponieważ przejął moce Gwardii. Pomogą ci dwaj równie wielcy kamienni strażnicy. Po jego śmierci zwrócą się jednak przeciw bohaterowi. Użyj znalezionego zwoju i uciekaj. Jeśli nie masz czasu na użycie zwoju, spróbuj stanąć tuż przed olbrzymem. Z tak bliska może chybić.
 
 W świątyni portalu magów Wody, przy centralnym teleporterze, czeka Xardas. Dostaniesz 800 PD. Mag wyjaśni, że fałszywy trop był jego pułapką na kult, a prawdziwego miecza nie zdobędziesz. W ramach rekompensaty otrzymasz **1000 sztuk złota i Nikczemność Beliara**. Noszony pierścień pozwala zadawać krwawienie: kropla pod paskiem życia oznacza dalsze, okresowe obrażenia.
 
 Przed awansem wróć do piratów. Greg i załoga przygotowują pogrzeb Jacka Aligatora. Użyj Wody życia, aby go wskrzesić za **2000 PD**. Greg da **1000 sztuk złota**, a po uczcie obudzisz się następnego dnia wypoczęty. Odwiedź go ponownie przed chatą po kolejne **2000 PD i Piracki kapelusz Blackbarta: +6 siły i +6 zręczności**.
 
-Obóz wróci do zwykłego stanu. Członkowie piratów mogą znów kontynuować „Poszukiwanie skarbu”. U Xardasa przyjmij awans na **rycerza demona albo przywoływacza demonów**: otrzymasz **400 PD, +5 przychylności Beliara i najwyższą zbroję gildii**. Pozwala to kontynuować Radę Magów.
+Obóz wróci do zwykłego stanu. Członkowie piratów mogą znów kontynuować „Poszukiwanie skarbu”. U Xardasa przyjmij awans na **demonicznego rycerza albo przywoływacza demonów**: otrzymasz **400 PD, +5 przychylności Beliara i najwyższą zbroję gildii**. Pozwala to kontynuować Radę Magów.
 
 ### Ocal wyznawców Adanosa {#ocal-wyznawcow-adanosa}
 
@@ -172,7 +172,7 @@ Zadanie zaczyna się automatycznie przy wejściu na wykopaliska magów Wody. Zab
 
 <!-- source: main-pdf p.189-190; topic: TOPIC_MOD_BEL_TEMPEL -->
 
-Riordian potrzebuje klucza do magicznej bariery zamykającej zajętą świątynię. Vatras poinformuje, że ukradł go Krwawy Kult. Kultystów znajdziesz w jaskini w lesie za gospodą Orlana, za cmentarzem zombie. Zabij ich i przeszukaj maga Krwawego Kultu. Pokaż klucz Vatrasowi za 500 PD, a potem Riordianowi, który otworzy wejście.
+Riordian potrzebuje klucza do magicznej bariery zamykającej zajętą świątynię. Vatras poinformuje, że ukradł go Kult Krwi. Kultystów znajdziesz w jaskini w lesie za gospodą Orlana, za cmentarzem zombie. Zabij ich i przeszukaj maga Kultu Krwi. Pokaż klucz Vatrasowi za 500 PD, a potem Riordianowi, który otworzy wejście.
 
 **Nagroda:** 250 PD, dodatkowo 500 PD od Vatrasa i PD za przeciwników.
 
@@ -190,7 +190,7 @@ Owen zgłosi się do odwrócenia uwagi kapłanów, aby umożliwić zniszczenie a
 
 <!-- source: main-pdf p.190; topic: TOPIC_MOD_BEL_PIRATENLAGER -->
 
-Greg każe pomóc co najmniej ośmiu piratom. W PDF wymieniono poniższe osiem zadań; wykonaj je wszystkie i wróć do Grega.
+Greg każe ci pomóc co najmniej ośmiu piratom. Wykonaj osiem poniższych zadań i wróć do niego.
 
 **Nagroda:** 500 sztuk złota, bez osobnych PD.
 
@@ -214,12 +214,12 @@ Matt zgubił **3 worki złota** w morzu. Znajdziesz je wokół skały pomiędzy 
 
 <!-- source: main-pdf p.191; topic: TOPIC_MOD_BEL_PIRSKIP -->
 
-Skipa zraniła kula ognia. Samuel nauczy cię przygotowywać **Dar Adanosa**. Potrzebujesz:
+Skipa zraniła kula ognia. Samuel nauczy cię warzyć **Dar Adanosa**. Zbierz składniki.
 
-- runy lekkiego leczenia od Myxira;
-- **1 trolestu**, rosnącego przy trollu na południowej plaży; dodatkowe sprzedają Ignaz i ogrodnik z górnego miasta Khorinis;
-- **1 szczawiu królewskiego**, przy lewej ścianie skalnej przed trollem na południowej plaży albo z nagrody za „Leniwą bandę”;
-- **4 roślin leczniczych i 5 ognistych pokrzyw**, dostępnych również u Samuela.
+- Runę lekkiego leczenia dostaniesz od Myxira.
+- **1 trolest** znajdziesz obok trolla na południowej plaży. Kupisz go też u Ignaza lub ogrodnika w Górnym Mieście w Khorinis.
+- **1 szczaw królewski** rośnie przy lewej ścianie skalnej przed trollem na południowej plaży. Możesz go też dostać za „Leniwą bandę”.
+- **4 rośliny lecznicze i 5 ognistych pokrzyw** możesz też kupić u Samuela.
 
 Uwarz miksturę sam albo oddaj składniki Samuelowi za 250 PD i odbierz ją następnego dnia za kolejne 100 PD. Zanieś napój Skipowi.
 
@@ -229,9 +229,9 @@ Uwarz miksturę sam albo oddaj składniki Samuelowi za 250 PD i odbierz ją nast
 
 <!-- source: main-pdf p.191; topic: TOPIC_MOD_BEL_PIRBILL -->
 
-Bill szuka Owena; Jack Aligator też wyruszył mu na pomoc. Obu znajdziesz w zapasowym obozie na płaskowyżu za chatą Grega, otoczonych nieumarłymi nowicjuszami. Jack jest już martwy. Zabij przeciwników, porozmawiaj z Owenem za 250 PD i odprowadź go do Billa.
+Bill szuka Owena. Na pomoc Owenowi wyruszył też Jack Aligator. Obu znajdziesz w zapasowym obozie na płaskowyżu za chatą Grega, otoczonych nieumarłymi nowicjuszami. Jack jest już martwy. Zabij przeciwników, porozmawiaj z Owenem i odprowadź go do Billa.
 
-**Nagroda:** 600 PD za zadanie, PD za przeciwników, 100 sztuk złota; dodatkowe 250 PD odnotowano w przebiegu rozmowy z Owenem.
+**Nagroda:** 600 PD za zadanie, 250 PD za rozmowę z Owenem, PD za pokonanych przeciwników i 100 sztuk złota.
 
 ### Topór Bonesa {#topor-bonesa}
 
@@ -269,7 +269,7 @@ Francis chce, aby Angus i Hank wrócili do rąbania drewna. Porozmawiaj z Anguse
 
 <!-- source: main-pdf p.192; topic: TOPIC_MOD_BEL_BELIARDOLCH -->
 
-Myxir każe przeszukać domy Budowniczych w poszukiwaniu planu sztyletu. W domu strażników umarłych znajduje się zombie pełniący funkcję strażnika domów, z planem i czarną rudą. PDF zastrzega, że miejsce może się różnić.
+Myxir każe ci przeszukać domy Budowniczych. Szukaj zombie, który strzeże domów i ma przy sobie **plan sztyletu oraz czarną rudę**. Zacznij od domu strażników umarłych. Jeśli go tam nie znajdziesz, sprawdź pozostałe domy.
 
 Wróć do Myxira z planem, czarną rudą i **1 zwykłą bryłką rudy**. Zapisz i wczytaj grę albo zmień świat, po czym odbierz sztylet. Późniejszy przebieg wątku pokazuje, że ostatecznie broń nie jest potrzebna.
 

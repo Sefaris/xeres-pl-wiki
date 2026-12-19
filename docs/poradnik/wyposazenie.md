@@ -1,10 +1,8 @@
 ---
 title: "Wyposażenie, teleporty i ważne znaleziska"
-description: "Runy teleportacji, Cromanin, zestawy biżuterii, wyjątkowa broń, gotowe runy i zastosowanie serc golemów."
+description: "Runy teleportacji, Chromanin, zestawy biżuterii, wyjątkowa broń, gotowe runy i zastosowanie serc golemów."
 slug: /poradnik/wyposazenie
 ---
-
-Zestawienia pochodzą z niemieckiej solucji, s. 20–24 i 32–37. Nazwy przedmiotów i zaklęć sprawdzono w odpowiadających im polskich instancjach oraz stałych tekstowych gry.
 
 ## Runy teleportacji {#runy-teleportacji}
 
@@ -22,51 +20,53 @@ Zestawienia pochodzą z niemieckiej solucji, s. 20–24 i 32–37. Nazwy przedmi
 | Przełęcz Górniczej Doliny | W beczce. |
 | Przełęcz Khorinis | Przy starym wozie. |
 | Słoneczny Krąg | Na ołtarzu. |
-| Magowie przemiany | Na rupieciach po prawej. |
+| Druidzi | Na rupieciach po prawej. |
 | Nowy Obóz | Thofeistos. |
 | Stary Obóz | Fisk. |
 | Przełęcz Relendel | Na stosie rupieci po lewej. |
 | Bagno Relendel | Ruina z ogniskiem w rogu. |
 | Jezioro Relendel | Na kamieniu przy brzegu koło namiotu Vincenta. |
-| Górska Forteca | Na samej górze. |
-| Leśni strażnicy | Za stosem drewna przed wejściem do jaskini. Symbol przedmiotu podany w źródle: `itru_teleportwaldis`. |
+| Górska Twierdza | Na samej górze. |
+| Gońcy Leśni | Za stosem drewna przed wejściem do jaskini. Kod przedmiotu: `itru_teleportwaldis`. |
 | Khorata | Daniel na targowisku. |
 | Rabusie w Relendel | Na ziemi za ich namiotem. |
-| Hofstat | Przy ścianie na pierwszym piętrze królewskiego zamku. |
+| Dwór w Relendel | Przy ścianie na pierwszym piętrze królewskiego zamku. |
 | Wioska Gelato | Gestath po dostarczeniu trofeów. |
 | Obóz bandytów | Na lewo od posągu Beliara, przy stosie drewna. |
-| Twierdza Beliara | Myxir, dla czarnego nowicjusza. |
+| Twierdza Beliara | Myxir, dla nowicjusza Mroku. |
 
-Ilustrowanym rozwinięciem źródła jest dodatek „Runen Fundorte erweitert.pdf”. Lokalizacje 14 ołtarzy połączonych z systemem Beliara opisuje [Aktywacja ołtarzy Beliara](../solucja/rozdzial-1/khorinis.md#aktywacja-oltarzy-beliara).
+Zobacz [ilustrowany wykaz miejsc, w których znajdziesz runy](/atlas/miejsca-znalezienia-run/). Lokalizacje 14 ołtarzy opisuje [Aktywacja ołtarzy Beliara](../solucja/rozdzial-1/khorinis.md#aktywacja-oltarzy-beliara).
 
-## Sześć ksiąg Cromanin {#szesc-ksiag-cromanin}
+<span id="szesc-ksiag-cromanin"></span>
+
+## Sześć ksiąg Chromanin {#szesc-ksiag-chromanin}
 
 <!-- source: main-pdf p.23-24 -->
 
 | Księga | Położenie |
 | --- | --- |
 | 1 | Dolna część Wieży Mgieł, przy szkielecie magu. |
-| 2 | Dolne pomieszczenie po lewej w Górskiej Fortecy, przy nowo pojawiającym się demonie. |
+| 2 | Dolne pomieszczenie po lewej w Górskiej Twierdzy, przy nowo pojawiającym się demonie. |
 | 3 | Podwodna jaskinia w rzece na północ od Starego Obozu; trzeba zanurkować. |
 | 4 | Bagno w Obozie na Bagnie, na podwyższeniu kawałek za opuszczoną chatą. |
 | 5 | Plaża ognistych jaszczurów pod Wieżą Mgieł, u pirackiego goblina. |
-| 6 | Wieża Mgieł, u Riddlera. |
+| 6 | Wieża Mgieł, u Człowieka-zagadki. |
 
 ### Dodatkowy ciąg najemników {#dodatkowy-ciag-najemnikow}
 
 <!-- source: main-pdf p.23-24 -->
 
-Przy czwartej księdze źródło podaje osobną sekwencję najemników: **orkowy szaman → Cmentarzysko Orków → Lee → cmentarzysko → Xardas**. Do Cmentarzyska Orków wskazuje zwój **Święty deszcz**, łączący Deszcz ognia i Zniszczenie ożywieńca.
+Jeśli jesteś najemnikiem, po przeczytaniu czwartego tomu porozmawiaj z orkowym szamanem. Odwiedź Cmentarzysko Orków, porozmawiaj z Lee, wróć na cmentarzysko i udaj się do Xardasa. Wskazówką jest zwój **Święty deszcz**, który łączy Deszcz ognia i Zniszczenie ożywieńca.
 
 Aby złamać trzy pieczęcie księgi:
 
-1. Przeczytaj niezapisaną księgę Cromanin.
+1. Przeczytaj niezapisaną księgę Chromanin.
 2. Odwiedź Xardasa w fortecy i odczekaj **dwa dni**.
 3. W kręgu kamiennym przy farmie Lobarta umieść księgę w skrytce w darni pośrodku i uruchom **wszystkie trzy przyciski**. Pojawi się około **10 duchów paladynów**.
 4. W kręgu przy Sekobie włóż księgę do schowka w kamiennym cokole. Pierwszy przycisk wywołuje **Lodową falę**, drugi **ziemnego giganta**, trzeci około **8 kamiennych strażników**.
 5. W kręgu w ciemnym lesie użyj skrytki w cokole. Pierwszy przycisk wywołuje trzęsienie, drugi tworzy **12 korzeniowych skrzatów**, a trzeci przywołuje Xardasa.
 
-Po rozmowie zostaniesz automatycznie przeniesiony do tawerny. Bohater budzi się okradziony przez chciwego gnoma, po czym następuje automatyczny powrót do Xardasa. Dalsza kolejność podana w tym skrótowym zestawieniu to **gnom → tawerna → Thofeistos w Nowym Obozie → błotny smok → 11 łusek → pancerz**. Zestawienie nie opisuje tutaj pełnych dialogów tej części wątku.
+Po rozmowie trafisz do tawerny. Gdy się obudzisz, odkryjesz, że okradł cię chciwy gnom. Po powrocie do Xardasa odszukaj gnoma, wróć do tawerny, a potem odwiedź Thofeistosa w Nowym Obozie. Do wykonania pancerza będziesz potrzebować **11 łusek błotnego smoka**.
 
 ## Plakaty w Wielkiej ciszy {#plakaty-w-wielkiej-ciszy}
 
@@ -77,8 +77,8 @@ Listy gończe z zadania **Wielka cisza** znajdziesz:
 - przy wejściu do klasztoru, na ziemi po prawej;
 - przy prawym boku wejścia do domu Lobarta;
 - po lewej przy wejściu na farmę Bengara;
-- za Wolfem na farmie Onara;
-- przed wejściem do Mattea w Khorinis;
+- za Wilkiem na farmie Onara;
+- przed wejściem do Matteo w Khorinis;
 - przy wschodniej bramie na targowisku Khorinis, po prawej;
 - przy Czerwonej Latarni w Khorinis.
 
@@ -134,14 +134,13 @@ Założenie dwóch pierścieni, również **dwóch identycznych**, daje **+10 pu
 
 <!-- source: main-pdf p.33; items: ITAM_ADANOSAMULETT, ITRI_ADANOSRING -->
 
-Opis w solucji obejmuje amulet i pierścień. Dwa założone elementy, również **dwa takie same pierścienie**, dają premię zestawu **+20 życia i +30 many**. Plany pozwalają wykonać biżuterię przy kowadle.
+Załóż dwa elementy zestawu, żeby zyskać dodatkowe **20 punktów życia i 20 punktów many**. Mogą to być również **dwa takie same pierścienie**. Trzeci element daje dodatkowo **+10 do ochrony przed ogniem i magią**. Po przeczytaniu planów wykonasz biżuterię przy kowadle.
 
 | Element | Bonus pojedynczy | Plan | Składniki |
 | --- | --- | --- | --- |
-| **Amulet mgły Adanosa** | +20 życia, +10 many | Na końcu świątyni Adanosa w Jarkendarze, w skrzyni przed teleportem powrotnym. | 1 blok metalu, 1 bryłka złota, 1 bryłka rudy, 2 akwamaryny, 1 zwój Lodowej fali. |
-| **Pierścień wody Adanosa** | +10 many | Wyłącznie ścieżka nowicjusza Wody: nagroda za Przeklętego nowicjusza. | 1 blok metalu, 1 bryłka rudy, 2 akwamaryny, 1 serce lodowego golema. |
-
-Polskie skrypty zawierają w tym zestawie także **Pas mrozu Adanosa**. Główna solucja nie podaje go w powyższym opisie planów ani nie wyjaśnia jego wpływu na wskazaną premię.
+| **Amulet mgły Adanosa** | +10 życia, +20 many | Na końcu świątyni Adanosa w Jarkendarze, w skrzyni przed teleportem powrotnym. | 1 blok metalu, 1 bryłka złota, 1 bryłka rudy, 2 akwamaryny, 1 zwój Lodowej fali. |
+| **Pierścień wody Adanosa** | +20 many | Wyłącznie ścieżka nowicjusza Wody: nagroda za Przeklętego nowicjusza. | 1 blok metalu, 1 bryłka rudy, 2 akwamaryny, 1 serce lodowego golema. |
+| **Pas mrozu Adanosa** | +5 do ochrony przed ogniem i magią | Od Saturasa po oczyszczeniu płaskowyżu. | 1 blok metalu, 2 skóry gada, 1 bryłka rudy, 1 skała krystaliczna, 1 zwój Bryły lodu. |
 
 ### Przymierze wilków {#przymierze-wilkow}
 
@@ -154,7 +153,7 @@ Założenie dwóch pierścieni, także dwóch tego samego rodzaju, daje **+10 ż
 | **Pierścień pancerza wilka** | +3 ochrony przed bronią i strzałami | Od Dragomira za Łowiska Dragomira, próbę myśliwych. | 1 blok metalu, 4 wilcze skóry. |
 | **Pierścień życia wilka** | +10 życia | Wyłącznie dla myśliwych: od Torgana za Informacje dla Torgana. | 1 blok metalu, 4 zęby. |
 
-Dalsze zestawienia źródłowe znajdują się w dodatkach „Ringe und Amulette.pdf” oraz „Gürtel und andere magische Sachen.pdf”.
+W atlasie znajdziesz więcej [pierścieni i amuletów](/atlas/pierscienie-i-amulety/) oraz [pasów i magicznego wyposażenia](/atlas/pasy-i-magiczne-wyposazenie/).
 
 ## Broń i pancerze {#bron-i-pancerze}
 
@@ -164,18 +163,18 @@ Dalsze zestawienia źródłowe znajdują się w dodatkach „Ringe und Amulette.
 
 Plany pozwalają ulepszać przy kowadle zarówno własnoręcznie wykute miecze z rudy, jak i znalezione egzemplarze, np. Orkową Zgubę. Ulepszenie daje **+10 obrażeń**.
 
-| Plan | Lokalizacja | Składniki podane w źródle |
+| Plan | Lokalizacja | Składniki |
 | --- | --- | --- |
-| **Plan: Miecz z magicznej rudy spopielenia** | Jaskinia przy piramidzie i wykopaliskach w Khorinis. | Runa Kuli ognia i 10 lub 15 bryłek rudy. |
-| **Plan: Miecz z magicznej rudy wodnego ciosu** | Wyłącznie najemnicy, podczas Posłańca dla Engardo. | Runa Wodnej pięści i 10 lub 15 bryłek rudy. |
+| **Plan: Miecz z magicznej rudy (ogień)** | Jaskinia przy piramidzie i wykopaliskach w Khorinis. | Runa Kuli ognia i 10 lub 15 bryłek rudy. |
+| **Plan: Miecz z magicznej rudy (woda)** | Jako najemnik w zadaniu „Posłaniec dla Engardo” porozmawiaj z Vanasem, a potem odbierz plan od Everaldo. | Runa Wodnej pięści i 10 lub 15 bryłek rudy. |
 
-Zestawienie na s. 34 nazywa dawcę wodnego planu Everaldem, natomiast szczegółowa solucja zadania na s. 88 wskazuje **Vanasa przy wykopaliskach**. Źródło nie rozpisuje też, od którego miecza zależy koszt 10 lub 15 bryłek.
+Na ulepszenie **Dużego magicznego ostrza na smoki** lub **Ciężkiego magicznego ostrza bojowego** przygotuj **15 bryłek rudy**. Do pozostałych ostrzy wystarczy **10 bryłek**.
 
 ### Maska Śniącego {#maska-sniacego}
 
 <!-- source: main-pdf p.34; item: ITAR_SLEEPERMASK -->
 
-W Jarkendarze, w ruinach za zerwanym mostem w dolinie, gdzie leży magiczny łuk, znajdziesz zwój teleportacji. Działa po osiągnięciu określonego poziomu; jego wartości główna solucja nie podaje.
+W Jarkendarze, w ruinach za zerwanym mostem, w pobliżu magicznego łuku znajdziesz zwój teleportacji. Jeśli nie możesz go użyć, spróbuj ponownie po awansie na wyższy poziom.
 
 Zwój prowadzi do małej doliny pełnej smoczych zębaczy. Zabij wszystkie, aby otworzyć drzwi. Za nimi leży **Maska Śniącego**, hełm z ochroną **50/50/30/20**. Po wyjściu z jaskini zostaniesz teleportowany z powrotem.
 
@@ -185,15 +184,15 @@ Zwój prowadzi do małej doliny pełnej smoczych zębaczy. Zabij wszystkie, aby 
 
 Po przyniesieniu trofeów Gestathowi w Gelato możesz kupić **Plan: Łuk zębacza**. Potrzebujesz **łuku myśliwskiego, 2 rogów smoczego zębacza, 3 gałęzi i 1 ścięgna smoczego zębacza**. Przeczytaj plan i wykonaj łuk przy warsztacie.
 
-Ścięgno ma Wuetar. Podstawowy opis sugeruje pytanie po wskazówce Gestatha albo pobicie i przeszukanie. Dopisek zaznacza, że autor nie uzyskał rozmowy o ścięgnie. Sprawdzona przez niego droga polegała na przyjęciu propozycji żony Wuetara; mąż pojawia się i dochodzi do walki. Zwykle ma **2 ścięgna**, czasem **4**. Po tym oboje przestają rozmawiać z bohaterem.
+Po rozmowie z Gestathem zapytaj Wuetara o ścięgna smoczego zębacza. Spróbuj załagodzić spór, stawiając mu **2 piwa**. Sprzeda ci wtedy **2 ścięgna za 150 sztuk złota**. Jeśli nie masz takiej opcji, możesz przyjąć propozycję jego żony. Gdy Wuetar się pojawi, pokonaj go i przeszukaj. Po walce oboje mogą przestać z tobą rozmawiać.
 
-Łuk zadaje **77 obrażeń**, wymaga **70 zręczności** i daje **+20 punktów procentowych umiejętności łuku**. Według zestawienia jako jedyny ma zasięg **35 metrów**. Autor poleca **80% łuku + 20% z broni i co najmniej 180 zręczności**; przy takim rozwoju opisał zabicie trolla trzema strzałami ze specjalnych strzał obuchowych. To przykład z jego rozgrywki, a nie odrębny próg wymagany do założenia broni.
+Łuk zadaje **77 obrażeń**, ma **35 metrów zasięgu**, wymaga **70 zręczności** i daje **+20 punktów procentowych do strzelania z łuku**. Na trolle zabierz strzały obuchowe. Przy **80% strzelania z łuku** i **180 zręczności** premia z broni pozwala osiągnąć 100% celności. Do zabicia trolla mogą wtedy wystarczyć trzy strzały.
 
 ### Widmowy łuk {#widmowy-luk}
 
 <!-- source: main-pdf p.35; item: ITRW_GEISTERBOGEN -->
 
-Leży na ziemi w ostatnim pomieszczeniu jaskini lub kopalni Gelato, w której duch daje zadanie **Spętany i niespokojny**. Ma **120 obrażeń**, wymaga **120 zręczności** i zadaje **50% więcej obrażeń nieumarłym**. W odnalezieniu miejsca pomaga mapa w domu Thysa, pokazująca pozycję bohatera, oraz źródłowe dodatki „Wichtige Orte in Gelato erw.pdf” i „Gelato Eiswelt.pdf”.
+Leży na ziemi w ostatnim pomieszczeniu jaskini lub kopalni Gelato, w której duch daje zadanie **Spętany i niespokojny**. Ma **120 obrażeń**, wymaga **120 zręczności** i zadaje **50% więcej obrażeń nieumarłym**. W domu Thysa znajdziesz mapę, na której widać twoją pozycję. Zobacz też [ważne miejsca w Gelato](/atlas/wazne-miejsca-w-gelato/) i [mapę lodowej krainy](/atlas/gelato-mapa-lodowej-krainy/).
 
 ### Widmowa zbroja {#widmowa-zbroja}
 
@@ -201,25 +200,25 @@ Leży na ziemi w ostatnim pomieszczeniu jaskini lub kopalni Gelato, w której du
 
 Ma ochronę **130/130/170/170**. Znajdziesz ją przy płonącym nieznajomym zabijanym od **rozdziału IV** na bagnie Relendel podczas **Przez płomienie, truciznę i krew**.
 
-Źródło opisuje także możliwość dotarcia do niej już w **rozdziale II**: przed wejściem do jaskini zdejmij wyposażenie, w szczególności założoną broń, aby uniknąć pioruna przy wejściu. Można najpierw splądrować sarkofag, a później wspomagać się zwojami przemiany. Bez tych środków piorun trafia bohatera. Autor zaznacza, że tak wczesne zdobycie silnego pancerza znacznie obniża trudność dalszej gry.
+Możesz spróbować zdobyć zbroję już w **rozdziale II**. Przed wejściem do jaskini zdejmij całe wyposażenie, zwłaszcza broń, żeby uniknąć uderzenia pioruna. Najpierw przeszukaj sarkofag, a później w razie potrzeby skorzystaj ze zwojów przemiany. Tak potężny pancerz znacznie ułatwia dalszą grę.
 
 ## Gotowe runy {#gotowe-runy}
 
 <!-- source: main-pdf p.35-36 -->
 
-Znalezienie gotowej runy oszczędza PN wydawane na naukę jej wytwarzania. Korzystają z tego magowie Ognia, Wody i Beliara, a także wojownicy Wody i czarni wojownicy, którzy mogą poznać pierwsze dwa kręgi.
+Znalezienie gotowej runy oszczędza PN wydawane na naukę jej wytwarzania. Korzystają z tego magowie Ognia, Wody i Beliara, a także wojownicy Wody i wojownicy Mroku, którzy mogą poznać pierwsze dwa kręgi.
 
 | Runa | Krąg | Miejsce lub warunek |
 | --- | --- | --- |
 | **Kula ognia** | II | Milten wytwarza ją w Próbie mistrzowskiej dla Marduka. Bez zamiaru dołączenia do Ognia można nie oddawać próby. Członek gildii Ognia później odzyska runę od Marduka. |
 | **Leczenie lekkich ran** | I | Skały przy paladynach strzegących przełęczy do Górniczej Doliny po stronie Khorinis. |
 | **Leczenie średnich ran** | III | Kopalnia na końcu kanionu w Jarkendarze. |
-| **Lodowa strzała** | II | Jaskinia z licznymi szkieletami goblinów za mostem między Starym Obozem a rozstajem Górska Forteca / Obóz na Bagnie. |
+| **Lodowa strzała** | II | Jaskinia z licznymi szkieletami goblinów za mostem między Starym Obozem a rozstajem Górska Twierdza / Obóz na Bagnie. |
 | **Ognista strzała** | I | Jaskinia na południe od Starego Obozu. Przed palisadą wejściową na terytorium orków, pilnowaną przez dwóch strażników, idź w lewo przy skałach i wespnij się. |
 | **Wodna pięść** | IV | Dwa egzemplarze: na piedestale przed kryptą przy Kamiennym Kręgu w Górniczej Dolinie oraz nad drzwiami chaty Genna w Tugettso. |
 | **Duża kula ognia** | IV | Tylko mag Ognia: Hyglas w porcie Khorinis po Pożarze nad jeziorem. |
 | **Duża burza ognista** | V | Tylko mag Ognia: ta sama nagroda od Hyglasa. |
-| **Przyzwanie nieumarłego węża błotnego** | II | Tylko czarny nowicjusz: nagroda Karrasa za dostarczenie naładowanego kamienia podczas przyjęcia do Bractwa. |
+| **Przyzwanie nieumarłego węża błotnego** | II | Tylko nowicjusz Mroku: nagroda Karrasa za dostarczenie naładowanego kamienia podczas przyjęcia do Bractwa. |
 
 ## Serca golemów jako zaklęcia {#serca-golemow-jako-zaklecia}
 
@@ -238,4 +237,4 @@ Serc można używać jak run lub zwojów **bez przynależności do magów**.
 
 <!-- source: main-pdf p.20-21 -->
 
-Do niemieckiej solucji dołączono osobne spisy znalezisk, uwzględniające także przedmioty możliwe do użycia jako broń. Obejmują **Khorinis, Relendel, Khoratę, Jarkendar, Gelato, Tugettso, Górniczą Dolinę, kopalnię pod Gwardią Królewską, Dolinę Wodnego Smoka, Trimedron, Patherion i Irdorath**. Materiały dla Tugettso, kopalni Gwardii i Patherionu oznaczono jako zależne od wyboru gildii. To szerszy zakres niż omówione wyżej wyjątkowe przedmioty.
+W [atlasie](/atlas/) znajdziesz ilustrowane wykazy broni i przedmiotów, których możesz użyć w walce. Obejmują **Khorinis, Relendel, Khoratę, Jarkendar, Gelato, Tugettso, Górniczą Dolinę, kopalnię pod Gwardią Królewską, Dolinę Wodnego Smoka, Trimedron, Patherion i Irdorath**. Dostęp do Tugettso, kopalni Gwardii i Patherionu zależy od wyboru gildii.

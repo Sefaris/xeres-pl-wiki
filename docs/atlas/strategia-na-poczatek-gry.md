@@ -24,15 +24,15 @@ Zuris ma według dodatku 3 pąki lecznicze i 1 bliźniaczy cierń. Przy okazji z
 
 ## Khorinis i pierwsze wyposażenie {#khorinis}
 
-Na farmie Lobarta rozmawiaj z mieszkańcami; zachowaj ostrożność przy Vinie, gdyż niewłaściwa odpowiedź może skończyć się pobiciem. Początkowo omijaj polne bestie przy kamiennym kręgu. Dusty uczy zdejmowania skór i pozyskiwania żądeł krwiopijców, potrzebnych do zadań mistrzów. U Cavalorna naucz się skradania.
+Na farmie Lobarta rozmawiaj z mieszkańcami; zachowaj ostrożność przy Vino, gdyż niewłaściwa odpowiedź może skończyć się pobiciem. Początkowo omijaj polne bestie przy kamiennym kręgu. Dusty uczy zdejmowania skór i pozyskiwania żądeł krwiopijców, potrzebnych do zadań mistrzów. U Cavalorna naucz się skradania.
 
 Przyjmij zadanie Argeza, porozmawiaj z Garondem i podążaj za Lordem Andre. Do straży miejskiej można dołączyć po trzech wygranych walkach. Koło Miki, przy wschodniej bramie, zbierz zębate ziele.
 
-Za domem Mattea wejdź na mur, zjedz zębate ziele, przeskocz na dach, dalej na mur i do pilnowanego magazynu. Skradanie pomaga uniknąć wykrycia. Dwie skrzynie są otwarte; znajdziesz między innymi skórzany pancerz: **25 ochrony przed bronią, 20 przed pociskami i 5 przed ogniem**. Źródło nie wpisuje wartości ochrony przed magią.
+Za domem Matteo wejdź na mur, zjedz zębate ziele, przeskocz na dach, dalej na mur i do pilnowanego magazynu. Skradanie pomaga uniknąć wykrycia. Dwie skrzynie są otwarte; znajdziesz między innymi skórzany pancerz: **25 ochrony przed bronią, 20 przed pociskami i 5 przed ogniem**. Źródło nie wpisuje wartości ochrony przed magią.
 
 ## Wyprawa do Nandora {#nandor}
 
-Od wschodniej bramy rusz w lewo pod górę do latarni. Na wzgórzu po prawej, nad jaskinią cieniostwora, jest teleport do jaskini z bimbrownią Vina. Po wyjściu trzymaj się prawej strony i idź do obozu Nandora.
+Od wschodniej bramy rusz w lewo pod górę do latarni. Na wzgórzu po prawej, nad jaskinią cieniostwora, jest teleport do jaskini z bimbrownią Vino. Po wyjściu trzymaj się prawej strony i idź do obozu Nandora.
 
 Ilustracje pokazują pąk leczniczy u Nandora, orkowe piwo dające trwale **+5 many i +40 życia**, kolejny pąk w drodze do obozu (uwaga na trzy krwiopijce) oraz krąg z licznymi roślinami ziela zębacza i trzema goblinami-szkieletami. Autor pokonał te szkielety Deszczem ognia kupionym u Zurisa. Przed wyprawą zaopatrz się u Jory w runę teleportacji do Khorinis.
 
@@ -42,7 +42,7 @@ Opisany bohater miał wtedy siłę 40, zręczność 22, manę 30 i około 98 zdr
 
 Erol sprzedaje już w rozdziale I amulet przyspieszający ruch za około **800 sztuk złota**. Początkowo spotkasz go przy chacie nad jeziorem, później w gospodzie i mieście; podróżuje między farmą Onara, gospodą i Khorinis. Jeśli nie możesz go znaleźć, opłać nocleg u Orlana (jednorazowo 100 sztuk złota) i prześpij się do rana — Erol powinien właśnie wychodzić.
 
-Porozmawiaj z Matteem o zostaniu czeladnikiem i możliwości wybrania innego mistrza. Zdobądź zgody wszystkich mistrzów; autor radzi zapisać grę przed rozmową z Bosperem. Szczególnie wymagające są zadania Constantina oraz kradzież paczki stali dla Harada ze statku paladynów. Po uzyskaniu obywatelstwa ogrodnik w Górnym Mieście sprzedaje na początku 1 pąk leczniczy i 1 bliźniaczy cierń.
+Porozmawiaj z Matteo o zostaniu czeladnikiem i możliwości wybrania innego mistrza. Zdobądź zgody wszystkich mistrzów; autor radzi zapisać grę przed rozmową z Bosperem. Szczególnie wymagające są zadania Constantino oraz kradzież paczki stali dla Harada ze statku paladynów. Po uzyskaniu obywatelstwa ogrodnik w Górnym Mieście sprzedaje na początku 1 pąk leczniczy i 1 bliźniaczy cierń.
 
 ## Ilustracje z gry {#ilustracje}
 

@@ -19,7 +19,7 @@ Zwoje łączone w wątku cmentarzyska orków u Xardasa to **Święta fala** (Lod
 
 Zwój teleportacji do Leśnego Obozu trzeba odczytać w Górniczej Dolinie. Zwój do Gelato należy odczytać w Obozie na Bagnie, przy Baalu Tondralu. Zwój do Starego Obozu otrzymujesz od Xardasa. Teleport do wynalazcy jest jednorazowy, nawet jeżeli w ekwipunku widzisz dwa egzemplarze.
 
-Galeria obejmuje także aury płomieni, leczenia i berserkera, Gniew Beliara wykorzystywany do ładowania pryzmatu, Mgłę, przywołanie zajęcy, klątwę, przemianę w kobietę i mężczyznę. Zmieniona przez Andokai runa przemiany w zająca pochodzi z wymiany kostura na zwój i wymaga kręgu magii 0.
+Galeria obejmuje także aury płomieni, leczenia i berserkera, Szał Beliara wykorzystywany do ładowania pryzmatu, Mgłę, przywołanie zajęcy, klątwę, przemianę w kobietę i mężczyznę. Zmieniona przez Andokai runa przemiany w zająca pochodzi z wymiany kostura na zwój i wymaga kręgu magii 0.
 
 ## Ilustracje z gry {#ilustracje}
 

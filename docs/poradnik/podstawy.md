@@ -4,8 +4,6 @@ description: "Koszty nauki, usposobienie, modlitwy, handel, choroby, trucizny i 
 slug: /poradnik/podstawy
 ---
 
-Informacje pochodzą ze zbioru doświadczeń graczy w niemieckiej solucji, s. 18–20, 28 i 36–37. Część informacyjna została oznaczona jako dotycząca wersji 1.06; autorzy zaznaczają, że nie wszystkie obserwacje potwierdzili twórcy moda. Konkretne niepewności podano przy odpowiednich zasadach.
-
 ## Koszt punktów nauki {#koszt-punktow-nauki}
 
 <!-- source: main-pdf p.18 -->
@@ -14,12 +12,12 @@ Siła, zręczność, mana oraz umiejętności broni korzystają z rosnącego kos
 
 Do obliczenia kosztów liczą się wartość początkowa i punkty wykupione za PN. **Stałe bonusy nie podnoszą ceny dalszej nauki**, więc można używać ich od razu. Istnieją jednak limity nauczycieli. Zachowanie części bonusów może się przydać, jeśli chcesz przekroczyć np. **200 siły lub zręczności** po wykorzystaniu nauki.
 
-Wybór drogi wojownika lub maga w gildii podwaja koszty umiejętności spoza specjalizacji. Źródło wiąże to z rangami najemnika, nowicjusza Ognia, maga Wody, czarnego maga, wojownika Wody i czarnego wojownika:
+Po wyborze specjalizacji nauka niektórych umiejętności kosztuje dwa razy więcej. Dotyczy to między innymi najemników, nowicjuszy Ognia, magów Wody i Mroku oraz wojowników Wody i Mroku.
 
 - wojownik płaci **dwa razy więcej PN za manę**;
 - mag płaci **dwa razy więcej za siłę, zręczność oraz walkę wręcz i strzelanie**.
 
-Przykładowo nowicjusz Ognia, który nauczył się już 20 punktów siły, zapłaci za kolejne 5 punktów **20 PN zamiast 10**. Straż miejska według obserwacji autorów stanowi wyjątek i nie ma zwiększonych kosztów.
+Przykładowo nowicjusz Ognia, który nauczył się już 20 punktów siły, zapłaci za kolejne 5 punktów **20 PN zamiast 10**. W straży miejskiej koszty nauki pozostają bez zmian.
 
 ## Choroba i zatrucie {#choroba-i-zatrucie}
 
@@ -75,7 +73,7 @@ Za codzienny dar **100 sztuk złota** otrzymujesz **200 PD i +3 punkty Adanosa**
 | 20 | 15 000 PD |
 | 40 | +5 punktów procentowych wszystkich umiejętności walki |
 
-Przy wpłatach po 50 sztuk złota trzeba wykonać ich dwa razy więcej. Autor zaznacza, że mógł pomylić się w liczeniu progów; tabela zachowuje jego obserwacje.
+Liczbę wpłat w tabeli traktuj orientacyjnie. Jeśli wpłacasz po **50 sztuk złota**, na każdą nagrodę potrzebujesz dwa razy więcej wpłat.
 
 ### Beliar {#beliar}
 
@@ -87,7 +85,7 @@ Przy ołtarzu Beliara można wymienić **stałą maksymalną energię życiową*
 
 <!-- source: main-pdf p.20,37 -->
 
-Umiejętność handlu rozwija praktyka u Mattea, określone zadania i udane targowanie w dialogach. Wyższa wartość zwiększa prawdopodobieństwo powodzenia. Po każdym wzroście umiejętności szanse są losowane ponownie. Według źródła po nieudanym targowaniu można wczytać wcześniejszy zapis, poprawić handel gdzie indziej i dopiero ponowić próbę.
+Handel rozwijasz podczas praktyki u Matteo, wykonując zadania i skutecznie się targując. Im lepiej handlujesz, tym większa szansa, że rozmówca ci ustąpi. Po każdym wzroście umiejętności gra ponownie losuje wynik negocjacji. Jeśli próba się nie uda, wczytaj wcześniejszy zapis, podnieś umiejętność handlu gdzie indziej i spróbuj ponownie.
 
 | Handel | Mnożnik ceny sprzedaży |
 | --- | --- |
@@ -118,4 +116,4 @@ Po przejściu do następnego rozdziału w części miejsc pojawiają się nowi, 
 
 <!-- source: main-pdf p.37 -->
 
-Autor potwierdził działanie umiejętności magów przemiany na **złym wilku z zadania Czerwony Kapturek w Relendel**. Zachowaj przy życiu Kapturka i wilka aż do zdobycia talentu. Po wcześniejszym zabiciu wilka nie można już przeprowadzić tej rozmowy.
+Jako druid możesz porozmawiać z **Wielkim Złym Wilkiem** w zadaniu **Czerwony Kapturek** w Relendel. Zostaw przy życiu Kapturka i wilka, dopóki nie nauczysz się rozmawiać ze zwierzętami.

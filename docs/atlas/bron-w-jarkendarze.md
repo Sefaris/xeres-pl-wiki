@@ -20,7 +20,7 @@ slug: /atlas/bron-w-jarkendarze/
 | Ruina nad obozem i obóz piratów | Siekiery drwala |
 | Pierwsza kopalnia w kanionie | Kostur sędziego |
 | Stara biblioteka w kanionie | Krush Pach, prosty topór bojowy, miecz ofiarny |
-| Martwy biały jaszczur | Krush Varrok |
+| Martwy biały jaszczuroczłek | Krush Varrok |
 | Druga kopalnia kanionu | Szpada i rapier |
 | Wielka jaskinia kanionu | Potęga run |
 | Wyspa jaszczurów koło piratów | Piracka szabla |
@@ -30,7 +30,7 @@ slug: /atlas/bron-w-jarkendarze/
 | Świątynia i świątynia Adanosa | Proste pałasze, zardzewiałe topory i liczne zardzewiałe miecze |
 | Kopalnia złota | Siekiera drwala |
 | Obóz Magów Wody i plaża ognistych jaszczurów koło piratów | Sztylety |
-| Świątynia dostępna wyłącznie czarnemu magowi | Nóż na wilki i Buława drzewcowa |
+| Świątynia dostępna wyłącznie magowi Mroku | Nóż na wilki i Buława drzewcowa |
 
 Końcowe zdjęcia pokazują też elegancki miecz, sierp i kilofy. Powtórzenia na zdjęciach przedstawiają kolejne egzemplarze i ujęcia miejsca.
 

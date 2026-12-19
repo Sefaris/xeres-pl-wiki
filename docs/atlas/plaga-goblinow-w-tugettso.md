@@ -6,7 +6,7 @@ slug: /atlas/plaga-goblinow-w-tugettso/
 
 <!-- source: appendix 019, Xeres PDFs/Zusatzarbeit von New Visitor/Goblinplage Tugettso geaendert.pdf; pages 1-25 -->
 
-**Wątek:** Magowie Przemiany, zadanie **Plaga goblinów**.
+**Wątek:** Druidzi, zadanie **Plaga goblinów**.
 
 Zabierz Thorgego i Struka, a po przybyciu do Tugettso porozmawiaj z Gennem. Dotrzyj do goblińskich matron, pokonaj je i przeszukaj ich jaskinię. W drodze do wioski likwiduj gobliny. Po dotarciu otrzymasz wpis dziennika zachęcający do dalszych poszukiwań.
 

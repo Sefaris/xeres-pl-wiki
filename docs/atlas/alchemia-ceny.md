@@ -15,8 +15,8 @@ Wartości zapisane przez autora niemieckiego dodatku. Pusta komórka źródła j
 | Żądło | 25 | 11 | — |
 | Język ognistego jaszczura | 300 | 135 | — |
 | Skrzydła | 20 | 9 | — |
-| Umilacz | 200 | 90 | — |
-| Kwarc lodowcowy | 20 | 3 | — |
+| Rozweselacz | 200 | 90 | — |
+| Kwarcyt | 20 | 3 | — |
 | Róg cieniostwora | 300 | 135 | — |
 | Kość goblina | 10 | 4 | — |
 | Kość szkieletu | 10 | 4 | — |
@@ -26,7 +26,7 @@ Wartości zapisane przez autora niemieckiego dodatku. Pusta komórka źródła j
 | Papier | 1 | 1 | — |
 | Smoła | 10 | 2 | — |
 | Czysty alkohol | 25 | 25 | — |
-| Ziarna czerwonego pieprzu | 100 | 45 | — |
+| Torebka pieprzu | 100 | 45 | — |
 | Runa | 100 | 15 | — |
 | Saletra | 20 | 3 | — |
 | Bryła soli | 50 | 22 | 8 |

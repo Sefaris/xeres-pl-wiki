@@ -6,7 +6,7 @@ slug: /atlas/uzywanie-pryzmatu/
 
 <!-- source: appendix 044, Xeres PDFs/Zusatzarbeit von New Visitor/Prismabenutzung bebildert.pdf; pages 1-2 -->
 
-**Załóż pryzmat tak jak amulet.** W wąwozie trolli użyj go klawiszem **Y**; dopiero po pojawieniu się komunikatu można podnieść kamień ogniskujący. Tę samą zasadę stosuje się przy skrzyni Alberta u Magów Przemiany. Podany klawisz pochodzi z konfiguracji opisanej w dodatku.
+**Załóż pryzmat tak jak amulet.** W wąwozie trolli użyj go klawiszem **Y**; dopiero po pojawieniu się komunikatu można podnieść kamień ogniskujący. Tę samą zasadę stosuje się przy skrzyni Alberta u Druidów. Podany klawisz pochodzi z konfiguracji opisanej w dodatku.
 
 ## Ilustracje z gry {#ilustracje}
 

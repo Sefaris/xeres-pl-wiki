@@ -73,15 +73,15 @@ Takie same składniki dwóch prawych pierścieni występują zarówno na zrzucie
 | Ulepszany przedmiot | Dodatkowy materiał | Stanowisko | Strona dodatku |
 | --- | --- | --- | --- |
 | Ciężki pancerz łowcy smoków | 3 srebrne skóry trolla | Kowadło | 9 |
-| Szata kapłana zakonu | 3 białe tygrysie skóry | Stół runiczny | 12 |
-| Pancerz rycerza demonów | 3 skóry lindwurmu | Kowadło | 14 |
-| Pancerz paladyna | 3 białe tygrysie skóry | Kowadło | 15 |
+| Szata kapłana zakonu | 3 skóry białego tygrysa | Stół runiczny | 12 |
+| Pancerz demonicznego rycerza | 3 skóry żmija | Kowadło | 14 |
+| Pancerz paladyna | 3 skóry białego tygrysa | Kowadło | 15 |
 
 W każdym przypadku potrzebny jest również sam ulepszany pancerz lub szata.
 
 <!-- source: PDF 003 p.13; topic: TOPIC_MOD_RUESTUNGSUPGADSE; DE and PL: Content/Story/Dialoge/Eduard.d; symbols: Info_Mod_Eduard_Ruestung:600-623, Info_Mod_Eduard_Ruestung_SKR_S:647, Info_Mod_Eduard_Ruestung_SNOV_S:683; items: ItAt_NightmareFur + ItAr_SMK_L, ItAt_Schattensnapperhaut + ItAr_NOV_DMB_01 -->
 
-**Ulepszenia u Eduarda:** czarna szata nowicjusza wymaga **1 skóry cienistego zębacza**; zwierzę pojawia się przy przełęczy w Khorinis. Czarna zbroja wojownika wymaga **1 futra koszmaru**; szukaj go przy drodze do wykopalisk Magów Wody. Najpierw porozmawiaj z Eduardem o ulepszeniu. Przynieś mu trofeum i odpowiednią zbroję lub szatę.
+**Ulepszenia u Eduarda:** szata nowicjusza Mroku wymaga **1 skóry cienistego zębacza**; zwierzę pojawia się przy przełęczy w Khorinis. Zbroja wojownika Mroku wymaga **1 futra koszmaru**; szukaj go przy drodze do wykopalisk Magów Wody. Najpierw porozmawiaj z Eduardem o ulepszeniu. Przynieś mu trofeum i odpowiednią zbroję lub szatę.
 
 ### Szkice stolarskie {#szkice-stolarskie}
 

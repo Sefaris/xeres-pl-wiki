@@ -1,14 +1,14 @@
 """Read local DE/PL Daedalus scripts and the supplied PDF; never change inputs.
 
 Run from the wiki: python tools/extract-sources.py
-Requires pypdf. Extracts names by stable symbols, not by line-number alignment.
+Only the PDF step requires pypdf. Pass --scripts-only to update names and quests.
 """
 from pathlib import Path
 from collections import defaultdict
 import json
 import re
 import hashlib
-from pypdf import PdfReader
+import argparse
 
 ROOT = Path(__file__).resolve().parents[1]
 WORK = ROOT.parent
@@ -65,6 +65,14 @@ def calls(text, pattern):
 
 def extract(base, lang):
     names, entries, diagnostics = {}, defaultdict(list), []
+    if not (base / 'Content').is_dir():
+        raise FileNotFoundError(f'Missing script directory: {base / "Content"}')
+    # Some inventory titles are string constants, e.g. NAME_SPL_TeleportSektis.
+    constants = {}
+    text_path = base / 'Content/Story/Text.d'
+    if text_path.exists():
+        constants = {m[1].upper(): val(m[2]) for m in re.finditer(
+            r'\bconst\s+string\s+(\w+)\s*=\s*(' + STR + r')\s*;', uncomment(read(text_path, lang)[0]), re.I)}
     for p in sorted(base.rglob('*')):
         if p.suffix.lower() != '.d': continue
         raw, encoding = read(p, lang)
@@ -79,11 +87,16 @@ def extract(base, lang):
             m = re.search(r'\bdescription\s*=\s*("(?:[^"\\]|\\.)+")\s*;', body, re.I) if is_item else None
             if not m:
                 m = re.search(r'\bname(?:\s*\[\s*0\s*\])?\s*=\s*(' + STR + r')\s*;', body, re.I)
+            if not m and is_item and symbol.upper() in parents:
+                ref = re.search(r'\bname\s*=\s*(\w+)\s*;', body, re.I)
+                if ref and ref[1].upper() in constants:
+                    names[symbol.upper()] = dict(kind='item', name=constants[ref[1].upper()],
+                                                 file=rel, line=text.count('\n', 0, offset+ref.start())+1)
             if m:
                 kind = 'item' if is_item else 'npc' if '/npc/' in ('/'+rel.lower()) or (symbol.upper() in parents and re.search(r'\battribute\s*\[',body,re.I)) else 'other'
                 if kind != 'other':
                     names[symbol.upper()] = dict(kind=kind, name=val(m[1]), file=rel,line=text.count('\n',0,offset+m.start())+1)
-            for call, pos, args in calls(body, r'B_LogEntry(?:_More)?|Log_AddEntry'):
+            for call, pos, args in calls(body, r'B_LogEntry(?:_More|_NS)?|Log_AddEntry'):
                 pairs = [(args[0],args[1])] if len(args)==2 else [(args[0],args[2]),(args[1],args[3])] if len(args)==4 and call.lower()=='b_logentry_more' else []
                 for topic, literal in pairs:
                     if not re.fullmatch(r'\w+', topic) or not re.fullmatch(STR,literal):
@@ -96,12 +109,33 @@ def dump(name, data):
     (OUT/name).write_text(json.dumps(data, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
 
 def main():
-    de, de_entries, de_diag = extract(WORK/'xeres-german-src/_work/data/Scripts','de')
-    pl, pl_entries, pl_diag = extract(WORK/'xeres-pl-src/Scripts','pl')
-    mapping = [dict(symbol=k, kind=v['kind'], de=de[k], pl=v) for k,v in pl.items() if k in de]
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--scripts-only', action='store_true')
+    parser.add_argument('--de', type=Path, default=WORK/'xeres-german-src/_work/data/Scripts')
+    parser.add_argument('--pl', type=Path, default=WORK/'xeres-pl-src/Scripts')
+    args = parser.parse_args()
+    de, de_entries, de_diag = extract(args.de, 'de')
+    pl, pl_entries, pl_diag = extract(args.pl, 'pl')
+    # A few Polish identifiers spell the original umlaut with two ASCII letters.
+    # Require unique counterparts of the same kind in the same source file.
+    aliases = {}
+    for symbol in de.keys() - pl.keys():
+        key = symbol.replace('Ä', 'AE').replace('Ö', 'OE').replace('Ü', 'UE')
+        if symbol == 'TOPIC_MOD_LEHRER_SÖLDNER':
+            key = 'TOPIC_MOD_LEHRER_SOLDNER'
+        if key in pl and key not in de and pl[key]['kind'] == de[symbol]['kind'] and pl[key]['file'] == de[symbol]['file']:
+            if key in aliases:
+                raise ValueError(f'Ambiguous German identifier for {key}')
+            aliases[key] = symbol
+    paired = {**de, **{k: dict(de[v], symbol=v) for k,v in aliases.items()}}
+    mapping = [dict(symbol=k, kind=v['kind'], de=paired[k], pl=v) for k,v in pl.items() if k in paired]
     dump('names-de-pl.json',mapping)
-    dump('quests.json',[dict(symbol=k, **v, de=de.get(k), entries=pl_entries.get(k,[])) for k,v in pl.items() if v['kind']=='quest'])
-    dump('extraction-diagnostics.json',dict(pl=pl_diag,de=de_diag,unpairedPL=[k for k in pl if k not in de],unpairedDE=[k for k in de if k not in pl]))
+    dump('quests.json',[dict(symbol=k, **v, de=paired.get(k), entries=pl_entries.get(k,[])) for k,v in pl.items() if v['kind']=='quest'])
+    dump('extraction-diagnostics.json',dict(pl=pl_diag,de=de_diag,unpairedPL=[k for k in pl if k not in paired],unpairedDE=[k for k in de if k not in pl and k not in aliases.values()]))
+    if args.scripts_only:
+        print(f'{len(mapping)} pairs, {sum(map(len, pl_entries.values()))} Polish journal entries')
+        return
+    from pypdf import PdfReader
     reader=PdfReader(WORK/'Xeres PDFs/Komplettlösung_210803.pdf')
     outline=[]
     def descend(items, parents):

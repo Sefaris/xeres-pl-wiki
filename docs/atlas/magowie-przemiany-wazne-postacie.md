@@ -1,6 +1,6 @@
 ---
-title: "Magowie Przemiany - ważne postacie"
-description: "Magowie Przemiany - ważne postacie w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+title: "Druidzi - ważne postacie"
+description: "Druidzi - ważne postacie w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
 slug: /atlas/magowie-przemiany-wazne-postacie/
 ---
 
@@ -22,4 +22,4 @@ Dodatek wymienia także Lorforna, Soerena, Tradora i wojowników przemiany.
 
 ## Oryginalny dodatek {#oryginalny-dodatek}
 
-<a href="pathname:///materialy/097-magowie-przemiany-wazne-postacie.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Magowie Przemiany - ważne postacie</a> (1 strona).
+<a href="pathname:///materialy/097-magowie-przemiany-wazne-postacie.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Druidzi - ważne postacie</a> (1 strona).

@@ -4,6 +4,6 @@ description: "Zadania główne, gildie i zadania poboczne rozdziału VI Powrotu 
 slug: /solucja/rozdzial-6/
 ---
 
-Opis rozdziału podzielono według głównego wątku, gildii i zadań pobocznych. Wybierz część odpowiadającą swojej postaci.
+Wróć do wieży Xardasa w Khorinis. Przed tobą ostatnia walka z Xeresem i wybór jednego z dwóch zakończeń.
 
 - [Rozdział VI — finał](/solucja/rozdzial-6/final)

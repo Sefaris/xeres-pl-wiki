@@ -24,7 +24,7 @@ Wartości zapisane w dodatku New Visitora. Odzyskiwanie życia i many odróżnia
 | Wydzielina pełzacza | — | +1 | — | — |
 | Silna wydzielina pełzacza | — | +3 | — | — |
 | Eliksir zręczności | — | — | +3 | — |
-| Grog prawdziwego marynarza | +1 | — | — | — |
+| Grog | +1 | — | — | — |
 | Biały rum | — | +10 | — | — |
 
 ## Działanie mikstur {#dzialanie}
@@ -34,14 +34,14 @@ Wartości zapisane w dodatku New Visitora. Odzyskiwanie życia i many odróżnia
 - Wydzielinę pełzacza autor otrzymał z trzech żuwaczek (+1 many), a Silną wydzielinę pełzacza z jaja (+3 many).
 - Mikstura szybkości działa 5 minut. Wariant otrzymany od Andre autor opisuje jako pozbawiony limitu czasu.
 - Mikstura przypadku działa 10 minut, ale autor nie ustalił efektu. Przy „Szybkim śledziu” ostrzega przed prawdopodobnymi skutkami ubocznymi, nie podając działania.
-- Trucizny roślinnej i zwierzęcej można użyć do zatruwania strzał i broni. W zestawieniu znajdują się także mikstura trucizny, antidotum oraz Mikstura tymczasowej odporności na trucizny.
+- Trucizny roślinnej i zwierzęcej można użyć do zatruwania strzał i broni. W zestawieniu znajdują się także mikstura trucizny, antidotum oraz Mikstura odporności na trucizny.
 - **Łzy Innosa** przeznaczone są dla Magów Ognia. Według dodatku wypicie przez kogoś innego kończy się śmiercią.
 - Smoczy wywar spalający manę daje stałą ochronę: broń +10, pociski +10, smoczy ogień +20, magia +10.
 - Purpurowy Księżyc wywołuje wizję przyszłych wydarzeń. Mikstura regeneracji odnawia 2% życia i many przez minutę. Uleczenie z opętania usuwa złe spojrzenie.
 - Przed Miksturą przemiany duszy zachowaj osobny zapis: może mocno zmienić umysł bohatera albo go zabić.
 - Mikstura posłuszeństwa zębacza służy zadaniu Griseldy.
 
-Bez dodatkowych wartości w tekście autor wymienia: Wydzielinę krwiopijcy, Umilacz, Aromat polnej bestii Dragomira, krew wiedźmy, ludzką krew, Maź podobną do umilacza, Prywatną fiolkę Sabiny z umilaczem, upojenie i Materiał wybuchowy. Ich wygląd oraz opisy ekranowe zachowano w galerii.
+Bez dodatkowych wartości w tekście autor wymienia: Wydzielinę krwiopijcy, Rozweselacz, Eliksir Dragomira o zapachu polnej bestii, krew wiedźmy, ludzką krew, Maź podobną do Rozweselacza, Prywatną fiolkę Sabiny z Rozweselaczem, upojenie i Materiał wybuchowy. Ich wygląd oraz opisy ekranowe zachowano w galerii.
 
 ## Ilustracje z gry {#ilustracje}
 

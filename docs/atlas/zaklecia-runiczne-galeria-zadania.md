@@ -6,7 +6,7 @@ slug: /atlas/zaklecia-runiczne-galeria-zadania/
 
 <!-- source: appendix 032, Xeres PDFs/Zusatzarbeit von New Visitor/Pennerquest - Runenzauber.pdf; pages 1-42 -->
 
-Ilustracje prowadzą przez **Zaklęcia runiczne**: wątek nędzarza, Daniela, Findera i Idrica. Zachowano 42 strony rozmów oraz kolejnych etapów. To materiał pomocniczy do zadań Khoraty i Relendel.
+Ilustracje prowadzą przez **Zaklęcia runiczne**: wątek nędzarza, Daniela, Findera i Idrico. Zachowano 42 strony rozmów oraz kolejnych etapów. To materiał pomocniczy do zadań Khoraty i Relendel.
 
 ## Ilustracje z gry {#ilustracje}
 

@@ -6,7 +6,7 @@ slug: /atlas/smierc-deana-i-poszukiwanie-roslin/
 
 <!-- source: appendix 063, Xeres PDFs/Zusatzarbeit von New Visitor/Verwandlungsmagier Quest Tod von Dean und Pflanzen.pdf; pages 1-43 -->
 
-Galeria uzupełnia wątek otrucia Faice: poszukiwanie roślin i śmierć Deana. Zachowano 43 strony kolejnych rozmów i miejsc. Na stronie 24 Albert ostrzega o zakłóceniach działania teleportu, a bohater deklaruje, że mimo tego spróbuje. Poszczególne ekrany należy czytać wraz z opisem zadania Magów Przemiany w solucji.
+Galeria uzupełnia wątek otrucia Faice: poszukiwanie roślin i śmierć Deana. Zachowano 43 strony kolejnych rozmów i miejsc. Na stronie 24 Albert ostrzega o zakłóceniach działania teleportu, a bohater deklaruje, że mimo tego spróbuje. Poszczególne ekrany należy czytać wraz z opisem zadania Druidów w solucji.
 
 ## Ilustracje z gry {#ilustracje}
 

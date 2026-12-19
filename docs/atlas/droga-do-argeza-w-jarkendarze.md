@@ -8,7 +8,7 @@ slug: /atlas/droga-do-argeza-w-jarkendarze/
 
 Z drogi prowadzącej do piratów spójrz w stronę świątyni. Od pustelnika zejdź w lewo do starego domu, a następnie skręć w lewo do wejścia. Przejdź korytarzem do portalu.
 
-Po przekroczeniu portalu zamyka się pułapka. Porozmawiaj z Panem cienia Urnolem, Argezem oraz Leprikonem. Leprikon przekazuje klucz.
+Po przekroczeniu portalu zamyka się pułapka. Porozmawiaj z Panem cienia Urnolem, Argezem oraz Skrzatem. Skrzat przekazuje klucz.
 
 :::warning Eskorta Argeza
 

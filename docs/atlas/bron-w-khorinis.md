@@ -39,7 +39,7 @@ Lekkie kusze: góra przy latarni oraz zagłębienie po prawej przed jaskinią w 
 | Mortis | Młotek i zardzewiały topór |
 | Przednia plaża Khorinis | Młotek i zardzewiały topór |
 | Góry nad farmą Onara | Dwa młotki |
-| Dom Diega w Górnym Mieście | Szpada |
+| Dom Diego w Górnym Mieście | Szpada |
 | Gospoda „Pod Martwą Harpią” | Szpada, prosty topór bojowy; w pobliżu zardzewiały miecz |
 | Jaskinia na wyspie Canthara | Rapier |
 | Obóz Nandora | Pogrzebacz i kilka zardzewiałych mieczy |

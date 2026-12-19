@@ -6,11 +6,11 @@ slug: /atlas/ojciec-nedzarza-galeria-zadania/
 
 <!-- source: appendix 033, Xeres PDFs/Zusatzarbeit von New Visitor/Pennerquest - Vater.pdf; pages 1-47 -->
 
-Galeria obejmuje **Ojca nędzarza**, Umilacz i skarb pirata.
+Galeria obejmuje [Ojca nędzarza](/solucja/rozdzial-5/zadania-poboczne#ojciec-nedzarza), Rozweselacz i skarb pirata.
 
 :::warning Nie odkładaj poszukiwania skarbu
 
-Zaraz po otrzymaniu od nędzarza wskazówki dotyczącej skarbu idź do jego ojca. Najlepiej miej jabłko i pozostałe jedzenie. Nakarm go i porozmawiaj o skarbie, następnie od razu rusz nad jezioro z wodospadem. Wykonywanie po drodze innych zadań może uniemożliwić zakończenie tego wątku.
+Zaraz po otrzymaniu od nędzarza wskazówki dotyczącej skarbu idź do jego ojca. Zabierz chleb, kiełbasę, gulasz, wino, ser i jabłko. Nakarm go i porozmawiaj o skarbie, następnie od razu rusz nad jezioro z wodospadem. Zanim porozmawiasz z ojcem, nie odkupuj od Menela fragmentu runy. Żeby zakończyć zadanie, otwórz skarb w ekwipunku.
 
 :::
 

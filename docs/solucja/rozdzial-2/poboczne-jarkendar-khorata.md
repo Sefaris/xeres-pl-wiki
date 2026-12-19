@@ -4,7 +4,7 @@ description: "Zadania pustelnika, tajemnice moczarów Botscheka i mieszkańcy Kh
 slug: /solucja/rozdzial-2/poboczne-jarkendar-khorata
 ---
 
-Opracowanie stron 125–128 głównej niemieckiej solucji, z polskimi nazwami ze skryptów. Wątek Botscheka opisano w całości, również jego etapy z rozdziałów 3–5.
+Zadanie „Przez płomienie, truciznę i krew” rozpoczniesz w rozdziale II, a zakończysz w V. Poniżej znajdziesz wszystkie jego etapy.
 
 ## Jarkendar {#jarkendar}
 
@@ -20,17 +20,19 @@ Zapytaj pustelnika w dolinie o naukę języka. Pojawią się harpie. Ponowna roz
 
 <!-- source: main-pdf p.125; topic: TOPIC_MOD_OBELISK -->
 
-Riordian daje obelisk, do którego przy stole runicznym można przyłączyć wszystkie runy teleportacji. Obelisk pozwala również podróżować **między światami**. Wypróbuj go i opowiedz o wyniku Riordianowi. W PDF czynność jest opisana wśród nieoficjalnych zadań.
+Riordian da ci obelisk, z którym możesz połączyć runy teleportacji przy stole runicznym. Dzięki temu przeniesiesz się także **między krainami**. Wypróbuj obelisk i wróć do Riordiana. W dzienniku szukaj tego wpisu wśród notatek.
 
-**Nagroda:** 200 PD, 250 złota.
+**Nagroda:** 250 PD i 250 sztuk złota.
 
 ### Premia za skok {#premia-za-skok}
 
 <!-- source: main-pdf p.125; topic: Stuntbonus -->
 
-Wespnij się na występ przy Malcomie i skocz w przepaść. Otrzymasz **100 PD** premii za wyczyn.
+Wespnij się na występ przy Malcolmie i skocz w przepaść. Otrzymasz **100 PD** premii za wyczyn.
 
-## Khorata i Relendel {#khorata-relendel}
+<span id="khorata-relendel"></span>
+
+## Khorata i Relendel {#khorata-i-relendel}
 
 ### Ukryte w zimnych wodach {#ukryte-w-zimnych-wodach}
 
@@ -46,11 +48,11 @@ Botschek prosi o usunięcie nieumarłych topielców. Prześpij się do północy
 
 <!-- source: main-pdf p.126–127; topic: TOPIC_MOD_BOTSCHEK_SEUCHENDOLCH -->
 
-Pokaż Botschekowi sztylet Alkora po „Ukrytych w zimnych wodach”. Jego tablica ukazuje wizje i zagadki. Trzeba zdobyć rytualne sztylety czterech Poszukiwaczy i usunąć nimi barierę przed jaskinią na prawo w moczarach. Nowa wizja pojawia się w każdym kolejnym rozdziale; finał jest dopiero w **rozdziale 5**.
+Pokaż Botschekowi sztylet Alkora po „Ukrytych w zimnych wodach”. Jego tablica ukazuje wizje i zagadki. Trzeba zdobyć rytualne sztylety czterech Poszukiwaczy i usunąć nimi barierę przed jaskinią na prawo w moczarach. W każdym kolejnym rozdziale zobaczysz nową wizję. Zadanie skończysz dopiero w **rozdziale V**.
 
 **Rozdział 2.** Przejdź drewnianą kratą przy spalonych chatach i na pierwszej odnodze skręć w lewo ku cmentarzowi. Zabij Poszukiwacza, zabierz sztylet i pokaż go Botschekowi. **300 PD oraz PD za wroga.**
 
-**Rozdział 3.** Odbierz kolejną zagadkę od Botscheka. Idź prosto i wejdź do pierwszego okrągłego domu. Zabij Poszukiwacza, zabierz sztylet i wróć do karczmarza. **PD za przeciwnika.**
+**Rozdział 3.** Odbierz kolejną zagadkę od Botscheka. Idź prosto i wejdź do pierwszego okrągłego domu. Zabij Poszukiwacza, zabierz sztylet i wróć do karczmarza. **400 PD oraz PD za przeciwnika.**
 
 **Rozdział 4.** Po następnej rozmowie idź prosto od wejścia na moczary, prawie do zniszczonej bramy.
 
@@ -60,49 +62,55 @@ Przed przejściem przez otwór zdejmij broń, zbroję, pierścienie, amulet i he
 
 :::
 
-Zabij „Płonącego nieznajomego”, którego wizję pokazał na początku jagodowy napój Virana. Zabierz sztylet i jego wyposażenie, w tym **Widmową zbroję**, po czym powiadom Botscheka. W sarkofagu w jaskini naprzeciwko znajduje się też pierścień ukrywający cię przed przeciwnikami: nie atakują, dopóki sam nie zaatakujesz. **Nagroda:** PD za wroga i wyposażenie.
+Zabij „Płonącego nieznajomego”, którego wizję pokazał na początku jagodowy napój Virana. Zabierz sztylet i jego wyposażenie, w tym **Widmową zbroję**, po czym powiadom Botscheka. W sarkofagu w jaskini naprzeciwko znajduje się też pierścień ukrywający cię przed przeciwnikami: nie atakują, dopóki sam nie zaatakujesz. **Nagroda:** 500 PD, doświadczenie za wroga i wyposażenie.
 
-**Rozdział 5.** Od wejścia na moczary idź w prawo do zamkniętej bramy z miejscami na sztylety. Następnie skręć w lewo, omiń drogę ku drewnianej chacie i idź ciągle prosto. Miniesz drewniane drzwi; dalej trzymaj się ściany po prawej. Przy kopalni stoi ostatni Poszukiwacz. Zabij go i zabierz sztylet.
+**Rozdział 5.** Od wejścia na moczary idź w prawo do zamkniętej bramy z miejscami na sztylety. Następnie skręć w lewo, omiń drogę ku drewnianej chacie i idź ciągle prosto. Gdy miniesz drewniane drzwi, trzymaj się ściany po prawej. Przy kopalni stoi ostatni Poszukiwacz. Zabij go i zabierz sztylet.
 
-Wróć do wielkiej magicznej bramy po prawej od wejścia na bagno. W każdą kamienną głowę orka włóż jeden sztylet. Po otwarciu przejścia pokonaj strażnika i zabierz kamień ogniskujący. Połóż go na ołtarzu przy spalonych chatach przed moczarami, a następnie wróć do Botscheka.
+Wróć do wielkiej bramy po prawej od wejścia na moczary. W każdą kamienną głowę orka włóż po jednym sztylecie. Za bramą pokonaj strażnika i zabierz kamień ogniskujący. **Najpierw pokaż go Botschekowi.** Potem umieść kamień na piedestale w okrągłym budynku pośrodku zatopionej osady i wróć do Botscheka po nagrodę.
 
-**Nagroda finałowa:** 300 PD oraz doświadczenie za wszystkich przeciwników w kolejnych rozdziałach.
+**Nagroda finałowa:** 300 PD, 400 sztuk złota i tablica Botscheka. Doświadczenie za przeciwników otrzymujesz osobno.
 
-### Szukany Umilacz {#szukany-umilacz}
+<span id="szukany-umilacz"></span>
+
+### Szukany Rozweselacz {#szukany-rozweselacz}
 
 <!-- source: main-pdf p.127; topic: TOPIC_MOD_KIMON_FREUDENSPENDER -->
 
-Kimon zagadnie w hotelu w Khoracie. Żebrak twierdzi, że nic nie wie. Handlarz Morpheus ujawni kłamstwo; wróć do żebraka i zapłać za wskazówkę. Jego ojciec mieszka w jaskini: od wejścia do Khoraty trzymaj się lewej ściany.
+Kimon zagadnie w hotelu w Khoracie. Menel twierdzi, że nic nie wie. Handlarz Morpheus ujawni kłamstwo. Wróć do Menela z **300 sztukami złota** przy sobie. Jego ojciec mieszka w jaskini. Idąc od strony Khorinis, po wejściu do doliny Relendel trzymaj się lewej skalnej ściany.
 
-Ojciec chce **chleb, kiełbasę, gulasz, wino i ser**, dostępne u sprzedawców żywności. Po dostarczeniu jedzenia ze skrzyni otrzymasz **3 Umilacze**. Zanieś je Kimonowi; później można odkupić od niego napój.
+Przynieś jego ojcu **chleb, kiełbasę, gulasz, wino, ser i jabłko**. Otrzymasz klucz do skrzyni, z której zabierzesz **3 Rozweselacze**. Zanieś je Kimonowi. Później możesz odkupić od niego napój. Jeśli wykonujesz równocześnie zadanie [Ojciec nędzarza](/solucja/rozdzial-5/zadania-poboczne#ojciec-nedzarza), zabierz drugi taki sam zestaw jedzenia.
 
-**Nagroda:** 350 PD, 700 złota.
+**Nagroda:** 150 PD i 700 sztuk złota od Kimona.
 
 ### Zdradzający mąż {#zdradzajacy-maz}
 
 <!-- source: main-pdf p.127; topic: TOPIC_MOD_ASS_FELICITA -->
 
-**Warunek:** członkostwo wśród asasynów i ukończona „Radość Shakira”. Zaoferuj pomoc Felicitii w Khoracie.
+**Warunek:** członkostwo wśród asasynów i ukończona „Radość Shakira”. Zaoferuj pomoc Felicicie w Khoracie.
 
-August schodzi o **22:00** z posterunku u góry po lewej stronie bramy. Śledź go drogą na prawo od bramy, potem lekko w lewo, do niewielkiego podwyższenia. Zaczeka tam na drugą osobę. Podsłuchaj rozmowę; według autora można także próbować przyjść bezpośrednio na miejsce około **22:30**. Felicitia śpi w jednym z domów niemal na końcu ulicy, przy brodatym wyznawcy Adanosa i studni. Wyjaw jej prawdę.
+August schodzi o **22:00** z posterunku u góry po lewej stronie bramy. Śledź go drogą na prawo od bramy, potem lekko w lewo, do niewielkiego podwyższenia. Zaczeka tam na drugą osobę. Podsłuchaj ich rozmowę. Jeśli znasz już miejsce spotkania, możesz spróbować przyjść tam od razu około **22:30**. Felicita śpi w jednym z domów niemal na końcu ulicy, przy brodatym wyznawcy Adanosa i studni. Wyjaw jej prawdę.
 
 **Nagroda:** 100 PD.
 
-### Obłęd wiedźm {#obled-wiedzm}
+<span id="obled-wiedzm"></span>
+
+### Szał polowania na czarownice {#szal-polowania-na-czarownice}
 
 <!-- source: main-pdf p.127–128; topic: TOPIC_MOD_KHORATA_HEXENWAHN -->
 
-Maria prosi o ratunek dla siostry Anny oskarżonej o czary. Odwiedź Ulricha jeden–dwa domy dalej i dowiedz się o rozprawie. Następnego ranka udaj się z nim na miejsce. Po rozmowie z sędzią wybierz stronę:
+Margarethe prosi o ratunek dla swojej siostry Anny, oskarżonej o czary. Odwiedź ich brata Ulricha jeden–dwa domy dalej i dowiedz się o rozprawie. Następnego ranka udaj się z nim na miejsce. Po rozmowie z sędzią wybierz stronę:
 
 - **Broń Ulricha i Anny:** zabij sędziów i ich towarzyszy. Trzy ofiary dają około **600 PD**, a Anna zostaje handlarzem.
-- **Zabij Ulricha:** sędziowie odeślą cię po nagrodę do namiestnika. Otrzymasz **600 złota i 5 Umilaczy**; PD tylko za walkę.
+- **Zabij Ulricha:** sędziowie odeślą cię po nagrodę do namiestnika. Otrzymasz **600 sztuk złota i 5 Rozweselaczy**. PD dostaniesz tylko za walkę.
 
-### Umilacz {#umilacz}
+<span id="umilacz"></span>
+
+### Rozweselacz {#rozweselacz}
 
 <!-- source: main-pdf p.128; topic: TOPIC_MOD_JIM_FREUDENSPENDER -->
 
 **Warunek:** wcześniejsza pomoc orkowi Jimowi.
 
-Jim nadal nie może zdobyć Umilacza. W magazynie na uliczkach mieszkalnych, w okolicy tawerny, ukradnij paczkę napoju — można wykorzystać zaklęcie snu — i zanieś Jimowi. Alternatywnie, jeśli pokojowo przekonałeś Melvina w zadaniu o kobiecych ubraniach i otrzymałeś **maź podobną do umilacza**, możesz oddać ją orkowi. Autor zaleca osobny zapis przed wypróbowaniem tego wariantu.
+Jim nadal nie może zdobyć Rozweselacza. W magazynie na uliczkach mieszkalnych, w okolicy tawerny, ukradnij **Paczkę z Rozweselaczem** — można wykorzystać zaklęcie snu — i zanieś Jimowi. Alternatywnie, jeśli pokojowo przekonałeś Melvina w zadaniu o kobiecych ubraniach i otrzymałeś **maź podobną do Rozweselacza**, możesz oddać ją orkowi. **Zapisz grę przed tą decyzją. Po spróbowaniu mazi Jim umiera.**
 
-**Nagroda:** 100 PD, 300 złota.
+**Nagroda za prawdziwy Rozweselacz:** 100 PD i 300 sztuk złota.

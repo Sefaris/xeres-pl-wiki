@@ -1,6 +1,6 @@
 # Źródła i weryfikacja opracowania
 
-Materiały wejściowe: `Komplettlösung_210803.pdf` (244 strony), 101 dodatków New Visitora (968 stron), niemieckie i polskie skrypty dostarczone przez właściciela. Oryginalne pliki PDF są zachowane bez zmian w `static/materialy/`; numer pliku odpowiada pozycji w wykazie atlasu. Sumy SHA-256 pozwalają sprawdzić tożsamość kopii.
+Podstawą opracowania są niemiecka solucja `Komplettlösung_210803.pdf` (244 strony), 101 dodatków New Visitora (968 stron) oraz polskie i niemieckie skrypty moda. Oryginalne pliki PDF znajdują się w `static/materialy/`. Numery plików odpowiadają pozycjom w atlasie. Sumy SHA-256 pozwalają sprawdzić zgodność kopii z oryginałami.
 
 ## Zawartość tego katalogu
 
@@ -8,7 +8,7 @@ Materiały wejściowe: `Komplettlösung_210803.pdf` (244 strony), 101 dodatków 
 - `pdf-outline.json` — oryginalny spis głównego PDF-u z numerami stron.
 - `pdf-mapping.json` — robocze propozycje dopasowania tytułów; nie są dowodem zgodności tematu. Nagłówki grup, np. „Banditen”, mogą przypadkowo pasować do innego zadania.
 - `atlas-coverage.json` — przypisanie każdego ze 101 dodatków do strony wiki.
-- `names-de-pl.json` — 4978 par rekordów po wspólnych identyfikatorach, ze ścieżkami i numerami linii obu wersji. Słownik publiczny pomija puste i techniczne nazwy `???`.
+- `names-de-pl.json` — 5197 par rekordów powiązanych przez identyfikatory, ze ścieżkami i numerami linii obu wersji. Słownik publiczny pomija puste i techniczne nazwy `???`.
 - `quests.json` — tematy i odczytane wpisy dziennika, pomocniczo do redakcji; nie są gotową solucją ani wykazem zadań dostępnych w każdej rozgrywce.
 - `extraction-diagnostics.json` — nieobsłużone wywołania i symbole obecne tylko w jednej wersji. Ekstraktor nie interpretuje dowolnych wyrażeń języka Daedalus.
 - `manual-names.json` — sprawdzone aliasy z tabel dodatków. Nazwy opisowe bez jednoznacznego identyfikatora są oznaczone w wartości rekordu.
@@ -22,15 +22,19 @@ Każdy dodatek ma polski opis, dostępne tekstowo zestawienia oraz zachowane ilu
 
 Przy zadaniach komentarze `source: main-pdf p.…` wskazują źródłowe strony. Komentarze `topic:` wskazują temat w skryptach. Samo pokrycie numerów stron nie jest dowodem poprawności semantycznej: treść redagowano rozdziałami, następnie niezależnie sprawdzono próbkę dziewięciu zadań oraz niejednoznaczne nazwy tabel.
 
+[Słownik zadań](../docs/slownik/zadania.md) obejmuje też notatki z dziennika i nazwy odziedziczone z Gothica II. Sam wpis w słowniku nie oznacza, że zadanie jest dostępne w Powrocie Xeresa.
+
 ## Rozbieżności zachowane lub poprawione
 
-W tekście oznaczono m.in. poprawioną listę rozmówców starca z lasu, odbiorcę zwoju harpii (Hermy), Bobo zamiast Boda, plan pasa zamiast gotowego pasa, kroki zdobycia żołądka owcy u Lobarta, koszt i darmowy wariant mikstur Pyrokara, termin kontaktu z Sabitschem i dodatkową nagrodę w rudzie. Wartości obserwowane w konkretnym zapisie, np. PD z mikstury wiedzy lub różnice wyposażenia przy Amulecie Krwawego Księżyca, pozostają odróżnione od bazowych parametrów przedmiotów.
+W tekście oznaczono m.in. poprawioną listę rozmówców Starca z Lasu, odbiorcę zwoju harpii (Hermy), Bobo zamiast Boda, plan pasa zamiast gotowego pasa, kroki zdobycia żołądka owcy u Lobarta, koszt i darmowy wariant mikstur Pyrokara, termin kontaktu z Sabitschem i dodatkową nagrodę w rudzie. Wartości obserwowane w konkretnym zapisie, np. PD z mikstury wiedzy lub różnice wyposażenia przy Amulecie Krwawego Księżyca, pozostają odróżnione od bazowych parametrów przedmiotów.
 
 Nie przypisano na siłę identyfikatorów m.in. kilku opisowym orkowym toporom, kosturom Ognia/Wody oraz osobnemu wierszowi pierścienia trolliej pięści z premią +200. Dodatki mogą pochodzić z innych wersji niż dostępne skrypty.
 
 ## Kontrola techniczna
 
-`pnpm check` sprawdza wspólny mechanizm zaznaczania spisu treści, tworzy build, kontroluje wewnętrzne linki i kotwice, zasoby, źródła GitHub, indeks wyszukiwania i zgodność domeny z CNAME. Dodatkowo sprawdzono metadane i jawne kotwice dokumentów, składnię ramek oraz sumy kontrolne 102 kopii PDF.
+Plik `verification.json` opisuje pierwotną weryfikację wydania. Po aktualizacji sprawdzono 167 dokumentów wiki oraz działanie 5494 wcześniejszych kotwic w wygenerowanych stronach.
+
+`pnpm check` sprawdza wspólny mechanizm zaznaczania spisu treści, tworzy build, kontroluje wewnętrzne linki i kotwice, zasoby, źródła GitHub, indeks wyszukiwania i zgodność domeny z CNAME. W solucji kontrola porównuje też kotwice z polskimi nagłówkami. Przy zmianie tytułu zaktualizuj odsyłacze i zachowaj poprzedni identyfikator w pustym znaczniku `<span id="dawna-kotwica"></span>` nad nagłówkiem, aby działały linki spoza wiki. Dodatkowo sprawdzono metadane i jawne kotwice dokumentów, składnię ramek oraz sumy kontrolne 102 kopii PDF.
 
 W podglądzie przeglądarkowym sprawdzono układ komputerowy i szerokość 390 px, wyszukiwanie polskiego zadania i niemieckiej nazwy przedmiotu, przejście do kotwicy, aktywny spis treści przy końcu strony, menu mobilne, przewijanie szerokich tabel oraz otwieranie i zamykanie powiększonej mapy.
 

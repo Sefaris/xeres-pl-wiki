@@ -18,7 +18,10 @@ const decode = text => text.replace(/&amp;/g, '&').replace(/&#x27;|&#39;/g, "'")
 const htmlFiles = [...files].filter(file => file.endsWith('.html'));
 const pages = new Map(await Promise.all(htmlFiles.map(async file => {
   const html = await fs.readFile(path.join(buildDir, file), 'utf8');
-  return [file, {html, ids: new Set([...html.matchAll(/\bid="([^"]*)"/g)].map(match => decode(match[1])))}];
+  const ids = new Set([...html.matchAll(/\bid="([^"]*)"/g)].map(match => decode(match[1])));
+  // Puste znaczniki przed nagłówkami obsługują zapisane wcześniej adresy.
+  const aliases = new Set([...html.matchAll(/<span id="([^"]+)"><\/span><\/p>\s*<h[2-4]\b/g)].map(match => decode(match[1])));
+  return [file, {html, ids, aliases}];
 })));
 const errors = [];
 const origin = new URL(profile.url).origin;
@@ -34,8 +37,11 @@ function checkLocalUrl(value, from) {
   const pathname = decodeURIComponent(url.pathname).replace(/^\//, '');
   const target = files.has(pathname) ? pathname : `${pathname.replace(/\/$/, '')}${pathname ? '/' : ''}index.html`;
   if (!files.has(target)) { errors.push(`${from}: brak ${url.pathname}`); return; }
-  if (url.hash && pages.has(target) && !pages.get(target).ids.has(decodeURIComponent(url.hash.slice(1)))) {
-    errors.push(`${from}: brak kotwicy ${url.pathname}${url.hash}`);
+  if (url.hash && pages.has(target)) {
+    const id = decodeURIComponent(url.hash.slice(1));
+    const {ids, aliases} = pages.get(target);
+    if (!ids.has(id)) errors.push(`${from}: brak kotwicy ${url.pathname}${url.hash}`);
+    if (aliases.has(id)) errors.push(`${from}: odsyłacz do starej kotwicy ${url.pathname}${url.hash}`);
   }
   internalLinks++;
 }
@@ -77,7 +83,13 @@ for (const [file, {html}] of pages) {
 
 const globalData = JSON.parse(await fs.readFile(path.join(siteDir, '.docusaurus/globalData.json'), 'utf8'));
 const searchEntries = globalData['sefaris-local-search'].default.entries;
-for (const entry of searchEntries) checkLocalUrl(entry.url, 'search-index');
+for (const {title, url} of searchEntries) {
+  checkLocalUrl(url, 'search-index');
+  if (!url.startsWith('/solucja/') || !url.includes('#')) continue;
+  const slug = title.toLowerCase().replaceAll('ł', 'l').replaceAll('ß', 'ss')
+    .normalize('NFKD').replace(/[\p{M}'’]/gu, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  if (!url.endsWith('#' + slug)) errors.push(`${url}: dla „${title}” oczekiwano #${slug}`);
+}
 const documents = htmlFiles.filter(file => file !== '404.html');
 const indexedDocuments = new Set(searchEntries.map(entry => entry.url.split('#')[0]));
 for (const file of documents) {

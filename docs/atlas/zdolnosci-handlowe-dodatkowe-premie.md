@@ -18,7 +18,7 @@ Wartości progów w tym dodatku są przybliżone i mogą nieznacznie różnić s
 | Rzeźnik: udźce jagnięce | około 25 | +2 |
 | Rzeźnik: jagnię | około 50 | +2 |
 | Czeladnik Lukasa: cenne dokumenty | około 40–42 | +2 |
-| Khorinis: kostur trzech bogów, przyjęcie do czarnych nowicjuszy | około 22 | +2 |
+| Khorinis: kostur trzech bogów, przyjęcie do nowicjuszy Mroku | około 22 | +2 |
 | Matteo: zakończenie sprawy Gritty | — | +10 |
 | Brahim: zabicie Johannesa Porta; targowanie o 300 sztuk złota | około 12 | +2 |
 | Mika: Cenne dokumenty | około 31 | +5 |
