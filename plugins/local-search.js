@@ -1,6 +1,7 @@
 const fs = require('node:fs/promises');
 const path = require('node:path');
 const matter = require('gray-matter');
+const {include, isPublishedDoc} = require('../publishing-scope');
 
 function clean(text) {
   return text.replace(/^:::[^\n]*$/gm, '').replace(/^[ \t]*\|[|:\- \t]+\|[ \t]*$/gm, '').replace(/^import .*$/gm, '').replace(/<TabItem\b[^>]*\blabel="([^"]+)"[^>]*>/g, '$1 ').replace(/<[^>]+>/g, ' ')
@@ -11,7 +12,7 @@ module.exports = function localSearch(context) {
   const docsDir = path.join(context.siteDir, 'docs');
   return {
     name: 'sefaris-local-search',
-    getPathsToWatch: () => [path.join(docsDir, '**/*.{md,mdx}')],
+    getPathsToWatch: () => include.map(glob => path.join(docsDir, glob)),
     async loadContent() {
       async function walk(dir) {
         const files = await fs.readdir(dir, {withFileTypes: true});
@@ -21,6 +22,7 @@ module.exports = function localSearch(context) {
       }
       const entries = [];
       for (const file of await walk(docsDir)) {
+        if (!isPublishedDoc(path.relative(docsDir, file))) continue;
         const {data, content} = matter(await fs.readFile(file, 'utf8'));
         const slug = data.slug || path.basename(file).replace(/\.mdx?$/, '');
         const route = slug === '/' ? '/' : `/${String(slug).replace(/^\/+|\/+$/g, '')}/`;

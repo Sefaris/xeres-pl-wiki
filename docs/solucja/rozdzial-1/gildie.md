@@ -98,11 +98,11 @@ Truciznę roślinną wytwórz sam z muchomorów. Występują licznie w Khoracie.
 
 Po przyjęciu przez Pyrokara na nowicjusza wyjdź z kościoła. Parlan zatrzyma cię, ponieważ Pedro ukradł jego pierścień i uciekł w stronę obozu myśliwych. Zadanie możesz dostać również w rozdziałach II–V, ale najlepiej wykonaj je od razu. Później Dragomir przenosi się do Nandora.
 
-Zapytaj Isgarotha i Dragomira. Dragomir wskaże tawernę. Orlan zaprzeczy, by miał w niej nowicjusza. Wróć do Dragomira i oskarż go o kłamstwo. Po wygranej walce poda wskazówkę prowadzącą do spalonej chaty koło jego obozowiska. Pokonaj Pedro, przeszukaj go, a następnie porozmawiaj z nim ponownie, aby dostać pierścień. Parlan da ci za zwrot pierścienia **250 PD, 250 sztuk złota i +1 punkt Innosa**.
+Zapytaj Isgarotha i Dragomira. U Dragomira wybierz „Widziałeś jakiegoś nowicjusza Ognia?”. W rozmowie możesz usłyszeć odpowiedź „Jasne, ciebie”, po której bohater sam dopyta o innego nowicjusza. Dragomir wskaże tawernę. Orlan zaprzeczy, by miał w niej nowicjusza. Wróć do Dragomira i oskarż go o kłamstwo. Po wygranej walce otrzymasz +1 punkt Innosa, a Dragomir poda wskazówkę prowadzącą do spalonej chaty koło jego obozowiska. Pokonaj Pedro, przeszukaj go, a następnie porozmawiaj z nim ponownie, aby dostać pierścień. Parlan da ci za zwrot pierścienia **250 PD, 250 sztuk złota i +1 punkt Innosa**.
 
 :::warning Pedro może się nie pojawić
 
-Jeśli przy spalonej chacie nie ma Pedro, sprawdź [przebieg zadania i obejście błędu w atlasie](/atlas/ognisty-pierscien-parlana-przebieg-i-obejscie-bledu/).
+Zadanie najlepiej wykonaj zaraz po przyjęciu do nowicjuszy. W późniejszych rozdziałach Dragomir może już przebywać u Nandora, choć dialogi nadal wskazują jego dawne obozowisko. Pedro pojawia się już po rozmowie z Parlanem. Jeśli nie możesz go znaleźć, sprawdź, czy zadanie jest aktywne w dzienniku, i szukaj przy spalonej chacie za dawnym obozem Dragomira, po prawej stronie dalszej drogi. Dla uzyskania wskazówki ukończ rozmowy z Isgarothem, Dragomirem i Orlanem oraz wygraj walkę z Dragomirem. Po walce z Pedro najpierw go przeszukaj, a dopiero później porozmawiaj o pierścieniu.
 
 :::
 

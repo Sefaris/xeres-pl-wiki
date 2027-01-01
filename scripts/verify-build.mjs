@@ -5,6 +5,8 @@ import {createRequire} from 'node:module';
 
 const require = createRequire(import.meta.url);
 const profile = require('../site-profile.js');
+const {isPublishedDoc} = require('../publishing-scope.js');
+const matter = require('gray-matter');
 const siteDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const buildDir = path.join(siteDir, 'build');
 
@@ -55,7 +57,7 @@ for (const [file, {html}] of pages) {
     if (/^(mailto:|tel:|data:)/.test(value)) continue;
     checkLocalUrl(value, file);
     const sourcePrefix = `${profile.repository}/blob/${profile.branch}/docs/`;
-    if (!profile.prototype && value.startsWith(sourcePrefix)) {
+    if (!profile.prototype && (value.startsWith(sourcePrefix) || /(?:^|\/)materialy\/[^?#]+\.pdf(?:[?#]|$)/i.test(value))) {
       errors.push(file + ': odnośnik do pliku źródłowego artykułu');
     }
   }
@@ -95,6 +97,27 @@ for (const {title, url} of searchEntries) {
 }
 const documents = htmlFiles.filter(file => file !== '404.html');
 const indexedDocuments = new Set(searchEntries.map(entry => entry.url.split('#')[0]));
+const docsDir = path.join(siteDir, 'docs');
+const expectedRoutes = new Set();
+const withdrawnRoutes = new Set();
+for (const file of (await walk(docsDir)).filter(file => /\.mdx?$/.test(file))) {
+  const relative = path.relative(docsDir, file);
+  const {data} = matter(await fs.readFile(file, 'utf8'));
+  const slug = data.slug || path.basename(file).replace(/\.mdx?$/, '');
+  const route = slug === '/' ? '/' : `/${String(slug).replace(/^\/+|\/+$/g, '')}/`;
+  (isPublishedDoc(relative) ? expectedRoutes : withdrawnRoutes).add(route);
+}
+const builtRoutes = new Set(documents.map(file => '/' + file.replace(/index\.html$/, '')));
+for (const route of expectedRoutes) {
+  if (!builtRoutes.has(route) || !indexedDocuments.has(route)) errors.push(`Brak publicznego dokumentu lub pozycji wyszukiwania: ${route}`);
+}
+for (const route of withdrawnRoutes) {
+  if (builtRoutes.has(route) || indexedDocuments.has(route)) errors.push(`Wycofany dokument nadal publiczny: ${route}`);
+}
+for (const route of builtRoutes) {
+  if (!expectedRoutes.has(route)) errors.push(`Nieoczekiwany dokument poza zakresem: ${route}`);
+}
+console.log(`Zakres publikacji: ${expectedRoutes.size} dokumentów, ${withdrawnRoutes.size} dokumentów wycofanych.`);
 for (const file of documents) {
   const route = '/' + file.replace(/index\.html$/, '');
   if (!indexedDocuments.has(route)) errors.push(`${file}: dokument nie występuje w wyszukiwarce.`);

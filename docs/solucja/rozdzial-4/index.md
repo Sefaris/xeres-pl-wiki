@@ -4,9 +4,9 @@ description: "Zadania główne, gildie i zadania poboczne rozdziału IV Powrotu 
 slug: /solucja/rozdzial-4/
 ---
 
-Xardas potrzebuje trzech boskich broni. Wróć też do swojej gildii i sprawdź, co musisz zrobić, żeby zdobyć najwyższą rangę.
+Xardas zwołuje Radę Magów, która ma pomóc w odbudowie Uriziela. Potrzebujesz do tego trzech boskich broni, a poszukiwania prowadzą do Miasta Orków, klasztoru i Jarkendaru. W Khorinis zajmiesz się również demonicznym zagrożeniem; warto przy okazji wrócić do gildii i wykonać zadania prowadzące do awansów.
 
-- [Rozdział IV — główny wątek](/solucja/rozdzial-4/glowny-watek)
-- [Rozdział IV — pozostałe gildie](/solucja/rozdzial-4/gildie)
-- [Rozdział IV — Magowie Mroku i Wojownicy Mroku](/solucja/rozdzial-4/czarni-magowie)
-- [Rozdział IV — zadania poboczne](/solucja/rozdzial-4/zadania-poboczne)
+- [Główny wątek](/solucja/rozdzial-4/glowny-watek)
+- [Pozostałe gildie](/solucja/rozdzial-4/gildie)
+- [Magowie Mroku i Wojownicy Mroku](/solucja/rozdzial-4/czarni-magowie)
+- [Zadania poboczne](/solucja/rozdzial-4/zadania-poboczne)

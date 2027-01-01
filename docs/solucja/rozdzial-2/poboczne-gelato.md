@@ -94,7 +94,7 @@ Prostsza trasa prowadzi od chaty orka Garunha z „Orkowych przysług”: idź d
 
 Zanim podejdziesz do olbrzyma, załóż **Pas Próby**. Bez niego będziesz co chwilę zamarzać. Pas ma Talos na sąsiedniej polanie, nieco na południowy zachód. Żeby trafić do niego z kopalni ducha, idź wzdłuż ściany na północ. Na dużej polanie z lodowymi zębaczami trzymaj się lewej strony. Po drodze do lodowego olbrzyma spotkasz Talosa.
 
-Atakuj lodowego olbrzyma z dystansu, na przykład Deszczem ognia. W walce przydadzą się też dodatkowe obrażenia Szponu Beliara lub [Pierścień ciepła](./gildie-glowne.md#zbiegly-chlop). Pierścień dostaniesz, jeśli pomożesz Rufusowi w ucieczce. Po zwycięstwie odblokujesz osiągnięcie [Rozmrożony](/poradnik/osiagniecia/#wyprawy).
+Atakuj lodowego olbrzyma z dystansu, na przykład Deszczem ognia. W walce przydadzą się też dodatkowe obrażenia Szponu Beliara lub [Pierścień ciepła](./gildie-glowne.md#zbiegly-chlop). Pierścień dostaniesz, jeśli pomożesz Rufusowi w ucieczce. Po zwycięstwie odblokujesz osiągnięcie „Rozmrożony”.
 
 Przeszukaj **Zamarznięte zwłoki**. To Strewak, brat ducha. Zabierz wszystkie trzy kartki z opisami „Notatka Strewaka 1”, „Notatka Strewaka 2” i „Notatka Strewaka 3”. Gdy w dzienniku pojawi się wpis o losie Strewaka, wróć do ducha w kopalni.
 

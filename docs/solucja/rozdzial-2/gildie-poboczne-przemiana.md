@@ -131,7 +131,15 @@ Wychodząc z Obozu na Bagnie, skręć na pierwszym rozwidleniu w prawo i idź pr
 
 Idź na rozstaje między zamkiem a Górską Twierdzą. Przejdź przez kamienny most i idź prosto. W jaskini po lewej spotkasz minotaura Brada. Odda ci głowę Nicka za **10 wilczych skór**. Możesz też sprowokować go do walki, zabić i zabrać głowę.
 
-Zobacz [rozmowę z Bradem](/atlas/bezglowy-nick-rozmowa-z-bradem/) i [drogę do jaskini](/atlas/bezglowy-nick-ilustracje-zadania/).
+![Za kamiennym mostem kieruj się w stronę wielkiego skalnego bloku. Wejście do jaskini Brada znajduje się obok niskiego drewnianego płotka.](/img/solucja/bezglowy-nick-jaskinia-b.webp)
+
+*Za kamiennym mostem kieruj się w stronę wielkiego skalnego bloku. Wejście do jaskini Brada znajduje się obok niskiego drewnianego płotka.*
+
+![Wejście do jaskini Brada w skalnej ścianie, widok od strony ścieżki.](/img/solucja/bezglowy-nick-jaskinia-c.webp)
+
+*Wejście do jaskini Brada w skalnej ścianie, widok od strony ścieżki.*
+
+Nie musisz szukać głowy wśród zębaczy: żaden z nich jej nie ma.
 
 Wróć do Nicka. Jeśli zbierasz rudę na broń, warto się potargować.
 

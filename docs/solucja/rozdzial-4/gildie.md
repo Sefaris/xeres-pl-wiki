@@ -111,15 +111,25 @@ Wypytaj pięciu różnych Gońców Leśnych, na przykład **Zelara, Baldura, Tor
 
 :::
 
-Kup u Druidów lub innych sprzedawców **2 zwoje przemiany w dzika**. Oba przydadzą ci się do rozmów ze starcem.
+Kup u Druidów lub innych sprzedawców **2 zwoje przemiany w dzika**. Oba przydadzą ci się do rozmów ze starcem. Jeden ze zwojów można też znaleźć w skrzyni wysoko nad siedzibą Druidów, przy wieży; trzeba się wspiąć na skalną półkę.
+
+![Skrzynia na skalnej półce obok wieży nad siedzibą Druidów](/img/atlas/010-002-01.webp)
 
 Udaj się do Vincenta w Relendel. Starzec pojawi się niedaleko po prawej stronie. Odwiedź go w postaci dzika. Poprosi o ochronę lasu podczas jego nieobecności. Zabij **3 kłusowników**, a wróci na miejsce.
 
+![Po przemianie w dzika podejdź do starca na zalesionym brzegu jeziora w Relendel](/img/atlas/010-004-01.webp)
+
 Następnie pomożesz mu powstrzymać otwarcie kopalni na północy. Idź nieco dalej w prawo, do kopacza i dwóch strażników. Starzec już tam czeka. Znów przemień się w dzika i porozmawiaj ze starcem. Odwróć uwagę kopacza i strażników, a starzec ich zabije. Stań za nim i zaczekaj, aż pójdzie po nagrodę. Zobaczysz, jak odsuwa wielki kamień skrywający kryjówkę.
+
+![Drewniane rusztowanie przy skale w północnej części lasu — tu spotkasz Starca podczas jego próby powstrzymania budowy kopalni.](/img/solucja/starzec-z-lasu-rusztowanie.webp)
+
+*Drewniane rusztowanie przy skale w północnej części lasu — tu spotkasz Starca podczas jego próby powstrzymania budowy kopalni.*
+
+![Kamień zasłaniający kryjówkę starca, przy drewnianych podporach nad jeziorem](/img/atlas/010-010-01.webp)
 
 Odbierz podziękowanie i zajrzyj do środka. Nie ma tam oczekiwanego skarbu, tylko rośliny, w tym szczaw królewski. Zabierz je i wróć do Morgaharda. Nie będzie zachwycony i niczego nie wypłaci.
 
-**Nagroda:** złoto i rośliny zebrane w trakcie zadania. Za sam powrót do Morgaharda nie dostaniesz PD ani dodatkowej zapłaty. [Galeria lokalizacji](/atlas/starzec-z-lasu/).
+**Nagroda:** złoto i rośliny zebrane w trakcie zadania. Za sam powrót do Morgaharda nie dostaniesz PD ani dodatkowej zapłaty.
 
 ## Gildia Złodziei {#gildia-zlodziei}
 

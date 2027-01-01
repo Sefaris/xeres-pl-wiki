@@ -4,19 +4,19 @@ description: "Zadania główne, gildie i zadania poboczne rozdziału II Powrotu 
 slug: /solucja/rozdzial-2/
 ---
 
-W Jarkendarze odszukaj magów Wody. Zanim wyruszysz po kamienie ogniskujące, sprawdź też zadania swojej gildii.
+Rozdział rozpoczyna się po wejściu do Jarkendaru, gdzie spotkasz Magów Wody i wyruszysz w poszukiwaniu pryzmatu magii oraz pięciu kamieni ogniskujących. Dalsza droga prowadzi między innymi do Górniczej Doliny i obozu jaszczuroludzi. Możesz również rozwijać wątek swojej głównej gildii, dołączać do gildii pobocznych i wykonywać zadania w odwiedzanych krainach.
 
-- [Rozdział II — główny wątek](/solucja/rozdzial-2/glowne)
-- [Rozdział II — gildie główne](/solucja/rozdzial-2/gildie-glowne)
-- [Asasyni i bandyci — rozdział 2](/solucja/rozdzial-2/asasyni-bandyci)
-- [Bractwo — rozdział 2](/solucja/rozdzial-2/bractwo)
-- [Gwardia Królewska — rozdział 2](/solucja/rozdzial-2/gwardia-krolewska)
-- [Piraci — rozdział 2](/solucja/rozdzial-2/piraci)
-- [Gońcy Leśni — rozdział 2](/solucja/rozdzial-2/lesnicy)
-- [Druidzi — rozdział 2](/solucja/rozdzial-2/magowie-przemiany)
-- [Stary Obóz — rozdział 2](/solucja/rozdzial-2/stary-oboz)
-- [Gildia Złodziei — rozdział 2](/solucja/rozdzial-2/zlodzieje)
-- [Gelato — zadania poboczne rozdziału 2](/solucja/rozdzial-2/poboczne-gelato)
-- [Górnicza Dolina — zadania poboczne rozdziału 2](/solucja/rozdzial-2/poboczne-gornicza-dolina)
-- [Jarkendar, Khorata i Relendel — rozdział 2](/solucja/rozdzial-2/poboczne-jarkendar-khorata)
-- [Khorinis i praktyka rzemieślnicza — rozdział 2](/solucja/rozdzial-2/poboczne-khorinis)
+- [Główny wątek](/solucja/rozdzial-2/glowne)
+- [Gildie główne](/solucja/rozdzial-2/gildie-glowne)
+- [Asasyni i bandyci](/solucja/rozdzial-2/asasyni-bandyci)
+- [Bractwo](/solucja/rozdzial-2/bractwo)
+- [Gwardia Królewska](/solucja/rozdzial-2/gwardia-krolewska)
+- [Piraci](/solucja/rozdzial-2/piraci)
+- [Gońcy Leśni](/solucja/rozdzial-2/lesnicy)
+- [Druidzi](/solucja/rozdzial-2/magowie-przemiany)
+- [Stary Obóz](/solucja/rozdzial-2/stary-oboz)
+- [Gildia Złodziei](/solucja/rozdzial-2/zlodzieje)
+- [Gelato — zadania poboczne](/solucja/rozdzial-2/poboczne-gelato)
+- [Górnicza Dolina — zadania poboczne](/solucja/rozdzial-2/poboczne-gornicza-dolina)
+- [Jarkendar, Khorata i Relendel](/solucja/rozdzial-2/poboczne-jarkendar-khorata)
+- [Khorinis i praktyka rzemieślnicza](/solucja/rozdzial-2/poboczne-khorinis)

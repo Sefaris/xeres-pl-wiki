@@ -4,6 +4,6 @@ description: "Zadania główne, gildie i zadania poboczne rozdziału VI Powrotu 
 slug: /solucja/rozdzial-6/
 ---
 
-Wróć do wieży Xardasa w Khorinis. Przed tobą ostatnia walka z Xeresem i wybór jednego z dwóch zakończeń.
+Wróć do wieży Xardasa w Khorinis, gdzie spotkasz swoich przyjaciół. Po rozmowie trafisz na arenę Xeresa i stawisz czoła kolejnym falom przeciwników. Podjęta pod koniec decyzja zadecyduje o jednym z dwóch zakończeń modyfikacji.
 
-- [Rozdział VI — finał](/solucja/rozdzial-6/final)
+- [Finał](/solucja/rozdzial-6/final)

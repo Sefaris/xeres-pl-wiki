@@ -2,7 +2,7 @@ import React, {useRef, useState} from 'react';
 import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
-import {ArrowUpRight, Compass, Swords, Settings2, Map, ExternalLink, ZoomIn, X, Play, Download} from 'lucide-react';
+import {ArrowUpRight, Compass, Swords, Info, BookOpen, ExternalLink, ZoomIn, X, Play, Download} from 'lucide-react';
 
 export function ModIdentity() {
   const {siteConfig: {customFields: {profile}}} = useDocusaurusContext();
@@ -32,10 +32,10 @@ export function HomeHeader({title}) {
 }
 
 const shortcuts = [
-  {icon: Compass, title: 'Pierwsze kroki', text: 'Zanim wyruszysz w drogę', url: '/poradnik/podstawy/'},
+  {icon: Compass, title: 'Rozdział I', text: 'Początek przygody i wybór gildii', url: '/solucja/rozdzial-1/'},
   {icon: Swords, title: 'Solucja', text: 'Zadania, wybory i konsekwencje', url: '/solucja/'},
-  {icon: Settings2, title: 'Nazwy w grze', text: 'Polskie i niemieckie odpowiedniki', url: '/slownik/'},
-  {icon: Map, title: 'Mapy i sekrety', text: 'Znajdź to, czego szukasz', url: '/atlas/'},
+  {icon: Info, title: 'O modyfikacji', text: 'Świat, gildie i instalacja', url: '/poradnik/o-modzie/'},
+  {icon: BookOpen, title: 'Źródła i autorzy', text: 'Twórcy i opracowanie', url: '/poradnik/o-wiki/'},
 ];
 export function QuickLinks() {
   return <div className="quick-links">{shortcuts.map(({icon: Icon, title, text, url}) => <Link to={url} className="quick-link" key={url}><Icon size={21}/><strong>{title}</strong><span>{text}</span><ArrowUpRight className="quick-arrow" size={16}/></Link>)}</div>;

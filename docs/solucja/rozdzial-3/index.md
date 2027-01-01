@@ -4,18 +4,18 @@ description: "Zadania główne, gildie i zadania poboczne rozdziału III Powrotu
 slug: /solucja/rozdzial-3/
 ---
 
-Po powrocie z Jarkendaru zajmij się uwolnieniem Argeza. Jeśli pomagasz Staremu Obozowi, dokończ jego zadania przed rozpoczęciem IV rozdziału.
+Po wydarzeniach w Jarkendarze Xardas kieruje cię do Górniczej Doliny, byś zmierzył się z nowym zagrożeniem. Twoim zadaniem będzie uwolnienie Argeza i zdobycie magicznej broni, która pomoże ci w walce z Xeresem. Wróć też do swojej gildii; jeżeli pomagasz Staremu Obozowi, dokończ jego zadania przed rozpoczęciem IV rozdziału.
 
-- [Xeres i magiczna broń — rozdział 3](/solucja/rozdzial-3/glowny-watek)
-- [Straż miejska i ścieżka Beliara — rozdział 3](/solucja/rozdzial-3/gildie-glowne)
-- [Asasyni i bandyci — rozdział 3](/solucja/rozdzial-3/asasyni-bandyci)
-- [Bractwo i dwór Rozweselacza — rozdział 3](/solucja/rozdzial-3/bractwo)
-- [Gwardia Królewska — rozdział 3](/solucja/rozdzial-3/gwardia-krolewska)
-- [Piraci — rozdział 3](/solucja/rozdzial-3/piraci)
-- [Magowie Wody — rozdział 3](/solucja/rozdzial-3/magowie-wody)
-- [Najemnicy — rozdział 3](/solucja/rozdzial-3/najemnicy)
-- [Gelato — zadania poboczne rozdziału 3](/solucja/rozdzial-3/poboczne-gelato)
-- [Khorinis i rzemiosło — zadania poboczne rozdziału 3](/solucja/rozdzial-3/poboczne-khorinis)
-- [Jarkendar, Khorata i Górnicza Dolina — rozdział 3](/solucja/rozdzial-3/poboczne-regiony)
-- [Druidzi i Gońcy Leśni — rozdział 3](/solucja/rozdzial-3/przemiana-lesnicy)
-- [Stary Obóz — rozdział 3](/solucja/rozdzial-3/stary-oboz)
+- [Xeres i magiczna broń](/solucja/rozdzial-3/glowny-watek)
+- [Straż miejska i ścieżka Beliara](/solucja/rozdzial-3/gildie-glowne)
+- [Asasyni i bandyci](/solucja/rozdzial-3/asasyni-bandyci)
+- [Bractwo i dwór Rozweselacza](/solucja/rozdzial-3/bractwo)
+- [Gwardia Królewska](/solucja/rozdzial-3/gwardia-krolewska)
+- [Piraci](/solucja/rozdzial-3/piraci)
+- [Magowie Wody](/solucja/rozdzial-3/magowie-wody)
+- [Najemnicy](/solucja/rozdzial-3/najemnicy)
+- [Gelato — zadania poboczne](/solucja/rozdzial-3/poboczne-gelato)
+- [Khorinis i rzemiosło — zadania poboczne](/solucja/rozdzial-3/poboczne-khorinis)
+- [Jarkendar, Khorata i Górnicza Dolina](/solucja/rozdzial-3/poboczne-regiony)
+- [Druidzi i Gońcy Leśni](/solucja/rozdzial-3/przemiana-lesnicy)
+- [Stary Obóz](/solucja/rozdzial-3/stary-oboz)

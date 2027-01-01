@@ -1,4 +1,5 @@
 const profile = require('./site-profile');
+const {include} = require('./publishing-scope');
 const {themes} = require('prism-react-renderer');
 
 /** @type {import('@docusaurus/types').Config} */
@@ -16,6 +17,7 @@ module.exports = {
   presets: [['classic', {
     docs: {
       routeBasePath: '/',
+      include,
       sidebarPath: require.resolve('./sidebars.js'),
       showLastUpdateTime: false,
       showLastUpdateAuthor: false,
@@ -24,7 +26,7 @@ module.exports = {
     blog: false,
     theme: {customCss: require.resolve('./src/css/custom.css')},
   }]],
-  plugins: [require.resolve('./plugins/local-search')],
+  plugins: [require.resolve('./plugins/local-search'), require.resolve('./plugins/published-atlas-assets')],
   themeConfig: {
     colorMode: {defaultMode: 'dark', disableSwitch: true, respectPrefersColorScheme: false},
     navbar: {
