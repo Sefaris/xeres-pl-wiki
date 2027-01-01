@@ -5,7 +5,7 @@ module.exports = {
   "heroDescription": "Po wygnaniu Śniącego Bezimienny budzi się w ruinach świątyni jako nieumarły i musi ponownie odnaleźć swoje miejsce w świecie.",
   "heroImage": "/img/hero.webp",
   "url": "https://xeres.mody.sefaris.eu",
-  "modUrl": "/poradnik/o-modzie/",
+  "modUrl": "/#opis-modyfikacji",
   "installationUrl": "http://sefaris.eu/powrot-xeresa/installation",
   "repository": "https://github.com/Sefaris/xeres-pl-wiki",
   "branch": "main",

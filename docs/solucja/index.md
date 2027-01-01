@@ -4,7 +4,7 @@ description: "Solucja do sześciu rozdziałów Powrotu Xeresa."
 slug: /solucja/
 ---
 
-Wybierz rozdział. Wewnątrz znajdziesz osobne strony głównego wątku, gildii i zadań pobocznych.
+Wybierz rozdział. W każdym rozdziale znajdziesz wszystkie zadania głównego wątku, gildii i zadania poboczne, uporządkowane w sekcjach jednej strony.
 
 - [Rozdział I](/solucja/rozdzial-1/)
 - [Rozdział II](/solucja/rozdzial-2/)

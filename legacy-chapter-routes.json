@@ -1,0 +1,4793 @@
+{
+  "version": 1,
+  "legacy": {
+    "/solucja/rozdzial-1/glowne/": {
+      "chapter": "/solucja/rozdzial-1/",
+      "section": "sekcja-glowny-watek",
+      "label": "Główny wątek",
+      "source": "docs/solucja/rozdzial-1/glowne.md",
+      "sourceSha": "1c88198ca8f9939f637a731ac7aaf1e9ce07b05c0b2f7d5bd41fa59c44cca072",
+      "anchors": {
+        "swiatynia-sniacego": "swiatynia-sniacego",
+        "poczatek": "poczatek",
+        "khorinis-i-mistrzowie": "khorinis-i-mistrzowie",
+        "nowe-zagrozenie": "nowe-zagrozenie",
+        "dolaczenie-do-gildii": "dolaczenie-do-gildii",
+        "mroczny-pielgrzym": "mroczny-pielgrzym",
+        "obywatel-miasta": "obywatel-miasta",
+        "skory-dla-bospera": "skory-dla-bospera",
+        "posazek-thorbena": "posazek-thorbena",
+        "stal-dla-harada": "stal-dla-harada",
+        "skladniki-dla-constantino": "skladniki-dla-constantino",
+        "ulotki-matteo": "ulotki-matteo",
+        "wykopaliska-i-portal": "wykopaliska-i-portal",
+        "lance": "lance",
+        "argez": "argez",
+        "mroczna-magia": "mroczna-magia",
+        "portal": "portal",
+        "posag-thorbena": "posazek-thorbena",
+        "skladniki-dla-constantina": "skladniki-dla-constantino",
+        "ulotki-mattea": "ulotki-matteo"
+      },
+      "headings": [
+        {
+          "old": "swiatynia-sniacego",
+          "id": "swiatynia-sniacego",
+          "title": "Świątynia Śniącego",
+          "level": 3
+        },
+        {
+          "old": "poczatek",
+          "id": "poczatek",
+          "title": "Początek",
+          "level": 4
+        },
+        {
+          "old": "khorinis-i-mistrzowie",
+          "id": "khorinis-i-mistrzowie",
+          "title": "Khorinis i mistrzowie",
+          "level": 3
+        },
+        {
+          "old": "nowe-zagrozenie",
+          "id": "nowe-zagrozenie",
+          "title": "Nowe zagrożenie",
+          "level": 4
+        },
+        {
+          "old": "dolaczenie-do-gildii",
+          "id": "dolaczenie-do-gildii",
+          "title": "Dołączenie do gildii",
+          "level": 4
+        },
+        {
+          "old": "mroczny-pielgrzym",
+          "id": "mroczny-pielgrzym",
+          "title": "Mroczny pielgrzym",
+          "level": 4
+        },
+        {
+          "old": "obywatel-miasta",
+          "id": "obywatel-miasta",
+          "title": "Obywatel miasta",
+          "level": 4
+        },
+        {
+          "old": "skory-dla-bospera",
+          "id": "skory-dla-bospera",
+          "title": "Skóry dla Bospera",
+          "level": 4
+        },
+        {
+          "old": "posazek-thorbena",
+          "id": "posazek-thorbena",
+          "title": "Posążek Thorbena",
+          "level": 4
+        },
+        {
+          "old": "stal-dla-harada",
+          "id": "stal-dla-harada",
+          "title": "Stal dla Harada",
+          "level": 4
+        },
+        {
+          "old": "skladniki-dla-constantino",
+          "id": "skladniki-dla-constantino",
+          "title": "Składniki dla Constantino",
+          "level": 4
+        },
+        {
+          "old": "ulotki-matteo",
+          "id": "ulotki-matteo",
+          "title": "Ulotki Matteo",
+          "level": 4
+        },
+        {
+          "old": "wykopaliska-i-portal",
+          "id": "wykopaliska-i-portal",
+          "title": "Wykopaliska i portal",
+          "level": 3
+        },
+        {
+          "old": "lance",
+          "id": "lance",
+          "title": "Lance",
+          "level": 4
+        },
+        {
+          "old": "argez",
+          "id": "argez",
+          "title": "Argez",
+          "level": 4
+        },
+        {
+          "old": "mroczna-magia",
+          "id": "mroczna-magia",
+          "title": "Mroczna magia",
+          "level": 4
+        },
+        {
+          "old": "portal",
+          "id": "portal",
+          "title": "Portal",
+          "level": 4
+        }
+      ],
+      "aliases": {
+        "posag-thorbena": "posazek-thorbena",
+        "skladniki-dla-constantina": "skladniki-dla-constantino",
+        "ulotki-mattea": "ulotki-matteo"
+      },
+      "blockSha": "e2d8b3a12cdd586927b9671646181d3c64e1fd125343a4f6c1fef7d689e11fc3"
+    },
+    "/solucja/rozdzial-1/gildie/": {
+      "chapter": "/solucja/rozdzial-1/",
+      "section": "sekcja-gildie-glowne",
+      "label": "Gildie główne",
+      "source": "docs/solucja/rozdzial-1/gildie.md",
+      "sourceSha": "960b4ba20df8a80096ca0ad76d6ac87d21df83975a903865edabd0a9ed4152bc",
+      "anchors": {
+        "krag-ognia": "krag-ognia",
+        "dolaczenie-do-nowicjuszy-ognia": "dolaczenie-do-nowicjuszy-ognia",
+        "przysluga-dla-darona": "przysluga-dla-darona",
+        "mana-dla-parlana": "mana-dla-parlana",
+        "roslina-dla-miltena-i-mikstura-neorasa": "roslina-dla-miltena-i-mikstura-neorasa",
+        "alkohol-dla-goraxa": "alkohol-dla-goraxa",
+        "proba-mistrzowska-dla-marduka": "proba-mistrzowska-dla-marduka",
+        "nocna-zmiana-dla-marduka": "nocna-zmiana-dla-marduka",
+        "pielenie-chwastow": "pielenie-chwastow",
+        "zlodzieje-wina": "zlodzieje-wina",
+        "posag-dla-neorasa": "posag-dla-neorasa",
+        "ognisty-pierscien-parlana": "ognisty-pierscien-parlana",
+        "straz-miejska": "straz-miejska",
+        "dolaczenie-do-strazy-miejskiej": "dolaczenie-do-strazy-miejskiej",
+        "turniej-strazy-miejskiej": "turniej-strazy-miejskiej",
+        "obchod-po-miescie": "obchod-po-miescie",
+        "krag-mroku": "krag-mroku",
+        "przyjecie-do-kregu-mroku": "przyjecie-do-kregu-mroku",
+        "dostawa-wina": "dostawa-wina",
+        "rosliny-dla-myxira": "rosliny-dla-myxira",
+        "leniwy-mysliwy": "leniwy-mysliwy",
+        "wiele-dymu-o-zbroje": "wiele-dymu-o-zbroje",
+        "dziwna-ksiazka": "dziwna-ksiazka",
+        "topor-zaglady-zagadka-czarnoksieznika-i-szesciu-wojownikow": "topor-zaglady-zagadka-czarnoksieznika-i-szesciu-wojownikow",
+        "najemnicy": "najemnicy",
+        "dolaczenie-do-najemnikow": "dolaczenie-do-najemnikow",
+        "szpiegowanie-u-paladynow": "szpiegowanie-u-paladynow",
+        "nowy-kandydat": "nowy-kandydat",
+        "poslaniec-krysztalu": "poslaniec-krysztalu",
+        "krag-wody": "krag-wody",
+        "przyjecie-do-kregu-wody": "przyjecie-do-kregu-wody",
+        "zaginieni-ludzie": "zaginieni-ludzie",
+        "magowie-ognia": "krag-ognia",
+        "mikstura-neorasa": "roslina-dla-miltena-i-mikstura-neorasa",
+        "czarni-magowie-i-wojownicy": "krag-mroku",
+        "przyjecie-na-czarnego-nowicjusza": "przyjecie-do-kregu-mroku",
+        "mnostwo-dymu-o-pancerz": "wiele-dymu-o-zbroje",
+        "topor-zaglady": "topor-zaglady-zagadka-czarnoksieznika-i-szesciu-wojownikow",
+        "przyjecie-do-najemnikow": "dolaczenie-do-najemnikow",
+        "magowie-i-wojownicy-wody": "krag-wody"
+      },
+      "headings": [
+        {
+          "old": "krag-ognia",
+          "id": "krag-ognia",
+          "title": "Krąg Ognia",
+          "level": 3
+        },
+        {
+          "old": "dolaczenie-do-nowicjuszy-ognia",
+          "id": "dolaczenie-do-nowicjuszy-ognia",
+          "title": "Dołączenie do nowicjuszy Ognia",
+          "level": 4
+        },
+        {
+          "old": "przysluga-dla-darona",
+          "id": "przysluga-dla-darona",
+          "title": "Przysługa dla Darona",
+          "level": 4
+        },
+        {
+          "old": "mana-dla-parlana",
+          "id": "mana-dla-parlana",
+          "title": "Mana dla Parlana",
+          "level": 4
+        },
+        {
+          "old": "roslina-dla-miltena-i-mikstura-neorasa",
+          "id": "roslina-dla-miltena-i-mikstura-neorasa",
+          "title": "Roślina dla Miltena i Mikstura Neorasa",
+          "level": 4
+        },
+        {
+          "old": "alkohol-dla-goraxa",
+          "id": "alkohol-dla-goraxa",
+          "title": "Alkohol dla Goraxa",
+          "level": 4
+        },
+        {
+          "old": "proba-mistrzowska-dla-marduka",
+          "id": "proba-mistrzowska-dla-marduka",
+          "title": "Próba mistrzowska dla Marduka",
+          "level": 4
+        },
+        {
+          "old": "nocna-zmiana-dla-marduka",
+          "id": "nocna-zmiana-dla-marduka",
+          "title": "Nocna zmiana dla Marduka",
+          "level": 4
+        },
+        {
+          "old": "pielenie-chwastow",
+          "id": "pielenie-chwastow",
+          "title": "Pielenie chwastów",
+          "level": 4
+        },
+        {
+          "old": "zlodzieje-wina",
+          "id": "zlodzieje-wina",
+          "title": "Złodzieje wina",
+          "level": 4
+        },
+        {
+          "old": "posag-dla-neorasa",
+          "id": "posag-dla-neorasa",
+          "title": "Posag dla Neorasa",
+          "level": 4
+        },
+        {
+          "old": "ognisty-pierscien-parlana",
+          "id": "ognisty-pierscien-parlana",
+          "title": "Ognisty pierścień Parlana",
+          "level": 4
+        },
+        {
+          "old": "straz-miejska",
+          "id": "straz-miejska",
+          "title": "Straż miejska",
+          "level": 3
+        },
+        {
+          "old": "dolaczenie-do-strazy-miejskiej",
+          "id": "dolaczenie-do-strazy-miejskiej",
+          "title": "Dołączenie do straży miejskiej",
+          "level": 4
+        },
+        {
+          "old": "turniej-strazy-miejskiej",
+          "id": "turniej-strazy-miejskiej",
+          "title": "Turniej straży miejskiej",
+          "level": 4
+        },
+        {
+          "old": "obchod-po-miescie",
+          "id": "obchod-po-miescie",
+          "title": "Obchód po mieście",
+          "level": 4
+        },
+        {
+          "old": "krag-mroku",
+          "id": "krag-mroku",
+          "title": "Krąg Mroku",
+          "level": 3
+        },
+        {
+          "old": "przyjecie-do-kregu-mroku",
+          "id": "przyjecie-do-kregu-mroku",
+          "title": "Przyjęcie do Kręgu Mroku",
+          "level": 4
+        },
+        {
+          "old": "dostawa-wina",
+          "id": "dostawa-wina",
+          "title": "Dostawa wina",
+          "level": 4
+        },
+        {
+          "old": "rosliny-dla-myxira",
+          "id": "rosliny-dla-myxira",
+          "title": "Rośliny dla Myxira",
+          "level": 4
+        },
+        {
+          "old": "leniwy-mysliwy",
+          "id": "leniwy-mysliwy",
+          "title": "Leniwy myśliwy",
+          "level": 4
+        },
+        {
+          "old": "wiele-dymu-o-zbroje",
+          "id": "wiele-dymu-o-zbroje",
+          "title": "Wiele dymu o zbroję",
+          "level": 4
+        },
+        {
+          "old": "dziwna-ksiazka",
+          "id": "dziwna-ksiazka",
+          "title": "Dziwna książka",
+          "level": 4
+        },
+        {
+          "old": "topor-zaglady-zagadka-czarnoksieznika-i-szesciu-wojownikow",
+          "id": "topor-zaglady-zagadka-czarnoksieznika-i-szesciu-wojownikow",
+          "title": "Topór Zagłady, Zagadka czarnoksiężnika i Sześciu wojowników",
+          "level": 4
+        },
+        {
+          "old": "najemnicy",
+          "id": "najemnicy",
+          "title": "Najemnicy",
+          "level": 3
+        },
+        {
+          "old": "dolaczenie-do-najemnikow",
+          "id": "dolaczenie-do-najemnikow",
+          "title": "Dołączenie do najemników",
+          "level": 4
+        },
+        {
+          "old": "szpiegowanie-u-paladynow",
+          "id": "szpiegowanie-u-paladynow",
+          "title": "Szpiegowanie u paladynów",
+          "level": 4
+        },
+        {
+          "old": "nowy-kandydat",
+          "id": "nowy-kandydat",
+          "title": "Nowy kandydat",
+          "level": 4
+        },
+        {
+          "old": "poslaniec-krysztalu",
+          "id": "poslaniec-krysztalu",
+          "title": "Posłaniec kryształu",
+          "level": 4
+        },
+        {
+          "old": "krag-wody",
+          "id": "krag-wody",
+          "title": "Krąg Wody",
+          "level": 3
+        },
+        {
+          "old": "przyjecie-do-kregu-wody",
+          "id": "przyjecie-do-kregu-wody",
+          "title": "Przyjęcie do Kręgu Wody",
+          "level": 4
+        },
+        {
+          "old": "zaginieni-ludzie",
+          "id": "zaginieni-ludzie",
+          "title": "Zaginieni ludzie",
+          "level": 4
+        }
+      ],
+      "aliases": {
+        "magowie-ognia": "krag-ognia",
+        "mikstura-neorasa": "roslina-dla-miltena-i-mikstura-neorasa",
+        "czarni-magowie-i-wojownicy": "krag-mroku",
+        "przyjecie-na-czarnego-nowicjusza": "przyjecie-do-kregu-mroku",
+        "mnostwo-dymu-o-pancerz": "wiele-dymu-o-zbroje",
+        "topor-zaglady": "topor-zaglady-zagadka-czarnoksieznika-i-szesciu-wojownikow",
+        "przyjecie-do-najemnikow": "dolaczenie-do-najemnikow",
+        "magowie-i-wojownicy-wody": "krag-wody"
+      },
+      "blockSha": "45e4acaaeeeb8695fa6641a5c04d9acc5dae46bddde7619a9480c4e70f355bf7"
+    },
+    "/solucja/rozdzial-1/praktyki/": {
+      "chapter": "/solucja/rozdzial-1/",
+      "section": "sekcja-praktyki-u-mistrzow",
+      "label": "Praktyki u mistrzów",
+      "source": "docs/solucja/rozdzial-1/praktyki.md",
+      "sourceSha": "f9a3e21dbbab567fd8a574629736523c154aa726101a19fd1fa5e74f722d110b",
+      "anchors": {
+        "harad-sztuka-miecza": "harad-sztuka-miecza",
+        "bosper-strzaly-w-nogi": "bosper-strzaly-w-nogi",
+        "constantino-podstawowe-wprowadzenie": "constantino-podstawowe-wprowadzenie",
+        "thorben-krzeslo-dla-coragona": "thorben-krzeslo-dla-coragona",
+        "matteo-dobre-do-garnuszka": "matteo-dobre-do-garnuszka",
+        "sztuka-miecza": "harad-sztuka-miecza",
+        "strzaly-w-nogi": "bosper-strzaly-w-nogi",
+        "podstawowe-wprowadzenie": "constantino-podstawowe-wprowadzenie",
+        "krzeslo-dla-coragona": "thorben-krzeslo-dla-coragona",
+        "dobre-do-garnuszka": "matteo-dobre-do-garnuszka"
+      },
+      "headings": [
+        {
+          "old": "harad-sztuka-miecza",
+          "id": "harad-sztuka-miecza",
+          "title": "Harad: Sztuka miecza",
+          "level": 3
+        },
+        {
+          "old": "bosper-strzaly-w-nogi",
+          "id": "bosper-strzaly-w-nogi",
+          "title": "Bosper: Strzały w nogi",
+          "level": 3
+        },
+        {
+          "old": "constantino-podstawowe-wprowadzenie",
+          "id": "constantino-podstawowe-wprowadzenie",
+          "title": "Constantino: Podstawowe wprowadzenie",
+          "level": 3
+        },
+        {
+          "old": "thorben-krzeslo-dla-coragona",
+          "id": "thorben-krzeslo-dla-coragona",
+          "title": "Thorben: Krzesło dla Coragona",
+          "level": 3
+        },
+        {
+          "old": "matteo-dobre-do-garnuszka",
+          "id": "matteo-dobre-do-garnuszka",
+          "title": "Matteo: Dobre do garnuszka",
+          "level": 3
+        }
+      ],
+      "aliases": {
+        "sztuka-miecza": "harad-sztuka-miecza",
+        "strzaly-w-nogi": "bosper-strzaly-w-nogi",
+        "podstawowe-wprowadzenie": "constantino-podstawowe-wprowadzenie",
+        "krzeslo-dla-coragona": "thorben-krzeslo-dla-coragona",
+        "dobre-do-garnuszka": "matteo-dobre-do-garnuszka"
+      },
+      "blockSha": "43c8c45ac573121240f273a70ea82db61704eee3cb04283e891904a2293a6ae4"
+    },
+    "/solucja/rozdzial-1/gornicza-dolina/": {
+      "chapter": "/solucja/rozdzial-1/",
+      "section": "sekcja-twierdza-beliara-i-stara-kopalnia",
+      "label": "Twierdza Beliara i Stara Kopalnia",
+      "source": "docs/solucja/rozdzial-1/gornicza-dolina.md",
+      "sourceSha": "dec010330b548b6fdde7c2ad6f4bef4cc9fc1b9a400c0ac28bfe5822c2d4cdbe",
+      "anchors": {
+        "13-razy-szostka": "13-razy-szostka",
+        "wymiana-z-alberto": "wymiana-z-alberto",
+        "znak-starego-bractwa": "znak-starego-bractwa",
+        "wymiana-z-albertem": "wymiana-z-alberto"
+      },
+      "headings": [
+        {
+          "old": "13-razy-szostka",
+          "id": "13-razy-szostka",
+          "title": "13 razy szóstka",
+          "level": 3
+        },
+        {
+          "old": "wymiana-z-alberto",
+          "id": "wymiana-z-alberto",
+          "title": "Wymiana z Alberto",
+          "level": 3
+        },
+        {
+          "old": "znak-starego-bractwa",
+          "id": "znak-starego-bractwa",
+          "title": "Znak starego Bractwa",
+          "level": 3
+        }
+      ],
+      "aliases": {
+        "wymiana-z-albertem": "wymiana-z-alberto"
+      },
+      "blockSha": "59eba736e37acd27f1603af5946f37f15065036235a398f76e5bd0627c722498"
+    },
+    "/solucja/rozdzial-1/khorinis/": {
+      "chapter": "/solucja/rozdzial-1/",
+      "section": "sekcja-zadania-khorinis",
+      "label": "Zadania Khorinis",
+      "source": "docs/solucja/rozdzial-1/khorinis.md",
+      "sourceSha": "1ee3eb10e424761c787bd1e16444f19f974624ab0959120772bc3a8388973056",
+      "anchors": {
+        "prolog-i-teleporty": "prolog-i-teleporty",
+        "tajna-komnata": "tajna-komnata",
+        "aktywacja-oltarzy-beliara": "aktywacja-oltarzy-beliara",
+        "farmy-i-okolice": "farmy-i-okolice",
+        "zlecenie-ktorego-nie-bylo": "zlecenie-ktorego-nie-bylo",
+        "znajdz-owczarka": "znajdz-owczarka",
+        "wyrywanie-rzepy": "wyrywanie-rzepy",
+        "pasterz-dla-balthasara": "pasterz-dla-balthasara",
+        "klotnia": "klotnia",
+        "gosc-hildy": "gosc-hildy",
+        "nieszczescie-na-farmie-akila": "nieszczescie-na-farmie-akila",
+        "ziola-dla-zielarki": "ziola-dla-zielarki",
+        "przyprawa-do-zupy": "przyprawa-do-zupy",
+        "spotkanie": "spotkanie",
+        "miasto-i-klasztor": "miasto-i-klasztor",
+        "worek-pelen-zlota": "worek-pelen-zlota",
+        "walka-z-konkurencja": "walka-z-konkurencja",
+        "zalegle-dostawy": "zalegle-dostawy",
+        "oszukany-kupiec": "oszukany-kupiec",
+        "paczka-liselotty": "paczka-liselotty",
+        "chrzaszcze-eddy": "chrzaszcze-eddy",
+        "awans-mario": "awans-mario",
+        "pomoc-w-ucieczce": "pomoc-w-ucieczce",
+        "zemsta": "zemsta",
+        "zaginiony-nowicjusz": "zaginiony-nowicjusz",
+        "bezradny-fellan": "bezradny-fellan",
+        "dostawa-skor-bospera": "dostawa-skor-bospera",
+        "problem-dena": "problem-dena",
+        "skarb-johannesa-porta": "skarb-johannesa-porta",
+        "interesy-canthara": "interesy-canthara",
+        "krysztal-paladynow": "krysztal-paladynow",
+        "nocne-strachy": "nocne-strachy",
+        "sakiewka-wilfrieda": "sakiewka-wilfrieda",
+        "dostawa-ryb-halvora": "dostawa-ryb-halvora",
+        "przyslugi-bez-osobnego-zadania": "przyslugi-bez-osobnego-zadania",
+        "wytrychy-dla-thorbena": "wytrychy-dla-thorbena",
+        "monety-erola": "monety-erola",
+        "zbroja-z-pancerzy-pelzaczy": "zbroja-z-pancerzy-pelzaczy",
+        "rosliny-dla-miki": "rosliny-dla-miki",
+        "wegiel-dla-babo": "wegiel-dla-babo",
+        "wyrywanie-burakow": "wyrywanie-rzepy",
+        "zalegle-transporty-towarow": "zalegle-dostawy",
+        "pancerz-z-plytek-pelzaczy": "zbroja-z-pancerzy-pelzaczy"
+      },
+      "headings": [
+        {
+          "old": "prolog-i-teleporty",
+          "id": "prolog-i-teleporty",
+          "title": "Prolog i teleporty",
+          "level": 3
+        },
+        {
+          "old": "tajna-komnata",
+          "id": "tajna-komnata",
+          "title": "Tajna komnata",
+          "level": 4
+        },
+        {
+          "old": "aktywacja-oltarzy-beliara",
+          "id": "aktywacja-oltarzy-beliara",
+          "title": "Aktywacja ołtarzy Beliara",
+          "level": 4
+        },
+        {
+          "old": "farmy-i-okolice",
+          "id": "farmy-i-okolice",
+          "title": "Farmy i okolice",
+          "level": 3
+        },
+        {
+          "old": "zlecenie-ktorego-nie-bylo",
+          "id": "zlecenie-ktorego-nie-bylo",
+          "title": "Zlecenie, którego nie było",
+          "level": 4
+        },
+        {
+          "old": "znajdz-owczarka",
+          "id": "znajdz-owczarka",
+          "title": "Znajdź owczarka",
+          "level": 4
+        },
+        {
+          "old": "wyrywanie-rzepy",
+          "id": "wyrywanie-rzepy",
+          "title": "Wyrywanie rzepy",
+          "level": 4
+        },
+        {
+          "old": "pasterz-dla-balthasara",
+          "id": "pasterz-dla-balthasara",
+          "title": "Pasterz dla Balthasara",
+          "level": 4
+        },
+        {
+          "old": "klotnia",
+          "id": "klotnia",
+          "title": "Kłótnia",
+          "level": 4
+        },
+        {
+          "old": "gosc-hildy",
+          "id": "gosc-hildy",
+          "title": "Gość Hildy",
+          "level": 4
+        },
+        {
+          "old": "nieszczescie-na-farmie-akila",
+          "id": "nieszczescie-na-farmie-akila",
+          "title": "Nieszczęście na farmie Akila",
+          "level": 4
+        },
+        {
+          "old": "ziola-dla-zielarki",
+          "id": "ziola-dla-zielarki",
+          "title": "Zioła dla zielarki",
+          "level": 4
+        },
+        {
+          "old": "przyprawa-do-zupy",
+          "id": "przyprawa-do-zupy",
+          "title": "Przyprawa do zupy",
+          "level": 4
+        },
+        {
+          "old": "spotkanie",
+          "id": "spotkanie",
+          "title": "Spotkanie",
+          "level": 4
+        },
+        {
+          "old": "miasto-i-klasztor",
+          "id": "miasto-i-klasztor",
+          "title": "Miasto i klasztor",
+          "level": 3
+        },
+        {
+          "old": "worek-pelen-zlota",
+          "id": "worek-pelen-zlota",
+          "title": "Worek pełen złota",
+          "level": 4
+        },
+        {
+          "old": "walka-z-konkurencja",
+          "id": "walka-z-konkurencja",
+          "title": "Walka z konkurencją",
+          "level": 4
+        },
+        {
+          "old": "zalegle-dostawy",
+          "id": "zalegle-dostawy",
+          "title": "Zaległe dostawy",
+          "level": 4
+        },
+        {
+          "old": "oszukany-kupiec",
+          "id": "oszukany-kupiec",
+          "title": "Oszukany kupiec",
+          "level": 4
+        },
+        {
+          "old": "paczka-liselotty",
+          "id": "paczka-liselotty",
+          "title": "Paczka Liselotty",
+          "level": 4
+        },
+        {
+          "old": "chrzaszcze-eddy",
+          "id": "chrzaszcze-eddy",
+          "title": "Chrząszcze Eddy",
+          "level": 4
+        },
+        {
+          "old": "awans-mario",
+          "id": "awans-mario",
+          "title": "Awans Mario",
+          "level": 4
+        },
+        {
+          "old": "pomoc-w-ucieczce",
+          "id": "pomoc-w-ucieczce",
+          "title": "Pomoc w ucieczce",
+          "level": 4
+        },
+        {
+          "old": "zemsta",
+          "id": "zemsta",
+          "title": "Zemsta",
+          "level": 4
+        },
+        {
+          "old": "zaginiony-nowicjusz",
+          "id": "zaginiony-nowicjusz",
+          "title": "Zaginiony nowicjusz",
+          "level": 4
+        },
+        {
+          "old": "bezradny-fellan",
+          "id": "bezradny-fellan",
+          "title": "Bezradny Fellan",
+          "level": 4
+        },
+        {
+          "old": "dostawa-skor-bospera",
+          "id": "dostawa-skor-bospera",
+          "title": "Dostawa skór Bospera",
+          "level": 4
+        },
+        {
+          "old": "problem-dena",
+          "id": "problem-dena",
+          "title": "Problem Dena",
+          "level": 4
+        },
+        {
+          "old": "skarb-johannesa-porta",
+          "id": "skarb-johannesa-porta",
+          "title": "Skarb Johannesa Porta",
+          "level": 4
+        },
+        {
+          "old": "interesy-canthara",
+          "id": "interesy-canthara",
+          "title": "Interesy Canthara",
+          "level": 4
+        },
+        {
+          "old": "krysztal-paladynow",
+          "id": "krysztal-paladynow",
+          "title": "Kryształ paladynów",
+          "level": 4
+        },
+        {
+          "old": "nocne-strachy",
+          "id": "nocne-strachy",
+          "title": "Nocne strachy",
+          "level": 4
+        },
+        {
+          "old": "sakiewka-wilfrieda",
+          "id": "sakiewka-wilfrieda",
+          "title": "Sakiewka Wilfrieda",
+          "level": 4
+        },
+        {
+          "old": "dostawa-ryb-halvora",
+          "id": "dostawa-ryb-halvora",
+          "title": "Dostawa ryb Halvora",
+          "level": 4
+        },
+        {
+          "old": "przyslugi-bez-osobnego-zadania",
+          "id": "przyslugi-bez-osobnego-zadania",
+          "title": "Przysługi bez osobnego zadania",
+          "level": 3
+        },
+        {
+          "old": "wytrychy-dla-thorbena",
+          "id": "wytrychy-dla-thorbena",
+          "title": "Wytrychy dla Thorbena",
+          "level": 4
+        },
+        {
+          "old": "monety-erola",
+          "id": "monety-erola",
+          "title": "Monety Erola",
+          "level": 4
+        },
+        {
+          "old": "zbroja-z-pancerzy-pelzaczy",
+          "id": "zbroja-z-pancerzy-pelzaczy",
+          "title": "Zbroja z pancerzy pełzaczy",
+          "level": 4
+        },
+        {
+          "old": "rosliny-dla-miki",
+          "id": "rosliny-dla-miki",
+          "title": "Rośliny dla Miki",
+          "level": 4
+        },
+        {
+          "old": "wegiel-dla-babo",
+          "id": "wegiel-dla-babo",
+          "title": "Węgiel dla Babo",
+          "level": 4
+        }
+      ],
+      "aliases": {
+        "wyrywanie-burakow": "wyrywanie-rzepy",
+        "zalegle-transporty-towarow": "zalegle-dostawy",
+        "pancerz-z-plytek-pelzaczy": "zbroja-z-pancerzy-pelzaczy"
+      },
+      "blockSha": "1274d27d5b647704c4e2cb9ff182041e0f7ad5de8a3ea78f536438753624b3b6"
+    },
+    "/solucja/rozdzial-1/relendel/": {
+      "chapter": "/solucja/rozdzial-1/",
+      "section": "sekcja-khorata-i-relendel",
+      "label": "Khorata i Relendel",
+      "source": "docs/solucja/rozdzial-1/relendel.md",
+      "sourceSha": "da29c9bf27604f0e9ca61c7769831151298313579bacdc076e0490192859c38e",
+      "anchors": {
+        "miasto-i-gospodarstwa": "miasto-i-gospodarstwa",
+        "swieze-mieso": "swieze-mieso",
+        "pomiary-gruntow": "pomiary-gruntow",
+        "te-swinie": "te-swinie",
+        "owcze-skory-dla-ursuli": "owcze-skory-dla-ursuli",
+        "dostawa-rudy-dla-szefa": "dostawa-rudy-dla-szefa",
+        "zlodzieje-zboza": "zlodzieje-zboza",
+        "po-lbie": "po-lbie",
+        "czerwony-kapturek": "czerwony-kapturek",
+        "siac-niezgode": "siac-niezgode",
+        "tchorz": "tchorz",
+        "zbuntowana-owca": "zbuntowana-owca",
+        "melvin-nosi-sukienki": "melvin-nosi-sukienki",
+        "pojedynek": "pojedynek",
+        "problemy-w-wodociagach": "problemy-w-wodociagach",
+        "piwne-wiedzmy": "piwne-wiedzmy",
+        "gesta-atmosfera": "gesta-atmosfera",
+        "tajemnicze-znikniecie": "tajemnicze-znikniecie",
+        "sol-w-oku": "sol-w-oku",
+        "dostawa-gwozdzi": "dostawa-gwozdzi",
+        "obywatele-khoraty": "obywatele-khoraty",
+        "potrzebujacy-ochrony": "potrzebujacy-ochrony",
+        "cenne-dokumenty": "cenne-dokumenty",
+        "bagna-relendel": "bagna-relendel",
+        "sok-z-jagod-dla-virana": "sok-z-jagod-dla-virana",
+        "chwasty-i-jablka": "chwasty-i-jablka",
+        "przyslugi-bez-osobnego-zadania": "przyslugi-bez-osobnego-zadania--relendel",
+        "zwiedzanie-z-hubertem": "zwiedzanie-z-hubertem",
+        "trunek-rudolfa": "trunek-rudolfa",
+        "tragarz": "tragarz",
+        "chani": "chani",
+        "alkor": "alkor",
+        "lomar": "lomar",
+        "ciern-w-oku": "sol-w-oku",
+        "dojezdzajacy": "tragarz"
+      },
+      "headings": [
+        {
+          "old": "miasto-i-gospodarstwa",
+          "id": "miasto-i-gospodarstwa",
+          "title": "Miasto i gospodarstwa",
+          "level": 3
+        },
+        {
+          "old": "swieze-mieso",
+          "id": "swieze-mieso",
+          "title": "Świeże mięso",
+          "level": 4
+        },
+        {
+          "old": "pomiary-gruntow",
+          "id": "pomiary-gruntow",
+          "title": "Pomiary gruntów",
+          "level": 4
+        },
+        {
+          "old": "te-swinie",
+          "id": "te-swinie",
+          "title": "Te świnie",
+          "level": 4
+        },
+        {
+          "old": "owcze-skory-dla-ursuli",
+          "id": "owcze-skory-dla-ursuli",
+          "title": "Owcze skóry dla Ursuli",
+          "level": 4
+        },
+        {
+          "old": "dostawa-rudy-dla-szefa",
+          "id": "dostawa-rudy-dla-szefa",
+          "title": "Dostawa rudy dla szefa",
+          "level": 4
+        },
+        {
+          "old": "zlodzieje-zboza",
+          "id": "zlodzieje-zboza",
+          "title": "Złodzieje zboża",
+          "level": 4
+        },
+        {
+          "old": "po-lbie",
+          "id": "po-lbie",
+          "title": "Po łbie",
+          "level": 4
+        },
+        {
+          "old": "czerwony-kapturek",
+          "id": "czerwony-kapturek",
+          "title": "Czerwony Kapturek",
+          "level": 4
+        },
+        {
+          "old": "siac-niezgode",
+          "id": "siac-niezgode",
+          "title": "Siać niezgodę",
+          "level": 4
+        },
+        {
+          "old": "tchorz",
+          "id": "tchorz",
+          "title": "Tchórz",
+          "level": 4
+        },
+        {
+          "old": "zbuntowana-owca",
+          "id": "zbuntowana-owca",
+          "title": "Zbuntowana owca",
+          "level": 4
+        },
+        {
+          "old": "melvin-nosi-sukienki",
+          "id": "melvin-nosi-sukienki",
+          "title": "Melvin nosi sukienki!",
+          "level": 4
+        },
+        {
+          "old": "pojedynek",
+          "id": "pojedynek",
+          "title": "Pojedynek",
+          "level": 4
+        },
+        {
+          "old": "problemy-w-wodociagach",
+          "id": "problemy-w-wodociagach",
+          "title": "Problemy w wodociągach",
+          "level": 4
+        },
+        {
+          "old": "piwne-wiedzmy",
+          "id": "piwne-wiedzmy",
+          "title": "Piwne wiedźmy",
+          "level": 4
+        },
+        {
+          "old": "gesta-atmosfera",
+          "id": "gesta-atmosfera",
+          "title": "Gęsta atmosfera",
+          "level": 4
+        },
+        {
+          "old": "tajemnicze-znikniecie",
+          "id": "tajemnicze-znikniecie",
+          "title": "Tajemnicze zniknięcie",
+          "level": 4
+        },
+        {
+          "old": "sol-w-oku",
+          "id": "sol-w-oku",
+          "title": "Sól w oku",
+          "level": 4
+        },
+        {
+          "old": "dostawa-gwozdzi",
+          "id": "dostawa-gwozdzi",
+          "title": "Dostawa gwoździ",
+          "level": 4
+        },
+        {
+          "old": "obywatele-khoraty",
+          "id": "obywatele-khoraty",
+          "title": "Obywatele Khoraty",
+          "level": 4
+        },
+        {
+          "old": "potrzebujacy-ochrony",
+          "id": "potrzebujacy-ochrony",
+          "title": "Potrzebujący ochrony",
+          "level": 4
+        },
+        {
+          "old": "cenne-dokumenty",
+          "id": "cenne-dokumenty",
+          "title": "Cenne dokumenty",
+          "level": 4
+        },
+        {
+          "old": "bagna-relendel",
+          "id": "bagna-relendel",
+          "title": "Bagna Relendel",
+          "level": 3
+        },
+        {
+          "old": "sok-z-jagod-dla-virana",
+          "id": "sok-z-jagod-dla-virana",
+          "title": "Sok z jagód dla Virana",
+          "level": 4
+        },
+        {
+          "old": "chwasty-i-jablka",
+          "id": "chwasty-i-jablka",
+          "title": "Chwasty i jabłka",
+          "level": 4
+        },
+        {
+          "old": "przyslugi-bez-osobnego-zadania",
+          "id": "przyslugi-bez-osobnego-zadania--relendel",
+          "title": "Przysługi bez osobnego zadania",
+          "level": 3
+        },
+        {
+          "old": "zwiedzanie-z-hubertem",
+          "id": "zwiedzanie-z-hubertem",
+          "title": "Zwiedzanie z Hubertem",
+          "level": 4
+        },
+        {
+          "old": "trunek-rudolfa",
+          "id": "trunek-rudolfa",
+          "title": "Trunek Rudolfa",
+          "level": 4
+        },
+        {
+          "old": "tragarz",
+          "id": "tragarz",
+          "title": "Tragarz",
+          "level": 4
+        },
+        {
+          "old": "chani",
+          "id": "chani",
+          "title": "Chani",
+          "level": 4
+        },
+        {
+          "old": "alkor",
+          "id": "alkor",
+          "title": "Alkor",
+          "level": 4
+        },
+        {
+          "old": "lomar",
+          "id": "lomar",
+          "title": "Lomar",
+          "level": 4
+        }
+      ],
+      "aliases": {
+        "ciern-w-oku": "sol-w-oku",
+        "dojezdzajacy": "tragarz"
+      },
+      "blockSha": "f31ae735e4632c1b3934aad5f44d283a72c5ac9b7eb2a3d8ec94b7f187ee2fec"
+    },
+    "/solucja/rozdzial-2/glowne/": {
+      "chapter": "/solucja/rozdzial-2/",
+      "section": "sekcja-glowny-watek",
+      "label": "Główny wątek",
+      "source": "docs/solucja/rozdzial-2/glowne.md",
+      "sourceSha": "10eeb01e87dd12930c50f598a7dd4364322022b980e5c35e7531537ebfae8286",
+      "anchors": {
+        "jarkendar-i-pryzmat": "jarkendar-i-pryzmat",
+        "nieproszony-gosc-nocny-gosc": "nieproszony-gosc-nocny-gosc",
+        "pryzmat-magii": "pryzmat-magii",
+        "magiczny-znak": "magiczny-znak",
+        "dostep-do-gorniczej-doliny": "dostep-do-gorniczej-doliny",
+        "problem-z-uchodzcami": "problem-z-uchodzcami",
+        "poszukiwanie-kamieni-ogniskujacych": "poszukiwanie-kamieni-ogniskujacych",
+        "kanion-trolli": "kanion-trolli",
+        "kamienny-krag-i-orkowie": "kamienny-krag-i-orkowie",
+        "kamien-z-klifu": "kamien-z-klifu",
+        "kamien-u-druidow": "kamien-u-druidow",
+        "ulu-mulu": "ulu-mulu",
+        "platformy-w-jarkendarze": "platformy-w-jarkendarze",
+        "pomoc-jaszczuroludziom": "pomoc-jaszczuroludziom",
+        "jaszczuroludzie-na-bagnach": "jaszczuroludzie-na-bagnach",
+        "zaufanie-jaszczuroludzi": "zaufanie-jaszczuroludzi",
+        "rozpal-ognie": "rozpal-ognie",
+        "znajdz-bialego-weza-blotnego": "znajdz-bialego-weza-blotnego",
+        "karmienie-samic": "karmienie-samic",
+        "nieproszony-gosc": "nieproszony-gosc-nocny-gosc",
+        "kamien-u-magow-przemiany": "kamien-u-druidow",
+        "pomoc-jaszczurom": "pomoc-jaszczuroludziom",
+        "jaszczury-na-bagnach": "jaszczuroludzie-na-bagnach",
+        "zaufanie-jaszczurow": "zaufanie-jaszczuroludzi"
+      },
+      "headings": [
+        {
+          "old": "jarkendar-i-pryzmat",
+          "id": "jarkendar-i-pryzmat",
+          "title": "Jarkendar i pryzmat",
+          "level": 3
+        },
+        {
+          "old": "nieproszony-gosc-nocny-gosc",
+          "id": "nieproszony-gosc-nocny-gosc",
+          "title": "Nieproszony gość / Nocny gość",
+          "level": 4
+        },
+        {
+          "old": "pryzmat-magii",
+          "id": "pryzmat-magii",
+          "title": "Pryzmat magii",
+          "level": 4
+        },
+        {
+          "old": "magiczny-znak",
+          "id": "magiczny-znak",
+          "title": "Magiczny znak",
+          "level": 4
+        },
+        {
+          "old": "dostep-do-gorniczej-doliny",
+          "id": "dostep-do-gorniczej-doliny",
+          "title": "Dostęp do Górniczej Doliny",
+          "level": 3
+        },
+        {
+          "old": "problem-z-uchodzcami",
+          "id": "problem-z-uchodzcami",
+          "title": "Problem z uchodźcami",
+          "level": 4
+        },
+        {
+          "old": "poszukiwanie-kamieni-ogniskujacych",
+          "id": "poszukiwanie-kamieni-ogniskujacych",
+          "title": "Poszukiwanie kamieni ogniskujących",
+          "level": 3
+        },
+        {
+          "old": "kanion-trolli",
+          "id": "kanion-trolli",
+          "title": "Kanion Trolli",
+          "level": 4
+        },
+        {
+          "old": "kamienny-krag-i-orkowie",
+          "id": "kamienny-krag-i-orkowie",
+          "title": "Kamienny Krąg i orkowie",
+          "level": 4
+        },
+        {
+          "old": "kamien-z-klifu",
+          "id": "kamien-z-klifu",
+          "title": "Kamień z klifu",
+          "level": 4
+        },
+        {
+          "old": "kamien-u-druidow",
+          "id": "kamien-u-druidow",
+          "title": "Kamień u Druidów",
+          "level": 4
+        },
+        {
+          "old": "ulu-mulu",
+          "id": "ulu-mulu",
+          "title": "Ulu-Mulu",
+          "level": 4
+        },
+        {
+          "old": "platformy-w-jarkendarze",
+          "id": "platformy-w-jarkendarze",
+          "title": "Platformy w Jarkendarze",
+          "level": 3
+        },
+        {
+          "old": "pomoc-jaszczuroludziom",
+          "id": "pomoc-jaszczuroludziom",
+          "title": "Pomoc jaszczuroludziom",
+          "level": 3
+        },
+        {
+          "old": "jaszczuroludzie-na-bagnach",
+          "id": "jaszczuroludzie-na-bagnach",
+          "title": "Jaszczuroludzie na bagnach",
+          "level": 4
+        },
+        {
+          "old": "zaufanie-jaszczuroludzi",
+          "id": "zaufanie-jaszczuroludzi",
+          "title": "Zaufanie jaszczuroludzi",
+          "level": 4
+        },
+        {
+          "old": "rozpal-ognie",
+          "id": "rozpal-ognie",
+          "title": "Rozpal ognie",
+          "level": 4
+        },
+        {
+          "old": "znajdz-bialego-weza-blotnego",
+          "id": "znajdz-bialego-weza-blotnego",
+          "title": "Znajdź białego węża błotnego",
+          "level": 4
+        },
+        {
+          "old": "karmienie-samic",
+          "id": "karmienie-samic",
+          "title": "Karmienie samic",
+          "level": 4
+        }
+      ],
+      "aliases": {
+        "nieproszony-gosc": "nieproszony-gosc-nocny-gosc",
+        "kamien-u-magow-przemiany": "kamien-u-druidow",
+        "pomoc-jaszczurom": "pomoc-jaszczuroludziom",
+        "jaszczury-na-bagnach": "jaszczuroludzie-na-bagnach",
+        "zaufanie-jaszczurow": "zaufanie-jaszczuroludzi"
+      },
+      "blockSha": "f461abfbf4edd226e98aa3f380afc55fadab183e40661a0ab637aa49c7710da8"
+    },
+    "/solucja/rozdzial-2/gildie-glowne/": {
+      "chapter": "/solucja/rozdzial-2/",
+      "section": "sekcja-gildie-glowne",
+      "label": "Gildie główne",
+      "source": "docs/solucja/rozdzial-2/gildie-glowne.md",
+      "sourceSha": "9456b57f57ce0081abdd8fb90a01eb1ec2006ef72cdb9d1a87eb69cfc6ed82c2",
+      "anchors": {
+        "magowie-ognia-i-patherion": "magowie-ognia-i-patherion",
+        "ogien-kontra-lod": "ogien-kontra-lod",
+        "patherion": "patherion",
+        "magowie-mroku-w-klasztorze": "magowie-mroku-w-klasztorze",
+        "zdrajca-w-klasztorze": "zdrajca-w-klasztorze",
+        "braki-we-wszystkim": "braki-we-wszystkim",
+        "piec-kamieni-ogniskujacych-magow-mroku": "piec-kamieni-ogniskujacych-magow-mroku",
+        "pozar-nad-jeziorem": "pozar-nad-jeziorem",
+        "straz-miejska": "straz-miejska",
+        "zaginiony-wynalazca": "zaginiony-wynalazca",
+        "fanatyczni-sekciarze": "fanatyczni-sekciarze",
+        "zaatakowana-kopalnia": "zaatakowana-kopalnia",
+        "walka-z-bandytami": "walka-z-bandytami",
+        "magowie-mroku": "magowie-mroku",
+        "polowanie-z-gomezem": "polowanie-z-gomezem",
+        "sledzenie-magow-ognia": "sledzenie-magow-ognia",
+        "najemnicy-w-gorniczej-dolinie": "najemnicy-w-gorniczej-dolinie",
+        "dolaczenie-do-lowcow-orkow": "dolaczenie-do-lowcow-orkow",
+        "pobic-chlopow": "pobic-chlopow",
+        "szpiegowanie-w-starym-obozie": "szpiegowanie-w-starym-obozie",
+        "porwanie-kobiety": "porwanie-kobiety",
+        "zbiegly-chlop": "zbiegly-chlop",
+        "polowanie-z-festerem": "polowanie-z-festerem",
+        "poslaniec-dla-engardo": "poslaniec-dla-engardo",
+        "trening-u-patricka": "trening-u-patricka",
+        "skrzynia-rudy-dla-thofeistosa": "skrzynia-rudy-dla-thofeistosa",
+        "magowie-wody": "magowie-wody",
+        "oczyszczenie-ziemi": "oczyszczenie-ziemi",
+        "przeklety-nowicjusz": "przeklety-nowicjusz",
+        "straznik-stworzenia": "straznik-stworzenia",
+        "czarni-magowie-w-klasztorze": "magowie-mroku-w-klasztorze",
+        "piec-kamieni-ogniskujacych-czarnych-magow": "piec-kamieni-ogniskujacych-magow-mroku",
+        "czarni-magowie": "magowie-mroku",
+        "czyszczenie-posadzek": "oczyszczenie-ziemi"
+      },
+      "headings": [
+        {
+          "old": "magowie-ognia-i-patherion",
+          "id": "magowie-ognia-i-patherion",
+          "title": "Magowie Ognia i Patherion",
+          "level": 3
+        },
+        {
+          "old": "ogien-kontra-lod",
+          "id": "ogien-kontra-lod",
+          "title": "Ogień kontra lód",
+          "level": 4
+        },
+        {
+          "old": "patherion",
+          "id": "patherion",
+          "title": "Patherion",
+          "level": 4
+        },
+        {
+          "old": "magowie-mroku-w-klasztorze",
+          "id": "magowie-mroku-w-klasztorze",
+          "title": "Magowie Mroku w klasztorze",
+          "level": 4
+        },
+        {
+          "old": "zdrajca-w-klasztorze",
+          "id": "zdrajca-w-klasztorze",
+          "title": "Zdrajca w klasztorze",
+          "level": 4
+        },
+        {
+          "old": "braki-we-wszystkim",
+          "id": "braki-we-wszystkim",
+          "title": "Braki we wszystkim",
+          "level": 4
+        },
+        {
+          "old": "piec-kamieni-ogniskujacych-magow-mroku",
+          "id": "piec-kamieni-ogniskujacych-magow-mroku",
+          "title": "Pięć kamieni ogniskujących Magów Mroku",
+          "level": 4
+        },
+        {
+          "old": "pozar-nad-jeziorem",
+          "id": "pozar-nad-jeziorem",
+          "title": "Pożar nad jeziorem",
+          "level": 4
+        },
+        {
+          "old": "straz-miejska",
+          "id": "straz-miejska",
+          "title": "Straż miejska",
+          "level": 3
+        },
+        {
+          "old": "zaginiony-wynalazca",
+          "id": "zaginiony-wynalazca",
+          "title": "Zaginiony wynalazca",
+          "level": 4
+        },
+        {
+          "old": "fanatyczni-sekciarze",
+          "id": "fanatyczni-sekciarze",
+          "title": "Fanatyczni sekciarze",
+          "level": 4
+        },
+        {
+          "old": "zaatakowana-kopalnia",
+          "id": "zaatakowana-kopalnia",
+          "title": "Zaatakowana kopalnia",
+          "level": 4
+        },
+        {
+          "old": "walka-z-bandytami",
+          "id": "walka-z-bandytami",
+          "title": "Walka z bandytami",
+          "level": 4
+        },
+        {
+          "old": "magowie-mroku",
+          "id": "magowie-mroku",
+          "title": "Magowie Mroku",
+          "level": 3
+        },
+        {
+          "old": "polowanie-z-gomezem",
+          "id": "polowanie-z-gomezem",
+          "title": "Polowanie z Gomezem",
+          "level": 4
+        },
+        {
+          "old": "sledzenie-magow-ognia",
+          "id": "sledzenie-magow-ognia",
+          "title": "Śledzenie Magów Ognia",
+          "level": 4
+        },
+        {
+          "old": "najemnicy-w-gorniczej-dolinie",
+          "id": "najemnicy-w-gorniczej-dolinie",
+          "title": "Najemnicy w Górniczej Dolinie",
+          "level": 3
+        },
+        {
+          "old": "dolaczenie-do-lowcow-orkow",
+          "id": "dolaczenie-do-lowcow-orkow",
+          "title": "Dołączenie do łowców orków",
+          "level": 4
+        },
+        {
+          "old": "pobic-chlopow",
+          "id": "pobic-chlopow",
+          "title": "Pobić chłopów",
+          "level": 4
+        },
+        {
+          "old": "szpiegowanie-w-starym-obozie",
+          "id": "szpiegowanie-w-starym-obozie",
+          "title": "Szpiegowanie w Starym Obozie",
+          "level": 4
+        },
+        {
+          "old": "porwanie-kobiety",
+          "id": "porwanie-kobiety",
+          "title": "Porwanie kobiety",
+          "level": 4
+        },
+        {
+          "old": "zbiegly-chlop",
+          "id": "zbiegly-chlop",
+          "title": "Zbiegły chłop",
+          "level": 4
+        },
+        {
+          "old": "polowanie-z-festerem",
+          "id": "polowanie-z-festerem",
+          "title": "Polowanie z Festerem",
+          "level": 4
+        },
+        {
+          "old": "poslaniec-dla-engardo",
+          "id": "poslaniec-dla-engardo",
+          "title": "Posłaniec dla Engardo",
+          "level": 4
+        },
+        {
+          "old": "trening-u-patricka",
+          "id": "trening-u-patricka",
+          "title": "Trening u Patricka",
+          "level": 4
+        },
+        {
+          "old": "skrzynia-rudy-dla-thofeistosa",
+          "id": "skrzynia-rudy-dla-thofeistosa",
+          "title": "Skrzynia rudy dla Thofeistosa",
+          "level": 4
+        },
+        {
+          "old": "magowie-wody",
+          "id": "magowie-wody",
+          "title": "Magowie Wody",
+          "level": 3
+        },
+        {
+          "old": "oczyszczenie-ziemi",
+          "id": "oczyszczenie-ziemi",
+          "title": "Oczyszczenie ziemi",
+          "level": 4
+        },
+        {
+          "old": "przeklety-nowicjusz",
+          "id": "przeklety-nowicjusz",
+          "title": "Przeklęty nowicjusz",
+          "level": 4
+        },
+        {
+          "old": "straznik-stworzenia",
+          "id": "straznik-stworzenia",
+          "title": "Strażnik Stworzenia",
+          "level": 4
+        }
+      ],
+      "aliases": {
+        "czarni-magowie-w-klasztorze": "magowie-mroku-w-klasztorze",
+        "piec-kamieni-ogniskujacych-czarnych-magow": "piec-kamieni-ogniskujacych-magow-mroku",
+        "czarni-magowie": "magowie-mroku",
+        "czyszczenie-posadzek": "oczyszczenie-ziemi"
+      },
+      "blockSha": "20418e1d9646cb33916f5829b30e55b628b853fba4919604e0c51dc9ae9b3866"
+    },
+    "/solucja/rozdzial-2/asasyni-bandyci/": {
+      "chapter": "/solucja/rozdzial-2/",
+      "section": "sekcja-asasyni-i-bandyci",
+      "label": "Asasyni i bandyci",
+      "source": "docs/solucja/rozdzial-2/gildie-poboczne-asasyni-bandyci.md",
+      "sourceSha": "dba7ffcc0cd4d63cc38fb6d46d5f0288e5bc3c6f39da970f9a39ce79ad16851d",
+      "anchors": {
+        "asasyni-w-khorinis": "asasyni-w-khorinis",
+        "kielich-asasyna": "kielich-asasyna",
+        "kryjowka-asasynow": "kryjowka-asasynow",
+        "zdobadz-zaufanie-asasynow": "zdobadz-zaufanie-asasynow",
+        "pomoc-dla-yussufa": "pomoc-dla-yussufa",
+        "zabojstwo-miki": "zabojstwo-miki",
+        "lutnia-dla-zekiego": "lutnia-dla-zekiego",
+        "polowanie-z-ramsim": "polowanie-z-ramsim",
+        "paczki-pelne-bagiennego-ziela": "paczki-pelne-bagiennego-ziela",
+        "radosc-shakira": "radosc-shakira",
+        "bandyci": "bandyci",
+        "przyjaciel-toma": "przyjaciel-toma",
+        "dolaczenie-do-bandytow": "dolaczenie-do-bandytow",
+        "rzeczy-edgora": "rzeczy-edgora",
+        "dlugi-miecz-hakona": "dlugi-miecz-hakona",
+        "uboj-owiec": "uboj-owiec",
+        "droga-przez-meke-w-starym-obozie": "droga-przez-meke-w-starym-obozie",
+        "rabunki-i-napady": "rabunki-i-napady",
+        "codziennosc-bandytow": "codziennosc-bandytow",
+        "asasyni": "asasyni-w-khorinis",
+        "droga-przez-meke": "droga-przez-meke-w-starym-obozie"
+      },
+      "headings": [
+        {
+          "old": "asasyni-w-khorinis",
+          "id": "asasyni-w-khorinis",
+          "title": "Asasyni w Khorinis",
+          "level": 3
+        },
+        {
+          "old": "kielich-asasyna",
+          "id": "kielich-asasyna",
+          "title": "Kielich asasyna",
+          "level": 4
+        },
+        {
+          "old": "kryjowka-asasynow",
+          "id": "kryjowka-asasynow",
+          "title": "Kryjówka asasynów",
+          "level": 4
+        },
+        {
+          "old": "zdobadz-zaufanie-asasynow",
+          "id": "zdobadz-zaufanie-asasynow",
+          "title": "Zdobądź zaufanie asasynów",
+          "level": 4
+        },
+        {
+          "old": "pomoc-dla-yussufa",
+          "id": "pomoc-dla-yussufa",
+          "title": "Pomoc dla Yussufa",
+          "level": 4
+        },
+        {
+          "old": "zabojstwo-miki",
+          "id": "zabojstwo-miki",
+          "title": "Zabójstwo Miki",
+          "level": 4
+        },
+        {
+          "old": "lutnia-dla-zekiego",
+          "id": "lutnia-dla-zekiego",
+          "title": "Lutnia dla Zekiego",
+          "level": 4
+        },
+        {
+          "old": "polowanie-z-ramsim",
+          "id": "polowanie-z-ramsim",
+          "title": "Polowanie z Ramsim",
+          "level": 4
+        },
+        {
+          "old": "paczki-pelne-bagiennego-ziela",
+          "id": "paczki-pelne-bagiennego-ziela",
+          "title": "Paczki pełne bagiennego ziela",
+          "level": 4
+        },
+        {
+          "old": "radosc-shakira",
+          "id": "radosc-shakira",
+          "title": "Radość Shakira",
+          "level": 4
+        },
+        {
+          "old": "bandyci",
+          "id": "bandyci",
+          "title": "Bandyci",
+          "level": 3
+        },
+        {
+          "old": "przyjaciel-toma",
+          "id": "przyjaciel-toma",
+          "title": "Przyjaciel Toma",
+          "level": 4
+        },
+        {
+          "old": "dolaczenie-do-bandytow",
+          "id": "dolaczenie-do-bandytow",
+          "title": "Dołączenie do bandytów",
+          "level": 4
+        },
+        {
+          "old": "rzeczy-edgora",
+          "id": "rzeczy-edgora",
+          "title": "Rzeczy Edgora",
+          "level": 4
+        },
+        {
+          "old": "dlugi-miecz-hakona",
+          "id": "dlugi-miecz-hakona",
+          "title": "Długi miecz Hakona",
+          "level": 4
+        },
+        {
+          "old": "uboj-owiec",
+          "id": "uboj-owiec",
+          "title": "Ubój owiec",
+          "level": 4
+        },
+        {
+          "old": "droga-przez-meke-w-starym-obozie",
+          "id": "droga-przez-meke-w-starym-obozie",
+          "title": "Droga przez mękę w Starym Obozie",
+          "level": 4
+        },
+        {
+          "old": "rabunki-i-napady",
+          "id": "rabunki-i-napady",
+          "title": "Rabunki i napady",
+          "level": 4
+        },
+        {
+          "old": "codziennosc-bandytow",
+          "id": "codziennosc-bandytow",
+          "title": "Codzienność bandytów",
+          "level": 4
+        }
+      ],
+      "aliases": {
+        "asasyni": "asasyni-w-khorinis",
+        "droga-przez-meke": "droga-przez-meke-w-starym-obozie"
+      },
+      "blockSha": "f9a2d1462fe8651aecf4c88fce3cbbcf3e272d862042c8b314b77441d9be9020"
+    },
+    "/solucja/rozdzial-2/bractwo/": {
+      "chapter": "/solucja/rozdzial-2/",
+      "section": "sekcja-bractwo",
+      "label": "Bractwo",
+      "source": "docs/solucja/rozdzial-2/gildie-poboczne-bractwo.md",
+      "sourceSha": "a058aeb5481dd72411c174c1ee04f6c9d74a6178f93f1d738cef8c09c82e8c70",
+      "anchors": {
+        "dolaczenie-do-bractwa": "dolaczenie-do-bractwa",
+        "ladowanie-kamienia-dla-karrasa": "ladowanie-kamienia-dla-karrasa",
+        "trupie-gazy": "trupie-gazy",
+        "to-upiorne-wycie": "to-upiorne-wycie",
+        "miecz-nadzorcy": "miecz-nadzorcy",
+        "ladowanie-kamienia": "ladowanie-kamienia-dla-karrasa",
+        "gazy-trupie": "trupie-gazy"
+      },
+      "headings": [
+        {
+          "old": "dolaczenie-do-bractwa",
+          "id": "dolaczenie-do-bractwa",
+          "title": "Dołączenie do Bractwa",
+          "level": 3
+        },
+        {
+          "old": "ladowanie-kamienia-dla-karrasa",
+          "id": "ladowanie-kamienia-dla-karrasa",
+          "title": "Ładowanie kamienia dla Karrasa",
+          "level": 4
+        },
+        {
+          "old": "trupie-gazy",
+          "id": "trupie-gazy",
+          "title": "Trupie gazy",
+          "level": 3
+        },
+        {
+          "old": "to-upiorne-wycie",
+          "id": "to-upiorne-wycie",
+          "title": "To upiorne wycie",
+          "level": 3
+        },
+        {
+          "old": "miecz-nadzorcy",
+          "id": "miecz-nadzorcy",
+          "title": "Miecz nadzorcy",
+          "level": 3
+        }
+      ],
+      "aliases": {
+        "ladowanie-kamienia": "ladowanie-kamienia-dla-karrasa",
+        "gazy-trupie": "trupie-gazy"
+      },
+      "blockSha": "eba980df75cb958d74cebc8a313ceaa35d4b03e51388050a8c5150fb722004d0"
+    },
+    "/solucja/rozdzial-2/gwardia-krolewska/": {
+      "chapter": "/solucja/rozdzial-2/",
+      "section": "sekcja-gwardia-krolewska",
+      "label": "Gwardia Królewska",
+      "source": "docs/solucja/rozdzial-2/gwardia-krolewska.md",
+      "sourceSha": "d53c69fe4ae1deaa6da0b521cb633046987ec45c3d538918f73bc957d8737fe4",
+      "anchors": {
+        "gwardia-krolewska": "gwardia-krolewska",
+        "list-do-paladynow": "list-do-paladynow",
+        "przygotowania-do-wyprawy-do-kopalni": "przygotowania-do-wyprawy-do-kopalni",
+        "zaopatrzenie-w-zywnosc": "zaopatrzenie-w-zywnosc",
+        "drewno-przeciw-kamieniowi": "drewno-przeciw-kamieniowi",
+        "nowi-ludzie-do-kopalni": "nowi-ludzie-do-kopalni",
+        "krolewska-gwardia": "gwardia-krolewska",
+        "przygotowania-do-kopalni": "przygotowania-do-wyprawy-do-kopalni"
+      },
+      "headings": [
+        {
+          "old": "gwardia-krolewska",
+          "id": "gwardia-krolewska",
+          "title": "Gwardia Królewska",
+          "level": 3
+        },
+        {
+          "old": "list-do-paladynow",
+          "id": "list-do-paladynow",
+          "title": "List do paladynów",
+          "level": 4
+        },
+        {
+          "old": "przygotowania-do-wyprawy-do-kopalni",
+          "id": "przygotowania-do-wyprawy-do-kopalni",
+          "title": "Przygotowania do wyprawy do kopalni",
+          "level": 4
+        },
+        {
+          "old": "zaopatrzenie-w-zywnosc",
+          "id": "zaopatrzenie-w-zywnosc",
+          "title": "Zaopatrzenie w żywność",
+          "level": 4
+        },
+        {
+          "old": "drewno-przeciw-kamieniowi",
+          "id": "drewno-przeciw-kamieniowi",
+          "title": "Drewno przeciw kamieniowi",
+          "level": 4
+        },
+        {
+          "old": "nowi-ludzie-do-kopalni",
+          "id": "nowi-ludzie-do-kopalni",
+          "title": "Nowi ludzie do kopalni",
+          "level": 4
+        }
+      ],
+      "aliases": {
+        "krolewska-gwardia": "gwardia-krolewska",
+        "przygotowania-do-kopalni": "przygotowania-do-wyprawy-do-kopalni"
+      },
+      "blockSha": "89956b7d90e1fea6aa27df8d90efbc8c365f08bc0c819be5ca43c0bd5cd96440"
+    },
+    "/solucja/rozdzial-2/piraci/": {
+      "chapter": "/solucja/rozdzial-2/",
+      "section": "sekcja-piraci",
+      "label": "Piraci",
+      "source": "docs/solucja/rozdzial-2/piraci.md",
+      "sourceSha": "5e9dd0e349ce7d506c6d65f8d771f0325130cab0682842b896ea7766fa7621f0",
+      "anchors": {
+        "piraci-w-jarkendarze": "piraci-w-jarkendarze",
+        "jedzenie-dla-malcolma": "jedzenie-dla-malcolma",
+        "mieso-kasacza-dla-henryego": "mieso-kasacza-dla-henryego",
+        "skarby-grega": "skarby-grega",
+        "nadmorski-jaszczur": "nadmorski-jaszczur",
+        "grupa-abordazowa-morgana": "grupa-abordazowa-morgana",
+        "grupa-abordazowa-francisa": "grupa-abordazowa-francisa",
+        "skip-bez-wiosla": "skip-bez-wiosla",
+        "grupa-abordazowa-henryego": "grupa-abordazowa-henryego",
+        "grupa-abordazowa": "grupa-abordazowa",
+        "piraci": "piraci-w-jarkendarze",
+        "jedzenie-dla-malcoma": "jedzenie-dla-malcolma",
+        "jaszczur-plazowy": "nadmorski-jaszczur"
+      },
+      "headings": [
+        {
+          "old": "piraci-w-jarkendarze",
+          "id": "piraci-w-jarkendarze",
+          "title": "Piraci w Jarkendarze",
+          "level": 3
+        },
+        {
+          "old": "jedzenie-dla-malcolma",
+          "id": "jedzenie-dla-malcolma",
+          "title": "Jedzenie dla Malcolma",
+          "level": 4
+        },
+        {
+          "old": "mieso-kasacza-dla-henryego",
+          "id": "mieso-kasacza-dla-henryego",
+          "title": "Mięso kąsacza dla Henry'ego",
+          "level": 4
+        },
+        {
+          "old": "skarby-grega",
+          "id": "skarby-grega",
+          "title": "Skarby Grega",
+          "level": 4
+        },
+        {
+          "old": "nadmorski-jaszczur",
+          "id": "nadmorski-jaszczur",
+          "title": "Nadmorski jaszczur",
+          "level": 4
+        },
+        {
+          "old": "grupa-abordazowa-morgana",
+          "id": "grupa-abordazowa-morgana",
+          "title": "Grupa abordażowa Morgana",
+          "level": 4
+        },
+        {
+          "old": "grupa-abordazowa-francisa",
+          "id": "grupa-abordazowa-francisa",
+          "title": "Grupa abordażowa Francisa",
+          "level": 4
+        },
+        {
+          "old": "skip-bez-wiosla",
+          "id": "skip-bez-wiosla",
+          "title": "Skip bez wiosła",
+          "level": 4
+        },
+        {
+          "old": "grupa-abordazowa-henryego",
+          "id": "grupa-abordazowa-henryego",
+          "title": "Grupa abordażowa Henry'ego",
+          "level": 4
+        },
+        {
+          "old": "grupa-abordazowa",
+          "id": "grupa-abordazowa",
+          "title": "Grupa abordażowa",
+          "level": 4
+        }
+      ],
+      "aliases": {
+        "piraci": "piraci-w-jarkendarze",
+        "jedzenie-dla-malcoma": "jedzenie-dla-malcolma",
+        "jaszczur-plazowy": "nadmorski-jaszczur"
+      },
+      "blockSha": "d73255cdcb6d132b8fb027d986b138a43b04bc7f7a4e17db692ee1802ee154d0"
+    },
+    "/solucja/rozdzial-2/lesnicy/": {
+      "chapter": "/solucja/rozdzial-2/",
+      "section": "sekcja-goncy-lesni",
+      "label": "Gońcy Leśni",
+      "source": "docs/solucja/rozdzial-2/gildie-poboczne-lesnicy.md",
+      "sourceSha": "d8ad88a699cc9eaa0827d5f0a5360ad3c2e1fda258826777b9d6ac1186f27148",
+      "anchors": {
+        "lowiska-dragomira": "lowiska-dragomira",
+        "polne-bestie": "polne-bestie",
+        "spalony-oboz": "spalony-oboz",
+        "wejscie-do-obozu": "wejscie-do-obozu",
+        "informacje-dla-torgana": "informacje-dla-torgana",
+        "na-tropie-mordercy": "na-tropie-mordercy",
+        "pomoc-dla-dragomira": "pomoc-dla-dragomira",
+        "dlug-bandyty": "dlug-bandyty"
+      },
+      "headings": [
+        {
+          "old": "lowiska-dragomira",
+          "id": "lowiska-dragomira",
+          "title": "Łowiska Dragomira",
+          "level": 3
+        },
+        {
+          "old": "polne-bestie",
+          "id": "polne-bestie",
+          "title": "Polne bestie",
+          "level": 3
+        },
+        {
+          "old": "spalony-oboz",
+          "id": "spalony-oboz",
+          "title": "Spalony obóz",
+          "level": 3
+        },
+        {
+          "old": "wejscie-do-obozu",
+          "id": "wejscie-do-obozu",
+          "title": "Wejście do obozu",
+          "level": 3
+        },
+        {
+          "old": "informacje-dla-torgana",
+          "id": "informacje-dla-torgana",
+          "title": "Informacje dla Torgana",
+          "level": 3
+        },
+        {
+          "old": "na-tropie-mordercy",
+          "id": "na-tropie-mordercy",
+          "title": "Na tropie mordercy",
+          "level": 3
+        },
+        {
+          "old": "pomoc-dla-dragomira",
+          "id": "pomoc-dla-dragomira",
+          "title": "Pomoc dla Dragomira",
+          "level": 3
+        },
+        {
+          "old": "dlug-bandyty",
+          "id": "dlug-bandyty",
+          "title": "Dług bandyty",
+          "level": 3
+        }
+      ],
+      "aliases": {},
+      "blockSha": "6aa042342f53833c78d71a5d75b848f0a9afdfba3cea3f193baee5865d811327"
+    },
+    "/solucja/rozdzial-2/magowie-przemiany/": {
+      "chapter": "/solucja/rozdzial-2/",
+      "section": "sekcja-druidzi",
+      "label": "Druidzi",
+      "source": "docs/solucja/rozdzial-2/gildie-poboczne-przemiana.md",
+      "sourceSha": "629d21aa2cdab5f337a04a153b047c75d63b30630928d5ed6b75e55af2f64ccb",
+      "anchors": {
+        "druidzi": "druidzi",
+        "przemiana-w-chrzaszcza": "przemiana-w-chrzaszcza",
+        "plaga-goblinow": "plaga-goblinow",
+        "harpie": "harpie",
+        "wrzod": "wrzod",
+        "dolaczenie-do-druidow": "dolaczenie-do-druidow",
+        "zaklad-z-neolem": "zaklad-z-neolem",
+        "szybkie-leczenie": "szybkie-leczenie",
+        "bezglowy-nick": "bezglowy-nick",
+        "magowie-przemiany": "druidzi",
+        "dolaczenie-do-magow-przemiany": "dolaczenie-do-druidow"
+      },
+      "headings": [
+        {
+          "old": "druidzi",
+          "id": "druidzi",
+          "title": "Druidzi",
+          "level": 3
+        },
+        {
+          "old": "przemiana-w-chrzaszcza",
+          "id": "przemiana-w-chrzaszcza",
+          "title": "Przemiana w chrząszcza",
+          "level": 3
+        },
+        {
+          "old": "plaga-goblinow",
+          "id": "plaga-goblinow",
+          "title": "Plaga goblinów",
+          "level": 3
+        },
+        {
+          "old": "harpie",
+          "id": "harpie",
+          "title": "Harpie",
+          "level": 3
+        },
+        {
+          "old": "wrzod",
+          "id": "wrzod",
+          "title": "Wrzód",
+          "level": 3
+        },
+        {
+          "old": "dolaczenie-do-druidow",
+          "id": "dolaczenie-do-druidow",
+          "title": "Dołączenie do Druidów",
+          "level": 3
+        },
+        {
+          "old": "zaklad-z-neolem",
+          "id": "zaklad-z-neolem",
+          "title": "Zakład z Neolem",
+          "level": 4
+        },
+        {
+          "old": "szybkie-leczenie",
+          "id": "szybkie-leczenie",
+          "title": "Szybkie leczenie",
+          "level": 3
+        },
+        {
+          "old": "bezglowy-nick",
+          "id": "bezglowy-nick",
+          "title": "Bezgłowy Nick",
+          "level": 3
+        }
+      ],
+      "aliases": {
+        "magowie-przemiany": "druidzi",
+        "dolaczenie-do-magow-przemiany": "dolaczenie-do-druidow"
+      },
+      "blockSha": "6215e8717d14e392384ff543a296edff571744a9b82b64d57ea56e83f31a1556"
+    },
+    "/solucja/rozdzial-2/stary-oboz/": {
+      "chapter": "/solucja/rozdzial-2/",
+      "section": "sekcja-stary-oboz",
+      "label": "Stary Obóz",
+      "source": "docs/solucja/rozdzial-2/gildie-poboczne-stary-oboz.md",
+      "sourceSha": "604ff8efffbaa131de48641b34e33cd0f631760749097734a6c5b4bc6ff31943",
+      "anchors": {
+        "test-zaufania": "test-zaufania",
+        "arena": "arena",
+        "porwanie-z-nowego-obozu": "porwanie-z-nowego-obozu",
+        "przemytnicy": "przemytnicy",
+        "smierc-posla": "smierc-posla",
+        "kradziez-u-bartholo": "kradziez-u-bartholo",
+        "ciche-morderstwo": "ciche-morderstwo",
+        "gdzie-jest-alissandro": "gdzie-jest-alissandro",
+        "zdobycie-starego-obozu": "zdobycie-starego-obozu",
+        "ekspansja-na-khorinis": "ekspansja-na-khorinis",
+        "niewinnosc-morgaharda": "niewinnosc-morgaharda",
+        "magazyn-w-porcie": "magazyn-w-porcie"
+      },
+      "headings": [
+        {
+          "old": "test-zaufania",
+          "id": "test-zaufania",
+          "title": "Test zaufania",
+          "level": 3
+        },
+        {
+          "old": "arena",
+          "id": "arena",
+          "title": "Arena",
+          "level": 3
+        },
+        {
+          "old": "porwanie-z-nowego-obozu",
+          "id": "porwanie-z-nowego-obozu",
+          "title": "Porwanie z Nowego Obozu",
+          "level": 3
+        },
+        {
+          "old": "przemytnicy",
+          "id": "przemytnicy",
+          "title": "Przemytnicy",
+          "level": 3
+        },
+        {
+          "old": "smierc-posla",
+          "id": "smierc-posla",
+          "title": "Śmierć posła",
+          "level": 3
+        },
+        {
+          "old": "kradziez-u-bartholo",
+          "id": "kradziez-u-bartholo",
+          "title": "Kradzież u Bartholo",
+          "level": 3
+        },
+        {
+          "old": "ciche-morderstwo",
+          "id": "ciche-morderstwo",
+          "title": "Ciche morderstwo",
+          "level": 3
+        },
+        {
+          "old": "gdzie-jest-alissandro",
+          "id": "gdzie-jest-alissandro",
+          "title": "Gdzie jest Alissandro?",
+          "level": 3
+        },
+        {
+          "old": "zdobycie-starego-obozu",
+          "id": "zdobycie-starego-obozu",
+          "title": "Zdobycie Starego Obozu",
+          "level": 3
+        },
+        {
+          "old": "ekspansja-na-khorinis",
+          "id": "ekspansja-na-khorinis",
+          "title": "Ekspansja na Khorinis",
+          "level": 3
+        },
+        {
+          "old": "niewinnosc-morgaharda",
+          "id": "niewinnosc-morgaharda",
+          "title": "Niewinność Morgaharda",
+          "level": 3
+        },
+        {
+          "old": "magazyn-w-porcie",
+          "id": "magazyn-w-porcie",
+          "title": "Magazyn w porcie",
+          "level": 3
+        }
+      ],
+      "aliases": {},
+      "blockSha": "5fca5ae7f8dcca410c9ad32a8c178b5635cc8fb97e8b94bd1fc9ac17e7c60697"
+    },
+    "/solucja/rozdzial-2/zlodzieje/": {
+      "chapter": "/solucja/rozdzial-2/",
+      "section": "sekcja-gildia-zlodziei",
+      "label": "Gildia Złodziei",
+      "source": "docs/solucja/rozdzial-2/gildie-poboczne-zlodzieje.md",
+      "sourceSha": "c74e918f79fbc7889d98c370123f70cea0a9d91bd3c0c89657422d81fd81a409",
+      "anchors": {
+        "skrytka-z-bagiennym-zielem": "skrytka-z-bagiennym-zielem",
+        "bagienne-ziele-dla-meldora": "bagienne-ziele-dla-meldora",
+        "zwinny-zlodziej": "zwinny-zlodziej",
+        "wielki-sukces": "wielki-sukces",
+        "zastepstwo-attili": "zastepstwo-attili",
+        "tajna-piwnica": "tajna-piwnica",
+        "wstep-wzbroniony": "wstep-wzbroniony",
+        "poszukiwanie-bagiennego-ziela": "poszukiwanie-bagiennego-ziela",
+        "kupiec-z-gornego-miasta": "kupiec-z-gornego-miasta",
+        "klucz-do-szczescia": "klucz-do-szczescia",
+        "kryjowka-bagiennego-ziela": "skrytka-z-bagiennym-zielem",
+        "zastepstwo-atili": "zastepstwo-attili",
+        "kupiec-z-gornej-dzielnicy": "kupiec-z-gornego-miasta"
+      },
+      "headings": [
+        {
+          "old": "skrytka-z-bagiennym-zielem",
+          "id": "skrytka-z-bagiennym-zielem",
+          "title": "Skrytka z bagiennym zielem",
+          "level": 3
+        },
+        {
+          "old": "bagienne-ziele-dla-meldora",
+          "id": "bagienne-ziele-dla-meldora",
+          "title": "Bagienne ziele dla Meldora",
+          "level": 3
+        },
+        {
+          "old": "zwinny-zlodziej",
+          "id": "zwinny-zlodziej",
+          "title": "Zwinny złodziej",
+          "level": 3
+        },
+        {
+          "old": "wielki-sukces",
+          "id": "wielki-sukces",
+          "title": "Wielki sukces",
+          "level": 3
+        },
+        {
+          "old": "zastepstwo-attili",
+          "id": "zastepstwo-attili",
+          "title": "Zastępstwo Attili",
+          "level": 3
+        },
+        {
+          "old": "tajna-piwnica",
+          "id": "tajna-piwnica",
+          "title": "Tajna piwnica",
+          "level": 3
+        },
+        {
+          "old": "wstep-wzbroniony",
+          "id": "wstep-wzbroniony",
+          "title": "Wstęp wzbroniony",
+          "level": 3
+        },
+        {
+          "old": "poszukiwanie-bagiennego-ziela",
+          "id": "poszukiwanie-bagiennego-ziela",
+          "title": "Poszukiwanie bagiennego ziela",
+          "level": 3
+        },
+        {
+          "old": "kupiec-z-gornego-miasta",
+          "id": "kupiec-z-gornego-miasta",
+          "title": "Kupiec z Górnego Miasta",
+          "level": 3
+        },
+        {
+          "old": "klucz-do-szczescia",
+          "id": "klucz-do-szczescia",
+          "title": "Klucz do szczęścia",
+          "level": 3
+        }
+      ],
+      "aliases": {
+        "kryjowka-bagiennego-ziela": "skrytka-z-bagiennym-zielem",
+        "zastepstwo-atili": "zastepstwo-attili",
+        "kupiec-z-gornej-dzielnicy": "kupiec-z-gornego-miasta"
+      },
+      "blockSha": "3344345746d4cee502a52d8c640168c7b6372bf0e288c692c975c49bb1194aff"
+    },
+    "/solucja/rozdzial-2/poboczne-gelato/": {
+      "chapter": "/solucja/rozdzial-2/",
+      "section": "sekcja-gelato-zadania-poboczne",
+      "label": "Gelato — zadania poboczne",
+      "source": "docs/solucja/rozdzial-2/poboczne-gelato.md",
+      "sourceSha": "81d19769d819dacc6d165ac8c5bf7eb3e76cf2aa97f7d8346bd67031b24f5282",
+      "anchors": {
+        "udreka-aldaro": "udreka-aldaro",
+        "na-ostrej-krawedzi": "na-ostrej-krawedzi",
+        "orkowe-przyslugi": "orkowe-przyslugi",
+        "zywy-wsrod-umarlych": "zywy-wsrod-umarlych",
+        "znajomy-marcusa": "znajomy-marcusa",
+        "nowe-przeznaczenie-starej-wiezy": "nowe-przeznaczenie-starej-wiezy",
+        "bezkrwawa-walka": "bezkrwawa-walka",
+        "zajrzec-do-pustelnika": "zajrzec-do-pustelnika",
+        "spetany-i-niespokojny": "spetany-i-niespokojny",
+        "trofea-dla-gestatha": "trofea-dla-gestatha",
+        "arena-przemian-griseldy": "arena-przemian-griseldy",
+        "cierpienie-alduina": "udreka-aldaro",
+        "orcze-przyslugi": "orkowe-przyslugi"
+      },
+      "headings": [
+        {
+          "old": "udreka-aldaro",
+          "id": "udreka-aldaro",
+          "title": "Udręka Aldaro",
+          "level": 3
+        },
+        {
+          "old": "na-ostrej-krawedzi",
+          "id": "na-ostrej-krawedzi",
+          "title": "Na ostrej krawędzi",
+          "level": 3
+        },
+        {
+          "old": "orkowe-przyslugi",
+          "id": "orkowe-przyslugi",
+          "title": "Orkowe przysługi",
+          "level": 3
+        },
+        {
+          "old": "zywy-wsrod-umarlych",
+          "id": "zywy-wsrod-umarlych",
+          "title": "Żywy wśród umarłych",
+          "level": 3
+        },
+        {
+          "old": "znajomy-marcusa",
+          "id": "znajomy-marcusa",
+          "title": "Znajomy Marcusa",
+          "level": 4
+        },
+        {
+          "old": "nowe-przeznaczenie-starej-wiezy",
+          "id": "nowe-przeznaczenie-starej-wiezy",
+          "title": "Nowe przeznaczenie starej wieży",
+          "level": 3
+        },
+        {
+          "old": "bezkrwawa-walka",
+          "id": "bezkrwawa-walka",
+          "title": "Bezkrwawa walka",
+          "level": 3
+        },
+        {
+          "old": "zajrzec-do-pustelnika",
+          "id": "zajrzec-do-pustelnika",
+          "title": "Zajrzeć do pustelnika",
+          "level": 3
+        },
+        {
+          "old": "spetany-i-niespokojny",
+          "id": "spetany-i-niespokojny",
+          "title": "Spętany i niespokojny",
+          "level": 3
+        },
+        {
+          "old": "trofea-dla-gestatha",
+          "id": "trofea-dla-gestatha",
+          "title": "Trofea dla Gestatha",
+          "level": 3
+        },
+        {
+          "old": "arena-przemian-griseldy",
+          "id": "arena-przemian-griseldy",
+          "title": "Arena przemian Griseldy",
+          "level": 3
+        }
+      ],
+      "aliases": {
+        "cierpienie-alduina": "udreka-aldaro",
+        "orcze-przyslugi": "orkowe-przyslugi"
+      },
+      "blockSha": "2ab5158e512dadc78abbbe8e8399a5c9d18e3a7e61194a434e1dba6c89c22e65"
+    },
+    "/solucja/rozdzial-2/poboczne-gornicza-dolina/": {
+      "chapter": "/solucja/rozdzial-2/",
+      "section": "sekcja-gornicza-dolina-zadania-poboczne",
+      "label": "Górnicza Dolina — zadania poboczne",
+      "source": "docs/solucja/rozdzial-2/poboczne-gornicza-dolina.md",
+      "sourceSha": "65d687949a4f5a640a94978aa4f9b142ca9a2d5c78d37e4b0381d5dd5f943983",
+      "anchors": {
+        "klopot-z-psem": "klopot-z-psem",
+        "stary-oboz": "stary-oboz",
+        "skarb-w-blotnym-jeziorze": "skarb-w-blotnym-jeziorze",
+        "obozowa-muzyka": "obozowa-muzyka",
+        "amulet-neka-dla-raczki": "amulet-neka-dla-raczki",
+        "pas-costy": "pas-costy",
+        "przygotowania-do-areny": "przygotowania-do-areny",
+        "wanilia-z-nuta-szafranu": "wanilia-z-nuta-szafranu",
+        "nowy-oboz": "nowy-oboz",
+        "dostep-do-knajpy": "dostep-do-knajpy",
+        "wyprowadzenie-baala-isidro": "wyprowadzenie-baala-isidro",
+        "bagienne-ziele-dla-alchemika": "bagienne-ziele-dla-alchemika",
+        "nie-dac-topielcom-spokoju": "nie-dac-topielcom-spokoju",
+        "bandyci-i-gorska-twierdza": "bandyci-i-gorska-twierdza",
+        "potepienie-dama": "potepienie-dama",
+        "muchomor-i-sluz-topielca": "muchomor-i-sluz-topielca",
+        "goniec-dla-skinnera": "goniec-dla-skinnera",
+        "napad-na-kupca": "napad-na-kupca",
+        "tchorz-i-oszust": "tchorz-i-oszust",
+        "zamiennik-miesa": "zamiennik-miesa",
+        "amulet-neksa": "amulet-neka-dla-raczki",
+        "wyprowadzenie-baal-isidra": "wyprowadzenie-baala-isidro",
+        "bandyci-i-twierdza": "bandyci-i-gorska-twierdza",
+        "w-poszukiwaniu-potepienia": "potepienie-dama"
+      },
+      "headings": [
+        {
+          "old": "klopot-z-psem",
+          "id": "klopot-z-psem",
+          "title": "Kłopot z psem",
+          "level": 3
+        },
+        {
+          "old": "stary-oboz",
+          "id": "stary-oboz",
+          "title": "Stary Obóz",
+          "level": 3
+        },
+        {
+          "old": "skarb-w-blotnym-jeziorze",
+          "id": "skarb-w-blotnym-jeziorze",
+          "title": "Skarb w błotnym jeziorze",
+          "level": 4
+        },
+        {
+          "old": "obozowa-muzyka",
+          "id": "obozowa-muzyka",
+          "title": "Obozowa muzyka",
+          "level": 4
+        },
+        {
+          "old": "amulet-neka-dla-raczki",
+          "id": "amulet-neka-dla-raczki",
+          "title": "Amulet Neka dla Rączki",
+          "level": 4
+        },
+        {
+          "old": "pas-costy",
+          "id": "pas-costy",
+          "title": "Pas Costy",
+          "level": 4
+        },
+        {
+          "old": "przygotowania-do-areny",
+          "id": "przygotowania-do-areny",
+          "title": "Przygotowania do areny",
+          "level": 4
+        },
+        {
+          "old": "wanilia-z-nuta-szafranu",
+          "id": "wanilia-z-nuta-szafranu",
+          "title": "Wanilia z nutą szafranu",
+          "level": 4
+        },
+        {
+          "old": "nowy-oboz",
+          "id": "nowy-oboz",
+          "title": "Nowy Obóz",
+          "level": 3
+        },
+        {
+          "old": "dostep-do-knajpy",
+          "id": "dostep-do-knajpy",
+          "title": "Dostęp do knajpy",
+          "level": 4
+        },
+        {
+          "old": "wyprowadzenie-baala-isidro",
+          "id": "wyprowadzenie-baala-isidro",
+          "title": "Wyprowadzenie Baala Isidro",
+          "level": 4
+        },
+        {
+          "old": "bagienne-ziele-dla-alchemika",
+          "id": "bagienne-ziele-dla-alchemika",
+          "title": "Bagienne ziele dla alchemika",
+          "level": 4
+        },
+        {
+          "old": "nie-dac-topielcom-spokoju",
+          "id": "nie-dac-topielcom-spokoju",
+          "title": "Nie dać topielcom spokoju...",
+          "level": 4
+        },
+        {
+          "old": "bandyci-i-gorska-twierdza",
+          "id": "bandyci-i-gorska-twierdza",
+          "title": "Bandyci i Górska Twierdza",
+          "level": 3
+        },
+        {
+          "old": "potepienie-dama",
+          "id": "potepienie-dama",
+          "title": "Potępienie Dama",
+          "level": 4
+        },
+        {
+          "old": "muchomor-i-sluz-topielca",
+          "id": "muchomor-i-sluz-topielca",
+          "title": "Muchomor i śluz topielca",
+          "level": 4
+        },
+        {
+          "old": "goniec-dla-skinnera",
+          "id": "goniec-dla-skinnera",
+          "title": "Goniec dla Skinnera",
+          "level": 4
+        },
+        {
+          "old": "napad-na-kupca",
+          "id": "napad-na-kupca",
+          "title": "Napad na kupca",
+          "level": 4
+        },
+        {
+          "old": "tchorz-i-oszust",
+          "id": "tchorz-i-oszust",
+          "title": "Tchórz i oszust",
+          "level": 4
+        },
+        {
+          "old": "zamiennik-miesa",
+          "id": "zamiennik-miesa",
+          "title": "Zamiennik mięsa",
+          "level": 4
+        }
+      ],
+      "aliases": {
+        "amulet-neksa": "amulet-neka-dla-raczki",
+        "wyprowadzenie-baal-isidra": "wyprowadzenie-baala-isidro",
+        "bandyci-i-twierdza": "bandyci-i-gorska-twierdza",
+        "w-poszukiwaniu-potepienia": "potepienie-dama"
+      },
+      "blockSha": "848ee9f62c643c9e78b2c6e4f9bf5f728d7151824b243d27c0bfadf347688f27"
+    },
+    "/solucja/rozdzial-2/poboczne-jarkendar-khorata/": {
+      "chapter": "/solucja/rozdzial-2/",
+      "section": "sekcja-jarkendar-khorata-i-relendel",
+      "label": "Jarkendar, Khorata i Relendel",
+      "source": "docs/solucja/rozdzial-2/poboczne-jarkendar-khorata.md",
+      "sourceSha": "7a947eb411c42e0851d8c59577cfc3ff6c2307008e1debbc00958f27cf85fd3e",
+      "anchors": {
+        "jarkendar": "jarkendar",
+        "dopuszczone-do-odstrzalu": "dopuszczone-do-odstrzalu",
+        "obelisk-teleportacyjny": "obelisk-teleportacyjny",
+        "premia-za-skok": "premia-za-skok",
+        "khorata-i-relendel": "khorata-i-relendel",
+        "ukryte-w-zimnych-wodach": "ukryte-w-zimnych-wodach",
+        "przez-plomienie-trucizne-i-krew": "przez-plomienie-trucizne-i-krew",
+        "szukany-rozweselacz": "szukany-rozweselacz",
+        "zdradzajacy-maz": "zdradzajacy-maz",
+        "szal-polowania-na-czarownice": "szal-polowania-na-czarownice",
+        "rozweselacz": "rozweselacz",
+        "khorata-relendel": "khorata-i-relendel",
+        "szukany-umilacz": "szukany-rozweselacz",
+        "obled-wiedzm": "szal-polowania-na-czarownice",
+        "umilacz": "rozweselacz"
+      },
+      "headings": [
+        {
+          "old": "jarkendar",
+          "id": "jarkendar",
+          "title": "Jarkendar",
+          "level": 3
+        },
+        {
+          "old": "dopuszczone-do-odstrzalu",
+          "id": "dopuszczone-do-odstrzalu",
+          "title": "Dopuszczone do odstrzału",
+          "level": 4
+        },
+        {
+          "old": "obelisk-teleportacyjny",
+          "id": "obelisk-teleportacyjny",
+          "title": "Obelisk teleportacyjny",
+          "level": 4
+        },
+        {
+          "old": "premia-za-skok",
+          "id": "premia-za-skok",
+          "title": "Premia za skok",
+          "level": 4
+        },
+        {
+          "old": "khorata-i-relendel",
+          "id": "khorata-i-relendel",
+          "title": "Khorata i Relendel",
+          "level": 3
+        },
+        {
+          "old": "ukryte-w-zimnych-wodach",
+          "id": "ukryte-w-zimnych-wodach",
+          "title": "Ukryte w zimnych wodach",
+          "level": 4
+        },
+        {
+          "old": "przez-plomienie-trucizne-i-krew",
+          "id": "przez-plomienie-trucizne-i-krew",
+          "title": "Przez płomienie, truciznę i krew",
+          "level": 4
+        },
+        {
+          "old": "szukany-rozweselacz",
+          "id": "szukany-rozweselacz",
+          "title": "Szukany Rozweselacz",
+          "level": 4
+        },
+        {
+          "old": "zdradzajacy-maz",
+          "id": "zdradzajacy-maz",
+          "title": "Zdradzający mąż",
+          "level": 4
+        },
+        {
+          "old": "szal-polowania-na-czarownice",
+          "id": "szal-polowania-na-czarownice",
+          "title": "Szał polowania na czarownice",
+          "level": 4
+        },
+        {
+          "old": "rozweselacz",
+          "id": "rozweselacz",
+          "title": "Rozweselacz",
+          "level": 4
+        }
+      ],
+      "aliases": {
+        "khorata-relendel": "khorata-i-relendel",
+        "szukany-umilacz": "szukany-rozweselacz",
+        "obled-wiedzm": "szal-polowania-na-czarownice",
+        "umilacz": "rozweselacz"
+      },
+      "blockSha": "85588eb3b28c3c1232b2753a68eecfce36f0e7f679baa340a6e8aaa5cb4583cf"
+    },
+    "/solucja/rozdzial-2/poboczne-khorinis/": {
+      "chapter": "/solucja/rozdzial-2/",
+      "section": "sekcja-khorinis-i-praktyka-rzemieslnicza",
+      "label": "Khorinis i praktyka rzemieślnicza",
+      "source": "docs/solucja/rozdzial-2/poboczne-khorinis.md",
+      "sourceSha": "49191429bd7746f17849ddde93958f0df619663cbcc58fbb5c19c0bf60aa8518",
+      "anchors": {
+        "zadania-czeladnika": "zadania-czeladnika",
+        "przemycic-miecze": "przemycic-miecze",
+        "skory-cieniostworow": "skory-cieniostworow",
+        "szybka-kontynuacja": "szybka-kontynuacja",
+        "dwa-stoly-biesiadne-dla-matteo": "dwa-stoly-biesiadne-dla-matteo",
+        "leniwe-metody": "leniwe-metody",
+        "miasto-i-farmy": "miasto-i-farmy",
+        "porwanie-valentino": "porwanie-valentino",
+        "udreka-randolpha": "udreka-randolpha",
+        "zlodziej": "zlodziej",
+        "tu-chodzi-tylko-o-interesy": "tu-chodzi-tylko-o-interesy",
+        "wiadomosc-dla-angara": "wiadomosc-dla-angara",
+        "cos-dla-magow-ognia": "cos-dla-magow-ognia",
+        "poufne-informacje": "poufne-informacje",
+        "bromor-zabijaka": "bromor-zabijaka",
+        "chrzaszcze-wrocily": "chrzaszcze-wrocily",
+        "plaga-wilkow": "plaga-wilkow",
+        "szczur-mierzy-wysoko": "szczur-mierzy-wysoko",
+        "ukryc-zapasy": "ukryc-zapasy",
+        "zloty-kompas": "zloty-kompas",
+        "przekonanie-olava": "przekonanie-olava",
+        "dwa-stoly-biesiadne": "dwa-stoly-biesiadne-dla-matteo",
+        "porwanie-valentina": "porwanie-valentino",
+        "przekonanie-olafa": "przekonanie-olava"
+      },
+      "headings": [
+        {
+          "old": "zadania-czeladnika",
+          "id": "zadania-czeladnika",
+          "title": "Zadania czeladnika",
+          "level": 3
+        },
+        {
+          "old": "przemycic-miecze",
+          "id": "przemycic-miecze",
+          "title": "Przemycić miecze",
+          "level": 4
+        },
+        {
+          "old": "skory-cieniostworow",
+          "id": "skory-cieniostworow",
+          "title": "Skóry cieniostworów",
+          "level": 4
+        },
+        {
+          "old": "szybka-kontynuacja",
+          "id": "szybka-kontynuacja",
+          "title": "Szybka kontynuacja",
+          "level": 4
+        },
+        {
+          "old": "dwa-stoly-biesiadne-dla-matteo",
+          "id": "dwa-stoly-biesiadne-dla-matteo",
+          "title": "Dwa stoły biesiadne dla Matteo",
+          "level": 4
+        },
+        {
+          "old": "leniwe-metody",
+          "id": "leniwe-metody",
+          "title": "Leniwe metody",
+          "level": 4
+        },
+        {
+          "old": "miasto-i-farmy",
+          "id": "miasto-i-farmy",
+          "title": "Miasto i farmy",
+          "level": 3
+        },
+        {
+          "old": "porwanie-valentino",
+          "id": "porwanie-valentino",
+          "title": "Porwanie Valentino",
+          "level": 4
+        },
+        {
+          "old": "udreka-randolpha",
+          "id": "udreka-randolpha",
+          "title": "Udręka Randolpha",
+          "level": 4
+        },
+        {
+          "old": "zlodziej",
+          "id": "zlodziej",
+          "title": "Złodziej",
+          "level": 4
+        },
+        {
+          "old": "tu-chodzi-tylko-o-interesy",
+          "id": "tu-chodzi-tylko-o-interesy",
+          "title": "Tu chodzi tylko o interesy",
+          "level": 4
+        },
+        {
+          "old": "wiadomosc-dla-angara",
+          "id": "wiadomosc-dla-angara",
+          "title": "Wiadomość dla Angara",
+          "level": 4
+        },
+        {
+          "old": "cos-dla-magow-ognia",
+          "id": "cos-dla-magow-ognia",
+          "title": "Coś dla Magów Ognia",
+          "level": 4
+        },
+        {
+          "old": "poufne-informacje",
+          "id": "poufne-informacje",
+          "title": "Poufne informacje",
+          "level": 4
+        },
+        {
+          "old": "bromor-zabijaka",
+          "id": "bromor-zabijaka",
+          "title": "Bromor, zabijaka",
+          "level": 4
+        },
+        {
+          "old": "chrzaszcze-wrocily",
+          "id": "chrzaszcze-wrocily",
+          "title": "Chrząszcze wróciły",
+          "level": 4
+        },
+        {
+          "old": "plaga-wilkow",
+          "id": "plaga-wilkow",
+          "title": "Plaga wilków",
+          "level": 4
+        },
+        {
+          "old": "szczur-mierzy-wysoko",
+          "id": "szczur-mierzy-wysoko",
+          "title": "Szczur mierzy wysoko",
+          "level": 4
+        },
+        {
+          "old": "ukryc-zapasy",
+          "id": "ukryc-zapasy",
+          "title": "Ukryć zapasy",
+          "level": 4
+        },
+        {
+          "old": "zloty-kompas",
+          "id": "zloty-kompas",
+          "title": "Złoty kompas",
+          "level": 4
+        },
+        {
+          "old": "przekonanie-olava",
+          "id": "przekonanie-olava",
+          "title": "Przekonanie Olava",
+          "level": 4
+        }
+      ],
+      "aliases": {
+        "dwa-stoly-biesiadne": "dwa-stoly-biesiadne-dla-matteo",
+        "porwanie-valentina": "porwanie-valentino",
+        "przekonanie-olafa": "przekonanie-olava"
+      },
+      "blockSha": "cec2255781e646a27cbafee6d2c761254f5c36ed8ddc26c1d8ebb736a9ee23ae"
+    },
+    "/solucja/rozdzial-3/glowny-watek/": {
+      "chapter": "/solucja/rozdzial-3/",
+      "section": "sekcja-xeres-i-magiczna-bron",
+      "label": "Xeres i magiczna broń",
+      "source": "docs/solucja/rozdzial-3/glowny-watek.md",
+      "sourceSha": "cc0f0a37dbed1ec252a1ea1d40278b59f6f8f60f3ee2d39761d6f5d3ea6e0ebc",
+      "anchors": {
+        "xeres": "xeres",
+        "magiczna-bron": "magiczna-bron",
+        "nieznajomy": "nieznajomy"
+      },
+      "headings": [
+        {
+          "old": "xeres",
+          "id": "xeres",
+          "title": "Xeres",
+          "level": 3
+        },
+        {
+          "old": "magiczna-bron",
+          "id": "magiczna-bron",
+          "title": "Magiczna broń",
+          "level": 3
+        },
+        {
+          "old": "nieznajomy",
+          "id": "nieznajomy",
+          "title": "Nieznajomy",
+          "level": 3
+        }
+      ],
+      "aliases": {},
+      "blockSha": "c115e32ed65f6e135d4a7a0b03b9858d3ff245514060ae8467af4bccd2f71322"
+    },
+    "/solucja/rozdzial-3/gildie-glowne/": {
+      "chapter": "/solucja/rozdzial-3/",
+      "section": "sekcja-straz-miejska-i-sciezka-beliara",
+      "label": "Straż miejska i ścieżka Beliara",
+      "source": "docs/solucja/rozdzial-3/gildie-glowne.md",
+      "sourceSha": "0dadb45cd9c0f7d9d1b5582cd89883a99e5266f75a24e76528f94c4e95eae1ec",
+      "anchors": {
+        "straz-miejska": "straz-miejska",
+        "ustalenia-gidana": "ustalenia-gidana",
+        "starzy-znajomi-i-nowi-wrogowie": "starzy-znajomi-i-nowi-wrogowie",
+        "walka-z-bandytami": "walka-z-bandytami",
+        "sciezka-beliara": "sciezka-beliara",
+        "mag-mroku-lub-wojownik-mroku": "mag-mroku-lub-wojownik-mroku",
+        "dostojny-klient": "dostojny-klient",
+        "starzy-przyjaciele-nowi-wrogowie": "starzy-znajomi-i-nowi-wrogowie",
+        "wybor-specjalizacji": "mag-mroku-lub-wojownik-mroku",
+        "szanowny-adorator": "dostojny-klient"
+      },
+      "headings": [
+        {
+          "old": "straz-miejska",
+          "id": "straz-miejska",
+          "title": "Straż miejska",
+          "level": 3
+        },
+        {
+          "old": "ustalenia-gidana",
+          "id": "ustalenia-gidana",
+          "title": "Ustalenia Gidana",
+          "level": 4
+        },
+        {
+          "old": "starzy-znajomi-i-nowi-wrogowie",
+          "id": "starzy-znajomi-i-nowi-wrogowie",
+          "title": "Starzy znajomi i nowi wrogowie",
+          "level": 4
+        },
+        {
+          "old": "walka-z-bandytami",
+          "id": "walka-z-bandytami",
+          "title": "Walka z bandytami",
+          "level": 4
+        },
+        {
+          "old": "sciezka-beliara",
+          "id": "sciezka-beliara",
+          "title": "Ścieżka Beliara",
+          "level": 3
+        },
+        {
+          "old": "mag-mroku-lub-wojownik-mroku",
+          "id": "mag-mroku-lub-wojownik-mroku",
+          "title": "Mag Mroku lub wojownik Mroku",
+          "level": 4
+        },
+        {
+          "old": "dostojny-klient",
+          "id": "dostojny-klient",
+          "title": "Dostojny klient",
+          "level": 4
+        }
+      ],
+      "aliases": {
+        "starzy-przyjaciele-nowi-wrogowie": "starzy-znajomi-i-nowi-wrogowie",
+        "wybor-specjalizacji": "mag-mroku-lub-wojownik-mroku",
+        "szanowny-adorator": "dostojny-klient"
+      },
+      "blockSha": "9c1d7f2fb190c6c327af6202d6b2998e0c776174bbf6eee85517b1868898f404"
+    },
+    "/solucja/rozdzial-3/asasyni-bandyci/": {
+      "chapter": "/solucja/rozdzial-3/",
+      "section": "sekcja-asasyni-i-bandyci",
+      "label": "Asasyni i bandyci",
+      "source": "docs/solucja/rozdzial-3/asasyni-bandyci.md",
+      "sourceSha": "58052f5ee77356f8b0000acad8c17552c56ef41f57e5596aea895c225cdede7b",
+      "anchors": {
+        "droga-wojownika": "droga-wojownika",
+        "jeden-za-duzo": "jeden-za-duzo",
+        "kwestia-glowy": "kwestia-glowy",
+        "zawody": "zawody",
+        "trening-czyni-mistrza": "trening-czyni-mistrza",
+        "krwawy-puchar-droga-wojownika": "krwawy-puchar-droga-wojownika",
+        "swiat-trucizn": "swiat-trucizn",
+        "skladniki-kamala": "skladniki-kamala",
+        "mana-dla-maleka": "mana-dla-maleka",
+        "cwany-lis": "cwany-lis",
+        "zaginiony-amulet": "zaginiony-amulet",
+        "krwawy-puchar-droga-maga": "krwawy-puchar-droga-maga",
+        "bandyci": "bandyci",
+        "orkowie-i-artefakty": "orkowie-i-artefakty",
+        "zaczarowany-grzebien": "zaczarowany-grzebien",
+        "asasyni-wybor-drogi": "droga-wojownika",
+        "krwawy-puchar-wojownik": "krwawy-puchar-droga-wojownika",
+        "krwawy-puchar-mag": "krwawy-puchar-droga-maga",
+        "orki-i-artefakty": "orkowie-i-artefakty"
+      },
+      "headings": [
+        {
+          "old": "droga-wojownika",
+          "id": "droga-wojownika",
+          "title": "Droga wojownika",
+          "level": 3
+        },
+        {
+          "old": "jeden-za-duzo",
+          "id": "jeden-za-duzo",
+          "title": "Jeden za dużo",
+          "level": 4
+        },
+        {
+          "old": "kwestia-glowy",
+          "id": "kwestia-glowy",
+          "title": "Kwestia głowy",
+          "level": 4
+        },
+        {
+          "old": "zawody",
+          "id": "zawody",
+          "title": "Zawody",
+          "level": 4
+        },
+        {
+          "old": "trening-czyni-mistrza",
+          "id": "trening-czyni-mistrza",
+          "title": "Trening czyni mistrza",
+          "level": 4
+        },
+        {
+          "old": "krwawy-puchar-droga-wojownika",
+          "id": "krwawy-puchar-droga-wojownika",
+          "title": "Krwawy puchar: droga wojownika",
+          "level": 4
+        },
+        {
+          "old": "swiat-trucizn",
+          "id": "swiat-trucizn",
+          "title": "Świat trucizn",
+          "level": 3
+        },
+        {
+          "old": "skladniki-kamala",
+          "id": "skladniki-kamala",
+          "title": "Składniki Kamala",
+          "level": 4
+        },
+        {
+          "old": "mana-dla-maleka",
+          "id": "mana-dla-maleka",
+          "title": "Mana dla Maleka",
+          "level": 4
+        },
+        {
+          "old": "cwany-lis",
+          "id": "cwany-lis",
+          "title": "Cwany lis",
+          "level": 4
+        },
+        {
+          "old": "zaginiony-amulet",
+          "id": "zaginiony-amulet",
+          "title": "Zaginiony amulet",
+          "level": 4
+        },
+        {
+          "old": "krwawy-puchar-droga-maga",
+          "id": "krwawy-puchar-droga-maga",
+          "title": "Krwawy puchar: droga maga",
+          "level": 4
+        },
+        {
+          "old": "bandyci",
+          "id": "bandyci",
+          "title": "Bandyci",
+          "level": 3
+        },
+        {
+          "old": "orkowie-i-artefakty",
+          "id": "orkowie-i-artefakty",
+          "title": "Orkowie i artefakty",
+          "level": 4
+        },
+        {
+          "old": "zaczarowany-grzebien",
+          "id": "zaczarowany-grzebien",
+          "title": "Zaczarowany grzebień",
+          "level": 4
+        }
+      ],
+      "aliases": {
+        "asasyni-wybor-drogi": "droga-wojownika",
+        "krwawy-puchar-wojownik": "krwawy-puchar-droga-wojownika",
+        "krwawy-puchar-mag": "krwawy-puchar-droga-maga",
+        "orki-i-artefakty": "orkowie-i-artefakty"
+      },
+      "blockSha": "9c9f6327240181275be9464e2f1cd2568e485e140cba33246c5da81e756cd517"
+    },
+    "/solucja/rozdzial-3/bractwo/": {
+      "chapter": "/solucja/rozdzial-3/",
+      "section": "sekcja-bractwo-i-dwor-rozweselacza",
+      "label": "Bractwo i dwór Rozweselacza",
+      "source": "docs/solucja/rozdzial-3/bractwo.md",
+      "sourceSha": "996e6701137b94269e2fdc31402696251eb0cb9640f6bbb803e38bcdebbcf2ff",
+      "anchors": {
+        "dostawa-bagiennego-ziela": "dostawa-bagiennego-ziela",
+        "tajemnica-rozweselacza": "tajemnica-rozweselacza",
+        "droga-przez-malzenstwo": "droga-przez-malzenstwo",
+        "droga-przez-handel": "droga-przez-handel",
+        "audiencja-i-grzyby": "audiencja-i-grzyby",
+        "brzemienna-w-skutki-decyzja": "brzemienna-w-skutki-decyzja",
+        "przeciw-dworowi": "przeciw-dworowi",
+        "otrzezwic-puszka": "otrzezwic-puszka",
+        "przescignac-kopacza-dziur": "przescignac-kopacza-dziur",
+        "uwiedzenie-krolewskiej-kochanki": "uwiedzenie-krolewskiej-kochanki",
+        "rozweselacz-oslepia": "rozweselacz-oslepia",
+        "napelnienie-studni-rozweselacza": "napelnienie-studni-rozweselacza",
+        "zniszczenie-dworu": "zniszczenie-dworu",
+        "pomoc-dworowi": "pomoc-dworowi",
+        "krolewskie-zlecenie-specjalne": "krolewskie-zlecenie-specjalne",
+        "tajemnica-umilacza": "tajemnica-rozweselacza",
+        "otrzezwic-fluffyego": "otrzezwic-puszka",
+        "uwiedzenie-ukochanej": "uwiedzenie-krolewskiej-kochanki",
+        "umilacz-oslepia": "rozweselacz-oslepia",
+        "napelnienie-studni-umilacza": "napelnienie-studni-rozweselacza"
+      },
+      "headings": [
+        {
+          "old": "dostawa-bagiennego-ziela",
+          "id": "dostawa-bagiennego-ziela",
+          "title": "Dostawa bagiennego ziela",
+          "level": 3
+        },
+        {
+          "old": "tajemnica-rozweselacza",
+          "id": "tajemnica-rozweselacza",
+          "title": "Tajemnica Rozweselacza",
+          "level": 3
+        },
+        {
+          "old": "droga-przez-malzenstwo",
+          "id": "droga-przez-malzenstwo",
+          "title": "Droga przez małżeństwo",
+          "level": 4
+        },
+        {
+          "old": "droga-przez-handel",
+          "id": "droga-przez-handel",
+          "title": "Droga przez handel",
+          "level": 4
+        },
+        {
+          "old": "audiencja-i-grzyby",
+          "id": "audiencja-i-grzyby",
+          "title": "Audiencja i grzyby",
+          "level": 4
+        },
+        {
+          "old": "brzemienna-w-skutki-decyzja",
+          "id": "brzemienna-w-skutki-decyzja",
+          "title": "Brzemienna w skutki decyzja",
+          "level": 3
+        },
+        {
+          "old": "przeciw-dworowi",
+          "id": "przeciw-dworowi",
+          "title": "Przeciw dworowi",
+          "level": 3
+        },
+        {
+          "old": "otrzezwic-puszka",
+          "id": "otrzezwic-puszka",
+          "title": "Otrzeźwić Puszka",
+          "level": 4
+        },
+        {
+          "old": "przescignac-kopacza-dziur",
+          "id": "przescignac-kopacza-dziur",
+          "title": "Prześcignąć kopacza dziur",
+          "level": 4
+        },
+        {
+          "old": "uwiedzenie-krolewskiej-kochanki",
+          "id": "uwiedzenie-krolewskiej-kochanki",
+          "title": "Uwiedzenie Królewskiej Kochanki",
+          "level": 4
+        },
+        {
+          "old": "rozweselacz-oslepia",
+          "id": "rozweselacz-oslepia",
+          "title": "Rozweselacz oślepia",
+          "level": 4
+        },
+        {
+          "old": "napelnienie-studni-rozweselacza",
+          "id": "napelnienie-studni-rozweselacza",
+          "title": "Napełnienie studni Rozweselacza",
+          "level": 4
+        },
+        {
+          "old": "zniszczenie-dworu",
+          "id": "zniszczenie-dworu",
+          "title": "Zniszczenie dworu",
+          "level": 4
+        },
+        {
+          "old": "pomoc-dworowi",
+          "id": "pomoc-dworowi",
+          "title": "Pomoc dworowi",
+          "level": 3
+        },
+        {
+          "old": "krolewskie-zlecenie-specjalne",
+          "id": "krolewskie-zlecenie-specjalne",
+          "title": "Królewskie zlecenie specjalne",
+          "level": 3
+        }
+      ],
+      "aliases": {
+        "tajemnica-umilacza": "tajemnica-rozweselacza",
+        "otrzezwic-fluffyego": "otrzezwic-puszka",
+        "uwiedzenie-ukochanej": "uwiedzenie-krolewskiej-kochanki",
+        "umilacz-oslepia": "rozweselacz-oslepia",
+        "napelnienie-studni-umilacza": "napelnienie-studni-rozweselacza"
+      },
+      "blockSha": "b539e568c869243416c681970f434805609a66fbf59b4e0d4bd91e8ac78bd09c"
+    },
+    "/solucja/rozdzial-3/gwardia-krolewska/": {
+      "chapter": "/solucja/rozdzial-3/",
+      "section": "sekcja-gwardia-krolewska",
+      "label": "Gwardia Królewska",
+      "source": "docs/solucja/rozdzial-3/gwardia-krolewska.md",
+      "sourceSha": "45c902fea1f22331233022c0b99878addaaa7e7320b3f484c422cb2568dbb0bb",
+      "anchors": {
+        "gwardia-krolewska": "gwardia-krolewska",
+        "potwory-z-rudy-i-inne-paskudztwa": "potwory-z-rudy-i-inne-paskudztwa",
+        "czarny-rytual": "czarny-rytual",
+        "krolewska-gwardia": "gwardia-krolewska",
+        "potwory-z-rudy": "potwory-z-rudy-i-inne-paskudztwa"
+      },
+      "headings": [
+        {
+          "old": "gwardia-krolewska",
+          "id": "gwardia-krolewska",
+          "title": "Gwardia Królewska",
+          "level": 3
+        },
+        {
+          "old": "potwory-z-rudy-i-inne-paskudztwa",
+          "id": "potwory-z-rudy-i-inne-paskudztwa",
+          "title": "Potwory z rudy i inne paskudztwa",
+          "level": 4
+        },
+        {
+          "old": "czarny-rytual",
+          "id": "czarny-rytual",
+          "title": "Czarny rytuał",
+          "level": 4
+        }
+      ],
+      "aliases": {
+        "krolewska-gwardia": "gwardia-krolewska",
+        "potwory-z-rudy": "potwory-z-rudy-i-inne-paskudztwa"
+      },
+      "blockSha": "490cef4f1b837dcf72d8034fad9d821b1abe2bb9fa8a09717d165ef556c0dfd4"
+    },
+    "/solucja/rozdzial-3/piraci/": {
+      "chapter": "/solucja/rozdzial-3/",
+      "section": "sekcja-piraci",
+      "label": "Piraci",
+      "source": "docs/solucja/rozdzial-3/piraci.md",
+      "sourceSha": "a93b9e40115e2039d8d9ebec4e072e1063f886bc6bbb0bd8eef6deb3fd031c0b",
+      "anchors": {
+        "przygotowania-piratow": "przygotowania-piratow",
+        "przygotowania-poszukiwanie-skarbu": "przygotowania-poszukiwanie-skarbu",
+        "szabla-grega": "szabla-grega",
+        "haczyk-tkwi-w-haku-abordazowym": "haczyk-tkwi-w-haku-abordazowym",
+        "rum": "rum",
+        "szkorbut": "szkorbut",
+        "mieso-dla-watahy": "mieso-dla-watahy",
+        "zabobon": "zabobon",
+        "kompas": "kompas",
+        "hak-abordazowy": "haczyk-tkwi-w-haku-abordazowym",
+        "mieso-dla-zalogi": "mieso-dla-watahy"
+      },
+      "headings": [
+        {
+          "old": "przygotowania-piratow",
+          "id": "przygotowania-piratow",
+          "title": "Przygotowania piratów",
+          "level": 3
+        },
+        {
+          "old": "przygotowania-poszukiwanie-skarbu",
+          "id": "przygotowania-poszukiwanie-skarbu",
+          "title": "Przygotowania: poszukiwanie skarbu",
+          "level": 4
+        },
+        {
+          "old": "szabla-grega",
+          "id": "szabla-grega",
+          "title": "Szabla Grega",
+          "level": 4
+        },
+        {
+          "old": "haczyk-tkwi-w-haku-abordazowym",
+          "id": "haczyk-tkwi-w-haku-abordazowym",
+          "title": "Haczyk tkwi w haku abordażowym",
+          "level": 4
+        },
+        {
+          "old": "rum",
+          "id": "rum",
+          "title": "Rum",
+          "level": 4
+        },
+        {
+          "old": "szkorbut",
+          "id": "szkorbut",
+          "title": "Szkorbut",
+          "level": 4
+        },
+        {
+          "old": "mieso-dla-watahy",
+          "id": "mieso-dla-watahy",
+          "title": "Mięso dla watahy",
+          "level": 4
+        },
+        {
+          "old": "zabobon",
+          "id": "zabobon",
+          "title": "Zabobon",
+          "level": 4
+        },
+        {
+          "old": "kompas",
+          "id": "kompas",
+          "title": "Kompas",
+          "level": 4
+        }
+      ],
+      "aliases": {
+        "hak-abordazowy": "haczyk-tkwi-w-haku-abordazowym",
+        "mieso-dla-zalogi": "mieso-dla-watahy"
+      },
+      "blockSha": "8f95ae00be31bd4c1fdad294745aa3410bbc8425848939c4a4dd5e2797e30b34"
+    },
+    "/solucja/rozdzial-3/magowie-wody/": {
+      "chapter": "/solucja/rozdzial-3/",
+      "section": "sekcja-magowie-wody",
+      "label": "Magowie Wody",
+      "source": "docs/solucja/rozdzial-3/magowie-wody.md",
+      "sourceSha": "c6c332447b9472d538317bee539e79ef9ed1ade1a6fb5176aff0f572c12d8ab4",
+      "anchors": {
+        "wielkie-nieszczescie": "wielkie-nieszczescie",
+        "odnowienie-krysztalu-adanosa": "odnowienie-krysztalu-adanosa",
+        "kult-krwi-i-zakonczenie": "kult-krwi-i-zakonczenie",
+        "wygnanie-wasiliego": "wygnanie-wasiliego",
+        "dziwne-odglosy-w-jaskini": "dziwne-odglosy-w-jaskini",
+        "odnowienie-krysztalu": "odnowienie-krysztalu-adanosa",
+        "kult-krwi": "kult-krwi-i-zakonczenie",
+        "wygnanie-wasila": "wygnanie-wasiliego"
+      },
+      "headings": [
+        {
+          "old": "wielkie-nieszczescie",
+          "id": "wielkie-nieszczescie",
+          "title": "Wielkie nieszczęście",
+          "level": 3
+        },
+        {
+          "old": "odnowienie-krysztalu-adanosa",
+          "id": "odnowienie-krysztalu-adanosa",
+          "title": "Odnowienie kryształu Adanosa",
+          "level": 4
+        },
+        {
+          "old": "kult-krwi-i-zakonczenie",
+          "id": "kult-krwi-i-zakonczenie",
+          "title": "Kult Krwi i zakończenie",
+          "level": 4
+        },
+        {
+          "old": "wygnanie-wasiliego",
+          "id": "wygnanie-wasiliego",
+          "title": "Wygnanie Wasiliego",
+          "level": 3
+        },
+        {
+          "old": "dziwne-odglosy-w-jaskini",
+          "id": "dziwne-odglosy-w-jaskini",
+          "title": "Dziwne odgłosy w jaskini",
+          "level": 3
+        }
+      ],
+      "aliases": {
+        "odnowienie-krysztalu": "odnowienie-krysztalu-adanosa",
+        "kult-krwi": "kult-krwi-i-zakonczenie",
+        "wygnanie-wasila": "wygnanie-wasiliego"
+      },
+      "blockSha": "f10166089546e56606a15bcb5a362c762b81d01e013493ebf5996686b1a5433a"
+    },
+    "/solucja/rozdzial-3/najemnicy/": {
+      "chapter": "/solucja/rozdzial-3/",
+      "section": "sekcja-najemnicy",
+      "label": "Najemnicy",
+      "source": "docs/solucja/rozdzial-3/najemnicy.md",
+      "sourceSha": "41200628e33547e47fc9939726e6cacdad61522509b14646a853f7f8d5c3ac45",
+      "anchors": {
+        "klopoty-w-kotle": "klopoty-w-kotle",
+        "miejsce-wiecznego-spoczynku": "miejsce-wiecznego-spoczynku",
+        "zwiazane-i-ukryte": "zwiazane-i-ukryte",
+        "lochy-i-smoki": "lochy-i-smoki",
+        "wyposazenie-lowcy-smokow": "wyposazenie-lowcy-smokow",
+        "naklonic-smoka-do-rozmowy": "naklonic-smoka-do-rozmowy",
+        "pochodzenie-smierdzacych-pelzaczy": "pochodzenie-smierdzacych-pelzaczy",
+        "trunek-dla-olbrzyma": "trunek-dla-olbrzyma",
+        "kostur-zamiast-zwojow": "kostur-zamiast-zwojow",
+        "co-nie-objawia-sie-kazdemu": "co-nie-objawia-sie-kazdemu",
+        "przygoda-z-gornem-w-mrocznym-lesie": "przygoda-z-gornem-w-mrocznym-lesie",
+        "przygoda-z-gornem": "przygoda-z-gornem-w-mrocznym-lesie"
+      },
+      "headings": [
+        {
+          "old": "klopoty-w-kotle",
+          "id": "klopoty-w-kotle",
+          "title": "Kłopoty w Kotle",
+          "level": 3
+        },
+        {
+          "old": "miejsce-wiecznego-spoczynku",
+          "id": "miejsce-wiecznego-spoczynku",
+          "title": "Miejsce wiecznego spoczynku",
+          "level": 3
+        },
+        {
+          "old": "zwiazane-i-ukryte",
+          "id": "zwiazane-i-ukryte",
+          "title": "Związane i ukryte",
+          "level": 3
+        },
+        {
+          "old": "lochy-i-smoki",
+          "id": "lochy-i-smoki",
+          "title": "Lochy i smoki",
+          "level": 3
+        },
+        {
+          "old": "wyposazenie-lowcy-smokow",
+          "id": "wyposazenie-lowcy-smokow",
+          "title": "Wyposażenie łowcy smoków",
+          "level": 4
+        },
+        {
+          "old": "naklonic-smoka-do-rozmowy",
+          "id": "naklonic-smoka-do-rozmowy",
+          "title": "Nakłonić smoka do rozmowy",
+          "level": 4
+        },
+        {
+          "old": "pochodzenie-smierdzacych-pelzaczy",
+          "id": "pochodzenie-smierdzacych-pelzaczy",
+          "title": "Pochodzenie śmierdzących pełzaczy",
+          "level": 3
+        },
+        {
+          "old": "trunek-dla-olbrzyma",
+          "id": "trunek-dla-olbrzyma",
+          "title": "Trunek dla olbrzyma",
+          "level": 3
+        },
+        {
+          "old": "kostur-zamiast-zwojow",
+          "id": "kostur-zamiast-zwojow",
+          "title": "Kostur zamiast zwojów",
+          "level": 3
+        },
+        {
+          "old": "co-nie-objawia-sie-kazdemu",
+          "id": "co-nie-objawia-sie-kazdemu",
+          "title": "Co nie objawia się każdemu...",
+          "level": 3
+        },
+        {
+          "old": "przygoda-z-gornem-w-mrocznym-lesie",
+          "id": "przygoda-z-gornem-w-mrocznym-lesie",
+          "title": "Przygoda z Gornem w mrocznym lesie",
+          "level": 3
+        }
+      ],
+      "aliases": {
+        "przygoda-z-gornem": "przygoda-z-gornem-w-mrocznym-lesie"
+      },
+      "blockSha": "aee3fb8fcfa75f18fd573ecb3b19800ac8bc7cb09df0e15f57d3afdcac1730bf"
+    },
+    "/solucja/rozdzial-3/poboczne-gelato/": {
+      "chapter": "/solucja/rozdzial-3/",
+      "section": "sekcja-gelato-zadania-poboczne",
+      "label": "Gelato — zadania poboczne",
+      "source": "docs/solucja/rozdzial-3/poboczne-gelato.md",
+      "sourceSha": "cdf95dd7b1fc0d20f6a75e9abf98518cfd116e6fe6d6a51ac9803351627b37ea",
+      "anchors": {
+        "pomoc-niewinnym": "pomoc-niewinnym",
+        "bezpieczna-eskorta": "bezpieczna-eskorta"
+      },
+      "headings": [
+        {
+          "old": "pomoc-niewinnym",
+          "id": "pomoc-niewinnym",
+          "title": "Pomoc niewinnym",
+          "level": 3
+        },
+        {
+          "old": "bezpieczna-eskorta",
+          "id": "bezpieczna-eskorta",
+          "title": "Bezpieczna eskorta",
+          "level": 3
+        }
+      ],
+      "aliases": {},
+      "blockSha": "403893854a11642afa7aa9aa0407500eb067a09440c46d9a3d09f74b75d62515"
+    },
+    "/solucja/rozdzial-3/poboczne-khorinis/": {
+      "chapter": "/solucja/rozdzial-3/",
+      "section": "sekcja-khorinis-i-rzemioslo-zadania-poboczne",
+      "label": "Khorinis i rzemiosło — zadania poboczne",
+      "source": "docs/solucja/rozdzial-3/poboczne-khorinis.md",
+      "sourceSha": "aa9d18f5c46d089d425c62f72a8da487f7be3fc6e4486f25c4f0ec93ea1b4935",
+      "anchors": {
+        "zadania-czeladnika": "zadania-czeladnika",
+        "bron-paradna": "bron-paradna",
+        "wielkie-bestie": "wielkie-bestie",
+        "zwienczenie-nauki": "zwienczenie-nauki",
+        "zastepstwo-thorbena": "zastepstwo-thorbena",
+        "teoria-handlu-matteo": "teoria-handlu-matteo",
+        "twarde-negocjacje": "twarde-negocjacje",
+        "miasto-i-farmy": "miasto-i-farmy",
+        "udreka-randolpha-zakonczenie": "udreka-randolpha-zakonczenie",
+        "zapewnic-dostep": "zapewnic-dostep",
+        "gdzie-jest-vino": "gdzie-jest-vino",
+        "skradziony-gin": "skradziony-gin",
+        "smutek-telbora": "smutek-telbora",
+        "wielkie-baki": "wielkie-bestie",
+        "teoria-handlu": "teoria-handlu-matteo",
+        "udreka-randolpha": "udreka-randolpha-zakonczenie",
+        "skradziona-jalowcowka": "skradziony-gin"
+      },
+      "headings": [
+        {
+          "old": "zadania-czeladnika",
+          "id": "zadania-czeladnika",
+          "title": "Zadania czeladnika",
+          "level": 3
+        },
+        {
+          "old": "bron-paradna",
+          "id": "bron-paradna",
+          "title": "Broń paradna",
+          "level": 4
+        },
+        {
+          "old": "wielkie-bestie",
+          "id": "wielkie-bestie",
+          "title": "Wielkie bestie",
+          "level": 4
+        },
+        {
+          "old": "zwienczenie-nauki",
+          "id": "zwienczenie-nauki",
+          "title": "Zwieńczenie nauki",
+          "level": 4
+        },
+        {
+          "old": "zastepstwo-thorbena",
+          "id": "zastepstwo-thorbena",
+          "title": "Zastępstwo Thorbena",
+          "level": 4
+        },
+        {
+          "old": "teoria-handlu-matteo",
+          "id": "teoria-handlu-matteo",
+          "title": "Teoria handlu Matteo",
+          "level": 4
+        },
+        {
+          "old": "twarde-negocjacje",
+          "id": "twarde-negocjacje",
+          "title": "Twarde negocjacje",
+          "level": 4
+        },
+        {
+          "old": "miasto-i-farmy",
+          "id": "miasto-i-farmy",
+          "title": "Miasto i farmy",
+          "level": 3
+        },
+        {
+          "old": "udreka-randolpha-zakonczenie",
+          "id": "udreka-randolpha-zakonczenie",
+          "title": "Udręka Randolpha — zakończenie",
+          "level": 4
+        },
+        {
+          "old": "zapewnic-dostep",
+          "id": "zapewnic-dostep",
+          "title": "Zapewnić dostęp",
+          "level": 4
+        },
+        {
+          "old": "gdzie-jest-vino",
+          "id": "gdzie-jest-vino",
+          "title": "Gdzie jest Vino?",
+          "level": 4
+        },
+        {
+          "old": "skradziony-gin",
+          "id": "skradziony-gin",
+          "title": "Skradziony gin",
+          "level": 4
+        },
+        {
+          "old": "smutek-telbora",
+          "id": "smutek-telbora",
+          "title": "Smutek Telbora",
+          "level": 4
+        }
+      ],
+      "aliases": {
+        "wielkie-baki": "wielkie-bestie",
+        "teoria-handlu": "teoria-handlu-matteo",
+        "udreka-randolpha": "udreka-randolpha-zakonczenie",
+        "skradziona-jalowcowka": "skradziony-gin"
+      },
+      "blockSha": "f37a66bcafa1cf0bd75e9ab32babe432614e28997e0faa28c917d32751d1d0c7"
+    },
+    "/solucja/rozdzial-3/poboczne-regiony/": {
+      "chapter": "/solucja/rozdzial-3/",
+      "section": "sekcja-jarkendar-khorata-i-gornicza-dolina",
+      "label": "Jarkendar, Khorata i Górnicza Dolina",
+      "source": "docs/solucja/rozdzial-3/poboczne-regiony.md",
+      "sourceSha": "89944c579184e7507944222c965e3ed70cb45df8c4a5512366ddc5148cccf790",
+      "anchors": {
+        "jarkendar": "jarkendar",
+        "pustynny-pirat-rozbitek": "pustynny-pirat-rozbitek",
+        "utrapiency": "utrapiency",
+        "kamienne-kregi": "kamienne-kregi",
+        "khorata-i-relendel": "khorata-i-relendel",
+        "przez-plomienie-trucizne-i-krew-drugi-sztylet": "przez-plomienie-trucizne-i-krew-drugi-sztylet",
+        "niepokoje-w-khoracie": "niepokoje-w-khoracie",
+        "problem-ze-szczurami": "problem-ze-szczurami",
+        "za-garsc-zlota": "za-garsc-zlota",
+        "gornicza-dolina": "gornicza-dolina",
+        "bagienne-czerwie-i-kraby-blotne": "bagienne-czerwie-i-kraby-blotne",
+        "tablica-teleportacyjna": "kamienne-kregi",
+        "khorata-relendel": "khorata-i-relendel",
+        "przez-plomienie-trucizne-i-krew": "przez-plomienie-trucizne-i-krew-drugi-sztylet",
+        "bagienne-robale-i-kraby-blotne": "bagienne-czerwie-i-kraby-blotne"
+      },
+      "headings": [
+        {
+          "old": "jarkendar",
+          "id": "jarkendar",
+          "title": "Jarkendar",
+          "level": 3
+        },
+        {
+          "old": "pustynny-pirat-rozbitek",
+          "id": "pustynny-pirat-rozbitek",
+          "title": "Pustynny pirat - rozbitek",
+          "level": 4
+        },
+        {
+          "old": "utrapiency",
+          "id": "utrapiency",
+          "title": "Utrapieńcy",
+          "level": 4
+        },
+        {
+          "old": "kamienne-kregi",
+          "id": "kamienne-kregi",
+          "title": "Kamienne kręgi",
+          "level": 4
+        },
+        {
+          "old": "khorata-i-relendel",
+          "id": "khorata-i-relendel",
+          "title": "Khorata i Relendel",
+          "level": 3
+        },
+        {
+          "old": "przez-plomienie-trucizne-i-krew-drugi-sztylet",
+          "id": "przez-plomienie-trucizne-i-krew-drugi-sztylet",
+          "title": "Przez płomienie, truciznę i krew — drugi sztylet",
+          "level": 4
+        },
+        {
+          "old": "niepokoje-w-khoracie",
+          "id": "niepokoje-w-khoracie",
+          "title": "Niepokoje w Khoracie",
+          "level": 4
+        },
+        {
+          "old": "problem-ze-szczurami",
+          "id": "problem-ze-szczurami",
+          "title": "Problem ze szczurami",
+          "level": 4
+        },
+        {
+          "old": "za-garsc-zlota",
+          "id": "za-garsc-zlota",
+          "title": "Za garść złota",
+          "level": 4
+        },
+        {
+          "old": "gornicza-dolina",
+          "id": "gornicza-dolina",
+          "title": "Górnicza Dolina",
+          "level": 3
+        },
+        {
+          "old": "bagienne-czerwie-i-kraby-blotne",
+          "id": "bagienne-czerwie-i-kraby-blotne",
+          "title": "Bagienne czerwie i kraby błotne",
+          "level": 4
+        }
+      ],
+      "aliases": {
+        "tablica-teleportacyjna": "kamienne-kregi",
+        "khorata-relendel": "khorata-i-relendel",
+        "przez-plomienie-trucizne-i-krew": "przez-plomienie-trucizne-i-krew-drugi-sztylet",
+        "bagienne-robale-i-kraby-blotne": "bagienne-czerwie-i-kraby-blotne"
+      },
+      "blockSha": "c9d27f37d9f1fafbaba5a5c7b3a46117167b2bd8e50b606e88b19c969330fadd"
+    },
+    "/solucja/rozdzial-3/przemiana-lesnicy/": {
+      "chapter": "/solucja/rozdzial-3/",
+      "section": "sekcja-druidzi-i-goncy-lesni",
+      "label": "Druidzi i Gońcy Leśni",
+      "source": "docs/solucja/rozdzial-3/przemiana-lesnicy.md",
+      "sourceSha": "4a80bbe2cbeeefdcb129d3079f34ff85cea150e6ac732f24bfe0a8c0fee1a2d9",
+      "anchors": {
+        "druidzi": "druidzi",
+        "trucizna": "trucizna",
+        "pytanie-devera": "pytanie-devera",
+        "paczka-dla-asko": "paczka-dla-asko",
+        "teleportacja": "teleportacja",
+        "goncy-lesni": "goncy-lesni",
+        "wieza-nad-morzem": "wieza-nad-morzem",
+        "miekkie-skory": "miekkie-skory",
+        "pomoc-dla-dragomira-ii": "pomoc-dla-dragomira-ii",
+        "dziwny-klucz": "dziwny-klucz",
+        "tajemniczy-zwoj": "tajemniczy-zwoj",
+        "misa-ofiarna": "misa-ofiarna",
+        "poszukiwany-wojownik-do-walki-wrecz": "poszukiwany-wojownik-do-walki-wrecz",
+        "drewno-dla-elsbeth": "drewno-dla-elsbeth",
+        "magowie-przemiany": "druidzi",
+        "lesnicy": "goncy-lesni",
+        "wieza-nad-jeziorem": "wieza-nad-morzem",
+        "poszukiwany-wojownik": "poszukiwany-wojownik-do-walki-wrecz"
+      },
+      "headings": [
+        {
+          "old": "druidzi",
+          "id": "druidzi",
+          "title": "Druidzi",
+          "level": 3
+        },
+        {
+          "old": "trucizna",
+          "id": "trucizna",
+          "title": "Trucizna",
+          "level": 4
+        },
+        {
+          "old": "pytanie-devera",
+          "id": "pytanie-devera",
+          "title": "Pytanie Devera",
+          "level": 4
+        },
+        {
+          "old": "paczka-dla-asko",
+          "id": "paczka-dla-asko",
+          "title": "Paczka dla Asko",
+          "level": 4
+        },
+        {
+          "old": "teleportacja",
+          "id": "teleportacja",
+          "title": "Teleportacja",
+          "level": 4
+        },
+        {
+          "old": "goncy-lesni",
+          "id": "goncy-lesni",
+          "title": "Gońcy Leśni",
+          "level": 3
+        },
+        {
+          "old": "wieza-nad-morzem",
+          "id": "wieza-nad-morzem",
+          "title": "Wieża nad morzem",
+          "level": 4
+        },
+        {
+          "old": "miekkie-skory",
+          "id": "miekkie-skory",
+          "title": "Miękkie skóry",
+          "level": 4
+        },
+        {
+          "old": "pomoc-dla-dragomira-ii",
+          "id": "pomoc-dla-dragomira-ii",
+          "title": "Pomoc dla Dragomira II",
+          "level": 4
+        },
+        {
+          "old": "dziwny-klucz",
+          "id": "dziwny-klucz",
+          "title": "Dziwny klucz",
+          "level": 4
+        },
+        {
+          "old": "tajemniczy-zwoj",
+          "id": "tajemniczy-zwoj",
+          "title": "Tajemniczy zwój",
+          "level": 4
+        },
+        {
+          "old": "misa-ofiarna",
+          "id": "misa-ofiarna",
+          "title": "Misa ofiarna",
+          "level": 4
+        },
+        {
+          "old": "poszukiwany-wojownik-do-walki-wrecz",
+          "id": "poszukiwany-wojownik-do-walki-wrecz",
+          "title": "Poszukiwany wojownik do walki wręcz",
+          "level": 4
+        },
+        {
+          "old": "drewno-dla-elsbeth",
+          "id": "drewno-dla-elsbeth",
+          "title": "Drewno dla Elsbeth",
+          "level": 4
+        }
+      ],
+      "aliases": {
+        "magowie-przemiany": "druidzi",
+        "lesnicy": "goncy-lesni",
+        "wieza-nad-jeziorem": "wieza-nad-morzem",
+        "poszukiwany-wojownik": "poszukiwany-wojownik-do-walki-wrecz"
+      },
+      "blockSha": "ca2b8bb9792e1b98fbc49c636ecb2a3be15819e2e35a6e962a451e21e63ba286"
+    },
+    "/solucja/rozdzial-3/stary-oboz/": {
+      "chapter": "/solucja/rozdzial-3/",
+      "section": "sekcja-stary-oboz",
+      "label": "Stary Obóz",
+      "source": "docs/solucja/rozdzial-3/stary-oboz.md",
+      "sourceSha": "c453fff440000f2d680c73127337a7e8c5ea029cc9dc42b69cdb9286397c313e",
+      "anchors": {
+        "oferta-dla-demonicznych-rycerzy": "oferta-dla-demonicznych-rycerzy",
+        "ucieczka": "ucieczka",
+        "pierwszy-krok": "pierwszy-krok",
+        "przyneta": "przyneta",
+        "oferta-dla-rycerzy-demonow": "oferta-dla-demonicznych-rycerzy"
+      },
+      "headings": [
+        {
+          "old": "oferta-dla-demonicznych-rycerzy",
+          "id": "oferta-dla-demonicznych-rycerzy",
+          "title": "Oferta dla demonicznych rycerzy",
+          "level": 3
+        },
+        {
+          "old": "ucieczka",
+          "id": "ucieczka",
+          "title": "Ucieczka",
+          "level": 3
+        },
+        {
+          "old": "pierwszy-krok",
+          "id": "pierwszy-krok",
+          "title": "Pierwszy krok",
+          "level": 3
+        },
+        {
+          "old": "przyneta",
+          "id": "przyneta",
+          "title": "Przynęta",
+          "level": 3
+        }
+      ],
+      "aliases": {
+        "oferta-dla-rycerzy-demonow": "oferta-dla-demonicznych-rycerzy"
+      },
+      "blockSha": "09669e3aea7d42a5b6642cf1110cffad7fa2d1ecd3ca64774e3d8d71e607c317"
+    },
+    "/solucja/rozdzial-4/glowny-watek/": {
+      "chapter": "/solucja/rozdzial-4/",
+      "section": "sekcja-glowny-watek",
+      "label": "Główny wątek",
+      "source": "docs/solucja/rozdzial-4/glowny-watek.md",
+      "sourceSha": "5caf6d2ac1ba38c77bf9a4c0acf094a0ec50e1672f364daa657c0266c189855a",
+      "anchors": {
+        "uriziel": "uriziel",
+        "kiepskie-miejsce-na-zlamany-sztych": "kiepskie-miejsce-na-zlamany-sztych",
+        "rada-magow": "rada-magow",
+        "bitwa-jaszczuroludzi": "bitwa-jaszczuroludzi",
+        "demoniczne": "demoniczne",
+        "zbieranie-informacji": "zbieranie-informacji",
+        "oczyszczenie-trzech-gospod": "oczyszczenie-trzech-gospod",
+        "obozy-dreczycieli-dusz": "obozy-dreczycieli-dusz",
+        "zdemaskowanie-urnola": "zdemaskowanie-urnola",
+        "bitwa-z-jaszczurami": "bitwa-jaszczuroludzi",
+        "demoniczne-informacje": "zbieranie-informacji",
+        "demoniczne-gospody": "oczyszczenie-trzech-gospod",
+        "demoniczne-obozy": "obozy-dreczycieli-dusz",
+        "demoniczne-urnol": "zdemaskowanie-urnola"
+      },
+      "headings": [
+        {
+          "old": "uriziel",
+          "id": "uriziel",
+          "title": "Uriziel",
+          "level": 3
+        },
+        {
+          "old": "kiepskie-miejsce-na-zlamany-sztych",
+          "id": "kiepskie-miejsce-na-zlamany-sztych",
+          "title": "Kiepskie miejsce na złamany sztych",
+          "level": 4
+        },
+        {
+          "old": "rada-magow",
+          "id": "rada-magow",
+          "title": "Rada Magów",
+          "level": 3
+        },
+        {
+          "old": "bitwa-jaszczuroludzi",
+          "id": "bitwa-jaszczuroludzi",
+          "title": "Bitwa jaszczuroludzi",
+          "level": 3
+        },
+        {
+          "old": "demoniczne",
+          "id": "demoniczne",
+          "title": "Demoniczne",
+          "level": 3
+        },
+        {
+          "old": "zbieranie-informacji",
+          "id": "zbieranie-informacji",
+          "title": "Zbieranie informacji",
+          "level": 4
+        },
+        {
+          "old": "oczyszczenie-trzech-gospod",
+          "id": "oczyszczenie-trzech-gospod",
+          "title": "Oczyszczenie trzech gospód",
+          "level": 4
+        },
+        {
+          "old": "obozy-dreczycieli-dusz",
+          "id": "obozy-dreczycieli-dusz",
+          "title": "Obozy dręczycieli dusz",
+          "level": 4
+        },
+        {
+          "old": "zdemaskowanie-urnola",
+          "id": "zdemaskowanie-urnola",
+          "title": "Zdemaskowanie Urnola",
+          "level": 4
+        }
+      ],
+      "aliases": {
+        "bitwa-z-jaszczurami": "bitwa-jaszczuroludzi",
+        "demoniczne-informacje": "zbieranie-informacji",
+        "demoniczne-gospody": "oczyszczenie-trzech-gospod",
+        "demoniczne-obozy": "obozy-dreczycieli-dusz",
+        "demoniczne-urnol": "zdemaskowanie-urnola"
+      },
+      "blockSha": "436601a9c406daaf30db482aa6b2b766ffbab7cafe7f3f662a79dc4b0c0a54c0"
+    },
+    "/solucja/rozdzial-4/gildie/": {
+      "chapter": "/solucja/rozdzial-4/",
+      "section": "sekcja-pozostale-gildie",
+      "label": "Pozostałe gildie",
+      "source": "docs/solucja/rozdzial-4/gildie.md",
+      "sourceSha": "06b0a7a88aef28d2b0580835bd9e36032ca66173992f4db6bf351dc1001d68d5",
+      "anchors": {
+        "magowie-ognia": "magowie-ognia",
+        "patherion-kontynuacja": "patherion-kontynuacja",
+        "aury-i-krysztaly": "aury-i-krysztaly",
+        "polowanie-na-wiedzmy": "polowanie-na-wiedzmy",
+        "krolowa-wiedzm": "krolowa-wiedzm",
+        "najemnicy": "najemnicy",
+        "ostrze-dla-sentenzy": "ostrze-dla-sentenzy",
+        "magowie-wody": "magowie-wody",
+        "plaga-rzadko-przychodzi-sama-i-scierwa": "plaga-rzadko-przychodzi-sama-i-scierwa",
+        "bandyci": "bandyci",
+        "starzec-z-lasu": "starzec-z-lasu",
+        "gildia-zlodziei": "gildia-zlodziei",
+        "nowy-dom": "nowy-dom",
+        "i-ukradnij-nam-powszedni-chleb": "i-ukradnij-nam-powszedni-chleb",
+        "5-wspanialych-lotrow": "5-wspanialych-lotrow",
+        "piraci": "piraci",
+        "poszukiwanie-skarbu": "poszukiwanie-skarbu",
+        "druidzi": "druidzi",
+        "proba": "proba",
+        "patherion": "patherion-kontynuacja",
+        "plaga-rzadko-przychodzi-sama": "plaga-rzadko-przychodzi-sama-i-scierwa",
+        "stary-czlowiek-z-lasu": "starzec-z-lasu",
+        "piec-wspanialych-lotrow": "5-wspanialych-lotrow",
+        "magowie-przemiany": "druidzi"
+      },
+      "headings": [
+        {
+          "old": "magowie-ognia",
+          "id": "magowie-ognia",
+          "title": "Magowie Ognia",
+          "level": 3
+        },
+        {
+          "old": "patherion-kontynuacja",
+          "id": "patherion-kontynuacja",
+          "title": "Patherion — kontynuacja",
+          "level": 4
+        },
+        {
+          "old": "aury-i-krysztaly",
+          "id": "aury-i-krysztaly",
+          "title": "Aury i kryształy",
+          "level": 4
+        },
+        {
+          "old": "polowanie-na-wiedzmy",
+          "id": "polowanie-na-wiedzmy",
+          "title": "Polowanie na wiedźmy",
+          "level": 4
+        },
+        {
+          "old": "krolowa-wiedzm",
+          "id": "krolowa-wiedzm",
+          "title": "Królowa wiedźm",
+          "level": 4
+        },
+        {
+          "old": "najemnicy",
+          "id": "najemnicy",
+          "title": "Najemnicy",
+          "level": 3
+        },
+        {
+          "old": "ostrze-dla-sentenzy",
+          "id": "ostrze-dla-sentenzy",
+          "title": "Ostrze dla Sentenzy",
+          "level": 4
+        },
+        {
+          "old": "magowie-wody",
+          "id": "magowie-wody",
+          "title": "Magowie Wody",
+          "level": 3
+        },
+        {
+          "old": "plaga-rzadko-przychodzi-sama-i-scierwa",
+          "id": "plaga-rzadko-przychodzi-sama-i-scierwa",
+          "title": "Plaga rzadko przychodzi sama i Ścierwa",
+          "level": 4
+        },
+        {
+          "old": "bandyci",
+          "id": "bandyci",
+          "title": "Bandyci",
+          "level": 3
+        },
+        {
+          "old": "starzec-z-lasu",
+          "id": "starzec-z-lasu",
+          "title": "Starzec z Lasu",
+          "level": 4
+        },
+        {
+          "old": "gildia-zlodziei",
+          "id": "gildia-zlodziei",
+          "title": "Gildia Złodziei",
+          "level": 3
+        },
+        {
+          "old": "nowy-dom",
+          "id": "nowy-dom",
+          "title": "Nowy dom",
+          "level": 4
+        },
+        {
+          "old": "i-ukradnij-nam-powszedni-chleb",
+          "id": "i-ukradnij-nam-powszedni-chleb",
+          "title": "I ukradnij nam powszedni chleb",
+          "level": 4
+        },
+        {
+          "old": "5-wspanialych-lotrow",
+          "id": "5-wspanialych-lotrow",
+          "title": "5 wspaniałych łotrów",
+          "level": 4
+        },
+        {
+          "old": "piraci",
+          "id": "piraci",
+          "title": "Piraci",
+          "level": 3
+        },
+        {
+          "old": "poszukiwanie-skarbu",
+          "id": "poszukiwanie-skarbu",
+          "title": "Poszukiwanie skarbu",
+          "level": 4
+        },
+        {
+          "old": "druidzi",
+          "id": "druidzi",
+          "title": "Druidzi",
+          "level": 3
+        },
+        {
+          "old": "proba",
+          "id": "proba",
+          "title": "Próba",
+          "level": 4
+        }
+      ],
+      "aliases": {
+        "patherion": "patherion-kontynuacja",
+        "plaga-rzadko-przychodzi-sama": "plaga-rzadko-przychodzi-sama-i-scierwa",
+        "stary-czlowiek-z-lasu": "starzec-z-lasu",
+        "piec-wspanialych-lotrow": "5-wspanialych-lotrow",
+        "magowie-przemiany": "druidzi"
+      },
+      "blockSha": "3b93d769750fff21722bccb344182e410cc04cb27726f173b5334f6457f9ba85"
+    },
+    "/solucja/rozdzial-4/czarni-magowie/": {
+      "chapter": "/solucja/rozdzial-4/",
+      "section": "sekcja-magowie-mroku-i-wojownicy-mroku",
+      "label": "Magowie Mroku i Wojownicy Mroku",
+      "source": "docs/solucja/rozdzial-4/czarni-magowie.md",
+      "sourceSha": "9fe3c1ba29f5e1d27a2baf6ad733aca45f9d06e634c534212991231378009d90",
+      "anchors": {
+        "ulepszanie-zbroi": "ulepszanie-zbroi",
+        "poszukiwania": "poszukiwania",
+        "gwardia-innosa": "gwardia-innosa",
+        "oblezenie": "oblezenie",
+        "nowa-bron": "nowa-bron",
+        "kiel-trolla": "kiel-trolla",
+        "zniszczony-oltarz-beliara": "zniszczony-oltarz-beliara",
+        "morderca-w-nocy": "morderca-w-nocy",
+        "przelom": "przelom",
+        "pomoc-najemnikow": "pomoc-najemnikow",
+        "miecz-innosa": "miecz-innosa",
+        "ocal-wyznawcow-adanosa": "ocal-wyznawcow-adanosa",
+        "dojscie-do-swiatyni": "dojscie-do-swiatyni",
+        "wyzwolenie": "wyzwolenie",
+        "postaw-oboz-na-nogi": "postaw-oboz-na-nogi",
+        "brandon-na-odwyku": "brandon-na-odwyku",
+        "nurkowanie": "nurkowanie",
+        "ranny": "ranny",
+        "zaginiony-przyjaciel": "zaginiony-przyjaciel",
+        "topor-bonesa": "topor-bonesa",
+        "bron-dla-garetta": "bron-dla-garetta",
+        "nieumarli-henryego": "nieumarli-henryego",
+        "leniwa-banda": "leniwa-banda",
+        "sztylet-beliara": "sztylet-beliara"
+      },
+      "headings": [
+        {
+          "old": "ulepszanie-zbroi",
+          "id": "ulepszanie-zbroi",
+          "title": "Ulepszanie zbroi",
+          "level": 3
+        },
+        {
+          "old": "poszukiwania",
+          "id": "poszukiwania",
+          "title": "Poszukiwania",
+          "level": 3
+        },
+        {
+          "old": "gwardia-innosa",
+          "id": "gwardia-innosa",
+          "title": "Gwardia Innosa",
+          "level": 3
+        },
+        {
+          "old": "oblezenie",
+          "id": "oblezenie",
+          "title": "Oblężenie",
+          "level": 3
+        },
+        {
+          "old": "nowa-bron",
+          "id": "nowa-bron",
+          "title": "Nowa broń",
+          "level": 4
+        },
+        {
+          "old": "kiel-trolla",
+          "id": "kiel-trolla",
+          "title": "Kieł trolla",
+          "level": 4
+        },
+        {
+          "old": "zniszczony-oltarz-beliara",
+          "id": "zniszczony-oltarz-beliara",
+          "title": "Zniszczony ołtarz Beliara",
+          "level": 4
+        },
+        {
+          "old": "morderca-w-nocy",
+          "id": "morderca-w-nocy",
+          "title": "Morderca w nocy",
+          "level": 4
+        },
+        {
+          "old": "przelom",
+          "id": "przelom",
+          "title": "Przełom",
+          "level": 4
+        },
+        {
+          "old": "pomoc-najemnikow",
+          "id": "pomoc-najemnikow",
+          "title": "Pomoc najemników",
+          "level": 3
+        },
+        {
+          "old": "miecz-innosa",
+          "id": "miecz-innosa",
+          "title": "Miecz Innosa",
+          "level": 3
+        },
+        {
+          "old": "ocal-wyznawcow-adanosa",
+          "id": "ocal-wyznawcow-adanosa",
+          "title": "Ocal wyznawców Adanosa",
+          "level": 4
+        },
+        {
+          "old": "dojscie-do-swiatyni",
+          "id": "dojscie-do-swiatyni",
+          "title": "Dojście do świątyni",
+          "level": 4
+        },
+        {
+          "old": "wyzwolenie",
+          "id": "wyzwolenie",
+          "title": "Wyzwolenie",
+          "level": 3
+        },
+        {
+          "old": "postaw-oboz-na-nogi",
+          "id": "postaw-oboz-na-nogi",
+          "title": "Postaw obóz na nogi",
+          "level": 3
+        },
+        {
+          "old": "brandon-na-odwyku",
+          "id": "brandon-na-odwyku",
+          "title": "Brandon na odwyku",
+          "level": 4
+        },
+        {
+          "old": "nurkowanie",
+          "id": "nurkowanie",
+          "title": "Nurkowanie",
+          "level": 4
+        },
+        {
+          "old": "ranny",
+          "id": "ranny",
+          "title": "Ranny",
+          "level": 4
+        },
+        {
+          "old": "zaginiony-przyjaciel",
+          "id": "zaginiony-przyjaciel",
+          "title": "Zaginiony przyjaciel",
+          "level": 4
+        },
+        {
+          "old": "topor-bonesa",
+          "id": "topor-bonesa",
+          "title": "Topór Bonesa",
+          "level": 4
+        },
+        {
+          "old": "bron-dla-garetta",
+          "id": "bron-dla-garetta",
+          "title": "Broń dla Garetta",
+          "level": 4
+        },
+        {
+          "old": "nieumarli-henryego",
+          "id": "nieumarli-henryego",
+          "title": "Nieumarli Henry'ego",
+          "level": 4
+        },
+        {
+          "old": "leniwa-banda",
+          "id": "leniwa-banda",
+          "title": "Leniwa banda",
+          "level": 4
+        },
+        {
+          "old": "sztylet-beliara",
+          "id": "sztylet-beliara",
+          "title": "Sztylet Beliara",
+          "level": 3
+        }
+      ],
+      "aliases": {},
+      "blockSha": "b87f5ba6ab9c4a135baea1ddfbe4a1df8c9366aa1d014d95c9d35f6c25ff62c5"
+    },
+    "/solucja/rozdzial-4/zadania-poboczne/": {
+      "chapter": "/solucja/rozdzial-4/",
+      "section": "sekcja-zadania-poboczne",
+      "label": "Zadania poboczne",
+      "source": "docs/solucja/rozdzial-4/zadania-poboczne.md",
+      "sourceSha": "39753b6d19be74ef94f6fc1653ba0b833aceff6f9172ec0a14024bcd33395926",
+      "anchors": {
+        "zadania-mistrzow": "zadania-mistrzow",
+        "plany-ucieczki": "plany-ucieczki",
+        "kobieta-w-futrze-warga": "kobieta-w-futrze-warga",
+        "wielkie-plany": "wielkie-plany",
+        "prezent-dla-thorbena": "prezent-dla-thorbena",
+        "khorinis-i-okolice": "khorinis-i-okolice",
+        "wielka-cisza": "wielka-cisza",
+        "pierscien-z-pieczecia": "pierscien-z-pieczecia",
+        "cicha-nadzieja": "cicha-nadzieja",
+        "sprawa-koncentracji": "sprawa-koncentracji",
+        "torba-pelna-grozy": "torba-pelna-grozy",
+        "ziolo-to-ziolo": "ziolo-to-ziolo",
+        "co-rodzi-ciemnosc": "co-rodzi-ciemnosc",
+        "jarkendar": "jarkendar",
+        "tajemnica-jaszczuroludzi": "tajemnica-jaszczuroludzi",
+        "relendel": "relendel",
+        "przez-plomienie-trucizne-i-krew-kontynuacja": "przez-plomienie-trucizne-i-krew-kontynuacja",
+        "khorinis": "khorinis-i-okolice",
+        "torba-zakupowa-grozy": "torba-pelna-grozy",
+        "tajemnica-jaszczurow": "tajemnica-jaszczuroludzi",
+        "przez-plomienie-trucizne-i-krew": "przez-plomienie-trucizne-i-krew-kontynuacja"
+      },
+      "headings": [
+        {
+          "old": "zadania-mistrzow",
+          "id": "zadania-mistrzow",
+          "title": "Zadania mistrzów",
+          "level": 3
+        },
+        {
+          "old": "plany-ucieczki",
+          "id": "plany-ucieczki",
+          "title": "Plany ucieczki",
+          "level": 4
+        },
+        {
+          "old": "kobieta-w-futrze-warga",
+          "id": "kobieta-w-futrze-warga",
+          "title": "Kobieta w futrze warga",
+          "level": 4
+        },
+        {
+          "old": "wielkie-plany",
+          "id": "wielkie-plany",
+          "title": "Wielkie plany",
+          "level": 4
+        },
+        {
+          "old": "prezent-dla-thorbena",
+          "id": "prezent-dla-thorbena",
+          "title": "Prezent dla Thorbena",
+          "level": 4
+        },
+        {
+          "old": "khorinis-i-okolice",
+          "id": "khorinis-i-okolice",
+          "title": "Khorinis i okolice",
+          "level": 3
+        },
+        {
+          "old": "wielka-cisza",
+          "id": "wielka-cisza",
+          "title": "Wielka cisza",
+          "level": 4
+        },
+        {
+          "old": "pierscien-z-pieczecia",
+          "id": "pierscien-z-pieczecia",
+          "title": "Pierścień z pieczęcią",
+          "level": 4
+        },
+        {
+          "old": "cicha-nadzieja",
+          "id": "cicha-nadzieja",
+          "title": "Cicha nadzieja",
+          "level": 4
+        },
+        {
+          "old": "sprawa-koncentracji",
+          "id": "sprawa-koncentracji",
+          "title": "Sprawa koncentracji",
+          "level": 4
+        },
+        {
+          "old": "torba-pelna-grozy",
+          "id": "torba-pelna-grozy",
+          "title": "Torba pełna grozy",
+          "level": 4
+        },
+        {
+          "old": "ziolo-to-ziolo",
+          "id": "ziolo-to-ziolo",
+          "title": "Zioło to zioło",
+          "level": 4
+        },
+        {
+          "old": "co-rodzi-ciemnosc",
+          "id": "co-rodzi-ciemnosc",
+          "title": "Co rodzi ciemność",
+          "level": 4
+        },
+        {
+          "old": "jarkendar",
+          "id": "jarkendar",
+          "title": "Jarkendar",
+          "level": 3
+        },
+        {
+          "old": "tajemnica-jaszczuroludzi",
+          "id": "tajemnica-jaszczuroludzi",
+          "title": "Tajemnica jaszczuroludzi",
+          "level": 4
+        },
+        {
+          "old": "relendel",
+          "id": "relendel",
+          "title": "Relendel",
+          "level": 3
+        },
+        {
+          "old": "przez-plomienie-trucizne-i-krew-kontynuacja",
+          "id": "przez-plomienie-trucizne-i-krew-kontynuacja",
+          "title": "Przez płomienie, truciznę i krew — kontynuacja",
+          "level": 4
+        }
+      ],
+      "aliases": {
+        "khorinis": "khorinis-i-okolice",
+        "torba-zakupowa-grozy": "torba-pelna-grozy",
+        "tajemnica-jaszczurow": "tajemnica-jaszczuroludzi",
+        "przez-plomienie-trucizne-i-krew": "przez-plomienie-trucizne-i-krew-kontynuacja"
+      },
+      "blockSha": "2f8deb361d49da64c3b53c23d0b38bf4c6651d40a097da710ebc20fdc35915ce"
+    },
+    "/solucja/rozdzial-5/glowny-watek/": {
+      "chapter": "/solucja/rozdzial-5/",
+      "section": "sekcja-uriziel-i-irdorath",
+      "label": "Uriziel i Irdorath",
+      "source": "docs/solucja/rozdzial-5/glowny-watek.md",
+      "sourceSha": "a51b393195bf771cbf7aca346b4bd3a64ff25eb315956cbe638992f47235ced9",
+      "anchors": {
+        "uriziel-kontynuacja": "uriziel-kontynuacja",
+        "trzy-kamienie-dusz": "trzy-kamienie-dusz",
+        "rytual-naprawy": "rytual-naprawy",
+        "zaloga-na-wyspe": "zaloga-na-wyspe",
+        "rzemieslnik-i-alchemik": "rzemieslnik-i-alchemik",
+        "uriziel": "uriziel-kontynuacja"
+      },
+      "headings": [
+        {
+          "old": "uriziel-kontynuacja",
+          "id": "uriziel-kontynuacja",
+          "title": "Uriziel — kontynuacja",
+          "level": 3
+        },
+        {
+          "old": "trzy-kamienie-dusz",
+          "id": "trzy-kamienie-dusz",
+          "title": "Trzy kamienie dusz",
+          "level": 4
+        },
+        {
+          "old": "rytual-naprawy",
+          "id": "rytual-naprawy",
+          "title": "Rytuał naprawy",
+          "level": 4
+        },
+        {
+          "old": "zaloga-na-wyspe",
+          "id": "zaloga-na-wyspe",
+          "title": "Załoga na wyspę",
+          "level": 3
+        },
+        {
+          "old": "rzemieslnik-i-alchemik",
+          "id": "rzemieslnik-i-alchemik",
+          "title": "Rzemieślnik i alchemik",
+          "level": 3
+        }
+      ],
+      "aliases": {
+        "uriziel": "uriziel-kontynuacja"
+      },
+      "blockSha": "7359ce0ee7678e56f541aa4ad7fd340c5f39f991158030c5bed6f7367d2eeeee"
+    },
+    "/solucja/rozdzial-5/gildie-glowne/": {
+      "chapter": "/solucja/rozdzial-5/",
+      "section": "sekcja-gildie-glowne",
+      "label": "Gildie główne",
+      "source": "docs/solucja/rozdzial-5/gildie-glowne.md",
+      "sourceSha": "36db894b6a972ff331734bbcc3fc52a7f08db2ea168c9be6c5a4bf728171a450",
+      "anchors": {
+        "magowie-ognia": "magowie-ognia",
+        "straz-miejska-i-paladyni": "straz-miejska-i-paladyni",
+        "morderstwo-to-jego-hobby": "morderstwo-to-jego-hobby",
+        "pulapka": "pulapka",
+        "dziedzictwo-andre": "dziedzictwo-andre",
+        "likwidacja-gildii-zlodziei": "likwidacja-gildii-zlodziei",
+        "ostrze-innosa": "ostrze-innosa",
+        "poslaniec-pokoju": "poslaniec-pokoju",
+        "niech-innos-zatka-nam-nosy": "niech-innos-zatka-nam-nosy",
+        "swoj-czy-wrog": "swoj-czy-wrog",
+        "wiernosc-krolowi-wiernosc-miastu": "wiernosc-krolowi-wiernosc-miastu",
+        "magowie-mroku": "magowie-mroku",
+        "potwor-w-bibliotece": "potwor-w-bibliotece",
+        "magowie-wody": "magowie-wody",
+        "szal": "szal",
+        "paladyni": "straz-miejska-i-paladyni",
+        "czarni-magowie": "magowie-mroku"
+      },
+      "headings": [
+        {
+          "old": "magowie-ognia",
+          "id": "magowie-ognia",
+          "title": "Magowie Ognia",
+          "level": 3
+        },
+        {
+          "old": "straz-miejska-i-paladyni",
+          "id": "straz-miejska-i-paladyni",
+          "title": "Straż miejska i paladyni",
+          "level": 3
+        },
+        {
+          "old": "morderstwo-to-jego-hobby",
+          "id": "morderstwo-to-jego-hobby",
+          "title": "Morderstwo to jego hobby",
+          "level": 4
+        },
+        {
+          "old": "pulapka",
+          "id": "pulapka",
+          "title": "Pułapka",
+          "level": 4
+        },
+        {
+          "old": "dziedzictwo-andre",
+          "id": "dziedzictwo-andre",
+          "title": "Dziedzictwo Andre",
+          "level": 4
+        },
+        {
+          "old": "likwidacja-gildii-zlodziei",
+          "id": "likwidacja-gildii-zlodziei",
+          "title": "Likwidacja Gildii Złodziei",
+          "level": 4
+        },
+        {
+          "old": "ostrze-innosa",
+          "id": "ostrze-innosa",
+          "title": "Ostrze Innosa",
+          "level": 4
+        },
+        {
+          "old": "poslaniec-pokoju",
+          "id": "poslaniec-pokoju",
+          "title": "Posłaniec pokoju",
+          "level": 4
+        },
+        {
+          "old": "niech-innos-zatka-nam-nosy",
+          "id": "niech-innos-zatka-nam-nosy",
+          "title": "Niech Innos zatka nam nosy",
+          "level": 4
+        },
+        {
+          "old": "swoj-czy-wrog",
+          "id": "swoj-czy-wrog",
+          "title": "Swój czy wróg?",
+          "level": 4
+        },
+        {
+          "old": "wiernosc-krolowi-wiernosc-miastu",
+          "id": "wiernosc-krolowi-wiernosc-miastu",
+          "title": "Wierność królowi! Wierność miastu?",
+          "level": 4
+        },
+        {
+          "old": "magowie-mroku",
+          "id": "magowie-mroku",
+          "title": "Magowie Mroku",
+          "level": 3
+        },
+        {
+          "old": "potwor-w-bibliotece",
+          "id": "potwor-w-bibliotece",
+          "title": "Potwór w bibliotece",
+          "level": 4
+        },
+        {
+          "old": "magowie-wody",
+          "id": "magowie-wody",
+          "title": "Magowie Wody",
+          "level": 3
+        },
+        {
+          "old": "szal",
+          "id": "szal",
+          "title": "Szał",
+          "level": 4
+        }
+      ],
+      "aliases": {
+        "paladyni": "straz-miejska-i-paladyni",
+        "czarni-magowie": "magowie-mroku"
+      },
+      "blockSha": "dbd72e894f5873cf8bf524a6ed18b15394f602eb87216e180c14025231b8b190"
+    },
+    "/solucja/rozdzial-5/asasyni/": {
+      "chapter": "/solucja/rozdzial-5/",
+      "section": "sekcja-asasyni",
+      "label": "Asasyni",
+      "source": "docs/solucja/rozdzial-5/asasyni.md",
+      "sourceSha": "09855abf2e2e41ee92fb02fabaed1f10776c6348edffba69b4be0dba9305f760",
+      "anchors": {
+        "droga-wojownika": "droga-wojownika",
+        "rytualny-sztylet": "rytualny-sztylet",
+        "zlecenie-pustelnika": "zlecenie-pustelnika",
+        "trzeci-krwawy-puchar-wojownik": "trzeci-krwawy-puchar-wojownik",
+        "spisek": "spisek",
+        "droga-maga": "droga-maga",
+        "trzeci-krwawy-puchar-mag": "trzeci-krwawy-puchar-mag",
+        "stalowy-kilof": "stalowy-kilof",
+        "tluste-lupy": "tluste-lupy",
+        "tesknota-za-domem": "tesknota-za-domem",
+        "strach-przed-smiercia": "strach-przed-smiercia",
+        "zloto-asasynow": "zloto-asasynow",
+        "powrot": "powrot"
+      },
+      "headings": [
+        {
+          "old": "droga-wojownika",
+          "id": "droga-wojownika",
+          "title": "Droga wojownika",
+          "level": 3
+        },
+        {
+          "old": "rytualny-sztylet",
+          "id": "rytualny-sztylet",
+          "title": "Rytualny sztylet",
+          "level": 4
+        },
+        {
+          "old": "zlecenie-pustelnika",
+          "id": "zlecenie-pustelnika",
+          "title": "Zlecenie pustelnika",
+          "level": 4
+        },
+        {
+          "old": "trzeci-krwawy-puchar-wojownik",
+          "id": "trzeci-krwawy-puchar-wojownik",
+          "title": "Trzeci Krwawy puchar — wojownik",
+          "level": 4
+        },
+        {
+          "old": "spisek",
+          "id": "spisek",
+          "title": "Spisek",
+          "level": 4
+        },
+        {
+          "old": "droga-maga",
+          "id": "droga-maga",
+          "title": "Droga maga",
+          "level": 3
+        },
+        {
+          "old": "trzeci-krwawy-puchar-mag",
+          "id": "trzeci-krwawy-puchar-mag",
+          "title": "Trzeci Krwawy puchar — mag",
+          "level": 4
+        },
+        {
+          "old": "stalowy-kilof",
+          "id": "stalowy-kilof",
+          "title": "Stalowy kilof",
+          "level": 4
+        },
+        {
+          "old": "tluste-lupy",
+          "id": "tluste-lupy",
+          "title": "Tłuste łupy",
+          "level": 4
+        },
+        {
+          "old": "tesknota-za-domem",
+          "id": "tesknota-za-domem",
+          "title": "Tęsknota za domem",
+          "level": 4
+        },
+        {
+          "old": "strach-przed-smiercia",
+          "id": "strach-przed-smiercia",
+          "title": "Strach przed śmiercią",
+          "level": 4
+        },
+        {
+          "old": "zloto-asasynow",
+          "id": "zloto-asasynow",
+          "title": "Złoto asasynów",
+          "level": 4
+        },
+        {
+          "old": "powrot",
+          "id": "powrot",
+          "title": "Powrót",
+          "level": 4
+        }
+      ],
+      "aliases": {},
+      "blockSha": "57c683d9d0677f67cc35ff676bd15f36c0f51cbf635be8a2a4ed3fa29c436b6b"
+    },
+    "/solucja/rozdzial-5/zadania-poboczne/": {
+      "chapter": "/solucja/rozdzial-5/",
+      "section": "sekcja-goncy-lesni-i-zadania-poboczne",
+      "label": "Gońcy Leśni i zadania poboczne",
+      "source": "docs/solucja/rozdzial-5/zadania-poboczne.md",
+      "sourceSha": "1ddc432a18a878dd8c05209b5f468d8ad7009bed52e676969201cd184eb0c9f2",
+      "anchors": {
+        "goncy-lesni": "goncy-lesni",
+        "slodka-woda": "slodka-woda",
+        "podroz-do-relendel": "podroz-do-relendel",
+        "posilek-dla-augusta": "posilek-dla-augusta",
+        "nedzarz": "nedzarz",
+        "ojciec-nedzarza": "ojciec-nedzarza",
+        "zaklecia-runiczne": "zaklecia-runiczne",
+        "decyzja-w-smoczej-dolinie": "decyzja-w-smoczej-dolinie",
+        "gra-liczb": "gra-liczb",
+        "smocze-pragnienie": "smocze-pragnienie",
+        "poszukiwacz-znaleziony": "poszukiwacz-znaleziony",
+        "smierc-wasalom": "smierc-wasalom",
+        "khorinis": "khorinis",
+        "niepozadane-niespodzianki": "niepozadane-niespodzianki",
+        "dzicy-lokatorzy": "dzicy-lokatorzy",
+        "i-drobnica-sie-liczy": "i-drobnica-sie-liczy",
+        "powrot-do-korzeni": "powrot-do-korzeni",
+        "relendel": "relendel",
+        "przez-plomienie-trucizne-i-krew-kontynuacja": "przez-plomienie-trucizne-i-krew-kontynuacja",
+        "gelato": "gelato",
+        "pochodzenie-snieznych-duchow": "pochodzenie-snieznych-duchow",
+        "mysliwi": "goncy-lesni",
+        "przez-plomienie-trucizne-i-krew": "przez-plomienie-trucizne-i-krew-kontynuacja"
+      },
+      "headings": [
+        {
+          "old": "goncy-lesni",
+          "id": "goncy-lesni",
+          "title": "Gońcy Leśni",
+          "level": 3
+        },
+        {
+          "old": "slodka-woda",
+          "id": "slodka-woda",
+          "title": "Słodka woda",
+          "level": 4
+        },
+        {
+          "old": "podroz-do-relendel",
+          "id": "podroz-do-relendel",
+          "title": "Podróż do Relendel",
+          "level": 4
+        },
+        {
+          "old": "posilek-dla-augusta",
+          "id": "posilek-dla-augusta",
+          "title": "Posiłek dla Augusta",
+          "level": 4
+        },
+        {
+          "old": "nedzarz",
+          "id": "nedzarz",
+          "title": "Nędzarz",
+          "level": 4
+        },
+        {
+          "old": "ojciec-nedzarza",
+          "id": "ojciec-nedzarza",
+          "title": "Ojciec nędzarza",
+          "level": 4
+        },
+        {
+          "old": "zaklecia-runiczne",
+          "id": "zaklecia-runiczne",
+          "title": "Zaklęcia runiczne",
+          "level": 4
+        },
+        {
+          "old": "decyzja-w-smoczej-dolinie",
+          "id": "decyzja-w-smoczej-dolinie",
+          "title": "Decyzja w Smoczej Dolinie",
+          "level": 4
+        },
+        {
+          "old": "gra-liczb",
+          "id": "gra-liczb",
+          "title": "Gra liczb",
+          "level": 4
+        },
+        {
+          "old": "smocze-pragnienie",
+          "id": "smocze-pragnienie",
+          "title": "Smocze pragnienie",
+          "level": 4
+        },
+        {
+          "old": "poszukiwacz-znaleziony",
+          "id": "poszukiwacz-znaleziony",
+          "title": "Poszukiwacz znaleziony",
+          "level": 4
+        },
+        {
+          "old": "smierc-wasalom",
+          "id": "smierc-wasalom",
+          "title": "Śmierć wasalom",
+          "level": 4
+        },
+        {
+          "old": "khorinis",
+          "id": "khorinis",
+          "title": "Khorinis",
+          "level": 3
+        },
+        {
+          "old": "niepozadane-niespodzianki",
+          "id": "niepozadane-niespodzianki",
+          "title": "Niepożądane niespodzianki",
+          "level": 4
+        },
+        {
+          "old": "dzicy-lokatorzy",
+          "id": "dzicy-lokatorzy",
+          "title": "Dzicy lokatorzy",
+          "level": 4
+        },
+        {
+          "old": "i-drobnica-sie-liczy",
+          "id": "i-drobnica-sie-liczy",
+          "title": "I drobnica się liczy",
+          "level": 4
+        },
+        {
+          "old": "powrot-do-korzeni",
+          "id": "powrot-do-korzeni",
+          "title": "Powrót do korzeni",
+          "level": 4
+        },
+        {
+          "old": "relendel",
+          "id": "relendel",
+          "title": "Relendel",
+          "level": 3
+        },
+        {
+          "old": "przez-plomienie-trucizne-i-krew-kontynuacja",
+          "id": "przez-plomienie-trucizne-i-krew-kontynuacja",
+          "title": "Przez płomienie, truciznę i krew — kontynuacja",
+          "level": 4
+        },
+        {
+          "old": "gelato",
+          "id": "gelato",
+          "title": "Gelato",
+          "level": 3
+        },
+        {
+          "old": "pochodzenie-snieznych-duchow",
+          "id": "pochodzenie-snieznych-duchow",
+          "title": "Pochodzenie śnieżnych duchów",
+          "level": 4
+        }
+      ],
+      "aliases": {
+        "mysliwi": "goncy-lesni",
+        "przez-plomienie-trucizne-i-krew": "przez-plomienie-trucizne-i-krew-kontynuacja"
+      },
+      "blockSha": "3174cc1b0fb8309b69650c59fe59d1a5159c71746561f7d262b94a41d8db1c20"
+    },
+    "/solucja/rozdzial-6/final/": {
+      "chapter": "/solucja/rozdzial-6/",
+      "section": "sekcja-final",
+      "label": "Finał",
+      "source": "docs/solucja/rozdzial-6/final.md",
+      "sourceSha": "4190d6567f853dc6d98f660285abc85d5513931d748ffb2fc2bd9c9c4bc54323",
+      "anchors": {
+        "xeres": "xeres"
+      },
+      "headings": [
+        {
+          "old": "xeres",
+          "id": "xeres",
+          "title": "Xeres",
+          "level": 3
+        }
+      ],
+      "aliases": {},
+      "blockSha": "4d7d385ea648fa5b470c7d11954a0cf9d14785b0e1d3232406fd293871c194d0"
+    },
+    "/solucja/rozdzial-2/gwardia-piraci/": {
+      "chapter": "/solucja/rozdzial-2/",
+      "section": "sekcja-gwardia-krolewska",
+      "label": "Spis zadań Gwardii Królewskiej i piratów",
+      "source": "docs/solucja/rozdzial-2/gildie-poboczne-gwardia-piraci.md",
+      "sourceSha": "e4de2ec66ecdc58281e27dc216c2d029b690e73b9b1db87e134029148ce55e58",
+      "referenceOnly": true,
+      "anchors": {
+        "gwardia-krolewska": "gwardia-krolewska",
+        "piraci-w-jarkendarze": "piraci-w-jarkendarze",
+        "krolewska-gwardia": "gwardia-krolewska",
+        "list-do-paladynow": "list-do-paladynow",
+        "przygotowania-do-kopalni": "przygotowania-do-wyprawy-do-kopalni",
+        "zaopatrzenie-w-zywnosc": "zaopatrzenie-w-zywnosc",
+        "drewno-przeciw-kamieniowi": "drewno-przeciw-kamieniowi",
+        "nowi-ludzie-do-kopalni": "nowi-ludzie-do-kopalni",
+        "piraci": "piraci-w-jarkendarze",
+        "jedzenie-dla-malcoma": "jedzenie-dla-malcolma",
+        "mieso-kasacza-dla-henryego": "mieso-kasacza-dla-henryego",
+        "skarby-grega": "skarby-grega",
+        "jaszczur-plazowy": "nadmorski-jaszczur",
+        "grupa-abordazowa-morgana": "grupa-abordazowa-morgana",
+        "grupa-abordazowa-francisa": "grupa-abordazowa-francisa",
+        "skip-bez-wiosla": "skip-bez-wiosla",
+        "grupa-abordazowa-henryego": "grupa-abordazowa-henryego",
+        "grupa-abordazowa": "grupa-abordazowa"
+      },
+      "headings": [],
+      "aliases": {}
+    },
+    "/solucja/rozdzial-3/gwardia-piraci/": {
+      "chapter": "/solucja/rozdzial-3/",
+      "section": "sekcja-gwardia-krolewska",
+      "label": "Spis zadań Gwardii Królewskiej i piratów",
+      "source": "docs/solucja/rozdzial-3/gwardia-piraci.md",
+      "sourceSha": "c57f90ff22c193aa237e3c0f8538e54aa0d2bebf699a7a2abc3a22b0920b4925",
+      "referenceOnly": true,
+      "anchors": {
+        "gwardia-krolewska": "gwardia-krolewska",
+        "przygotowania-piratow": "przygotowania-piratow",
+        "krolewska-gwardia": "gwardia-krolewska",
+        "potwory-z-rudy": "potwory-z-rudy-i-inne-paskudztwa",
+        "czarny-rytual": "czarny-rytual",
+        "przygotowania-poszukiwanie-skarbu": "przygotowania-poszukiwanie-skarbu",
+        "szabla-grega": "szabla-grega",
+        "hak-abordazowy": "haczyk-tkwi-w-haku-abordazowym",
+        "rum": "rum",
+        "szkorbut": "szkorbut",
+        "mieso-dla-zalogi": "mieso-dla-watahy",
+        "zabobon": "zabobon",
+        "kompas": "kompas"
+      },
+      "headings": [],
+      "aliases": {}
+    },
+    "/poradnik/o-modzie/": {
+      "chapter": "/",
+      "section": "opis-modyfikacji",
+      "label": "O modyfikacji",
+      "source": "docs/poradnik/o-modzie.md",
+      "sourceSha": "151bcc597d87707bca9970bcfa9c3704e7ffa2f7ed52031ee7e7513d9c76d0db",
+      "referenceOnly": true,
+      "anchors": {
+        "opis-modyfikacji": "opis-modyfikacji",
+        "cechy-modyfikacji": "cechy-modyfikacji",
+        "gildie-glowne": "gildie-glowne",
+        "gildie-poboczne": "gildie-poboczne",
+        "instalacja": "instalacja",
+        "zanim-zaczniesz": "zanim-zaczniesz"
+      },
+      "headings": [],
+      "aliases": {}
+    },
+    "/poradnik/o-wiki/": {
+      "chapter": "/",
+      "section": "autorzy",
+      "label": "Źródła i autorzy",
+      "source": "docs/poradnik/o-wiki.md",
+      "sourceSha": "90906b59ed77758dc58444c9c0009167d1d44be13f5c836a71624e0a9d99684b",
+      "referenceOnly": true,
+      "anchors": {
+        "autorzy": "autorzy",
+        "oficjalne-informacje": "oficjalne-informacje",
+        "wersje": "wersje"
+      },
+      "headings": [],
+      "aliases": {}
+    }
+  }
+}

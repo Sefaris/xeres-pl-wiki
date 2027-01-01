@@ -26,7 +26,7 @@ module.exports = {
     blog: false,
     theme: {customCss: require.resolve('./src/css/custom.css')},
   }]],
-  plugins: [require.resolve('./plugins/local-search'), require.resolve('./plugins/published-atlas-assets')],
+  plugins: [require.resolve('./plugins/local-search'), require.resolve('./plugins/published-atlas-assets'), require.resolve('./plugins/legacy-chapter-redirects')],
   themeConfig: {
     colorMode: {defaultMode: 'dark', disableSwitch: true, respectPrefersColorScheme: false},
     navbar: {
@@ -41,7 +41,7 @@ module.exports = {
       ],
     },
     docs: {sidebar: {hideable: false, autoCollapseCategories: false}},
-    tableOfContents: {minHeadingLevel: 2, maxHeadingLevel: 3},
+    tableOfContents: {minHeadingLevel: 2, maxHeadingLevel: 4},
     prism: {theme: themes.vsDark, darkTheme: themes.vsDark, additionalLanguages: ['ini', 'powershell']},
   },
 };
