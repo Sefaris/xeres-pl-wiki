@@ -174,11 +174,19 @@ Skinner powierza towary do wymiany na pieniądze. W Twierdzy Beliara odwiedź Ed
 
 **Warunek:** hasło, rozmowa z Dexterem i brak członkostwa wśród bandytów.
 
-Juan poleca napaść na Antoniusa przy moście między Ursem a Starym Obozem. Pobij kupca i zabierz cały ekwipunek. Poszukiwanego przedmiotu nie ma. Juan skieruje cię do Florentinusa przed Obozem na Bagnie. Po ponownym pobiciu i przeszukaniu wróć — znów nic. Trzecim celem jest Hortensius przy Ryżowym Księciu koło Nowego Obozu. Ma właściwą książkę.
+Juan będzie wysyłał cię kolejno do trzech kupców. **Każdy z nich musi zginąć**. Po każdym napadzie zabierz cały łup i wróć do Juana, zanim cokolwiek sprzedasz lub zużyjesz. Jeśli nie możesz zdać raportu, sprawdź, czy masz przy sobie wszystkie wymagane rzeczy.
 
-Przeczytaj ją, by wynegocjować wyższą nagrodę u Juana. Wybierz **środkową kwotę**. Jeśli zażądasz więcej, Juan cię zaatakuje. Żeby oddać książkę także Orikowi, po odebraniu nagrody pobij Juana i zabierz mu tom. Możesz też najpierw oddać książkę Orikowi, a potem pobić go i odzyskać ją dla Juana.
+| Kupiec | Gdzie szukać | Co musisz mieć przy rozmowie z Juanem |
+| --- | --- | --- |
+| Antonius | Przy moście między Ursem a Starym Obozem | 10 brzytew, 3 patelnie, 150 sztuk złota, 10 butelek grogu, ser i chleb |
+| Hortensius | Przed Obozem na Bagnie | 7 łyżek, 4 rozdrabniacze, 140 sztuk złota, 12 butelek ginu, 6 porcji miodu i 2 lutnie |
+| Florentius | W pobliżu Nowego Obozu, koło Ryżowego Księcia | Księga dla Juana |
 
-**Nagroda maksymalna od Juana:** 500 + 300 PD, 700 złota. **Dodatkowo od Orika:** 20 bryłek rudy i 200 złota.
+Za pierwsze dwa raporty otrzymasz po **100 PD**. Za każdym razem zgódź się na kolejne zlecenie. Juan zabierze najpierw 10 butelek grogu, a przy drugiej dostawie 12 butelek ginu.
+
+**Jak zdobyć 700 sztuk złota.** Po śmierci Florentiusa otwórz **Księgę dla Juana**. Do ekwipunku trafi **Notatka**. Przeczytaj ją przed rozmową z Juanem, aby odblokować odpowiedź „Cena wzrosła”. Zażądaj **700 sztuk złota**. Przy 1000 Juan zaatakuje. Za zwykłe oddanie księgi dostaniesz 400 sztuk złota. Zgłoszenie znaleziska daje **500 PD**, a przekazanie księgi kolejne **300 PD**.
+
+**Drugi odbiorca.** Po śmierci Florentiusa porozmawiaj z Orikiem w Nowym Obozie, zanim go pobijesz. Zapyta o kupca. Za księgę dostaniesz od niego **30 bryłek rudy i 200 sztuk złota**. Jeśli chcesz odebrać obie nagrody, po przekazaniu księgi pierwszemu odbiorcy pobij go i odzyskaj tom dla drugiego.
 
 ### Tchórz i oszust {#tchorz-i-oszust}
 

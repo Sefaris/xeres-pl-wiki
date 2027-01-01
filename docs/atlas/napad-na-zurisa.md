@@ -1,6 +1,6 @@
 ---
 title: "Napad na Zurisa"
-description: "Napad na Zurisa w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Napad na Zurisa w Powrocie Xeresa."
 slug: /atlas/napad-na-zurisa/
 ---
 
@@ -8,11 +8,11 @@ slug: /atlas/napad-na-zurisa/
 
 Skorpion i jego ludzie obozują w bocznej dolinie przy moście. Od kapliczki Innosa koło gospody rusz w prawo ku mostowi, tuż przed nim skręć w lewo i przejdź przez drewnianą palisadę z wieżami.
 
-W rozdziale III napadną na Zurisa w pobliżu gospody. Pomóż Zurisowi odeprzeć atak. W podzięce otrzymasz szczególną miksturę leczenia; od tego momentu można u niego kupić napój dający według dodatku **+3 many**.
+W rozdziale III napadną na Zurisa w pobliżu gospody. Pomóż Zurisowi odeprzeć atak. W podzięce otrzymasz szczególną miksturę leczenia; od tego momentu można u niego kupić napój dający według New Visitora **+3 many**.
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -25,6 +25,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Napad na Zurisa — strona 2, ilustracja 1](/img/atlas/060-002-01.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/060-napad-na-zurisa.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Napad na Zurisa</a> (2 strony).
+<span id="oryginalny-dodatek"></span>

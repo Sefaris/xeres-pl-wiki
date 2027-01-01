@@ -1,6 +1,6 @@
 ---
 title: "Droga do skrzyni nad Nowym Obozem"
-description: "Droga do skrzyni nad Nowym Obozem w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Droga do skrzyni nad Nowym Obozem w Powrocie Xeresa."
 slug: /atlas/droga-do-skrzyni-nad-nowym-obozem/
 ---
 
@@ -10,7 +10,7 @@ Dziesięć ilustracji, ułożonych na pięciu stronach, przedstawia drogę wspin
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -46,6 +46,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Droga do skrzyni nad Nowym Obozem — strona 5, ilustracja 2](/img/atlas/085-005-02.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/085-droga-do-skrzyni-nad-nowym-obozem.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Droga do skrzyni nad Nowym Obozem</a> (5 stron).
+<span id="oryginalny-dodatek"></span>

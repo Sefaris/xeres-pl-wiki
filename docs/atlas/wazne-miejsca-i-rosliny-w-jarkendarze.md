@@ -1,6 +1,6 @@
 ---
 title: "Ważne miejsca i rośliny w Jarkendarze"
-description: "Ważne miejsca i rośliny w Jarkendarze w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Ważne miejsca i rośliny w Jarkendarze w Powrocie Xeresa."
 slug: /atlas/wazne-miejsca-i-rosliny-w-jarkendarze/
 ---
 
@@ -12,7 +12,7 @@ Szkielet-mag z drugiej strony ma runy Lodowej strzały i Tworzenia szkieletu. Do
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -39,6 +39,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Ważne miejsca i rośliny w Jarkendarze — strona 2, ilustracja 4](/img/atlas/047-002-04.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/047-wazne-miejsca-i-rosliny-w-jarkendarze.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Ważne miejsca i rośliny w Jarkendarze</a> (2 strony).
+<span id="oryginalny-dodatek"></span>

@@ -1,6 +1,6 @@
 ---
 title: "Cztery części ornamentu"
-description: "Cztery części ornamentu w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Cztery części ornamentu w Powrocie Xeresa."
 slug: /atlas/cztery-czesci-ornamentu/
 ---
 
@@ -13,11 +13,11 @@ Cztery fragmenty potrzebne do odtworzenia pierścienia otwierającego portal zna
 - W Relendel.
 - W ścierwojadzie, którego przeszukuje Gaan po otrzymaniu pomocy.
 
-Galeria pokazuje miejsca znalezienia. Pełny przebieg prowadzący do otwarcia portalu znajduje się w solucji rozdziału I.
+Galeria pokazuje miejsca znalezienia. Sprawdź [jak otworzyć portal w rozdziale I](/solucja/rozdzial-1/glowne/#portal).
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -37,6 +37,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Cztery części ornamentu — strona 3, ilustracja 1](/img/atlas/016-003-01.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/016-cztery-czesci-ornamentu.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Cztery części ornamentu</a> (3 strony).
+<span id="oryginalny-dodatek"></span>

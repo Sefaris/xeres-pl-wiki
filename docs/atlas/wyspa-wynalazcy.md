@@ -1,6 +1,6 @@
 ---
 title: "Wyspa wynalazcy"
-description: "Wyspa wynalazcy w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Wyspa wynalazcy w Powrocie Xeresa."
 slug: /atlas/wyspa-wynalazcy/
 ---
 
@@ -12,7 +12,7 @@ Trzy przełączniki dezaktywują robota Śniącego. Po związanej z tym scenie m
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -48,6 +48,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Wyspa wynalazcy — strona 3, ilustracja 1](/img/atlas/024-003-01.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/024-wyspa-wynalazcy.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Wyspa wynalazcy</a> (3 strony).
+<span id="oryginalny-dodatek"></span>

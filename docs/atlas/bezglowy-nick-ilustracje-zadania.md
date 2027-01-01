@@ -1,6 +1,6 @@
 ---
 title: "Bezgłowy Nick - ilustracje zadania"
-description: "Bezgłowy Nick - ilustracje zadania w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Bezgłowy Nick - ilustracje zadania w Powrocie Xeresa."
 slug: /atlas/bezglowy-nick-ilustracje-zadania/
 ---
 
@@ -8,11 +8,11 @@ slug: /atlas/bezglowy-nick-ilustracje-zadania/
 
 Przyjmij zadanie Anora i idź do dawnego teleportu koło Starej Wieży. Spotkasz **Bezgłowego Nicka**, który prosi o pomoc. Za mostem w pobliżu Górskiej Twierdzy usuń zębacze; **żaden z nich nie ma głowy Nicka**.
 
-Wejdź do jaskini i porozmawiaj z minotaurem Bradem. Głowę znajdziesz w jego ekwipunku. Wróć do Nicka przy teleporcie i oddaj mu głowę. Nagroda podana w dodatku: **250 sztuk złota**.
+Za mostem wejdź do jaskini po lewej. Minotaur Brad odda głowę Nicka za **10 wilczych skór**. Możesz też sprowokować go do walki i zabrać głowę po jego śmierci. Wróć do Nicka przy teleporcie. Możesz dostać **500 sztuk złota** albo **250 sztuk złota i 5 bryłek rudy**. Sprawdź [jak się targować i co powiedzieć Anorowi](/solucja/rozdzial-2/magowie-przemiany/#bezglowy-nick).
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -47,6 +47,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Bezgłowy Nick - ilustracje zadania — strona 4, ilustracja 1](/img/atlas/062-004-01.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/062-bezglowy-nick-ilustracje-zadania.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Bezgłowy Nick - ilustracje zadania</a> (4 strony).
+<span id="oryginalny-dodatek"></span>

@@ -1,6 +1,6 @@
 ---
 title: "Przedmioty specjalne"
-description: "Przedmioty specjalne w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Przedmioty specjalne w Powrocie Xeresa."
 slug: /atlas/przedmioty-specjalne/
 ---
 
@@ -14,8 +14,8 @@ Dodatek zbiera przedmioty fabularne, specjalne wyposażenie i ich powiązania z 
 - **Łzy Innosa** przeznaczone są dla Magów Ognia. Dodatek ostrzega, że inni pijący giną.
 - Zmieniona runa przemiany w zająca od Andokai działa bez znajomości kręgów magii. Zmodyfikowany przez Lestera zwój przywołania zajęcy służy wątkowi tajemnicy jaszczuroludzi u Albiego.
 - Usypiająca pałka z zadania Karrasa jest jednorazowa.
-- Kryształ smoka bagiennego Galmenkle opisano jako przedmiot przewidziany dla niewprowadzonego jeszcze większego wątku. Nie oznacza to dostępnego, kompletnego zadania.
-- Do zadania z pierścieniem talentu, związanego z zielem, potrzebny jest dostęp do obozu bandytów, ale według dodatku nie trzeba być ich członkiem.
+- Kryształ bagiennego smoka opisano jako przedmiot przewidziany dla niewprowadzonego jeszcze większego wątku. Nie oznacza to dostępnego, kompletnego zadania.
+- Do zadania z pierścieniem talentu, związanego z zielem, potrzebny jest dostęp do obozu bandytów, ale według New Visitora nie trzeba być ich członkiem.
 - Mag Mroku otrzymuje możliwość mieszania trucizny automatycznie, jeżeli wcześniej nie dołączył do asasynów.
 
 ## Kolejność katalogu {#katalog}
@@ -28,22 +28,22 @@ Dodatek zbiera przedmioty fabularne, specjalne wyposażenie i ich powiązania z 
 | 6 | Fragmenty ornamentu uzdrowiciela, wojownika, kapłana i strażnika umarłych |
 | 7 | Fragment kamienia filozoficznego dla ucznia Constantino; Necronomicon Karrasa dla wątku bractwa; popiersie z Tugettso dla Genna; specjalne piwo Coragona z kradzieży |
 | 8 | Demoniczny gulasz potępienia Kultu Krwi, Święty Młot związany z Urizielem, Szpon Beliara, Łzy Innosa z wątku wiedźm w Patherionie |
-| 9–10 | Krew i łuski smoków, smoczy napar (+10 ochrony przed bronią i pociskami, +20 przed ogniem, +10 przed magią), miecz na smoki, kostur trzech bogów od Ryana, wiadro jaj polnych bestii Bogomira, żelazny miecz do zwoju harpii i ognista strzała z Tugettso |
+| 9–10 | Krew i łuski smoków, smoczy napar (+10 ochrony przed bronią i pociskami, +20 przed ogniem, +10 przed magią), miecz na smoki, kostur trzech bogów od Ryana, wiadro z jajami polnych bestii od Dragomira, żelazny miecz do zwoju harpii i ognista strzała z Tugettso |
 | 11–13 | Pancerne rękawice mroku (+40 broń, +40 pociski, +5 ogień, +20 magia), eliksir płomieni, pięć kamieni ogniskujących, portret kobiety, Fungo z Tugettso, zebrane doświadczenia, przetopiony miecz ze spuścizny Andre, szata nocy z zadania Erola, złoty kompas i Pas Próby Talosa |
 | 14–16 | Krew wiedźmy w butelce i fiolce, obrączka z Khoraty, róg ognistego cieniostwora do ulepszenia szaty, specjalny napój Huberta, posąg Innosa, grzebień z rudą z bagien Relendel, kolczuga Andre (+30 broń i pociski), kufer Elviry, bagaż Johannesa Porta oraz łączone zwoje świętego deszczu i fali |
-| 17–18 | Paczka ziela, Kryształ Absorpcji, kryształ paladynów do szpiegowania Torlofa, Kryształ pryzmatyczny zmieniający się w kryształ ognia, kryształ smoka Galmenkle, kryształowy młot z Gelato i kryształowy topór orków z wyspy skarbów |
-| 19–20 | Miękka skóra myśliwych, zamknięta magiczna paczka Thorusa, ziele Mendulus do leczenia Faice, ludzka krew, dziwna bryła rudy, Mithrida i paczka gwoździ Lukasa |
+| 17–18 | Paczka ziela, Kryształ Absorpcji, kryształ paladynów do szpiegowania Torlofa, Kryształ pryzmatyczny zmieniający się w kryształ ognia, kryształ bagiennego smoka, kryształowy młot z Gelato i kryształowy orkowy topór z wyspy skarbów |
+| 19–20 | Miękka skóra myśliwych, zamknięta magiczna paczka Thorusa, ziele Mendulusa do leczenia Faice'a, ludzka krew, dziwna bryła rudy, Mitrida i paczka gwoździ Lukasa |
 | 21–23 | Kość udowa, formuła otwarcia wyspy rytuału, orkowy posążek, Paczka z Rozweselaczem od Jima, ruda związana ze śmiercią Endresa, kontrabanda Nagura, paczka Serry, jęczmień, drożdże, chmiel, paleta i fajka |
 | 24–25 | Pędzel, Piante, Ponzola, pierścień portalu Nefariusa, pryzmat do kamieni ogniskujących, strzała z grotem złota i rudy, czysty alkohol Goraxa, przepis na Purpurowy Księżyc jako nagroda Virana |
 | 26–27 | Pierścień alchemika z odnalezienia Vino, pięć rytualnych sztyletów z bagien Relendel (krew, mróz, trucizna, choroba, spopielenie), surowe ostrze z rudy i Nalewka odwrócenia przemiany z wątku Bospera |
 | 28–30 | Zmieniona runa zająca Andokai, słona/magiczna woda, Prywatna fiolka Sabine z Rozweselaczem, Maska Śniącego, usypiająca pałka, strzała i bełt burzący, pióro, czarna ruda, kamienie duszy zmiennokształtnego, nieumarłego smoka i Urnola |
 | 31–32 | Jedwab do lutni Zekiego, ścięgno smoczego zębacza do łuku, materiały wybuchowe ucznia Bospera, aura płomieni, zmienione przywołanie zajęcy Lestera, przywołanie bagiennego golema, młot miejski Khoraty i talizman opiekuna od Cyrco |
-| 33–35 | Telekineza Baldora, teleport do tajemniczego miejsca Kurgora, powroty na wykopaliska, zwoje Starego Obozu od Torgana i Xardasa, kryształ łez z Gelato, mikstura posłuszeństwa zębacza Griseldy, napój dworu, Venena, przemiana w warga i zaczarowany grzebień ze snu bandytów |
+| 33–35 | Telekineza, teleport do tajemniczego miejsca w wątku Khorgora, powroty na wykopaliska, zwoje Starego Obozu od Torgana i Xardasa, kryształ łez z Gelato, mikstura posłuszeństwa zębacza Griseldy, napój dworu, Venena, przemiana w warga i zaczarowany grzebień ze snu bandytów |
 | 36–38 | Wodna perła, kronika mędrców i przepis Lestera, kręgosłup bagiennego pełzacza, Ulu-Mulu, jednoręczny i dwuręczny Uriziel, Woda Życia, znak bractwa ze Starej Kopalni, dobrodziejstwo Adanosa (+40 życia), mieszana trucizna, pierścień herszta złodziei i pierścień talentu |
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -446,6 +446,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Przedmioty specjalne — strona 38, ilustracja 2](/img/atlas/004-001-73.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/004-przedmioty-specjalne.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Przedmioty specjalne</a> (38 stron).
+<span id="oryginalny-dodatek"></span>

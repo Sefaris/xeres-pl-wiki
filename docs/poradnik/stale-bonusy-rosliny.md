@@ -61,7 +61,7 @@ W Górniczej Dolinie znajdziesz sześć sztuk.
 ### Patherion, Tugettso i Gelato {#szczaw-inne}
 
 - **Patherion, tylko magowie Ognia:** 1 w ogrodzie ziół i 1 od Fara podczas „Braków we wszystkim”.
-- **Tugettso:** 1 przy kamiennym kręgu z magicznym światłem, na lewo od domu Lorenza.
+- **Tugettso:** 1 przy kamiennym kręgu z magicznym światłem, na lewo od domu przy kręgu.
 - **Gelato:** 1 od pustelnika Halfmara za przyniesienie ziół podczas „Zajrzeć do pustelnika”.
 
 ## Smoczy korzeń {#smoczy-korzen}

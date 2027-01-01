@@ -1,6 +1,6 @@
 ---
 title: "Receptury"
-description: "Receptury w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Receptury w Powrocie Xeresa."
 slug: /atlas/receptury/
 ---
 
@@ -8,7 +8,7 @@ slug: /atlas/receptury/
 
 ## Polskie receptury {#polskie-receptury}
 
-Zestawienie obejmuje receptury i notatki pokazane na wszystkich 24 stronach dodatku. Składniki odczytano z odpowiadających im polskich skryptów; sprawdzone różnice między tekstem przepisu a wykonaniem opisano przy danej recepturze.
+Przygotuj składniki z poniższych tabel. Przy niektórych recepturach ilości podane na kartce różnią się od tych, które zużyjesz podczas warzenia.
 
 ### Demoniczny gulasz potępienia {#demoniczny-gulasz}
 
@@ -26,11 +26,11 @@ Połącz **4 smocze jaja, 1 smoczy korzeń, 2 fiolki smoczej krwi i 1 startą sm
 
 <!-- source: PDF 053 p.3; symbol: ItWr_Rezept_Purpurmond / UsePurpurmond; DE and PL: Content/Items/Neue_Items/IT_Rezepte.d:589,620-622; actual production: PC_PotionAlchemy_Special_Purpurmond, Content/Story/Dialog_Mobsis/Potion_Alchemy.d:2003-2013; ItPl_Mushroom_03 x1, ItPl_SwampHerb x2, ItFo_Milk x3; menu at1786 incorrectly says milk x1 -->
 
-Kartka poleca gotować przez **10 minut jednego muchomora oraz ziele z dwóch skrętów w mleku**, a napój wypić przed snem. Do faktycznego wykonania przy stole alchemicznym przygotuj **1 muchomor, 2 bagienne ziela i 3 mleka**. Menu podaje 1 mleko, lecz sprawdzony warunek i zużycie składników wymagają 3.
+Kartka poleca gotować przez **10 minut jednego muchomora oraz ziele z dwóch skrętów w mleku**, a napój wypić przed snem. Do faktycznego wykonania przy stole alchemicznym przygotuj **1 muchomor, 2 bagienne ziela i 3 mleka**. Choć menu pokazuje 1 mleko, przy warzeniu zużyjesz 3.
 
 :::warning Działanie napoju
 
-Według dodatku napój wywołuje silną senność: przy próbie zaatakowania przeciwnika bohater sam chowa miecz, łuk lub kuszę, pozostając bezbronny.
+Według New Visitora napój wywołuje silną senność: przy próbie zaatakowania przeciwnika bohater sam chowa miecz, łuk lub kuszę, pozostając bezbronny.
 
 :::
 
@@ -142,7 +142,7 @@ Pokazane zapiski opisują mechanikę zatruć w grze:
 
 <!-- source: PDF 053 p.6,21-23; DE and PL: Content/Items/Neue_Items/IT_Rezepte.d; symbols: ItWr_Rezept_Fleischwanzenragout:92,123-124; ItWr_Rezept_Pilzsuppe:137,168-169; ItWr_Rezept_Fleischeintopf:182,213-215; ItWr_Rezept_Fischsuppe:48,79; ItWr_Rezept_Fangheuschreckensuppe:274,305-307,316; ItWr_Rezept_Rumtopf:320,351-353 -->
 
-| Przepis | Składniki | Strona dodatku |
+| Przepis | Składniki | Strona galerii |
 | --- | --- | --- |
 | Potrawka z chrząszcza | 2 ciemne grzyby, 1 owadzie mięso | 6, 21 |
 | Zupa grzybowa | 2 ciemne grzyby, 1 mięso kopacza | 21 |
@@ -153,9 +153,9 @@ Pokazane zapiski opisują mechanikę zatruć w grze:
 
 <!-- verification of water discrepancy: PC_Kessel_Fangheuschreckensuppe_Condition and _Info, Content/Story/Dialog_Mobsis/Kessel.d:64-83, check and remove ItFo_Water x2; water x1 occurs only in B_LogEntry IT_Rezepte.d:316 -->
 
-Notatnik na stronie 21 podaje **1 wodę** do zupy z polnego pełzacza. Kartka na stronie 22 podaje **2 wody** i właśnie tyle wymaga oraz zużywa polski skrypt gotowania w kotle. Nalewkę owocową miesza się przy stole alchemicznym.
+Do zupy z polnego pełzacza potrzebujesz **2 porcji wody**. Tyle zużyjesz przy kotle, choć notatnik na stronie 21 galerii podaje tylko jedną porcję. Nalewkę owocową miesza się przy stole alchemicznym.
 
-### To-Fu {#to-fu}
+### Tofu {#to-fu}
 
 <!-- source: PDF 053 p.24; symbol: ItWr_TofuRezept / Use_TofuRezept; DE and PL: Content/Items/Neue_Items/New_Written.d:423,451 -->
 
@@ -163,7 +163,7 @@ Na zwykłą porcję zbierz **30 strąków so-ja**. Wyjmij ziarna ze strąków, n
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -284,6 +284,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Receptury — strona 24, ilustracja 1](/img/atlas/053-024-01.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/053-receptury.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Receptury</a> (24 strony).
+<span id="oryginalny-dodatek"></span>

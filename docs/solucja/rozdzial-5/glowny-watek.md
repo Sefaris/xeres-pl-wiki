@@ -57,13 +57,13 @@ Xardas wręczy także starą księgę. **Przeczytaj ją nawet wtedy, gdy opis ws
 
 :::warning Najpierw wybierz kapitana
 
-Najpierw zapytaj Diego o kapitanów. Każdy z nich ma inne wymagania, a niektórych członków załogi nie możesz już odprawić. **Jeśli chcesz płynąć z Cedrikiem, nie werbuj Benneta.** Z nim na pokładzie Cedric nie wypłynie, co może zablokować dalszą grę.
+Najpierw zapytaj Diego o kapitanów. Każdy z nich ma inne wymagania, a niektórych członków załogi nie możesz już odprawić. **Jeśli chcesz płynąć z Cedrikiem, nie werbuj Benneta.** Z nim na pokładzie Cedrik nie wypłynie, co może zablokować dalszą grę.
 
 :::
 
 | Kapitan | Wymagania |
 | --- | --- |
-| Cedric | Potrzebuje maga Ognia — wystarcza Milten — oraz własnego paladyna. Nie zgadza się na najemników, magów Mroku ani kobiety. |
+| Cedrik | Potrzebuje maga Ognia — wystarcza Milten — oraz własnego paladyna. Nie zgadza się na najemników, magów Mroku ani kobiety. |
 | Jack | Potrzebuje rzemieślnika znającego obróbkę drewna lub metalu oraz alchemika. Wykonaj [Rzemieślnik i alchemik](#rzemieslnik-i-alchemik). |
 
 Możesz zabrać Kruka oraz dawnych przyjaciół — Gorna, Miltena, Diego i Lestera. Wypytaj ich o kolejnych kandydatów. Wśród nich są Vatras, Cord, Tengron, Ethan, Namib, Cor Angar i Myxir. Zależnie od tego, do których gildii pobocznych należysz, możesz też zwerbować innych towarzyszy.

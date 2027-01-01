@@ -1,6 +1,6 @@
 ---
 title: "Broń na wyspie robotów"
-description: "Broń na wyspie robotów w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Broń na wyspie robotów w Powrocie Xeresa."
 slug: /atlas/bron-na-wyspie-robotow/
 ---
 
@@ -10,7 +10,7 @@ Na wyspie robotów pokazano **małą kosę i młotek**. Ich położenie przedsta
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -18,6 +18,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Broń na wyspie robotów — strona 1, ilustracja 2](/img/atlas/066-001-02.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/066-bron-na-wyspie-robotow.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Broń na wyspie robotów</a> (1 strona).
+<span id="oryginalny-dodatek"></span>

@@ -1,12 +1,12 @@
 ---
 title: "Listy, notatki i szczególne pisma"
-description: "Listy, notatki i szczególne pisma w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Listy, notatki i szczególne pisma w Powrocie Xeresa."
 slug: /atlas/listy-notatki-i-szczegolne-pisma/
 ---
 
 <!-- source: appendix 005, Xeres PDFs/Zusatzarbeit von New Visitor/Besondere Schriftrollen, Zettel.pdf; pages 1-51 -->
 
-Galeria przechowuje 51 stron listów i notatek. Są to pisma z gry, więc zrzuty zachowują oryginalne niemieckie brzmienie. Kolejność ułatwia odnalezienie konkretnego etapu:
+W galerii znajdziesz listy i notatki z niemieckiej wersji gry. Poniższe numery odpowiadają stronom galerii.
 
 - **1–6:** dar Adanosa, Stara Kopalnia, Stary Obóz i początek przygody.
 - **7–14:** asasyni w Khorinis, cztery kartki z pytaniami Mahamada oraz trzy części zagadki trzeciego krwawego kielicha.
@@ -15,13 +15,13 @@ Galeria przechowuje 51 stron listów i notatek. Są to pisma z gry, więc zrzuty
 - **27–29:** trzy notatki jaszczuroludzi z Jarkendaru.
 - **30–35:** pytania o Khoratę, rachunek kata od Hansa, list i notatka zombie przy dręczycielach dusz, ulotka Matteo i notatka Wilfrieda.
 - **36–40:** Snorre, Urs, wskazówki osłabienia dworu, list Sentenzy i notatka włóczęgi związana z sygnetem Lorda Hagena.
-- **41–44:** Tugettso — Genn, golem, Soeren i sługa Pitunii.
+- **41–44:** Tugettso — Genn, golem, Soeren i sługa Petunii.
 - **45–49:** notatka Dragomira, kartka ze skrzyni z szatą maga, pożółkła notatka w dawnej części magów Starego Obozu, pismo ze starej wieży Xardasa, notatka z regału i objaśnienie ściany zagadek.
 - **50–51:** pisma z kultu wiedźm koło farmy Onara w wątku Magów Wody.
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -277,6 +277,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Listy, notatki i szczególne pisma — strona 51, ilustracja 1](/img/atlas/005-051-01.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/005-listy-notatki-i-szczegolne-pisma.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Listy, notatki i szczególne pisma</a> (51 stron).
+<span id="oryginalny-dodatek"></span>

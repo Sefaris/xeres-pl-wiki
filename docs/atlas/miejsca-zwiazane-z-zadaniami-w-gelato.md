@@ -1,6 +1,6 @@
 ---
 title: "Miejsca związane z zadaniami w Gelato"
-description: "Miejsca związane z zadaniami w Gelato w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Miejsca związane z zadaniami w Gelato w Powrocie Xeresa."
 slug: /atlas/miejsca-zwiazane-z-zadaniami-w-gelato/
 ---
 
@@ -12,16 +12,16 @@ Galeria obejmuje następujące etapy i miejsca w Gelato:
 2. Widmowy łuk na końcu jaskini: według podpisu **50% więcej obrażeń przeciw nieumarłym, zasięg 25 m, wymagane 120 zręczności**. Dalej pokazano lodowego olbrzyma i ciało Strewaka z trzema notatkami.
 3. Położenie olbrzyma, Strewaka i Talosa (Pas Próby), chatę Halfmara oraz księżycowy cień związany z zadaniem Alfansa.
 4. Plac drwali Baro w wątku Willinghama, zrujnowaną wieżę i Brendana oraz chatę Keitha.
-5. Napad bandytów na Randiego i Keitha, martwego Randiego, rozmowę z kapitanem Viogonzą i starcie z Dalmą.
+5. Napad bandytów na Randiego i Keitha, martwego Randiego, rozmowę z kapitanem Vigonzą i starcie z Dalmą.
 6. Szczypce Dalmy po walce, cmentarz goblinów i kapliczkę Innosa, chatę Richarda i jego żony oraz obóz orków z ofiarą.
 7. Jaskinię z pulpitem z wątku wiedźm, drogę do kręgu, powrót z uwolnioną żoną Richarda i świątynię pod jeziorem, dostępną z pierścieniem od Aldaro w zadaniu śnieżnych duchów.
-8. Zombie z notatką w podwodnej świątyni, rannego Aldaro i Burla w hotelu, Starą Wieżę z Viogonzą na szczycie oraz zasypaną skrzynię w wiosce.
+8. Zombie z notatką w podwodnej świątyni, rannego Aldaro i Burla w hotelu, Starą Wieżę z Vigonzą na szczycie oraz zasypaną skrzynię w wiosce.
 9. Teleporty ze Starej Wieży przez platformę do jaskini z kapliczką Beliara i miejsce rytualnego zabójstwa Chada.
 10. Zakończenie wątku pochodzenia śnieżnych duchów i objaśnienie amuletu przez Thysa.
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -182,6 +182,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Miejsca związane z zadaniami w Gelato — strona 14, ilustracja 1](/img/atlas/049-014-01.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/049-miejsca-zwiazane-z-zadaniami-w-gelato.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Miejsca związane z zadaniami w Gelato</a> (14 stron).
+<span id="oryginalny-dodatek"></span>

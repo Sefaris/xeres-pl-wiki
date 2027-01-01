@@ -1,16 +1,16 @@
 ---
 title: "Przywoływacz demonów w Gelato"
-description: "Przywoływacz demonów w Gelato w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Przywoływacz demonów w Gelato w Powrocie Xeresa."
 slug: /atlas/przywolywacz-demonow-w-gelato/
 ---
 
 <!-- source: appendix 008, Xeres PDFs/Zusatzarbeit von New Visitor/Daemonenbeschwoerer in Gelato unblutiger Kampf.pdf; pages 1-5 -->
 
-W zadaniu dotyczącym bezkrwawej walki podążaj za Luisem na cmentarz, a następnie do zrujnowanej wieży w Gelato. Tam znajduje się przywoływacz demonów. Po jego zniszczeniu zadanie zostaje zaliczone. Galeria przedstawia drogę, kolejne rozmowy i zakończenie.
+W zadaniu [Bezkrwawa walka](/solucja/rozdzial-2/poboczne-gelato/#bezkrwawa-walka) idź za Luisem na cmentarz, a potem do zrujnowanej wieży. Pokonaj przywoływacza demonów i pozostałych wrogów. Wróć do szamana Thysa po **250 PD**, **250 sztuk złota** i **Pierścień energii życiowej**.
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -68,6 +68,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Przywoływacz demonów w Gelato — strona 5, ilustracja 1](/img/atlas/008-005-01.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/008-przywolywacz-demonow-w-gelato.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Przywoływacz demonów w Gelato</a> (5 stron).
+<span id="oryginalny-dodatek"></span>

@@ -1,6 +1,6 @@
 ---
 title: "Ważne miejsca i rośliny w Górniczej Dolinie"
-description: "Ważne miejsca i rośliny w Górniczej Dolinie w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Ważne miejsca i rośliny w Górniczej Dolinie w Powrocie Xeresa."
 slug: /atlas/wazne-miejsca-i-rosliny-w-gorniczej-dolinie/
 ---
 
@@ -10,13 +10,13 @@ Galeria obejmuje Górniczą Dolinę i miejsca zadań: Wieżę Mgieł, obóz Gwar
 
 Pąki lecznicze pokazano nad jeziorem przy przełęczy, wokół Starego Obozu, w drodze do Starej Wieży koło pumy, przy ruinach klasztoru, na bagnie i drodze do niego, przy platformie teleportów, zatopionej wieży, jeziorze Nowego Obozu, drodze do jego kopalni i kręgu Ursa. Goblinie jagody rosną przy Wieży Mgieł, a szczaw królewski przy Starym Obozie i kręgu koło Nowego Obozu.
 
-Wskazano Gormgnieza w nowej kopalni, pazur harpii na szczycie Górskiej Twierdzy, drewnianą wieżę Ursa, paladynów przy przełęczy koło Gwardii, pumę, rabusia ze skradzionym sygnetem, runę Górskiej Twierdzy, wieży demonów, przełęczy i Leśnego Obozu, Wodną pięść IV kręgu przy Stonehenge, cienistego warga i soję. Pozostałe miejsca i widoki zachowano na 15 stronach galerii.
+Wskazano Gormgnieza w nowej kopalni, pazur harpii na szczycie Górskiej Twierdzy, drewnianą wieżę Ursa, paladynów przy przełęczy koło Gwardii, pumę, rabusia ze skradzionym sygnetem, runę Górskiej Twierdzy, wieży demonów, przełęczy i obozu Gońców Leśnych, Wodną pięść IV kręgu przy Kamiennym Kręgu, cienistego warga i soję. Pozostałe miejsca i widoki zachowano na 15 stronach galerii.
 
-Na stronach 11–15 zaznaczono też Taroka przy Stonehenge, Ursę po przemianie, Bliźniaczy cierń na cyplu w stronę minotaura, niewidoczne wejście jaskini przy Starej Kopalni, starą orkową budowlę i dawny obóz myśliwych. Księga Costy o kopaniu rudy leży nad jaskinią; za wodospadem przy Starej Kopalni jest jaskinia topielców ze skrzynią i szczawiem królewskim. Na dole Starej Kopalni, za kratą, są zaginieni Draal, Jorgen i Fred. Dodatek pokazuje także orkowe miejsce ofiarne, przechowawcę przedmiotów o nieustalonej funkcji i świat snu z zaczarowanym grzebieniem. Do zadania z tofu potrzeba **35 ziaren soi**.
+Na stronach 11–15 zaznaczono też Tarroka przy Kamiennym Kręgu, Ursa po przemianie, Bliźniaczy cierń na cyplu w stronę minotaura, niewidoczne wejście jaskini przy Starej Kopalni, starą orkową budowlę i dawny obóz myśliwych. Księga Costy o kopaniu rudy leży nad jaskinią; za wodospadem przy Starej Kopalni jest jaskinia topielców ze skrzynią i szczawiem królewskim. Na dole Starej Kopalni, za kratą, są zaginieni Draal, Jorgen i Fred. Dodatek pokazuje także orkowe miejsce ofiarne, przechowawcę przedmiotów o nieustalonej funkcji i świat snu z zaczarowanym grzebieniem. Do zadania z tofu potrzeba **35 ziaren soi**.
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -238,6 +238,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Ważne miejsca i rośliny w Górniczej Dolinie — strona 15, ilustracja 4](/img/atlas/046-015-04.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/046-wazne-miejsca-i-rosliny-w-gorniczej-dolinie.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Ważne miejsca i rośliny w Górniczej Dolinie</a> (15 stron).
+<span id="oryginalny-dodatek"></span>

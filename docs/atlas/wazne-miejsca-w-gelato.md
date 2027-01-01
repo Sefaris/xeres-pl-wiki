@@ -1,6 +1,6 @@
 ---
 title: "Ważne miejsca w Gelato"
-description: "Ważne miejsca w Gelato w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Ważne miejsca w Gelato w Powrocie Xeresa."
 slug: /atlas/wazne-miejsca-w-gelato/
 ---
 
@@ -14,13 +14,13 @@ Materiał rozszerza [mapę Gelato](/atlas/gelato-mapa-lodowej-krainy/) i [galeri
 
 **Wieże i teleporty:** zrujnowana wieża związana z zadaniem, północne podziemia z obrotowym przełącznikiem otwierającym bramę, kryształowy młot, przełęcz z budowlą i teleportem do platformy, nieużywany namiot orków, teleport północno-wschodni i powrót do platformy Starej Wieży.
 
-**Ukryte miejsca:** jaskinia ducha i łuk duchów, stado lodowych smoczych zębaczy koło olbrzyma, późniejsze pojawienia dwóch ognistych golemów i dwóch trolli, jaskinia Kultu Wiedźm z pulpitem oraz jaskinia Balroga. Przy jego palenisku leżą bryłki magicznej rudy i **ognisty miecz: 140 obrażeń, wymagane 95 siły**.
+**Ukryte miejsca:** jaskinia ducha i widmowy łuk, stado lodowych smoczych zębaczy koło olbrzyma, późniejsze pojawienia dwóch ognistych golemów i dwóch trolli, jaskinia Kultu Wiedźm z pulpitem oraz jaskinia Balroga. Przy jego palenisku leżą bryłki magicznej rudy i **ognisty miecz: 140 obrażeń, wymagane 95 siły**.
 
-Końcowe strony pokazują ciało pod łóżkiem u goblinów w drodze do zrujnowanej wieży, krótki łuk, krąg przy wiosce, uwolnioną żonę Richarda, świątynię pod jeziorem (wymagany pierścień od Aldaro), zombie z notatką, igloo z goblinami, Melchiora i Marcusa, ciało orka, Starą Wieżę z robotem-wiedźmą, cieniostwory przy jeziorze i torach, trolle (między innymi `Lore_sw`) oraz Dalmę.
+Końcowe strony pokazują ciało pod łóżkiem u goblinów w drodze do zrujnowanej wieży, krótki łuk, krąg przy wiosce, uwolnioną żonę Richarda, świątynię pod jeziorem (wymagany pierścień od Aldaro), zombie z notatką, igloo z goblinami, Melchiora i Marcusa, ciało orka, Starą Wieżę z robotem-wiedźmą, cieniostwory przy jeziorze i torach, trolle oraz Dalmę.
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -240,6 +240,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Ważne miejsca w Gelato — strona 15, ilustracja 3](/img/atlas/089-015-03.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/089-wazne-miejsca-w-gelato.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Ważne miejsca w Gelato</a> (15 stron).
+<span id="oryginalny-dodatek"></span>

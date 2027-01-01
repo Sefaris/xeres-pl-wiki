@@ -12,13 +12,12 @@ slug: /solucja/rozdzial-3/przemiana-lesnicy
 
 <!-- source: main-pdf p.166; topic: TOPIC_MOD_FAICE_GIFT -->
 
-Turendil w pomieszczeniu Faice'a każe znaleźć winnego w Tugettso. Odbierz od Alberta kamień ładujący, aktywuj portal i porozmawiaj z Gennem. Da listę roślin:
+Turendil w pomieszczeniu Faice'a każe znaleźć winnego w Tugettso. Odbierz od Alberta kamień ładujący, aktywuj portal i porozmawiaj z Gennem. Na jego liście znajdziesz pięć roślin. Zbierz po jednym okazie każdej z nich.
 
 1. **Venena:** na prawo od domu wcześniejszego zdrajcy.
 2. **Fungo:** grzyb przy drzewie po lewej za małymi schodami.
-3. Mała jagoda dalej przy ścieżce.
-4. Kolejna roślina na tej samej drodze.
-5. **Pianta:** przy świątyni, której drzwi same się otwierają.
+3. Dalej przy tej samej ścieżce wypatruj małej jagody i kolejnej rośliny. Zanim odejdziesz, sprawdź, czy masz już oba okazy (**Mitrida** i **Ponzola**).
+4. **Piante:** przy świątyni, której drzwi same się otwierają.
 
 Gdy zbierzesz wszystkie rośliny, pojawią się kamienne golemy. Zabij trzy z nich. W drodze do Genna zatrzyma cię Trador. Możesz powiedzieć, co robisz, albo zachować to dla siebie. Genn odbierze rośliny i każe ustalić, który mag zginął. We wsi Per i Dever dadzą dodatkowe zadania. Sprawdź również pozostałych trzech magów:
 
@@ -26,7 +25,7 @@ Gdy zbierzesz wszystkie rośliny, pojawią się kamienne golemy. Zabij trzy z ni
 - Asko też żyje. Stoi przy domu zdrajcy, niedaleko jaskini matriarchy goblinów.
 - Ciało Deana znajdziesz w tej samej okolicy, przy pękniętym kamiennym kręgu. Zabij tam golema i przeczytaj list z jego ekwipunku.
 
-Wykonaj zadania Pera i Devera, a potem wróć do Genna. Ustalił, która roślina zatruła Faice'a. Wróć portalem do Górniczej Doliny, zdaj raport Turendilowi i zaczekaj do następnego dnia.
+Wykonaj zadania Pera i Devera, a potem wróć do Genna. Ustalił, że trucizna pochodzi z rośliny **Venena**. Wróć portalem do Górniczej Doliny, zdaj raport Turendilowi i zaczekaj do następnego dnia.
 
 **Nagroda:** 500 PD, 300 złota, zwój.
 
@@ -96,7 +95,7 @@ Cyrco wysyła pilnie do nowego obozu Dragomira pod Słonecznym Kręgiem w Khorin
 
 <!-- source: main-pdf p.168; topic: TOPIC_MOD_JG_KEY -->
 
-Wulfgar wyśle do Stonehenge, na prawo od wejścia Nowego Obozu, gdzie Tarrok szukał kamienia ogniskującego. Otwórz skrzynię kluczem z wieży. Zabierz tajemniczy zwój, wiadomość i złoto, po czym wróć do Wulfgara.
+Wulfgar wyśle do Kamiennego Kręgu, na prawo od wejścia Nowego Obozu, gdzie Tarrok szukał kamienia ogniskującego. Otwórz skrzynię kluczem z wieży. Zabierz tajemniczy zwój, wiadomość i złoto, po czym wróć do Wulfgara.
 
 **Nagroda:** 150 PD.
 

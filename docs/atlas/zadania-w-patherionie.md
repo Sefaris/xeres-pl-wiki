@@ -1,18 +1,18 @@
 ---
 title: "Zadania w Patherionie"
-description: "Zadania w Patherionie w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Zadania w Patherionie w Powrocie Xeresa."
 slug: /atlas/zadania-w-patherionie/
 ---
 
 <!-- source: appendix 031, Xeres PDFs/Zusatzarbeit von New Visitor/Patherion Quests.pdf; pages 1-42 -->
 
-Galeria obejmuje wyprawę do Patherionu z polecenia Pyrokara oraz zadania Tojana i Nagona: czarnego maga w klasztorze, zdrajcę, braki zaopatrzenia i pięć kamieni ogniskujących. Zachowano 42 strony kolejnych rozmów, miejsc i wpisów dziennika. Przebieg tych zadań opisuje solucja gildii Ognia.
+Po otrzymaniu run od Parlana przeczytaj obie strony dziennika na ołtarzu w kaplicy. W [Patherionie](/solucja/rozdzial-2/gildie-glowne/#patherion) czekają cię zadania Tojana i Nagona. Zobacz, jak odnaleźć [maga Mroku w klasztorze](/solucja/rozdzial-2/gildie-glowne/#magowie-mroku-w-klasztorze), wykryć zdrajcę i uzupełnić zapasy. Osobny opis wyjaśnia, jak zdobyć [pięć kamieni ogniskujących Magów Mroku](/solucja/rozdzial-2/gildie-glowne/#piec-kamieni-ogniskujacych-magow-mroku).
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
-### Strona 1 {#strona-1}
+### Strona 1 — Furgas {#strona-1}
 
 ![Zadania w Patherionie — strona 1, ilustracja 1](/img/atlas/031-001-01.webp)
 
@@ -48,7 +48,7 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 ![Zadania w Patherionie — strona 2, ilustracja 9](/img/atlas/031-002-09.webp)
 
 
-### Strona 3 {#strona-3}
+### Strona 3 — Tojan {#strona-3}
 
 ![Zadania w Patherionie — strona 3, ilustracja 1](/img/atlas/031-003-01.webp)
 
@@ -90,7 +90,7 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 ![Zadania w Patherionie — strona 4, ilustracja 9](/img/atlas/031-004-09.webp)
 
 
-### Strona 5 {#strona-5}
+### Strona 5 — Velario {#strona-5}
 
 ![Zadania w Patherionie — strona 5, ilustracja 1](/img/atlas/031-005-01.webp)
 
@@ -166,7 +166,7 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 ![Zadania w Patherionie — strona 8, ilustracja 8](/img/atlas/031-008-08.webp)
 
 
-### Strona 9 {#strona-9}
+### Strona 9 — Faros {#strona-9}
 
 ![Zadania w Patherionie — strona 9, ilustracja 1](/img/atlas/031-009-01.webp)
 
@@ -218,7 +218,7 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 ![Zadania w Patherionie — strona 12, ilustracja 6](/img/atlas/031-012-06.webp)
 
 
-### Strona 13 {#strona-13}
+### Strona 13 — Gizar i Nagon {#strona-13}
 
 ![Zadania w Patherionie — strona 13, ilustracja 1](/img/atlas/031-013-01.webp)
 
@@ -263,7 +263,7 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 ![Zadania w Patherionie — strona 15, ilustracja 3](/img/atlas/031-015-03.webp)
 
 
-### Strona 16 {#strona-16}
+### Strona 16 — Wyrocznia {#strona-16}
 
 ![Zadania w Patherionie — strona 16, ilustracja 1](/img/atlas/031-016-01.webp)
 
@@ -334,7 +334,7 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 ![Zadania w Patherionie — strona 20, ilustracja 3](/img/atlas/031-020-03.webp)
 
 
-### Strona 21 {#strona-21}
+### Strona 21 — Mag Mroku {#strona-21}
 
 ![Zadania w Patherionie — strona 21, ilustracja 1](/img/atlas/031-021-01.webp)
 
@@ -424,7 +424,7 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 ![Zadania w Patherionie — strona 26, ilustracja 9](/img/atlas/031-026-09.webp)
 
 
-### Strona 27 {#strona-27}
+### Strona 27 — Aaron {#strona-27}
 
 ![Zadania w Patherionie — strona 27, ilustracja 1](/img/atlas/031-027-01.webp)
 
@@ -518,7 +518,7 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 ![Zadania w Patherionie — strona 32, ilustracja 6](/img/atlas/031-032-06.webp)
 
 
-### Strona 33 {#strona-33}
+### Strona 33 — Aaron i Tojan {#strona-33}
 
 ![Zadania w Patherionie — strona 33, ilustracja 1](/img/atlas/031-033-01.webp)
 
@@ -633,7 +633,7 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 ![Zadania w Patherionie — strona 39, ilustracja 6](/img/atlas/031-039-06.webp)
 
 
-### Strona 40 {#strona-40}
+### Strona 40 — Pyrokar {#strona-40}
 
 ![Zadania w Patherionie — strona 40, ilustracja 1](/img/atlas/031-040-01.webp)
 
@@ -650,6 +650,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Zadania w Patherionie — strona 41, ilustracja 3](/img/atlas/031-041-03.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/031-zadania-w-patherionie.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Zadania w Patherionie</a> (42 strony).
+<span id="oryginalny-dodatek"></span>

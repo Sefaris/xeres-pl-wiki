@@ -107,7 +107,7 @@ Morgahard chce zdobyć skarb niewidomego leśnego czarodzieja. Bandyci nie zdoł
 
 :::tip Dokładna kolejność rozmów
 
-Porozmawiaj kolejno z **Zelarem, Baldurem, Torganem, Dragomirem i Nandorem**. Po piątej rozmowie starzec pojawi się niedaleko Vincenta nad dużym jeziorem. Jeśli Sonor zastąpił Hocka u Onara, nie musisz go szukać.
+Wypytaj pięciu różnych Gońców Leśnych, na przykład **Zelara, Baldura, Torgana, Dragomira i Nandora**. Po piątej rozmowie starzec pojawi się niedaleko Vincenta nad dużym jeziorem. Jeśli Sonor zastąpił Hocka u Onara, nie musisz go szukać.
 
 :::
 
@@ -224,10 +224,17 @@ Nadmiar mięsa nie przeszkadza w rozmowie. Możesz też zabić przywódcę i pi�
 
 **Trzecia próba.** Per każe przeczytać otrzymany tekst przy jaskini matriarchy goblinów. Po wizji cofnij się ścieżką: niżej stoi kobieta z dwoma ludźmi. Podejdź tak, aby uruchomiła się scena, i opowiedz o niej Perowi. Otrzymasz przemianę w chrząszcza, dzięki której przejdziesz przez barierę.
 
-Za barierą wróć do ludzkiej postaci, porozmawiaj z kobietą i zabij jej dwóch pomocników. Przeczytaj kartkę jednego z nich — kobieta odpowiada za morderstwa. Porozmawiaj z nią ponownie. Możesz skonsultować z Perem dalsze postępowanie lub karę.
+Za barierą wróć do ludzkiej postaci, porozmawiaj z Petunią i zabij jej dwóch pomocników. Przeczytaj kartkę jednego z nich — kobieta odpowiada za morderstwa. Porozmawiaj z nią ponownie. Możesz skonsultować z Perem dalsze postępowanie lub karę.
 
 Po rozmowie z Perem wykonaj właściwą próbę: uruchom zwój tam, gdzie stała kobieta. Wizja wskaże płatek przy stawie. Znajdź **czerwony płatek kwiatu** niemal obok zajęcy i wróć do Pera. W odpowiedzi podkreśl wyjątkowość natury i potrzebę pozostawienia jej bez ingerencji.
 
-Genn uruchomi powrotny teleporter i odeśle cię do Faicego. Wybierz zbroję albo szatę.
+Genn uruchomi powrotny teleporter i odeśle cię do Faice'a. Nagroda zależy od liczby zaliczonych prób.
 
-**Nagroda:** 1500 PD, 1000 sztuk złota, wybrany strój i możliwość nauki rozmawiania ze zwierzętami. Wątek Druidów zostaje zakończony.
+| Zaliczone próby | Nagroda |
+| --- | --- |
+| 3 | 1500 PD, 1000 sztuk złota i wybór między szatą druida a zbroją Obrońców |
+| 2 | 1000 PD i wybór między szatą druida a zbroją Obrońców |
+| 1 | 800 PD, bez stroju i złota |
+| 0 | 500 PD. Faice odrzuci nawet propozycję zapłaty za naukę. |
+
+Jeśli udało ci się zaliczyć choć jedną próbę, porozmawiaj ponownie z Faice'em. Za **5 PN** nauczy cię rozmawiać ze zwierzętami.

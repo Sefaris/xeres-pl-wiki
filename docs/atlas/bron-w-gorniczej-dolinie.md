@@ -1,16 +1,16 @@
 ---
 title: "Broń w Górniczej Dolinie"
-description: "Broń w Górniczej Dolinie w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Broń w Górniczej Dolinie w Powrocie Xeresa."
 slug: /atlas/bron-w-gorniczej-dolinie/
 ---
 
 <!-- source: appendix 068, Xeres PDFs/Zusatzarbeit von New Visitor/Waffenfundorte im Minental.pdf; pages 1-7 -->
 
-| Broń / grupa | Miejsca wskazane w dodatku |
+| Broń / grupa | Miejsce znalezienia |
 | --- | --- |
 | Łuk wierzbowy | Tunel do Wolnej Kopalni |
 | Łuk jesionowy | Obóz bandytów |
-| Długi łuk | Punkt `spawn_ow_bloodfly_wood_05_01` |
+| Długi łuk | [Miejsce na trzecim zdjęciu](#strona-1) |
 | Sztylet i Kiepski miecz | Plac wymian; sztylety również w jaskini bandytów |
 | Pałka z kolcami | Zrujnowana Wieża Mgieł |
 | Zardzewiały topór | Jaskinia cieniostwora i obóz bandytów |
@@ -22,16 +22,16 @@ slug: /atlas/bron-w-gorniczej-dolinie/
 | Mała kosa | Droga do Górskiej Twierdzy |
 | Miecz | Nad Nowym Obozem, w drodze do kopalni |
 | Duży miecz dwuręczny | Nowy Obóz |
-| Kiepski topór bojowy | Kopalnia na przełęczy i miasto orków |
+| Kiepski topór bojowy | Kopalnia na przełęczy i Miasto Orków |
 | Kilof | Kilka miejsc przy Starej Kopalni |
 | Maczuga z kolcami | Skrzynia w Starym Obozie |
 | Grabie | Nowy Obóz |
 
-W komnacie broni miasta orków pokazano po dwie sztuki orkowego miecza wojennego i Krush BrokDar, pięć Krush Agash, dwie kusze, toporek, sztylet, podwójny topór, prosty pałasz, Krush UrRok i zardzewiały miecz. Ostatnia strona pokazuje również siekierę drwala.
+W zbrojowni w Mieście Orków pokazano dwa orkowe miecze wojenne, dwa egzemplarze Krush BrokDar i pięć sztuk Krush Agash, dwie kusze, topór, sztylet, topór obosieczny, kiepski szeroki miecz, Krush UrRok i zardzewiały krótki miecz. Ostatnia strona pokazuje również topór drwala.
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -171,6 +171,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Broń w Górniczej Dolinie — strona 7, ilustracja 6](/img/atlas/068-007-06.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/068-bron-w-gorniczej-dolinie.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Broń w Górniczej Dolinie</a> (7 stron).
+<span id="oryginalny-dodatek"></span>

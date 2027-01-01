@@ -1,6 +1,6 @@
 ---
 title: "Wędkowanie"
-description: "Wędkowanie w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Wędkowanie w Powrocie Xeresa."
 slug: /atlas/wedkowanie/
 ---
 
@@ -8,11 +8,11 @@ slug: /atlas/wedkowanie/
 
 Wędkować można już w rozdziale I w Khorinis. W kolejnych próbach autor wyławiał chwasty, ryby, pierścień, kielich i zamkniętą muszlę. Są to przykładowe połowy, a nie gwarantowana nagroda za każdą próbę.
 
-Ilustracje pokazują kolejno łowienie w Khorinis, wędkę przy Hendriku w Relendel, stanowiska w Khoracie i w wiosce w Gelato. W pokazanej próbie łowisko przy Hendriku nie miało ryb. W Khoracie udało się wyłowić muszlę i dwie ryby, po czym łowisko zostało wyczerpane. Stanowisko w Gelato nie miało animacji.
+Ilustracje pokazują kolejno łowienie w Khorinis, wędkę przy Henriku w Relendel, stanowiska w Khoracie i w wiosce w Gelato. W pokazanej próbie łowisko przy Henriku nie miało ryb. W Khoracie udało się wyłowić muszlę i dwie ryby, po czym łowisko zostało wyczerpane. Stanowisko w Gelato nie miało animacji.
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -74,6 +74,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Wędkowanie — strona 9, ilustracja 1](/img/atlas/002-009-01.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/002-wedkowanie.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Wędkowanie</a> (9 stron).
+<span id="oryginalny-dodatek"></span>

@@ -1,18 +1,24 @@
 ---
 title: "Dwór w Relendel"
-description: "Dwór w Relendel w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Dwór w Relendel w Powrocie Xeresa."
 slug: /atlas/dwor-w-relendel/
 ---
 
 <!-- source: appendix 052, Xeres PDFs/Zusatzarbeit von New Visitor/Relendel Der Hofstaat.pdf; pages 1-6 -->
 
-**Dostęp:** według dodatku do dworu można dotrzeć jako członek pobocznej gildii Obozu na Bagnie.
+**Dostęp:** do dworu można dotrzeć jako członek pobocznej gildii Obozu na Bagnie.
 
-Ilustracje pokazują wioskę, Puszka, Żonę Psiego Żera, pąk leczniczy i króla, a następnie jego kochankę, królewskiego ministra narkotyków, pustelnika, ministra równowagi, handlarza (bez towarów), błazna, myśliwego, rycerza, kobieciarza i przechodzącą kobietę. Na ostatniej stronie są Sabine i pijak oraz **runa dworu w królewskiej sypialni**. Zachowane żartobliwe role pochodzą z tekstu dodatku.
+W wiosce znajdziesz Puszka, Żonę Psiego Żera, pąk leczniczy i króla. W kolejnych częściach galerii rozpoznasz członków dworu po ich przydomkach.
+
+- Królewska Kochanka, Królewski Minister Narkotyków i Królewski Pustelnik
+- Królewski Minister Równowagi, Królewski Kupiec bez towaru i Królewski Błazen
+- Królewski Myśliwy, Królewski Rycerz von und zu Raufbold i Królewski Kobieciarz
+
+Na ostatnich zdjęciach widać też przechodzącą kobietę, Sabine i pijaka. W królewskiej sypialni poszukaj runy **Teleportacja na królewski dwór**.
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -77,6 +83,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Dwór w Relendel — strona 6, ilustracja 3](/img/atlas/052-006-03.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/052-dwor-w-relendel.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Dwór w Relendel</a> (6 stron).
+<span id="oryginalny-dodatek"></span>

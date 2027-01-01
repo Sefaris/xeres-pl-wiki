@@ -1,18 +1,18 @@
 ---
 title: "Broń w Gelato"
-description: "Broń w Gelato w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Broń w Gelato w Powrocie Xeresa."
 slug: /atlas/bron-w-gelato/
 ---
 
 <!-- source: appendix 069, Xeres PDFs/Zusatzarbeit von New Visitor/Waffenfundorte in Gelato.pdf; pages 1-3 -->
 
-**Łuk duchów** leży na końcu jaskini z duchem. Podpis podaje +50% obrażeń przeciw nieumarłym, zasięg 25 m i wymagane 120 zręczności. Galeria pokazuje też kościane łuki, jesionowy łuk w skrzyni u Thysa, zaśnieżoną kuźnię przy wejściu koło Gestatha i naostrzoną prostą siekierę bojową, zardzewiały miecz oraz kryształowy młot.
+**Widmowy łuk** leży na końcu jaskini z duchem. Wymaga **120 zręczności**, zadaje 125 obrażeń i ma zasięg 25 m. Przeciwko nieumarłym zyskuje **+50% obrażeń**. Galeria pokazuje też kościane łuki, łuk jesionowy w skrzyni u Thysa, zaśnieżoną kuźnię przy wejściu koło Gestatha i naostrzony kiepski topór bojowy, zardzewiały krótki miecz oraz kryształowy młot.
 
-Na trzeciej stronie są północny miecz, kusza łowcy trolli, krótki łuk, Krush Agash i sztylet. Dokładne punkty orientacyjne kryształowego młota i platformy świątyni znajdziesz także na mapie Gelato. Autor nie traktuje spisu jako wyczerpującego.
+Na trzeciej stronie są północny miecz, kusza łowcy trolli, krótki łuk, Krush Agash i sztylet. Dokładne punkty orientacyjne kryształowego młota i platformy świątyni znajdziesz także na [mapie Gelato](/atlas/gelato-mapa-lodowej-krainy/#strona-1). Autor nie traktuje spisu jako wyczerpującego.
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -56,6 +56,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Broń w Gelato — strona 3, ilustracja 5](/img/atlas/069-003-05.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/069-bron-w-gelato.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Broń w Gelato</a> (3 strony).
+<span id="oryginalny-dodatek"></span>

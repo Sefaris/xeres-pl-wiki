@@ -1,6 +1,6 @@
 ---
 title: "Strategia na początek gry"
-description: "Strategia na początek gry w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Strategia na początek gry w Powrocie Xeresa."
 slug: /atlas/strategia-na-poczatek-gry/
 ---
 
@@ -20,7 +20,7 @@ Otwórz skrzynie w całej wieży; początkowo nie potrzeba do nich otwierania za
 
 Przenieś się do Twierdzy Beliara, wróć do Xardasa i powiedz, że teleport działa. Pozwala to wcześnie otrzymać zadanie aktywacji kapliczek Beliara. W twierdzy Erhard uczy kucia prostych mieczy za 2 PN. Sprzedaż wykutych mieczy może sfinansować rośliny i zwoje na początek gry.
 
-Zuris ma według dodatku 3 pąki lecznicze i 1 bliźniaczy cierń. Przy okazji zadania Darona u Goraxa można kupić 2 pąki i 2 ciernie. Porozmawiaj z Cavalornem, odwiedź Lestera w jaskini, zbieraj rośliny i zwoje oraz walcz ze słabszymi przeciwnikami. Autor na początku wyłącza swobodne celowanie, ponieważ ma mało strzał i złota.
+Zuris ma według New Visitora 3 pąki lecznicze i 1 bliźniaczy cierń. Przy okazji zadania Darona u Goraxa można kupić 2 pąki i 2 ciernie. Porozmawiaj z Cavalornem, odwiedź Lestera w jaskini, zbieraj rośliny i zwoje oraz walcz ze słabszymi przeciwnikami. Autor na początku wyłącza swobodne celowanie, ponieważ ma mało strzał i złota.
 
 ## Khorinis i pierwsze wyposażenie {#khorinis}
 
@@ -28,7 +28,7 @@ Na farmie Lobarta rozmawiaj z mieszkańcami; zachowaj ostrożność przy Vino, g
 
 Przyjmij zadanie Argeza, porozmawiaj z Garondem i podążaj za Lordem Andre. Do straży miejskiej można dołączyć po trzech wygranych walkach. Koło Miki, przy wschodniej bramie, zbierz zębate ziele.
 
-Za domem Matteo wejdź na mur, zjedz zębate ziele, przeskocz na dach, dalej na mur i do pilnowanego magazynu. Skradanie pomaga uniknąć wykrycia. Dwie skrzynie są otwarte; znajdziesz między innymi skórzany pancerz: **25 ochrony przed bronią, 20 przed pociskami i 5 przed ogniem**. Źródło nie wpisuje wartości ochrony przed magią.
+Za domem Matteo wejdź na mur, zjedz zębate ziele, przeskocz na dach, dalej na mur i do pilnowanego magazynu. Skradanie pomaga uniknąć wykrycia. Dwie skrzynie są otwarte; znajdziesz między innymi skórzany pancerz: **25 ochrony przed bronią, 20 przed pociskami i 5 przed ogniem**.
 
 ## Wyprawa do Nandora {#nandor}
 
@@ -46,7 +46,7 @@ Porozmawiaj z Matteo o zostaniu czeladnikiem i możliwości wybrania innego mist
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -69,6 +69,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Strategia na początek gry — strona 2, ilustracja 4](/img/atlas/029-002-04.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/029-strategia-na-poczatek-gry.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Strategia na początek gry</a> (3 strony).
+<span id="oryginalny-dodatek"></span>

@@ -1,6 +1,6 @@
 ---
 title: "Pierścienie i amulety"
-description: "Pierścienie i amulety w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Pierścienie i amulety w Powrocie Xeresa."
 slug: /atlas/pierscienie-i-amulety/
 ---
 
@@ -12,7 +12,7 @@ Tabela obejmuje pierścienie i amulety, które autor znalazł lub wytworzył. Kr
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pierścień wody Adanosa | — | — | +10 | — | — | — | — | — |
 | Pierścień artysty | -17 | -10 | -20 | +20 | — | — | — | — |
-| Pierścień trolliej pięści (nazwa opisowa z PDF) | +200 | — | — | — | — | — | — | — |
+| Pierścień pięści trolla (nazwa opisowa) | +200 | — | — | — | — | — | — | — |
 | Kastet Trollowej Pięści | +100 | — | — | — | — | — | — | — |
 | Zniszczony pierścień orków | -25 | — | — | -60 | — | — | — | — |
 | Złocisty pierścień orków | -25 | — | — | -60 | — | — | — | — |
@@ -37,7 +37,7 @@ Tabela obejmuje pierścienie i amulety, które autor znalazł lub wytworzył. Kr
 - Pierścień powrotu przywołuje goblińskie szkielety z pokonanych przeciwników. Pierścień trafienia krytycznego i pierścień Dragona są wymienione bez liczbowego opisu efektu.
 - Pierścień przypalenia od Ursa zadaje przeciwnikom dodatkowe obrażenia.
 - Pierścień alchemika od Vino pozwala przygotować małe mikstury życia i many bez wcześniejszego nauczenia się tych przepisów. Pierścień zasłony daje niewidzialność.
-- Dodatek wymienia też pierścień Garunha, pierścień bandytów oraz pierścień rozpoznania (opisowa nazwa z PDF, bez pewnej pary skryptowej), bez parametrów w tabeli.
+- Brakuje danych o parametrach pierścienia Garunha, pierścienia bandytów i pierścienia rozpoznania. Ostatnia nazwa jest opisowa.
 - Pierścień Nikczemność Beliara odbiera przeciwnikowi krew, powodując utratę życia.
 - Pierścień mola książkowego daje +10% doświadczenia oraz kary do siły i zręczności widoczne w tabeli.
 - Pierścień z czarnej rudy pozwala zabijać nieumarłych, którzy wcześniej byli nieśmiertelni. Pierścień sferycznej manifestacji przedłuża istnienie przywołanych istot.
@@ -52,6 +52,4 @@ Tabela obejmuje pierścienie i amulety, które autor znalazł lub wytworzył. Kr
 
 Wiersz opisujący wielokrotne otrzymanie amuletu oraz założenie pancerza demonów **nie przedstawia samych premii amuletu**. Autor porównuje stan bohatera z wcześniejszym wyposażeniem, obejmującym ulepszony pancerz paladyna. Zapisane różnice to: siła +104 (wcześniej 291), zręczność −72 (248), mana bez zmiany (570), życie +400 (1570), ochrona przed bronią −96 (269), pociskami −96 (269), ogniem −17 (180) i magią +3 (157). Zwykły amulet ma w osobnym wierszu +3 do każdej z czterech ochron.
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/054-pierscienie-i-amulety.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Pierścienie i amulety</a> (4 strony).
+<span id="oryginalny-dodatek"></span>

@@ -1,6 +1,6 @@
 ---
 title: "Stary Obóz - ogłoszenia"
-description: "Stary Obóz - ogłoszenia w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Stary Obóz - ogłoszenia w Powrocie Xeresa."
 slug: /atlas/stary-oboz-ogloszenia/
 ---
 
@@ -10,7 +10,7 @@ Dziesięć stron dodatku przedstawia notatki i ogłoszenia związane z poboczną
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -61,6 +61,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Stary Obóz - ogłoszenia — strona 10, ilustracja 1](/img/atlas/100-010-01.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/100-stary-oboz-ogloszenia.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Stary Obóz - ogłoszenia</a> (10 stron).
+<span id="oryginalny-dodatek"></span>

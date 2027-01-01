@@ -1,6 +1,6 @@
 ---
 title: "Rośliny w Khorinis"
-description: "Rośliny w Khorinis w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Rośliny w Khorinis w Powrocie Xeresa."
 slug: /atlas/rosliny-w-khorinis/
 ---
 
@@ -21,7 +21,7 @@ Niektóre rzadkie rośliny mogą być zatopione w teksturach lub wewnątrz drzew
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -104,6 +104,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Rośliny w Khorinis — strona 6, ilustracja 2](/img/atlas/036-006-02.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/036-rosliny-w-khorinis.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Rośliny w Khorinis</a> (7 stron).
+<span id="oryginalny-dodatek"></span>

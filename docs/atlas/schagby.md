@@ -1,12 +1,12 @@
 ---
 title: "Schagby"
-description: "Schagby w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Schagby w Powrocie Xeresa."
 slug: /atlas/schagby/
 ---
 
 <!-- source: appendix 009, Xeres PDFs/Zusatzarbeit von New Visitor/Das Spiel Schagby.pdf; pages 1-6 -->
 
-Schagby to gra planszowa dla dwóch osób. Każda wystawia pięć figur potworów, a celem jest wprowadzenie **jednej własnej figury na ciemny rząd za linią ataku przeciwnika**. Zasady opisane poniżej pochodzą z polskich dialogów Ruedigera i skryptów minigry; podstawowa instrukcja jest też pokazana na stronie 31 niemieckiej solucji.
+Schagby to gra planszowa dla dwóch osób. Każda wystawia pięć figur potworów, a celem jest wprowadzenie **jednej własnej figury na ciemny rząd za linią ataku przeciwnika**.
 
 <!-- source: main-pdf p.31; Content/Story/Dialoge/Ruediger.d Info_Mod_Ruediger_Regeln_Info, Info_Mod_Ruediger_HabKeineFiguren_Info; Content/Neuerungen/Minispiel/B_MG_Spielfigur_Funktionen.d C_MG_SPIELFIGUR_WalkToField -->
 
@@ -36,7 +36,7 @@ Schagby to gra planszowa dla dwóch osób. Każda wystawia pięć figur potworó
 | Zając | O jedno albo dwa pola naprzód lub w bok | Według opisu potrafi przeskakiwać przeciwników, z wyjątkiem trolla. |
 | Królowa pełzaczy | O jedno pole w lewo lub w prawo | Według opisu zamraża rząd przed sobą na jedną rundę. |
 | Balrog | O jedno pole naprzód albo wstecz | Po ruchu spala przeciwników na bezpośrednio sąsiednich polach po swojej lewej i prawej stronie. |
-| Goblin | O jedno pole naprzód lub w bok | Opis zapowiada pozostawienie miny na poprzednim polu na jedną rundę. Sprawdzona funkcja wykonywania ruchu nie obsługuje tego efektu, więc nie traktuj go jako pewnego elementu taktyki. |
+| Goblin | O jedno pole naprzód lub w bok | Opis figury obiecuje minę na poprzednim polu przez jedną rundę. W praktyce nie licz na ten efekt, planując kolejny ruch. |
 
 ## Stawki i nagrody Ruedigera {#nagrody-schagby}
 
@@ -52,18 +52,15 @@ Ruediger nie podaje dokładnych miejsc pobytu pozostałych mistrzów. Radzi szuk
 
 <!-- source: main-pdf p.31 -->
 
-Główna solucja wymienia gospodarzy gry w karczmie Khoraty (Ruediger, początek), u Thekli na farmie Onara, w gospodzie „Martwa Harpia”, w obu gospodach miejskich Khorinis — portowej oraz „Pod Wesołym Knurem” — i w karczmie Nowego Obozu przy Silesie. Przy „Martwej Harpii” autor stawia znak zapytania, czy jest to przeciwnik końcowy.
+Zacznij u Ruedigera w karczmie w Khoracie. Innych graczy szukaj u Thekli na farmie Onara, w gospodzie „Pod Martwą Harpią”, w obu gospodach miejskich w Khorinis (portowej i „Pod Wesołym Knurem”) oraz w karczmie Nowego Obozu przy Silasie.
 
 Przy wybieraniu początkowych figur łatwo przeoczyć krwiopijcę w lewym górnym rogu. Zaznacz figurę, a następnie pole jasnego rzędu po swojej stronie i powtarzaj czynność dla pozostałych.
 
-Autor PDF-u wspomina o trzech zwycięstwach przed wyłączeniem nagród. Sprawdzone polskie dialogi Ruedigera mają sekwencję stawek 10, 20, 40, 80 i 160 złota opisaną powyżej; zapis PDF-u nie jest więc dokładnym opisem tej wersji skryptów.
-
-
-![Instrukcja Schagby z głównej solucji, strona 31](/img/solucja/strona-31-1.webp)
+![Zasady Schagby na ekranie gry](/img/solucja/strona-31-1.webp)
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -85,7 +82,6 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Schagby — strona 1, ilustracja 9](/img/atlas/009-001-09.webp)
 
-
 ### Strona 2 {#strona-2}
 
 ![Schagby — strona 2, ilustracja 1](/img/atlas/009-002-01.webp)
@@ -105,7 +101,6 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 ![Schagby — strona 2, ilustracja 8](/img/atlas/009-002-08.webp)
 
 ![Schagby — strona 2, ilustracja 9](/img/atlas/009-002-09.webp)
-
 
 ### Strona 3 {#strona-3}
 
@@ -127,7 +122,6 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Schagby — strona 3, ilustracja 9](/img/atlas/009-003-09.webp)
 
-
 ### Strona 4 {#strona-4}
 
 ![Schagby — strona 4, ilustracja 1](/img/atlas/009-004-01.webp)
@@ -138,13 +132,11 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Schagby — strona 4, ilustracja 4](/img/atlas/009-004-04.webp)
 
-
 ### Strona 5 {#strona-5}
 
 ![Schagby — strona 5, ilustracja 1](/img/atlas/009-005-01.webp)
 
 ![Schagby — strona 5, ilustracja 2](/img/atlas/009-005-02.webp)
-
 
 ### Strona 6 {#strona-6}
 
@@ -154,6 +146,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Schagby — strona 6, ilustracja 3](/img/atlas/009-006-03.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/009-schagby.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Schagby</a> (6 stron).
+<span id="oryginalny-dodatek"></span>

@@ -1,6 +1,6 @@
 ---
 title: "Ojciec nędzarza - galeria zadania"
-description: "Ojciec nędzarza - galeria zadania w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Ojciec nędzarza - galeria zadania w Powrocie Xeresa."
 slug: /atlas/ojciec-nedzarza-galeria-zadania/
 ---
 
@@ -18,9 +18,9 @@ Dopiero odpowiednia rozmowa z ojcem powoduje pojawienie się worka na dnie jezio
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
-### Strona 1 {#strona-1}
+### Strona 1 — Menel i Morpheus {#strona-1}
 
 ![Ojciec nędzarza - galeria zadania — strona 1, ilustracja 1](/img/atlas/033-001-01.webp)
 
@@ -86,7 +86,7 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 ![Ojciec nędzarza - galeria zadania — strona 4, ilustracja 6](/img/atlas/033-004-06.webp)
 
 
-### Strona 5 {#strona-5}
+### Strona 5 — Ojciec {#strona-5}
 
 ![Ojciec nędzarza - galeria zadania — strona 5, ilustracja 1](/img/atlas/033-005-01.webp)
 
@@ -268,7 +268,7 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 ![Ojciec nędzarza - galeria zadania — strona 24, ilustracja 2](/img/atlas/033-024-02.webp)
 
 
-### Strona 25 {#strona-25}
+### Strona 25 — Menel {#strona-25}
 
 ![Ojciec nędzarza - galeria zadania — strona 25, ilustracja 1](/img/atlas/033-025-01.webp)
 
@@ -310,7 +310,7 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 ![Ojciec nędzarza - galeria zadania — strona 30, ilustracja 2](/img/atlas/033-030-02.webp)
 
 
-### Strona 31 {#strona-31}
+### Strona 31 — Powrót do ojca {#strona-31}
 
 ![Ojciec nędzarza - galeria zadania — strona 31, ilustracja 1](/img/atlas/033-031-01.webp)
 
@@ -415,7 +415,7 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 ![Ojciec nędzarza - galeria zadania — strona 45, ilustracja 2](/img/atlas/033-045-02.webp)
 
 
-### Strona 46 {#strona-46}
+### Strona 46 — Wodospad {#strona-46}
 
 ![Ojciec nędzarza - galeria zadania — strona 46, ilustracja 1](/img/atlas/033-046-01.webp)
 
@@ -426,6 +426,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Ojciec nędzarza - galeria zadania — strona 47, ilustracja 1](/img/atlas/033-047-01.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/033-ojciec-nedzarza-galeria-zadania.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Ojciec nędzarza - galeria zadania</a> (47 stron).
+<span id="oryginalny-dodatek"></span>

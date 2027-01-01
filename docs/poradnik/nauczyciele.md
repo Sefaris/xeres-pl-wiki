@@ -69,7 +69,7 @@ Przy kapliczce Innosa, której nie zbezczeszczono, wybierz **Zdolność regenera
 | **Szybka nauka** — +1 PN za poziom | Cor Cadar dla członków Bractwa. |
 | Wytrychy rzadziej się łamią | Diego po poznaniu otwierania zamków. |
 | Przełamywanie bloku — szansa zadania obrażeń pomimo osłony przeciwnika | Lester; przynajmniej **50 zręczności i 30% broni jednoręcznej lub dwuręcznej**. |
-| **Ciche bieganie** | Wedge na bagnie w Relendel. Musisz już umieć się skradać. Koszt to **15 PN i 300 sztuk złota**. Po nauce w dzienniku może zabraknąć wpisu. |
+| **Ciche bieganie** | Klin na bagnie w Relendel. Musisz już umieć się skradać. Koszt to **15 PN i 300 sztuk złota**. Po nauce w dzienniku może zabraknąć wpisu. |
 | **Powalenie** | Morgahard w obozie bandytów, członkostwo w gildii, **10 PN**; bez wpisu w dzienniku. |
 | **Skrytobójstwo** | Karim, wojownicza ścieżka asasynów, **10 PN**; bez wpisu w dzienniku. |
 | Pobieranie krwi | Myxir dla nowicjuszy Mroku, wojowników Mroku i demonicznych rycerzy. |

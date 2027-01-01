@@ -119,9 +119,9 @@ Podejrzany Erhard wskazuje Melvina i jego bandę. Oni twierdzą, że sprawcą je
 
 <!-- source: main-pdf p.69; topic: TOPIC_MOD_DITMAR_DICKELUFT -->
 
-Ditmar w dzielnicy mieszkalnej skarży się na problemy w tawernie. Porozmawiaj z trzema kobietami. Hedwig rozpocznie rozmowę grupową, po której wypytaj Irmgard. Dowiesz się, że Hedwig uwielbia owce.
+Ditmar w dzielnicy mieszkalnej skarży się na problemy w tawernie. Porozmawiaj z trzema kobietami. Hedwiga rozpocznie rozmowę grupową, po której wypytaj Irmgard. Dowiesz się, że Hedwiga uwielbia owce.
 
-Kup na targu zwój przemiany w owcę. Użyj go w tawernie, aby Hedwig ruszyła za tobą. Zaprowadź ją do Anselma. Po dialogu wróć do ludzkiej postaci, a rozmowa będzie kontynuowana. Anselm przyznaje **250 PD**. Odwiedź też Ditmara (**250 PD i khoratański lager**) i Irmgard (**100 PD**).
+Kup na targu zwój przemiany w owcę. Użyj go w tawernie, aby Hedwiga ruszyła za tobą. Zaprowadź ją do Anselma. Po dialogu wróć do ludzkiej postaci, a rozmowa będzie kontynuowana. Anselm przyznaje **250 PD**. Odwiedź też Ditmara (**250 PD i khoratański lager**) i Irmgard (**100 PD**).
 
 ### Tajemnicze zniknięcie {#tajemnicze-znikniecie}
 
@@ -195,7 +195,7 @@ Nocą idź z amuletem na cmentarz na północnym wschodzie. Załóż go, aby sch
 
 Uczeń Lukasa w dzielnicy mieszkalnej sam cię zaczepi. Zgódź się odzyskać dokumenty zgubione u Erharda. Farmer kieruje do Baltrama, od którego dowiesz się, że kartki skonfiskował Mika. Zagroź Mice, że doniesiesz Lordowi Andre. Udane targowanie daje **+5 do handlu**. Możesz też zapłacić **200 sztuk złota**. Oddaj oba dokumenty uczniowi za **150 PD, 10 sztuk złota i 2 złote naszyjniki**.
 
-W **rozdziale II** Cutter w Starym Obozie skarży się na nieudane uprawy zboża. Po rozmowie z nim odkup od ucznia oba dokumenty za **50 sztuk złota** albo wytarguj je za darmo (**10 PD i +2 do handlu**). Zanieś je Cutterowi po **150 PD i 50 sztuk złota**.
+W **rozdziale II** Siekacz w Starym Obozie skarży się na nieudane uprawy zboża. Po rozmowie z nim odkup od ucznia oba dokumenty za **50 sztuk złota** albo wytarguj je za darmo (**10 PD i +2 do handlu**). Zanieś je Siekaczowi po **150 PD i 50 sztuk złota**.
 
 ## Bagna Relendel {#bagna-relendel}
 

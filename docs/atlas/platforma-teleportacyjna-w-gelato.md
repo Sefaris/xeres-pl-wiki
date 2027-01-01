@@ -1,34 +1,34 @@
 ---
 title: "Platforma teleportacyjna w Gelato"
-description: "Platforma teleportacyjna w Gelato w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Platforma teleportacyjna w Gelato w Powrocie Xeresa."
 slug: /atlas/platforma-teleportacyjna-w-gelato/
 ---
 
 <!-- source: appendix 037, Xeres PDFs/Zusatzarbeit von New Visitor/Plattform interner Teleporter in Gelato.pdf; pages 1-10 -->
 
-Platforma wewnętrznych teleportów Gelato łączy następujące miejsca:
+Stań tak jak bohater na [pierwszej ilustracji](#strona-1), twarzą do dwóch kamiennych filarów. Płyta pośrodku prowadzi z powrotem do Starej Wieży.
 
-| Cel | Strony dodatku |
-| --- | --- |
-| Teleport na północnym wschodzie i powrót | 2–3 |
-| Wschodnia jaskinia z kapliczką Beliara | 4 |
-| Straż przy wejściu do doliny i powrót | 5–6 |
-| Północne podziemia, powrót i przełącznik | 7–9 |
-| Wioska | 10 |
-| Powrót do Starej Wieży i rozmieszczenie celów | 1 |
+| Położenie | Napis na ilustracji | Dokąd trafisz |
+| --- | --- | --- |
+| Z przodu po lewej | Teleport Dorf | [Wioska](#strona-10) |
+| Z przodu po prawej | Tal Eingang Wache | [Straż przy wejściu do doliny i powrót](#strona-5) |
+| Na podłodze po prawej | Teleport Norddungeon | [Północne podziemia, powrót i przełącznik](#strona-7) |
+| Z prawej, tuż przy bohaterze | Nordost Teleport | [Północny wschód i powrót](#strona-2) |
+| Z lewej, tuż przy bohaterze | Ost-Teleport Beliarschrein | [Wschodnia jaskinia z kapliczką Beliara](#strona-4) |
+| Pośrodku | Zurück zum „Alten Turm” | [Stara Wieża](#strona-1) |
 
-Przy północnych podziemiach znajduje się obrotowy przełącznik otwierający drzwi na dole wieży. Diagram pierwszej strony zachowuje położenie teleportów względem platformy.
+Przy północnych podziemiach znajduje się obrotowy przełącznik otwierający drzwi na dole wieży.
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
-### Strona 1 {#strona-1}
+### Strona 1 — Rozmieszczenie teleportów {#strona-1}
 
 ![Platforma teleportacyjna w Gelato — strona 1, ilustracja 1](/img/atlas/037-full-1.webp)
 
 
-### Strona 2 {#strona-2}
+### Strona 2 — Północny wschód {#strona-2}
 
 ![Platforma teleportacyjna w Gelato — strona 2, ilustracja 1](/img/atlas/037-002-01.webp)
 
@@ -38,12 +38,12 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 ![Platforma teleportacyjna w Gelato — strona 3, ilustracja 1](/img/atlas/037-003-01.webp)
 
 
-### Strona 4 {#strona-4}
+### Strona 4 — Kapliczka Beliara {#strona-4}
 
 ![Platforma teleportacyjna w Gelato — strona 4, ilustracja 1](/img/atlas/037-004-01.webp)
 
 
-### Strona 5 {#strona-5}
+### Strona 5 — Wejście do doliny {#strona-5}
 
 ![Platforma teleportacyjna w Gelato — strona 5, ilustracja 1](/img/atlas/037-005-01.webp)
 
@@ -53,7 +53,7 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 ![Platforma teleportacyjna w Gelato — strona 6, ilustracja 1](/img/atlas/037-006-01.webp)
 
 
-### Strona 7 {#strona-7}
+### Strona 7 — Północne podziemia {#strona-7}
 
 ![Platforma teleportacyjna w Gelato — strona 7, ilustracja 1](/img/atlas/037-007-01.webp)
 
@@ -68,10 +68,8 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 ![Platforma teleportacyjna w Gelato — strona 9, ilustracja 1](/img/atlas/037-009-01.webp)
 
 
-### Strona 10 {#strona-10}
+### Strona 10 — Wioska {#strona-10}
 
 ![Platforma teleportacyjna w Gelato — strona 10, ilustracja 1](/img/atlas/037-010-01.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/037-platforma-teleportacyjna-w-gelato.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Platforma teleportacyjna w Gelato</a> (10 stron).
+<span id="oryginalny-dodatek"></span>

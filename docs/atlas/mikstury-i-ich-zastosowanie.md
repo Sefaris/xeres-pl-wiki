@@ -1,12 +1,12 @@
 ---
 title: "Mikstury i ich zastosowanie"
-description: "Mikstury i ich zastosowanie w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Mikstury i ich zastosowanie w Powrocie Xeresa."
 slug: /atlas/mikstury-i-ich-zastosowanie/
 ---
 
 <!-- source: appendix 087, Xeres PDFs/Zusatzarbeit von New Visitor/Werte fuer Traenke und deren Verwendung.pdf; pages 1-12 -->
 
-Wartości zapisane w dodatku New Visitora. Odzyskiwanie życia i many odróżniaj od stałych premii. Kreska oznacza brak wartości w tabeli źródłowej.
+Odróżniaj odzyskiwanie życia i many od stałych premii. Kreska oznacza brak danych.
 
 | Przedmiot | Życie | Mana | Zręczność | Siła |
 | --- | --- | --- | --- | --- |
@@ -35,7 +35,7 @@ Wartości zapisane w dodatku New Visitora. Odzyskiwanie życia i many odróżnia
 - Mikstura szybkości działa 5 minut. Wariant otrzymany od Andre autor opisuje jako pozbawiony limitu czasu.
 - Mikstura przypadku działa 10 minut, ale autor nie ustalił efektu. Przy „Szybkim śledziu” ostrzega przed prawdopodobnymi skutkami ubocznymi, nie podając działania.
 - Trucizny roślinnej i zwierzęcej można użyć do zatruwania strzał i broni. W zestawieniu znajdują się także mikstura trucizny, antidotum oraz Mikstura odporności na trucizny.
-- **Łzy Innosa** przeznaczone są dla Magów Ognia. Według dodatku wypicie przez kogoś innego kończy się śmiercią.
+- **Łzy Innosa** przeznaczone są dla Magów Ognia. Według New Visitora wypicie przez kogoś innego kończy się śmiercią.
 - Smoczy wywar spalający manę daje stałą ochronę: broń +10, pociski +10, smoczy ogień +20, magia +10.
 - Purpurowy Księżyc wywołuje wizję przyszłych wydarzeń. Mikstura regeneracji odnawia 2% życia i many przez minutę. Uleczenie z opętania usuwa złe spojrzenie.
 - Przed Miksturą przemiany duszy zachowaj osobny zapis: może mocno zmienić umysł bohatera albo go zabić.
@@ -45,7 +45,7 @@ Bez dodatkowych wartości w tekście autor wymienia: Wydzielinę krwiopijcy, Roz
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -170,6 +170,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Mikstury i ich zastosowanie — strona 12, ilustracja 4](/img/atlas/087-012-04.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/087-mikstury-i-ich-zastosowanie.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Mikstury i ich zastosowanie</a> (12 stron).
+<span id="oryginalny-dodatek"></span>

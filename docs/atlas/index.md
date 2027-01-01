@@ -4,7 +4,7 @@ description: "Mapy, zadania uzupełniające, lokacje przedmiotów, rozwój posta
 slug: /atlas/
 ---
 
-Dodatki New Visitora uzupełniają główną solucję opisami miejsc, zadaniami, mapami i tabelami. Wybierz temat poniżej. Przy ilustracjach zachowano numerację stron oryginalnego PDF-u.
+W atlasie New Visitora znajdziesz mapy, trasy, opisy zadań i tabele. Numery stron w opisach prowadzą do odpowiednich części galerii. W odczytaniu niemieckich podpisów pomoże [słownik](/slownik/).
 
 ## Techniczne {#techniczne}
 
@@ -37,7 +37,7 @@ Dodatki New Visitora uzupełniają główną solucję opisami miejsc, zadaniami,
 - [Zwoje - galeria](/atlas/zwoje-galeria/)
 - [Właściwości roślin i żywności](/atlas/wlasciwosci-roslin-i-zywnosci/)
 - [Mikstury i ich zastosowanie](/atlas/mikstury-i-ich-zastosowanie/)
-- [Pięść trolla i kastet](/atlas/piesc-trolla-i-kastet/)
+- [Kastet Trollowej Pięści](/atlas/piesc-trolla-i-kastet/)
 
 ## Zadania {#zadania}
 
@@ -45,24 +45,24 @@ Dodatki New Visitora uzupełniają główną solucję opisami miejsc, zadaniami,
 - [Przywoływacz demonów w Gelato](/atlas/przywolywacz-demonow-w-gelato/)
 - [Starzec z Lasu](/atlas/starzec-z-lasu/)
 - [Bezgłowy Nick - rozmowa z Bradem](/atlas/bezglowy-nick-rozmowa-z-bradem/)
-- [Pierścień ognia Parlana - przebieg i obejście błędu](/atlas/ognisty-pierscien-parlana-przebieg-i-obejscie-bledu/)
+- [Ognisty pierścień Parlana - przebieg i obejście błędu](/atlas/ognisty-pierscien-parlana-przebieg-i-obejscie-bledu/)
 - [Cztery ognie sygnałowe](/atlas/cztery-ognie-sygnalowe/)
 - [Plaga goblinów w Tugettso](/atlas/plaga-goblinow-w-tugettso/)
 - [Strażnik Stworzenia - zadanie Joego](/atlas/straznik-stworzenia-zadanie-joego/)
-- [Jak doprowadzić do rozmowy ze Smokiem (Dragon)](/atlas/jak-doprowadzic-do-rozmowy-z-dragonem/)
-- [Pierścień ognia Parlana - galeria](/atlas/ognisty-pierscien-parlana-galeria/)
+- [Jak doprowadzić do rozmowy z Dragonem](/atlas/jak-doprowadzic-do-rozmowy-z-dragonem/)
+- [Ognisty pierścień Parlana - galeria](/atlas/ognisty-pierscien-parlana-galeria/)
 - [Zadania w Patherionie](/atlas/zadania-w-patherionie/)
 - [Zaklęcia runiczne - galeria zadania](/atlas/zaklecia-runiczne-galeria-zadania/)
 - [Ojciec nędzarza - galeria zadania](/atlas/ojciec-nedzarza-galeria-zadania/)
 - [Nędzarz i obywatelstwo Khoraty](/atlas/nedzarz-i-obywatelstwo-khoraty/)
-- [Zniknięcie Endresa i Juliana](/atlas/znikniecie-endresa-i-juliana/)
+- [Tajemnicze zniknięcie – rozmowa z Julianą](/atlas/znikniecie-endresa-i-juliana/)
 - [Jaskinia szczurów w Relendel](/atlas/jaskinia-szczurow-w-relendel/)
 - [Jaszczuroludzie na bagnach - początek zadania](/atlas/jaszczury-na-bagnach-poczatek-zadania/)
 - [Tugettso - Próba](/atlas/tugettso-proba/)
 - [Napad na Zurisa](/atlas/napad-na-zurisa/)
 - [Bezgłowy Nick - ilustracje zadania](/atlas/bezglowy-nick-ilustracje-zadania/)
 - [Śmierć Deana i poszukiwanie roślin](/atlas/smierc-deana-i-poszukiwanie-roslin/)
-- [Otrucie Faice](/atlas/otrucie-faice/)
+- [Otrucie Faice'a](/atlas/otrucie-faice/)
 - [Droga do jaj topielców w Relendel](/atlas/droga-do-jaj-topielcow-w-relendel/)
 - [Stary Obóz - ogłoszenia](/atlas/stary-oboz-ogloszenia/)
 - [Zadania z tablicy ogłoszeń](/atlas/zadania-z-tablicy-ogloszen/)
@@ -134,5 +134,5 @@ Dodatki New Visitora uzupełniają główną solucję opisami miejsc, zadaniami,
 - [Obóz na Bagnie - ważne postacie](/atlas/oboz-na-bagnie-wazne-postacie/)
 - [Gelato - ważne postacie](/atlas/gelato-wazne-postacie/)
 - [Druidzi - ważne postacie](/atlas/magowie-przemiany-wazne-postacie/)
-- [Leśny Obóz - ważne postacie](/atlas/lesny-oboz-wazne-postacie/)
+- [Obóz Gońców Leśnych - ważne postacie](/atlas/lesny-oboz-wazne-postacie/)
 - [Magowie Wody - ważne postacie](/atlas/magowie-wody-wazne-postacie/)

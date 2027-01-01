@@ -1,20 +1,20 @@
 ---
 title: "Tugettso - Próba"
-description: "Tugettso - Próba w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Tugettso - Próba w Powrocie Xeresa."
 slug: /atlas/tugettso-proba/
 ---
 
 <!-- source: appendix 059, Xeres PDFs/Zusatzarbeit von New Visitor/Tugettso Die Pruefung.pdf; pages 1-7 -->
 
-Galeria przedstawia trzy części **Próby** w Tugettso. W drugim zadaniu po rozmowie z przywódcą stada uzyskasz u Asko dodatkowy zwój przemiany w warga. Przynieś przywódcy **20 porcji mięsa**; odejdzie ze stadem, co zalicza drugą próbę.
+Galeria przedstawia trzy części [Próby](/solucja/rozdzial-4/gildie/#proba) w Tugettso. Do drugiej próby przygotuj **co najmniej 20 kawałków surowego mięsa**. Musisz mieć je przy sobie przed przemianą w warga. Jeśli musisz wrócić po mięso, poproś Asko o dodatkowy zwój przemiany. Gdy dasz mięso przywódcy, odejdzie z watahą.
 
-Trzecia dotyczy wygnanej druidki Pitunii. Oszczędź ją i doprowadź do ponownego przyjęcia. Następnie wypowiedz formułę i zapadnij w trans. Poznasz miejsce poszukiwanego liścia; odnieś go Perowi.
+Podczas trzeciej próby możesz oszczędzić wygnaną druidkę Petunię. Użyj zwoju w miejscu, w którym ją spotkałeś. Wizja wskaże ci staw. Poszukaj **czerwonego płatka kwiatu** obok zajęcy i zanieś go Perowi.
 
-Faice nagrodzi cię szatą maga albo wybranym zamiast niej pancerzem wojownika oraz umiejętnością **rozmowy ze zwierzętami**.
+Jeśli zaliczysz wszystkie trzy próby, u Faice'a dostaniesz **1500 PD**, **1000 sztuk złota** oraz szatę druida albo zbroję Obrońców. Po zaliczeniu przynajmniej jednej próby możesz nauczyć się u niego **rozmowy ze zwierzętami** za **5 PN**.
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -134,6 +134,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Tugettso - Próba — strona 7, ilustracja 2](/img/atlas/059-007-02.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/059-tugettso-proba.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Tugettso - Próba</a> (7 stron).
+<span id="oryginalny-dodatek"></span>

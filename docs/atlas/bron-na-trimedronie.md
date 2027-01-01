@@ -1,6 +1,6 @@
 ---
 title: "Broń na Trimedronie"
-description: "Broń na Trimedronie w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Broń na Trimedronie w Powrocie Xeresa."
 slug: /atlas/bron-na-trimedronie/
 ---
 
@@ -10,7 +10,7 @@ Na wyspie ceremonii Trimedron wskazano **młotek i kilof**. Ich miejsca przedsta
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -18,6 +18,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Broń na Trimedronie — strona 1, ilustracja 2](/img/atlas/078-001-02.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/078-bron-na-trimedronie.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Broń na Trimedronie</a> (1 strona).
+<span id="oryginalny-dodatek"></span>

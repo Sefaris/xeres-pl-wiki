@@ -1,16 +1,16 @@
 ---
 title: "Zaklęcia runiczne - galeria zadania"
-description: "Zaklęcia runiczne - galeria zadania w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Zaklęcia runiczne - galeria zadania w Powrocie Xeresa."
 slug: /atlas/zaklecia-runiczne-galeria-zadania/
 ---
 
 <!-- source: appendix 032, Xeres PDFs/Zusatzarbeit von New Visitor/Pennerquest - Runenzauber.pdf; pages 1-42 -->
 
-Ilustracje prowadzą przez **Zaklęcia runiczne**: wątek nędzarza, Daniela, Findera i Idrico. Zachowano 42 strony rozmów oraz kolejnych etapów. To materiał pomocniczy do zadań Khoraty i Relendel.
+W zadaniu [Zaklęcia runiczne](/solucja/rozdzial-5/zadania-poboczne/#zaklecia-runiczne) przygotuj **200 sztuk złota** na zakup u Findera. Przed rozmową z Idrico sprawdź, czy masz przy sobie **dokładnie jeden posążek Adanosa**. Drugi odłóż.
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -303,6 +303,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Zaklęcia runiczne - galeria zadania — strona 42, ilustracja 2](/img/atlas/032-042-02.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/032-zaklecia-runiczne-galeria-zadania.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Zaklęcia runiczne - galeria zadania</a> (42 strony).
+<span id="oryginalny-dodatek"></span>

@@ -1,6 +1,6 @@
 ---
 title: "Drogi do uzdrowiciela w Khoracie"
-description: "Drogi do uzdrowiciela w Khoracie w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Drogi do uzdrowiciela w Khoracie w Powrocie Xeresa."
 slug: /atlas/drogi-do-uzdrowiciela-w-khoracie/
 ---
 
@@ -10,7 +10,7 @@ Do uzdrowiciela w Khoracie można trafić kilkoma drogami. Od rynku rusz od nęd
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -39,6 +39,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Drogi do uzdrowiciela w Khoracie — strona 4, ilustracja 2](/img/atlas/061-002-01.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/061-drogi-do-uzdrowiciela-w-khoracie.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Drogi do uzdrowiciela w Khoracie</a> (4 strony).
+<span id="oryginalny-dodatek"></span>

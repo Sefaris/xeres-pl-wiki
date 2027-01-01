@@ -1,16 +1,16 @@
 ---
 title: "Nędzarz i obywatelstwo Khoraty"
-description: "Nędzarz i obywatelstwo Khoraty w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Nędzarz i obywatelstwo Khoraty w Powrocie Xeresa."
 slug: /atlas/nedzarz-i-obywatelstwo-khoraty/
 ---
 
 <!-- source: appendix 034, Xeres PDFs/Zusatzarbeit von New Visitor/Pennerquest Buerger von Khorata.pdf; pages 1-1 -->
 
-Galeria pokazuje rozmowę z nędzarzem związaną z uzyskaniem obywatelstwa Khoraty. Jest uzupełnieniem zadań miejskich, a nie odrębną ścieżką przystąpienia do gildii.
+Rozmowa z Menelem to część zadania [Obywatele Khoraty](/solucja/rozdzial-1/relendel/#obywatele-khoraty).
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -26,6 +26,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Nędzarz i obywatelstwo Khoraty — strona 1, ilustracja 6](/img/atlas/034-001-06.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/034-nedzarz-i-obywatelstwo-khoraty.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Nędzarz i obywatelstwo Khoraty</a> (1 strona).
+<span id="oryginalny-dodatek"></span>

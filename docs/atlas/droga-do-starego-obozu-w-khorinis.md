@@ -1,6 +1,6 @@
 ---
 title: "Droga do Starego Obozu w Khorinis"
-description: "Droga do Starego Obozu w Khorinis w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Droga do Starego Obozu w Khorinis w Powrocie Xeresa."
 slug: /atlas/droga-do-starego-obozu-w-khorinis/
 ---
 
@@ -10,7 +10,7 @@ Sześć ilustracji pokazuje drogę do Starego Obozu położonego w obszarze Khor
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -32,6 +32,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Droga do Starego Obozu w Khorinis — strona 3, ilustracja 2](/img/atlas/080-003-02.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/080-droga-do-starego-obozu-w-khorinis.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Droga do Starego Obozu w Khorinis</a> (3 strony).
+<span id="oryginalny-dodatek"></span>

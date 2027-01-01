@@ -1,6 +1,6 @@
 ---
 title: "Zadania z tablicy ogłoszeń"
-description: "Zadania z tablicy ogłoszeń w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Zadania z tablicy ogłoszeń w Powrocie Xeresa."
 slug: /atlas/zadania-z-tablicy-ogloszen/
 ---
 
@@ -10,7 +10,7 @@ Tablica przed wschodnią bramą Khorinis, koło rynku, od rozdziału II generuje
 
 :::warning Właściwy przedmiot i żywy zleceniodawca
 
-Constantino przyjmuje właściwy rodzaj chwastu: w źródle wskazano `itpl_weed`. U Lobarta potrzebna jest motyka, mimo wzmianki o grabiach w ogłoszeniu. Zlecenie na kosę dotyczy konkretnego egzemplarza `itmw_sense_02` — w grze występuje kilka rodzajów kos.
+Constantino przyjmuje przedmiot **Chwasty**. Lobart potrzebuje motyki, choć w ogłoszeniu wspomina o grabiach. W grze jest kilka rodzajów kos. Do tego zlecenia pasuje [Kosa](/slownik/przedmioty/#itmi_sense) o kodzie `ITMW_SENSE_02`.
 
 Jeśli Ignaz albo Lutero zginą podczas innych zadań, ich zamówień nie oddasz i nie otrzymasz od nich nowych. Autor dokumentuje takie sytuacje na stronach 13 i 27.
 
@@ -20,7 +20,7 @@ Galeria przedstawia ogłoszenia z rozgrywki demonicznym rycerzem i paladynem. Tr
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -206,6 +206,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Zadania z tablicy ogłoszeń — strona 27, ilustracja 1](/img/atlas/101-027-01.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/101-zadania-z-tablicy-ogloszen.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Zadania z tablicy ogłoszeń</a> (27 stron).
+<span id="oryginalny-dodatek"></span>

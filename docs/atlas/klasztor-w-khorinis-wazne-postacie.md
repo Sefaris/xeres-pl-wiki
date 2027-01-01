@@ -1,6 +1,6 @@
 ---
 title: "Klasztor w Khorinis - ważne postacie"
-description: "Klasztor w Khorinis - ważne postacie w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Klasztor w Khorinis - ważne postacie w Powrocie Xeresa."
 slug: /atlas/klasztor-w-khorinis-wazne-postacie/
 ---
 
@@ -16,8 +16,6 @@ slug: /atlas/klasztor-w-khorinis-wazne-postacie/
 | Talamon | Przyjęcie do kapłanów zakonu, ulepszanie szat nowicjuszy i magów |
 | Ulthar | Tworzenie run kręgów I–VI |
 
-Spis obejmuje również Agona, Babo, Darona, Dyriana, Garwiga, Hyglasa, Igaraza (w PDF literówka „Igarez”), Katara, Miltena, Opolosa, Pedro, Serpentesa, Theodora, Ulfa i pięciu bezimiennych nowicjuszy. Oryginalny PDF zawiera identyfikatory przywoływania tych postaci; identyfikatory w dostarczonych skryptach można porównać w słowniku źródłowym repozytorium.
+W klasztorze spotkasz także Agona, Babo, Darona, Dyriana, Garwiga, Hyglasa, Igaraza, Katara, Miltena, Opolosa, Pedro, Serpentesa, Theodora, Ulfa i pięciu bezimiennych nowicjuszy. Nazwy i kody znajdziesz w [słowniku postaci](/slownik/postacie/).
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/094-klasztor-w-khorinis-wazne-postacie.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Klasztor w Khorinis - ważne postacie</a> (1 strona).
+<span id="oryginalny-dodatek"></span>

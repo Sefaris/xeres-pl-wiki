@@ -1,6 +1,6 @@
 ---
 title: "Schematy i ulepszanie wyposażenia"
-description: "Schematy i ulepszanie wyposażenia w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Schematy i ulepszanie wyposażenia w Powrocie Xeresa."
 slug: /atlas/schematy-i-ulepszanie-wyposazenia/
 ---
 
@@ -8,7 +8,7 @@ slug: /atlas/schematy-i-ulepszanie-wyposazenia/
 
 ## Polskie schematy i wymagane materiały {#polskie-schematy}
 
-Poniższe zestawienie odpowiada schematom i notatkom pokazanym na stronach 1–18 dodatku. Nazwy oraz treść planów sprawdzono w polskich skryptach, używając tych samych identyfikatorów co w wersji niemieckiej.
+Wybierz wyrób, sprawdź potrzebne składniki i przygotuj je przed podejściem do stanowiska pracy.
 
 ### Miecze z magicznej rudy {#miecze-z-rudy}
 
@@ -24,7 +24,7 @@ Poniższe zestawienie odpowiada schematom i notatkom pokazanym na stronach 1–1
 
 <!-- source: PDF 003 p.3-5,11; DE and PL: Content/Items/Neue_Items/Bauplaene.d; symbols and PL ingredient lines: ItWr_Bauplan_AdanosBelt:248-252, ItWr_Bauplan_AdanosAmulett:293-297, ItWr_Bauplan_AdanosRing:204-207, ItWr_Bauplan_RingHiebe:585-587, ItWr_Bauplan_RingGewandtheit:456-458, ItWr_Bauplan_RingStaerke:542-544, ItWr_Bauplan_Wolfsring_Ruestung:76-77, ItWr_Bauplan_Wolfsring_Leben:118-119, ItWr_Bauplan_RingAusdauer:499-501 -->
 
-| Wyrób | Składniki | Strona dodatku |
+| Wyrób | Składniki | Strona galerii |
 | --- | --- | --- |
 | Pas Mrozu Adanosa | 1 blok metalu, 2 skóry gada, 1 bryłka rudy, 1 skała krystaliczna, 1 zwój „Bryła lodu” | 3 |
 | Amulet Mgły Adanosa | 1 blok metalu, 1 bryłka złota, 1 bryłka rudy, 2 akwamaryny, 1 zwój „Lodowa fala” | 4, 11 |
@@ -70,7 +70,7 @@ Takie same składniki dwóch prawych pierścieni występują zarówno na zrzucie
 
 <!-- source: PDF 003 p.9,12,14-15; symbol: ItWr_GDG_Almanach_Offen / Use_GDGAlmanach; DE and PL: Content/Items/Neue_Items/New_Written.d:120,143; PL branches: p.15 at156, p.9 at172, p.12 at188, p.14 at236 -->
 
-| Ulepszany przedmiot | Dodatkowy materiał | Stanowisko | Strona dodatku |
+| Ulepszany przedmiot | Dodatkowy materiał | Stanowisko | Strona galerii |
 | --- | --- | --- | --- |
 | Ciężki pancerz łowcy smoków | 3 srebrne skóry trolla | Kowadło | 9 |
 | Szata kapłana zakonu | 3 skóry białego tygrysa | Stół runiczny | 12 |
@@ -97,11 +97,11 @@ Na stronach 16–18 znajdują się rysunki, dlatego materiały i etapy pracy pon
 
 <!-- source: PDF 003 p.18; symbol: ItWr_Zeichnung_Schmuckkasten / UseZeichnung_Schmuckkasten; DE and PL: Content/Items/IT_Written.d:2143,2167; texture: Zeichnung_Schmuckkasten.TGA; actions: PC_Baumstamm_Schmuckkasten and PC_Haemmern_Schmuckkasten, Content/Story/Dialog_Mobsis/Baumstamm.d:91-122 and Haemmern.d:79-107; quest condition: Info_Mod_Brahim_ThorbenLehrling4 -->
 
-- **Szkatułka — praca czeladnicza:** po rozmowie z Brahimem, ze szkicem w ekwipunku, połącz przy pniu **10 gałęzi i 2 skały krystaliczne**. Powstanie surowa forma szkatułki. Dokończ ją przy stanowisku z młotkiem.
+- **Szkatułka — praca czeladnicza:** po rozmowie z Brahimem, ze szkicem w ekwipunku, połącz przy pniu **10 gałęzi i 2 skały krystaliczne**. Otrzymasz przedmiot **Niewykończona szkatułka**. Dokończ ją przy stanowisku z młotkiem.
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -194,6 +194,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Schematy i ulepszanie wyposażenia — strona 18, ilustracja 1](/img/atlas/003-018-01.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/003-schematy-i-ulepszanie-wyposazenia.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Schematy i ulepszanie wyposażenia</a> (18 stron).
+<span id="oryginalny-dodatek"></span>

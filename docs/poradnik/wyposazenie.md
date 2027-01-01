@@ -89,8 +89,8 @@ Listy gończe z zadania **Wielka cisza** znajdziesz:
 | Trofeum | Kupcy |
 | --- | --- |
 | Kieł trolla | Bosper, Gestath, Ursula. |
-| Zęby węża błotnego | Darrion, Lutero. |
-| Róg cieniostwora | Bosper, Constantino, Fisk, Gestath, Scar, Ursula. |
+| Kły węża błotnego | Darrion, Lutero. |
+| Róg cieniostwora | Bosper, Constantino, Fisk, Gestath, Blizna, Ursula. |
 | Język ognistego jaszczura | Anna, Constantino, Cronos, Genn, Gorax, Isgaroth, Myxir, Sagitta. |
 
 ## Zestawy biżuterii {#zestawy-bizuterii}
@@ -151,7 +151,7 @@ Założenie dwóch pierścieni, także dwóch tego samego rodzaju, daje **+10 ż
 | Element | Bonus pojedynczy | Plan | Składniki |
 | --- | --- | --- | --- |
 | **Pierścień pancerza wilka** | +3 ochrony przed bronią i strzałami | Od Dragomira za Łowiska Dragomira, próbę myśliwych. | 1 blok metalu, 4 wilcze skóry. |
-| **Pierścień życia wilka** | +10 życia | Wyłącznie dla myśliwych: od Torgana za Informacje dla Torgana. | 1 blok metalu, 4 zęby. |
+| **Pierścień życia wilka** | +10 życia | Wyłącznie dla myśliwych: od Torgana za Informacje dla Torgana. | 1 blok metalu, 4 kły. |
 
 W atlasie znajdziesz więcej [pierścieni i amuletów](/atlas/pierscienie-i-amulety/) oraz [pasów i magicznego wyposażenia](/atlas/pasy-i-magiczne-wyposazenie/).
 

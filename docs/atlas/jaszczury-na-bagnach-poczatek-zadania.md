@@ -1,6 +1,6 @@
 ---
 title: "Jaszczuroludzie na bagnach - początek zadania"
-description: "Jaszczuroludzie na bagnach - początek zadania w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Jaszczuroludzie na bagnach - początek zadania w Powrocie Xeresa."
 slug: /atlas/jaszczury-na-bagnach-poczatek-zadania/
 ---
 
@@ -16,7 +16,7 @@ Autor uzyskiwał dobry wynik, zabijając wcześniej węże błotne, by zdobyć m
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -103,6 +103,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Jaszczuroludzie na bagnach - początek zadania — strona 14, ilustracja 2](/img/atlas/058-014-02.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/058-jaszczury-na-bagnach-poczatek-zadania.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Jaszczuroludzie na bagnach - początek zadania</a> (14 stron).
+<span id="oryginalny-dodatek"></span>

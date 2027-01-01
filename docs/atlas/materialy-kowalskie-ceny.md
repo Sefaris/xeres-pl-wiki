@@ -1,12 +1,12 @@
 ---
 title: "Materiały kowalskie - ceny"
-description: "Materiały kowalskie - ceny w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Materiały kowalskie - ceny w Powrocie Xeresa."
 slug: /atlas/materialy-kowalskie-ceny/
 ---
 
 <!-- source: appendix 042, Xeres PDFs/Zusatzarbeit von New Visitor/Preise Schmiede erw.pdf; pages 1-2 -->
 
-Wartości zapisane przez autora niemieckiego dodatku. Pusta komórka źródła jest oznaczona kreską; nie oznacza zera. Ceny sprzedaży mogą zależeć od umiejętności handlowych i wersji gry.
+Kreska oznacza brak danych. Cena sprzedaży zależy m.in. od umiejętności handlowych i wersji gry.
 
 | Przedmiot | Wartość | Cena sprzedaży | Różnica |
 | --- | --- | --- | --- |
@@ -27,7 +27,7 @@ Wartości zapisane przez autora niemieckiego dodatku. Pusta komórka źródła j
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -58,6 +58,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Materiały kowalskie - ceny — strona 2, ilustracja 5](/img/atlas/042-002-05.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/042-materialy-kowalskie-ceny.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Materiały kowalskie - ceny</a> (2 strony).
+<span id="oryginalny-dodatek"></span>

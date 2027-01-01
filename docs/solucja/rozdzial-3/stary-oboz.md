@@ -26,7 +26,7 @@ Ostrzeż Świstaka, który każe natychmiast powiadomić Alissandro. W Starym Ob
 
 Po uratowaniu Argeza możesz mieć problem z odnalezieniem Xardasa. Jeśli zniknął, stań na środku placu, tam, gdzie zwykle go spotykasz, i przywołaj go komendą `insert MOD_680_DMB_Xardas_MT`. Otrzymasz zadanie „Magiczna broń”. Jeśli w Wieży Mgieł zabraknie maga-szkieletu z pierwszym tomem Chromanina, przywołaj księgę komendą `insert THERIDDLE1`.
 
-Po zdobyciu Szponu Beliara może być potrzebne ponowne przywołanie tej samej instancji Xardasa przy Górskiej Twierdzy, obok obecnej postaci. Rozmowa pozwala mu normalnie teleportować się do wieży w Khorinis i kontynuować konfrontację z Xeresem oraz wejście do rozdziału 4.
+Po zdobyciu Szponu Beliara może być potrzebne ponowne przywołanie Xardasa tym samym poleceniem przy Górskiej Twierdzy, obok obecnej postaci. Rozmowa pozwala mu normalnie teleportować się do wieży w Khorinis i kontynuować konfrontację z Xeresem oraz wejście do rozdziału 4.
 
 :::
 
@@ -48,11 +48,11 @@ Lord Hagen przedstawi plan. W drodze do Alissandro **zabij Bodo**, który pojawi
 
 <!-- source: main-pdf p.153; topic: TOPIC_MOD_AL_ERSTERSCHRITT -->
 
-Po rozmowie Oric natychmiast biegnie. Zachowaj zapis przed dialogiem i rusz szybko za nim, wraz z rycerzami i Alissandro. Oczyśćcie kopalnię z demonicznych rycerzy. Oric pozostawi część ludzi i poprowadzi dalej na plac wymian. Zabij tam wszystkich przeciwników i zapytaj o następny krok.
+Po rozmowie Orik natychmiast biegnie. Zachowaj zapis przed dialogiem i rusz szybko za nim, wraz z rycerzami i Alissandro. Oczyśćcie kopalnię z demonicznych rycerzy. Orik pozostawi część ludzi i poprowadzi dalej na plac wymian. Zabij tam wszystkich przeciwników i zapytaj o następny krok.
 
-Dostaniesz zwój niewidzialności. Dzięki niemu zakradniesz się do Kurgi w kopalni, żeby go zabić. Możesz teleportować się kapliczką Beliara do twierdzy i wejść do kopalni. Użyj zwoju dopiero tuż przed Kurgą. Jeśli zwój zniknie lub nie zadziała, nadal możesz wykonać zadanie. Wystarczy zabić Kurgę.
+Dostaniesz zwój niewidzialności. Dzięki niemu zakradniesz się do Kurgana w kopalni, żeby go zabić. Możesz teleportować się kapliczką Beliara do twierdzy i wejść do kopalni. Użyj zwoju dopiero tuż przed Kurganem. Jeśli zwój zniknie lub nie zadziała, nadal możesz wykonać zadanie. Wystarczy zabić Kurgana.
 
-Wyjdź do Górniczej Doliny i podejdź od zewnątrz przed Starą Kopalnię, gdzie stoją Oric i Alissandro. Po raporcie wróć przez Twierdzę Beliara do kopalni. Na górze dołączy dwóch rycerzy. Zabij wszystkich **bezimiennych wojowników Mroku i demonicznych rycerzy**. Śmierć pomagających rycerzy nie blokuje zadania. Wpis potwierdzi zdobycie kopalni. Ponownie obejdź ją od strony Górniczej Doliny i porozmawiaj z Orikiem, potem Alissandro.
+Wyjdź do Górniczej Doliny i podejdź od zewnątrz przed Starą Kopalnię, gdzie stoją Orik i Alissandro. Po raporcie wróć przez Twierdzę Beliara do kopalni. Na górze dołączy dwóch rycerzy. Zabij wszystkich **bezimiennych wojowników Mroku i demonicznych rycerzy**. Śmierć pomagających rycerzy nie blokuje zadania. Wpis potwierdzi zdobycie kopalni. Ponownie obejdź ją od strony Górniczej Doliny i porozmawiaj z Orikiem, potem Alissandro.
 
 **Nagroda:** 500 PD.
 
@@ -62,7 +62,7 @@ Wyjdź do Górniczej Doliny i podejdź od zewnątrz przed Starą Kopalnię, gdzi
 
 Teleportuj się do Starego Obozu i porozmawiaj z uzdrowicielem Makaniusem. Potrzebujesz pancerza strażnika przy domu magów. Makanius proponuje, byś go pobił, przyciągając wartownika. Potwierdź gotowość, uderz maga kilka razy, zabij przybiegłego rycerza i załóż jego zbroję.
 
-Po rozmowie z Makaniusem idź wywabić Gomeza z domu magnatów. Jeśli go tam nie ma, odwiedź go w Twierdzy Beliara, wciąż w skradzionym pancerzu. Wybierz informację o posterunku i szalonym strażniku strzelającym do wszystkich. Na drodze ku Cavalornowi czekają Oric, uzdrowiciel i Alissandro.
+Po rozmowie z Makaniusem idź wywabić Gomeza z domu magnatów. Jeśli go tam nie ma, odwiedź go w Twierdzy Beliara, wciąż w skradzionym pancerzu. Wybierz informację o posterunku i szalonym strażniku strzelającym do wszystkich. Na drodze ku Cavalornowi czekają Orik, uzdrowiciel i Alissandro.
 
 :::warning Finał z Gomezem
 
@@ -72,6 +72,6 @@ Czasem trzeba ponownie przywołać Gomeza. Jeśli brakuje ci jeszcze rozmów z X
 
 :::
 
-Po zakończeniu scen wróć do Alissandro, Makaniusa i Orica. Rozmowa z Alissandro zamyka cały wątek Starego Obozu.
+Po zakończeniu scen wróć do Alissandro, Makaniusa i Orika. Rozmowa z Alissandro zamyka cały wątek Starego Obozu.
 
 **Nagroda:** 1000 PD.

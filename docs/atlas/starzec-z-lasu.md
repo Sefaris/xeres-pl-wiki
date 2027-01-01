@@ -1,6 +1,6 @@
 ---
 title: "Starzec z Lasu"
-description: "Starzec z Lasu w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Starzec z Lasu w Powrocie Xeresa."
 slug: /atlas/starzec-z-lasu/
 ---
 
@@ -8,17 +8,17 @@ slug: /atlas/starzec-z-lasu/
 
 **Zleca:** Morgahard, rozdział IV.
 
-Bandyci próbują przejąć skarb ślepego człowieka lasu, lecz jego magiczne zdolności uniemożliwiają zwykłe śledzenie. Rusz od Starej Kopalni w stronę Leśnego Obozu i wypytaj jego mieszkańców: Nandora, Baldura, Torgana, Zelara oraz Dragomira, którego źródło wskazuje także przy kamiennym kręgu w ciemnym lesie w Khorinis.
+Bandyci chcą ukraść skarb niewidomego starca. Rusz od Starej Kopalni w stronę obozu Gońców Leśnych. Wypytaj **pięciu różnych gońców**. Mogą to być Zelar, Baldur, Torgan, Dragomir i Nandor. Jeśli Dragomir opuścił już dawne obozowisko, szukaj go przy kamiennym kręgu w Mrocznym Lesie w Khorinis.
 
-Porozmawiaj z **czterema lub pięcioma różnymi leśnymi ludźmi**. Przygotuj **co najmniej dwa zwoje przemiany w dzika**. Można je kupić u Hermy'ego, znaleźć w skrzyni wysoko nad siedzibą Druidów, koło wieży (trzeba się wspinać), a jeden jest również nagrodą za inne zadanie.
+Przygotuj **co najmniej dwa zwoje przemiany w dzika**. Można je kupić u Hermy'ego, znaleźć w skrzyni wysoko nad siedzibą Druidów, koło wieży (trzeba się wspinać), a jeden jest również nagrodą za inne zadanie.
 
-Idź nad duże jezioro w Relendel. Przed dojściem do myśliwego Vincenta zaczepi cię starzec; autor odnotowuje brak wyświetlonego tekstu tej rozmowy. Przemień się w dzika tak, aby **Vincent cię nie zobaczył**, i podążaj za starcem do ukrytego skarbca. Kolejne etapy wejścia i komnata skarbów są pokazane w galerii; komnata znajduje się na stronie 10 dodatku.
+Idź nad duże jezioro w Relendel. Przed dojściem do myśliwego Vincenta zaczepi cię starzec; autor odnotowuje brak wyświetlonego tekstu tej rozmowy. Przemień się w dzika tak, aby **Vincent cię nie zobaczył**, i podążaj za starcem do ukrytego skarbca. Zobacz [komnatę skarbów](#strona-10).
 
-**Korekta z dodatku „Porady dla maga bojowego”, s. 3:** rozmawiaj z Zelarem, Baldurem, Torganem, Dragomirem i Nandorem. Sonor przeniósł się na farmę Onara, zastępując Hocka; wcześniejsza lista z Sonorem jest nieaktualna.
+Sonor może już zastępować Hocka na farmie Onara. Jeśli rozmawiałeś z wymienioną piątką, możesz ruszać nad jezioro. Zobacz [jak pomóc starcowi i dostać się do kryjówki](/solucja/rozdzial-4/gildie/#starzec-z-lasu).
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -102,6 +102,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Starzec z Lasu — strona 13, ilustracja 1](/img/atlas/010-013-01.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/010-starzec-z-lasu.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Starzec z Lasu</a> (13 stron).
+<span id="oryginalny-dodatek"></span>

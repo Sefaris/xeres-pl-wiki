@@ -1,6 +1,6 @@
 ---
 title: "Cztery ognie sygnałowe"
-description: "Cztery ognie sygnałowe w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Cztery ognie sygnałowe w Powrocie Xeresa."
 slug: /atlas/cztery-ognie-sygnalowe/
 ---
 
@@ -10,7 +10,7 @@ Rozpal cztery ognie sygnałowe, **atakując** je bronią, pięścią lub czarem 
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -30,6 +30,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Cztery ognie sygnałowe — strona 3, ilustracja 1](/img/atlas/014-003-01.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/014-cztery-ognie-sygnalowe.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Cztery ognie sygnałowe</a> (3 strony).
+<span id="oryginalny-dodatek"></span>

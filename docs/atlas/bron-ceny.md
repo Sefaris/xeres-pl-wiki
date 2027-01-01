@@ -1,12 +1,12 @@
 ---
 title: "Broń - ceny"
-description: "Broń - ceny w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Broń - ceny w Powrocie Xeresa."
 slug: /atlas/bron-ceny/
 ---
 
 <!-- source: appendix 043, Xeres PDFs/Zusatzarbeit von New Visitor/Preise Waffen.pdf; pages 1-11 -->
 
-Wartości zapisane przez autora niemieckiego dodatku. Pusta komórka źródła jest oznaczona kreską; nie oznacza zera. Ceny sprzedaży mogą zależeć od umiejętności handlowych i wersji gry.
+Kreska oznacza brak danych. Cena sprzedaży zależy m.in. od umiejętności handlowych i wersji gry.
 
 | Przedmiot | Wartość | Cena sprzedaży | Różnica |
 | --- | --- | --- | --- |
@@ -28,7 +28,7 @@ Wartości zapisane przez autora niemieckiego dodatku. Pusta komórka źródła j
 | Betty | 3600 | 1620 | — |
 | Łuk | 200 | 90 | — |
 | Bełt | 1 | 1 | — |
-| Brutalny orkowy topór (nazwa opisowa z PDF) | — | — | — |
+| Brutalny orkowy topór (nazwa opisowa) | — | — | — |
 | Łuk bukowy | 2200 | 660 | — |
 | Piekielny łuk | — | — | — |
 | Miecz łowcy demonów | 1000 | 150 | — |
@@ -51,7 +51,7 @@ Wartości zapisane przez autora niemieckiego dodatku. Pusta komórka źródła j
 | Dobry miecz | 750 | 338 | — |
 | Łuk dębowy | 2800 | 840 | — |
 | Żelazne ostrze | — | — | — |
-| Żelazny kilof (nazwa opisowa z PDF) | — | — | — |
+| Żelazny kilof (nazwa opisowa) | — | — | — |
 | Lodowa strzała | 3 | 1 | — |
 | El Bastardo | 4800 | 720 | — |
 | Topór pokładowy | 600 | 90 | — |
@@ -103,8 +103,8 @@ Wartości zapisane przez autora niemieckiego dodatku. Pusta komórka źródła j
 | Łuk myśliwski | 400 | 180 | — |
 | Kostur nowicjuszy Ognia | 500 | 225 | — |
 | Kostur nowicjuszy Mroku | 500 | 225 | — |
-| Kostur ognia (nazwa opisowa z PDF) | 500 | 225 | — |
-| Kostur wody (nazwa opisowa z PDF) | 500 | 225 | — |
+| Kostur ognia (nazwa opisowa) | 500 | 225 | — |
+| Kostur wody (nazwa opisowa) | 500 | 225 | — |
 | Katana | 1000 | 150 | — |
 | Mała kosa | 250 | 112 | — |
 | Kościany łuk | 2600 | 1170 | — |
@@ -129,7 +129,7 @@ Wartości zapisane przez autora niemieckiego dodatku. Pusta komórka źródła j
 | Długi łuk | 2000 | 900 | — |
 | Długi miecz | 1600 | 240 | — |
 | Lekka kusza | 900 | 405 | — |
-| Lekki orkowy topór (nazwa opisowa z PDF) | — | — | — |
+| Lekki orkowy topór (nazwa opisowa) | — | — | — |
 | Lekki topór bojowy | 800 | 360 | 120 |
 | Lekki miecz dwuręczny | 750 | 338 | — |
 | Maczeta | 2000 | 300 | — |
@@ -138,7 +138,7 @@ Wartości zapisane przez autora niemieckiego dodatku. Pusta komórka źródła j
 | Magiczny bełt | 1 | 1 | — |
 | Magiczna strzała | 1 | 1 | — |
 | Miecz mistrzowski | 3600 | 540 | — |
-| Średni orkowy topór (nazwa opisowa z PDF) | — | — | — |
+| Średni orkowy topór (nazwa opisowa) | — | — | — |
 | Buława i łańcuch | 1800 | 270 | — |
 | Pałka z kolcami | 450 | 202 | — |
 | Maczuga z kolcami | 50 | 22 | 8 |
@@ -178,7 +178,7 @@ Wartości zapisane przez autora niemieckiego dodatku. Pusta komórka źródła j
 | Rubinowe ostrze (naostrzone) | 2600 | 780 | — |
 | Rubinowe ostrze | 2200 | 990 | — |
 | Strzała odwrócenia przemiany | 1 | 1 | — |
-| Potęga run | 2300 | 1035 | 345 |
+| Runa mocy | 2300 | 1035 | 345 |
 | Miecz runiczny | 2200 | 990 | — |
 | Rębiczerep | 1400 | 630 | — |
 | Topór marynarski | 600 | 270 | 82 |
@@ -192,7 +192,7 @@ Wartości zapisane przez autora niemieckiego dodatku. Pusta komórka źródła j
 | Ciężka kusza | 600 | — | — |
 | Ciężkie magiczne ostrze bojowe | — | — | — |
 | Ciężka pałka z kolcami | 600 | 270 | — |
-| Ciężki orkowy topór (nazwa opisowa z PDF) | — | — | — |
+| Ciężki orkowy topór (nazwa opisowa) | — | — | — |
 | Laga | 10 | 4 | 2 |
 | Ciężki magiczny miecz dwuręczny | — | — | — |
 | Ciężki młot wojenny | 2400 | 1080 | — |
@@ -234,7 +234,7 @@ Wartości zapisane przez autora niemieckiego dodatku. Pusta komórka źródła j
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -278,6 +278,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Broń - ceny — strona 11, ilustracja 1](/img/atlas/043-010-02.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/043-bron-ceny.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Broń - ceny</a> (11 stron).
+<span id="oryginalny-dodatek"></span>

@@ -1,6 +1,6 @@
 ---
 title: "Teleport do kapliczki Beliara w Gelato"
-description: "Teleport do kapliczki Beliara w Gelato w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Teleport do kapliczki Beliara w Gelato w Powrocie Xeresa."
 slug: /atlas/teleport-do-kapliczki-beliara-w-gelato/
 ---
 
@@ -12,7 +12,7 @@ Dalej mijasz orkowe cmentarzysko z mumiami. Patrząc od niebieskiego światła t
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -41,6 +41,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Teleport do kapliczki Beliara w Gelato — strona 4, ilustracja 2](/img/atlas/083-004-02.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/083-teleport-do-kapliczki-beliara-w-gelato.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Teleport do kapliczki Beliara w Gelato</a> (4 strony).
+<span id="oryginalny-dodatek"></span>

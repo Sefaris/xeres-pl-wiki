@@ -1,6 +1,6 @@
 ---
 title: "Jaskinia szczurów w Relendel"
-description: "Jaskinia szczurów w Relendel w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Jaskinia szczurów w Relendel w Powrocie Xeresa."
 slug: /atlas/jaskinia-szczurow-w-relendel/
 ---
 
@@ -12,7 +12,7 @@ W głębi jaskini leży martwy mężczyzna. Zabierz notatkę i **trzymaj ją w e
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -27,6 +27,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Jaskinia szczurów w Relendel — strona 2, ilustracja 2](/img/atlas/057-002-02.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/057-jaskinia-szczurow-w-relendel.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Jaskinia szczurów w Relendel</a> (2 strony).
+<span id="oryginalny-dodatek"></span>

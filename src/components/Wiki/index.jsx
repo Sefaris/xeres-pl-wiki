@@ -49,18 +49,6 @@ export function QuestMeta({giver, location, chapter = 'I'}) {
   return <dl className="quest-meta"><div><dt>Zleceniodawca</dt><dd>{giver}</dd></div><div><dt>Miejsce</dt><dd>{location}</dd></div><div><dt>Rozdział</dt><dd>{chapter}</dd></div></dl>;
 }
 
-export function SourceNote({path}) {
-  const {siteConfig: {customFields: {profile}}} = useDocusaurusContext();
-  const sourcePath = path.split('/').map(encodeURIComponent).join('/');
-  return <aside className="source-note"><Link href={`${profile.repository}/blob/${profile.branch}/docs/${sourcePath}`}>Materiał źródłowy <ArrowUpRight size={13}/></Link></aside>;
-}
-
-// Przykłady odsyłają do oryginalnych dokumentów NB do czasu właściwej migracji.
-export function ExampleSourceNote({path}) {
-  const {siteConfig: {customFields: {profile}}} = useDocusaurusContext();
-  return profile.prototype ? <SourceNote path={path}/> : null;
-}
-
 export function ZoomFigure({src, alt, caption}) {
   const dialog = useRef(null);
   const image = useBaseUrl(src);

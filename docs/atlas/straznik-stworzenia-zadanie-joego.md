@@ -1,6 +1,6 @@
 ---
 title: "Strażnik Stworzenia - zadanie Joego"
-description: "Strażnik Stworzenia - zadanie Joego w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Strażnik Stworzenia - zadanie Joego w Powrocie Xeresa."
 slug: /atlas/straznik-stworzenia-zadanie-joego/
 ---
 
@@ -10,7 +10,7 @@ Galeria przedstawia dalsze rozmowy w zadaniu Joego **Strażnik Stworzenia**, po 
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -46,6 +46,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Strażnik Stworzenia - zadanie Joego — strona 5, ilustracja 2](/img/atlas/027-005-02.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/027-straznik-stworzenia-zadanie-joego.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Strażnik Stworzenia - zadanie Joego</a> (5 stron).
+<span id="oryginalny-dodatek"></span>

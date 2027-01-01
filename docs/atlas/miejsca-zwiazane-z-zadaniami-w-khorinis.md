@@ -1,6 +1,6 @@
 ---
 title: "Miejsca związane z zadaniami w Khorinis"
-description: "Miejsca związane z zadaniami w Khorinis w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Miejsca związane z zadaniami w Khorinis w Powrocie Xeresa."
 slug: /atlas/miejsca-zwiazane-z-zadaniami-w-khorinis/
 ---
 
@@ -10,11 +10,11 @@ slug: /atlas/miejsca-zwiazane-z-zadaniami-w-khorinis/
 
 **Pozostałe miejsca:** Edgor, minotaur z lewym pierścieniem honoru, wykopaliska Magów Wody, podziemia pod Słonecznym Kręgiem i runa kręgu, jaskinia smoka/goblinów koło Nandora, Grimbald i czarny troll, jaskinia Sagitty i obóz Nandora.
 
-Sagitta ma na początku między innymi 1 bliźniaczy cierń, 3 pąki lecznicze, 1 truciznę roślinną i 2 antidota. U Nandora pokazano pąk, orkowe piwo (**+5 many i +40 życia**), skórę gada, zęby i dynie. Dalsze zdjęcia obejmują krąg w ciemnym lesie, namiot porwanego Valentino w wątku Canthara, drogę do Relendel, amulet oszustwa w kierunku minotaura, gałęzie, złodzieja złotego kompasu, słonowodny pęd w kanałach i na wyspie oraz Kryształ Absorpcji w jaskini smoka i przeklętą bestię.
+Sagitta ma na początku między innymi 1 bliźniaczy cierń, 3 pąki lecznicze, 1 truciznę roślinną i 2 antidota. U Nandora pokazano pąk, orkowe piwo (**+5 many i +40 życia**), skórę gada, kły i dynie. Dalsze zdjęcia obejmują krąg w ciemnym lesie, namiot porwanego Valentino w wątku Canthara, drogę do Relendel, amulet oszustwa w kierunku minotaura, gałęzie, złodzieja złotego kompasu, słonowodny pęd w kanałach i na wyspie oraz Kryształ Absorpcji w jaskini smoka i przeklętą bestię.
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -129,6 +129,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Miejsca związane z zadaniami w Khorinis — strona 8, ilustracja 3](/img/atlas/050-008-03.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/050-miejsca-zwiazane-z-zadaniami-w-khorinis.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Miejsca związane z zadaniami w Khorinis</a> (8 stron).
+<span id="oryginalny-dodatek"></span>

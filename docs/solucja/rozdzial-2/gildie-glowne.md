@@ -77,7 +77,7 @@ Zadanie rozpoczyna się przy pierwszej rozmowie z mieszkańcem skarżącym się 
 
 1. **Velario:** potrzebuje wiedzy o sztuce wojennej. Daj książkę **Potęga starożytnej sztuki wojennej**, zabraną ze Świątyni Śniącego.
 2. **Kapłan zakonu na niższym piętrze tego samego budynku:** dostarcz **5 różnych gatunków roślin, po 12 sztuk każdego**. Podziękuje miksturami.
-3. **Fädar przy grupie kopaczy:** oddaj **15 porcji bagiennego ziela dowolnego rodzaju oraz 15 napojów alkoholowych**. Zadowoleni kopacze przekażą swój dobytek.
+3. **Flaemar przy grupie kopaczy:** oddaj **15 porcji bagiennego ziela dowolnego rodzaju oraz 15 napojów alkoholowych**. Zadowoleni kopacze przekażą swój dobytek.
 4. **Nagon:** namów przynajmniej **trzy osoby** na modlitwę w kościele. Zgadza się jeden kapłan na murach, mag Ognia w budynku Velario i kapłan piętro niżej. Wróć do Nagona po **+3 many**.
 5. **Faros w ogrodzie** potrzebuje środka na grzyby. Kup u Constantino **Fungicyd za 80 sztuk złota** i zanieś go Farosowi. Możesz też sprawdzić ofertę innych alchemików w Khorinis. W nagrodę dostaniesz szczaw królewski, **5 korzeni ognistych** i rdesty polne.
 6. **Furgas:** najpierw obejrzyj korytarz z rudą po lewej od ogrodu, potem porozmawiaj z nim. Przynieś **5 kilofów**.

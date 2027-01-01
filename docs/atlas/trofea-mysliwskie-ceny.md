@@ -1,12 +1,12 @@
 ---
 title: "Trofea myśliwskie - ceny"
-description: "Trofea myśliwskie - ceny w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Trofea myśliwskie - ceny w Powrocie Xeresa."
 slug: /atlas/trofea-mysliwskie-ceny/
 ---
 
 <!-- source: appendix 039, Xeres PDFs/Zusatzarbeit von New Visitor/Preise Jagdtrophaeen erw.pdf; pages 1-2 -->
 
-Wartości zapisane przez autora niemieckiego dodatku. Pusta komórka źródła jest oznaczona kreską; nie oznacza zera. Ceny sprzedaży mogą zależeć od umiejętności handlowych i wersji gry.
+Kreska oznacza brak danych. Cena sprzedaży zależy m.in. od umiejętności handlowych i wersji gry.
 
 | Przedmiot | Wartość | Cena sprzedaży | Różnica |
 | --- | --- | --- | --- |
@@ -29,7 +29,7 @@ Wartości zapisane przez autora niemieckiego dodatku. Pusta komórka źródła j
 | Wielka skóra orkowego psa | 25 | 4 | — |
 | Wielka skóra orkowego psa — nadpalona | 8 | 1 | — |
 | Skóra młodego topielca | 25 | 4 | 11 |
-| Skóra topielca | 25 | 11 | 4 |
+| Skóra gada | 25 | 11 | 4 |
 | Skóra węża błotnego | 200 | 90 | — |
 | Skóra nieumarłego węża błotnego | 200 | 90 | — |
 | Serce demona | 300 | 45 | — |
@@ -59,7 +59,7 @@ Wartości zapisane przez autora niemieckiego dodatku. Pusta komórka źródła j
 | Płyty pancerza pełzacza | 50 | — | — |
 | Żuwaczki pełzacza | 15 | 7 | — |
 | Skóra pumy | 100 | 15 | — |
-| Skóra topielca | 25 | 4 | — |
+| Skóra gada | 25 | 4 | — |
 | Skóra owcy | 10 | 2 | — |
 | Skóra owcy — nieuszkodzona | 13 | 3 | — |
 | Skóra czarnego wilka | 15 | 2 | — |
@@ -88,8 +88,4 @@ Wartości zapisane przez autora niemieckiego dodatku. Pusta komórka źródła j
 | Skóra kozy | 10 | 4 | — |
 | Skóra kozy — nadpalona | 3 | 1 | — |
 
-
-
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/039-trofea-mysliwskie-ceny.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Trofea myśliwskie - ceny</a> (2 strony).
+<span id="oryginalny-dodatek"></span>

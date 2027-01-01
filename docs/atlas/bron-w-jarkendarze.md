@@ -1,6 +1,6 @@
 ---
 title: "Broń w Jarkendarze"
-description: "Broń w Jarkendarze w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Broń w Jarkendarze w Powrocie Xeresa."
 slug: /atlas/bron-w-jarkendarze/
 ---
 
@@ -8,35 +8,35 @@ slug: /atlas/bron-w-jarkendarze/
 
 | Miejsce | Broń lub znalezisko |
 | --- | --- |
-| Bagno | Łuk wierzbowy, ciężka gałąź, toporek, Krush Varrok |
+| Bagno | Łuk wierzbowy, laga, topór, Krush Varrok |
 | Koło pustelnika | Łuk; w grobowcu Rębiczerep |
 | Małe jezioro przy piratach | Łuk kompozytowy; w jaskini cieniostwora Długi łuk |
 | Ruina koło piratów | Łuk z wiązu |
 | Ruiny wymagające specjalnego skoku | Magiczny łuk i rubinowe ostrze |
 | Ukryta dolina dostępna zwojem teleportacji | Maska Śniącego |
-| Nad Magami Wody | Piracka szabla |
-| Jaskinia ognistych jaszczurów przy kapliczce Beliara koło piratów | Piracka szabla |
+| Nad Magami Wody | Piracki kordelas |
+| Jaskinia ognistych jaszczurów przy kapliczce Beliara koło piratów | Piracki kordelas |
 | Droga do piratów | Miecz pokładowy |
-| Ruina nad obozem i obóz piratów | Siekiery drwala |
+| Ruina nad obozem i obóz piratów | Topory drwala |
 | Pierwsza kopalnia w kanionie | Kostur sędziego |
-| Stara biblioteka w kanionie | Krush Pach, prosty topór bojowy, miecz ofiarny |
+| Stara biblioteka w kanionie | Krush Pach, kiepski tasak, miecz ofiarny |
 | Martwy biały jaszczuroczłek | Krush Varrok |
-| Druga kopalnia kanionu | Szpada i rapier |
-| Wielka jaskinia kanionu | Potęga run |
-| Wyspa jaszczurów koło piratów | Piracka szabla |
-| Dom Skipa | Szpada |
-| Troll przy drewnianym moście | Zardzewiały miecz |
+| Druga kopalnia kanionu | Miecz i rapier |
+| Wielka jaskinia kanionu | Runa mocy |
+| Wyspa waranów koło piratów | Piracki kordelas |
+| Dom Skipa | Miecz |
+| Troll przy drewnianym moście | Zardzewiały krótki miecz |
 | Po prawej przed wejściem świątyni | Wielki topór |
-| Świątynia i świątynia Adanosa | Proste pałasze, zardzewiałe topory i liczne zardzewiałe miecze |
-| Kopalnia złota | Siekiera drwala |
+| Świątynia i świątynia Adanosa | Kiepskie szerokie miecze, zardzewiałe topory i liczne zardzewiałe krótkie miecze |
+| Kopalnia złota | Topór drwala |
 | Obóz Magów Wody i plaża ognistych jaszczurów koło piratów | Sztylety |
 | Świątynia dostępna wyłącznie magowi Mroku | Nóż na wilki i Buława drzewcowa |
 
-Końcowe zdjęcia pokazują też elegancki miecz, sierp i kilofy. Powtórzenia na zdjęciach przedstawiają kolejne egzemplarze i ujęcia miejsca.
+Końcowe zdjęcia pokazują też dobry miecz, sierp i kilofy. Powtórzenia na zdjęciach przedstawiają kolejne egzemplarze i ujęcia miejsca.
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -200,6 +200,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Broń w Jarkendarze — strona 11, ilustracja 5](/img/atlas/071-011-05.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/071-bron-w-jarkendarze.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Broń w Jarkendarze</a> (11 stron).
+<span id="oryginalny-dodatek"></span>

@@ -1,12 +1,12 @@
 ---
 title: "Rośliny i żywność - ceny"
-description: "Rośliny i żywność - ceny w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Rośliny i żywność - ceny w Powrocie Xeresa."
 slug: /atlas/rosliny-i-zywnosc-ceny/
 ---
 
 <!-- source: appendix 041, Xeres PDFs/Zusatzarbeit von New Visitor/Preise Pflanzen und Nahrung.pdf; pages 1-2 -->
 
-Wartości zapisane przez autora niemieckiego dodatku. Pusta komórka źródła jest oznaczona kreską; nie oznacza zera. Ceny sprzedaży mogą zależeć od umiejętności handlowych i wersji gry.
+Kreska oznacza brak danych. Cena sprzedaży zależy m.in. od umiejętności handlowych i wersji gry.
 
 | Przedmiot | Życie | Mana | Zręczność | Siła | Wartość | Sprzedaż | Suma |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17,7 +17,7 @@ Wartości zapisane przez autora niemieckiego dodatku. Pusta komórka źródła j
 | Niebieski bez | 5 | 5 | — | — | 10 | 2 | — |
 | Chleb | 10 | — | — | — | 20 | 3 | — |
 | Mięso kopacza | 15 | — | — | — | 30 | 4 | — |
-| Specjalne piwo Coragona | 1 | 3 | — | — | — | — | — |
+| Piwo (od Coragona) | 1 | 3 | — | — | — | — | — |
 | Smoczy korzeń | — | — | — | 1 | 500 | 75 | — |
 | Ciemne piwo | 3 | 1 | — | — | 40 | 18 | — |
 | Ciemny grzyb | 5 | — | — | — | 10 | 2 | — |
@@ -92,8 +92,4 @@ Wartości zapisane przez autora niemieckiego dodatku. Pusta komórka źródła j
 | Mięso zombie | -10 | — | — | — | 6 | 1 | — |
 | Bliźniaczy cierń | 50 | 50 | — | — | 50 | 8 | — |
 
-
-
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/041-rosliny-i-zywnosc-ceny.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Rośliny i żywność - ceny</a> (2 strony).
+<span id="oryginalny-dodatek"></span>

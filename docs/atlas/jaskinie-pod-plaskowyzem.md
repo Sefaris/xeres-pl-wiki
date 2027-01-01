@@ -1,6 +1,6 @@
 ---
 title: "Jaskinie pod płaskowyżem"
-description: "Jaskinie pod płaskowyżem w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Jaskinie pod płaskowyżem w Powrocie Xeresa."
 slug: /atlas/jaskinie-pod-plaskowyzem/
 ---
 
@@ -14,7 +14,7 @@ Autor dopatruje się związku między goblinami z płaskowyżu, plagą w Tugetts
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -58,6 +58,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Jaskinie pod płaskowyżem — strona 3, ilustracja 5](/img/atlas/017-003-05.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/017-jaskinie-pod-plaskowyzem.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Jaskinie pod płaskowyżem</a> (3 strony).
+<span id="oryginalny-dodatek"></span>

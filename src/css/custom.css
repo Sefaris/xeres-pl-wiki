@@ -179,8 +179,6 @@ svg {flex-shrink: 0;}
 .theme-code-block {border: 1px solid #3c4033; border-radius: 7px; box-shadow: none !important; margin: 22px 0;}
 .theme-code-block pre {background: #171a15 !important; font-size: 12px; line-height: 1.9;}
 .theme-code-block div[class*='codeBlockTitle'] {background: #272c20; border-color: #3c4033; font-size: 11px; color: #b7c4a0;}
-.source-note {display: flex; align-items: center; gap: 9px; margin: 37px 0 10px; padding-top: 19px; border-top: 1px solid var(--border); color: #858e77; font-size: 10px;}
-.source-note a {display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; margin-left: auto;}
 .quick-link > .chapter-number {color: #b6cb82; font-size: 22px; font-weight: 700; margin: 0 0 15px; line-height: 1;}
 .wiki-figure {margin: 0;}
 .figure-trigger {padding: 0; width: 100%; display: block; position: relative; border: 1px solid #4a513d; border-radius: 8px; overflow: hidden; background: #121510;}
@@ -294,7 +292,6 @@ dialog::backdrop {background: #080b07d4; backdrop-filter: blur(7px);}
   .tabs__item {padding: 11px 10px !important; font-size: 11px;}
   .theme-doc-markdown table {display: block; overflow-x: auto;}
   .theme-doc-markdown th, .theme-doc-markdown td {padding: 10px;}
-  .source-note {flex-wrap: wrap; font-size: 9px; gap: 7px;}
   .pagination-nav {grid-template-columns: 1fr;}
   .pagination-nav__link--next {grid-column: auto;}
   .search-dialog {margin-top: 75px; max-height: calc(100dvh - 100px);}

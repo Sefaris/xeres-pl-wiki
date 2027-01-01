@@ -1,6 +1,6 @@
 ---
 title: "Plaga goblinów w Tugettso"
-description: "Plaga goblinów w Tugettso w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Plaga goblinów w Tugettso w Powrocie Xeresa."
 slug: /atlas/plaga-goblinow-w-tugettso/
 ---
 
@@ -14,7 +14,7 @@ W wiosce Fore uczy alchemii, a Per zręczności. Po prawej stronie wyjścia znaj
 
 Przy podejściu otworzy się wejście świątyni. Przełącznik widoczny, gdy patrzysz w stronę wyjścia, otwiera niszę grobową z **Embarla Firgasto**. Drugi przełącznik otwiera kolejną komorę, istotną podczas drugiej wizyty.
 
-Rośliny zaznaczone w dodatku: szczaw królewski przy kręgu, goblinie jagody nad jeziorem i smoczy korzeń koło drewnianej wieży. Zakończenie zgłoś Gennowi. Teleport w jego pobliżu prowadzi do ruin klasztoru; po powrocie porozmawiaj z Turendilem.
+Na trasie znajdziesz następujące rośliny: szczaw królewski przy kręgu, goblinie jagody nad jeziorem i smoczy korzeń koło drewnianej wieży. Zakończenie zgłoś Gennowi. Teleport w jego pobliżu prowadzi do ruin klasztoru; po powrocie porozmawiaj z Turendilem.
 
 :::warning Powrót do Tugettso
 
@@ -24,7 +24,7 @@ Podczas drugiej wizyty fragmenty drogi do wioski pokazane na stronach 6–7 mog�
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -200,6 +200,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Plaga goblinów w Tugettso — strona 25, ilustracja 2](/img/atlas/019-025-02.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/019-plaga-goblinow-w-tugettso.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Plaga goblinów w Tugettso</a> (25 stron).
+<span id="oryginalny-dodatek"></span>

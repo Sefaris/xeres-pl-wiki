@@ -1,16 +1,16 @@
 ---
 title: "Bezgłowy Nick - rozmowa z Bradem"
-description: "Bezgłowy Nick - rozmowa z Bradem w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Bezgłowy Nick - rozmowa z Bradem w Powrocie Xeresa."
 slug: /atlas/bezglowy-nick-rozmowa-z-bradem/
 ---
 
 <!-- source: appendix 012, Xeres PDFs/Zusatzarbeit von New Visitor/Dialog Brad - Drer kopflose Nick.pdf; pages 1-10 -->
 
-Dziesięć stron ilustracji przedstawia rozmowę z Bradem w zadaniu **Bezgłowy Nick** od Anora, należącym do wątku Druidów. Zachowana jest kolejność wypowiedzi z gry. Materiał uzupełnia [galerię zadania](/atlas/bezglowy-nick-ilustracje-zadania/).
+Minotaur Brad może oddać głowę Nicka w zamian za **10 wilczych skór**. Wróć potem do Nicka i Anora. Zobacz [warianty zapłaty](/solucja/rozdzial-2/magowie-przemiany/#bezglowy-nick) i [galerię zadania](/atlas/bezglowy-nick-ilustracje-zadania/).
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -81,6 +81,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Bezgłowy Nick - rozmowa z Bradem — strona 10, ilustracja 2](/img/atlas/012-010-02.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/012-bezglowy-nick-rozmowa-z-bradem.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Bezgłowy Nick - rozmowa z Bradem</a> (10 stron).
+<span id="oryginalny-dodatek"></span>

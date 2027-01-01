@@ -108,9 +108,11 @@ Zacznij od „Wyglądasz na kogoś, kto ma mocną głowę”, a potem wybierz �
 
 <!-- source: main-pdf p.116–117; topic: TOPIC_MOD_FAICE_HEILUNG -->
 
-Następnego ranka znajdź Turendila w jaskini Faice'a. Wyśle cię po kamień ładujący do Alberta i przez portal do Tugettso. Genn wskaże fioletową roślinę koło jaskini dawnych matron goblinów. Zerwij **dwie rośliny** bezpośrednio przy wejściu.
+Następnego ranka znajdź Turendila w jaskini Faice'a. Wyśle cię po kamień ładujący do Alberta i przez portal do Tugettso. Genn wskaże ci **ziele Mendulusa** z fioletowymi żyłkami przy jaskini matron goblinów. Zerwij **dwie rośliny** bezpośrednio przy wejściu.
 
-W drodze do Genna zatrzyma cię Soeren. Zabij go i przeczytaj list podpisany znajomym inicjałem „P.”. Genn nie chce już swojej rośliny. Wróć przez portal. Albert poprosi cię, żebyś jak najszybciej zaniósł lekarstwo Turendilowi.
+W drodze do Genna zatrzyma cię Soeren. Zabij go i przeczytaj list podpisany znajomym inicjałem „P.”. Przekaż Gennowi list Soerena. Jeśli od razu zapytasz „Co z moją zapłatą?”, dostaniesz **250 sztuk złota**. Żeby dostać **500 sztuk złota**, wybierz „Co teraz zrobisz?”, a potem „Wrócę teraz do Górniczej Doliny, jeśli nie masz nic przeciwko.”
+
+Genn nie chce już swojej rośliny. Wróć przez portal. Albert poprosi cię, żebyś jak najszybciej zaniósł lekarstwo Turendilowi.
 
 Żeby ustalić, kto za tym stoi, wypytaj mieszkańców ruin. Furt z początku nic ci nie powie. Porozmawiaj z Neolem, Anorem i Hermym, a potem wróć do Furta.
 
@@ -128,6 +130,8 @@ Po kilku dniach odwiedź Anora po następne zadanie.
 Wychodząc z Obozu na Bagnie, skręć na pierwszym rozwidleniu w prawo i idź prosto. Nicka znajdziesz niedaleko dwóch bandytów, których spotykasz przy poszukiwaniu kamienia ogniskującego. Nieumarły zazna spokoju dopiero wtedy, gdy odzyska głowę.
 
 Idź na rozstaje między zamkiem a Górską Twierdzą. Przejdź przez kamienny most i idź prosto. W jaskini po lewej spotkasz minotaura Brada. Odda ci głowę Nicka za **10 wilczych skór**. Możesz też sprowokować go do walki, zabić i zabrać głowę.
+
+Zobacz [rozmowę z Bradem](/atlas/bezglowy-nick-rozmowa-z-bradem/) i [drogę do jaskini](/atlas/bezglowy-nick-ilustracje-zadania/).
 
 Wróć do Nicka. Jeśli zbierasz rudę na broń, warto się potargować.
 

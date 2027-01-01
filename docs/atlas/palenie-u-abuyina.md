@@ -1,6 +1,6 @@
 ---
 title: "Palenie u Abuyina"
-description: "Palenie u Abuyina w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Palenie u Abuyina w Powrocie Xeresa."
 slug: /atlas/palenie-u-abuyina/
 ---
 
@@ -17,6 +17,4 @@ Autor przetestował wielokrotne płatne palenie u Abuyina. Jedno palenie kosztow
 
 Cykl może zaczynać się od 2 zamiast 3, jeśli bohater palił już wcześniej. Mieszanie tytoniu z ziela z miodem lub grzybami nie dało autorowi oczekiwanego efektu. Dodatek **nie potwierdza sposobu uzyskania many przez palenie**; opłata była pobierana także wtedy, gdy nie zaobserwowano premii.
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/051-palenie-u-abuyina.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Palenie u Abuyina</a> (2 strony).
+<span id="oryginalny-dodatek"></span>

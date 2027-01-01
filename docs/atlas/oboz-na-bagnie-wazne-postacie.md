@@ -1,6 +1,6 @@
 ---
 title: "Obóz na Bagnie - ważne postacie"
-description: "Obóz na Bagnie - ważne postacie w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Obóz na Bagnie - ważne postacie w Powrocie Xeresa."
 slug: /atlas/oboz-na-bagnie-wazne-postacie/
 ---
 
@@ -10,7 +10,7 @@ Galeria pokazuje miejsca i punkty nawigacyjne **Cor Cadara, Baala Caine'a, Baala
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -44,6 +44,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Obóz na Bagnie - ważne postacie — strona 5, ilustracja 1](/img/atlas/095-005-01.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/095-oboz-na-bagnie-wazne-postacie.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Obóz na Bagnie - ważne postacie</a> (5 stron).
+<span id="oryginalny-dodatek"></span>

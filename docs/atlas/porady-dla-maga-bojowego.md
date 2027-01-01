@@ -1,6 +1,6 @@
 ---
 title: "Porady dla maga bojowego"
-description: "Porady dla maga bojowego w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Porady dla maga bojowego w Powrocie Xeresa."
 slug: /atlas/porady-dla-maga-bojowego/
 ---
 
@@ -20,7 +20,7 @@ Jeżeli przeciwnik przewraca się przy około połowie zdrowia, poczekaj, aż ws
 
 **Karras i nieumarłe węże błotne:** podczas rytuału upuść magiczny kamień obok zabitego nieumarłego węża błotnego i podnieś go. Powtórz co najmniej 10 razy, niezależnie od tego, kto zabił potwora. Autor zrobił to 13 razy i otrzymał runę silnego nieumarłego węża błotnego, przydatnego przeciw widmowym harpiom.
 
-**Starzec z Lasu:** wcześniejsza lista rozmówców z Sonorem jest błędna. Sonor został oddelegowany do Onara w zamian za Hocka i nie ma potrzebnej kwestii. Porozmawiaj kolejno z **Zelarem, Baldurem, Torganem, Dragomirem i Nandorem**. Starzec pojawi się przy Vincencie nad dużym jeziorem Relendel.
+**Starzec z Lasu:** wcześniejsza lista rozmówców z Sonorem jest błędna. Sonor został oddelegowany do Onara w zamian za Hocka i nie ma potrzebnej kwestii. Wypytaj pięciu różnych Gońców Leśnych, na przykład **Zelara, Baldura, Torgana, Dragomira i Nandora**. Starzec pojawi się przy Vincencie nad dużym jeziorem Relendel.
 
 W zadaniu [Ojciec nędzarza](/solucja/rozdzial-5/zadania-poboczne#ojciec-nedzarza) odwiedź starego pirata, zanim odkupisz fragment runy od Menela. Przynieś mu chleb, kiełbasę, gulasz, wino, ser i jabłko. Dopiero po oddaniu jedzenia na dnie jeziora pod wodospadem pojawi się skarb. Podnieś go i otwórz w ekwipunku.
 
@@ -34,11 +34,11 @@ W zadaniu [Ojciec nędzarza](/solucja/rozdzial-5/zadania-poboczne#ojciec-nedzarz
 
 ## Tablica ogłoszeń i rzemiosło {#rzemioslo}
 
-Zlecenia kupców od rozdziału II są losowe i powtarzalne. Nie musisz zbierać wszystkiego naraz. Zmarli Ignaz i Lutero nie odbiorą zamówień. Dla Lobarta potrzebna jest motyka, a w zadaniu na kosę konkretnie `itmw_sense_02`. Autor nie odnalazł miejsca jej zwykłego zdobycia. Pełniejsze omówienie i zrzuty są w [zadaniach tablicy](/atlas/zadania-z-tablicy-ogloszen/).
+Zlecenia kupców od rozdziału II są losowe i powtarzalne. Nie musisz zbierać wszystkiego naraz. Zmarli Ignaz i Lutero nie odbiorą zamówień. Dla Lobarta potrzebna jest motyka. W zleceniu na kosę liczy się tylko [jeden wariant tego narzędzia](/slownik/przedmioty/#itmi_sense). Autor nie odnalazł miejsca jej zwykłego zdobycia. Pełniejsze omówienie i zrzuty są w [zadaniach tablicy](/atlas/zadania-z-tablicy-ogloszen/).
 
 Jako uczeń Bospera możesz poznać wszystkie etapy wytwarzania strzał. Wilk na farmie Onara uczy najemników strugania strzał i kucia grotów. Według autora dodatku szkolenie u Wilka obejmuje tylko strzały żelazne i strzały z rudy. Ignaz do tworzenia zwoju wymaga oprócz składników odpowiedniej runy. Autor nie znalazł sprzedawcy wszystkich tych run, więc jego możliwości ograniczały znalezione egzemplarze.
 
-Uwagi o handlowaniu gałęziami przez Broma, większych zapasach Sagitty, nowych handlarzach narzędzi, mięsa czy alchemii i sprzedaży papieru przez Erola są **propozycjami autora**, a nie opisem istniejących sklepów.
+Uwagi o handlowaniu gałęziami przez myśliwego, większych zapasach Sagitty, nowych handlarzach narzędzi, mięsa czy alchemii i sprzedaży papieru przez Erola są **propozycjami autora**, a nie opisem istniejących sklepów.
 
 ## Błędy i obejścia {#bledy}
 
@@ -63,7 +63,7 @@ Wśród roślin omawia stary borowik (+15 życia), pąk leczniczy (20% życia), 
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 3 {#strona-3}
 
@@ -144,6 +144,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Porady dla maga bojowego — strona 16, ilustracja 5](/img/atlas/021-016-05.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/021-porady-dla-maga-bojowego.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Porady dla maga bojowego</a> (17 stron).
+<span id="oryginalny-dodatek"></span>

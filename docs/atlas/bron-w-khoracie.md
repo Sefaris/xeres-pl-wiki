@@ -1,22 +1,22 @@
 ---
 title: "Broń w Khoracie"
-description: "Broń w Khoracie w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Broń w Khoracie w Powrocie Xeresa."
 slug: /atlas/bron-w-khoracie/
 ---
 
 <!-- source: appendix 072, Xeres PDFs/Zusatzarbeit von New Visitor/Waffenfundorte in Khorata.pdf; pages 1-3 -->
 
 - **Krótkie łuki:** koło kopalni, przy podejściu do Froppiego i orka, oraz koło farmy.
-- **Wierzbowe łuki:** pod murem Khoraty; przy drodze koło Turgora (`rel_101`); między Vincentem a kopaczami z drewnianej wieży przy dużym jeziorze.
-- **Lekka kusza:** droga koło Turgora, punkt `relwildnis_2`.
+- **Łuki wierzbowe:** pod murem Khoraty; przy drodze koło Turgora; między Vincentem a kopaczami z drewnianej wieży przy dużym jeziorze.
+- **Lekka kusza:** droga koło Turgora.
 - **Kusza bojowa i lekki miecz dwuręczny:** koło kopalni, przy podejściu do Froppiego i orka.
 - **Rębiczerep:** na prawo od bramy Khoraty, przy cieniostworze.
 - **Buława drzewcowa:** nad kopaczami przy dużym jeziorze.
-- **Prosty topór bojowy:** przy Turgorze.
+- **Kiepski tasak:** przy Turgorze.
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -50,6 +50,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Broń w Khoracie — strona 3, ilustracja 1](/img/atlas/072-003-01.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/072-bron-w-khoracie.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Broń w Khoracie</a> (3 strony).
+<span id="oryginalny-dodatek"></span>

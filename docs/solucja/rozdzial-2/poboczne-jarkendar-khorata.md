@@ -22,6 +22,10 @@ Zapytaj pustelnika w dolinie o naukę języka. Pojawią się harpie. Ponowna roz
 
 Riordian da ci obelisk, z którym możesz połączyć runy teleportacji przy stole runicznym. Dzięki temu przeniesiesz się także **między krainami**. Wypróbuj obelisk i wróć do Riordiana. W dzienniku szukaj tego wpisu wśród notatek.
 
+Wybierz najpierw krainę, potem cel. Khorinis, Górnicza Dolina, Relendel i Gelato pojawią się w menu dopiero po dołączeniu choć jednej runy dla danej krainy. Rynek w Khoracie znajdziesz pod „Do Relendel...”.
+
+**Patherion ma osobne zasady.** Po odblokowaniu podróży wyruszysz tam z Khorinis. W Patherionie zwykła lista krain jest niedostępna. Możesz odblokować przejścia do kaplicy i klasztoru. Aby wrócić do Khorinis, użyj obelisku z runą powrotną blisko miejsca przybycia w kaplicy.
+
 **Nagroda:** 250 PD i 250 sztuk złota.
 
 ### Premia za skok {#premia-za-skok}

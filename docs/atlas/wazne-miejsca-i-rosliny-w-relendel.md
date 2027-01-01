@@ -1,6 +1,6 @@
 ---
 title: "Ważne miejsca i rośliny w Relendel"
-description: "Ważne miejsca i rośliny w Relendel w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Ważne miejsca i rośliny w Relendel w Powrocie Xeresa."
 slug: /atlas/wazne-miejsca-i-rosliny-w-relendel/
 ---
 
@@ -9,7 +9,7 @@ slug: /atlas/wazne-miejsca-i-rosliny-w-relendel/
 Galeria prowadzi po Relendel i Khoracie:
 
 - Droga na bagna, trzy worki zboża w domu, gdzie śpi Deppenhans, oraz zakopany skarb Erharda przy farmie: **11 bryłek złota i 3 bryłki magicznej rudy**.
-- Gospoda Botschka, bliźniaczy cierń przy farmie, jezioro ze skarbem ojca nędzarza, jego jaskinia i droga do rybaka Hendrika.
+- Gospoda Botschka, bliźniaczy cierń przy farmie, jezioro ze skarbem ojca nędzarza, jego jaskinia i droga do rybaka Henrika.
 - Cmentarz, Froppi z orkiem (autor nie ustalił zadania), mikstura dająca +10 życia oraz pąki lecznicze koło farmy i w jaskini Puszka.
 - Runy do obozu rabusiów, farmy, jeziora koło Vincenta i bagien. Czarny troll Vigor opisany jest jako postać, której znaczenia autor jeszcze nie znał.
 - **Pas honoru +2% PD** nad jeziorem przy wodospadzie i miejsce pojawienia się starca w zadaniach bandytów.
@@ -20,7 +20,7 @@ Galeria prowadzi po Relendel i Khoracie:
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -180,6 +180,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Ważne miejsca i rośliny w Relendel — strona 11, ilustracja 3](/img/atlas/048-011-03.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/048-wazne-miejsca-i-rosliny-w-relendel.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Ważne miejsca i rośliny w Relendel</a> (11 stron).
+<span id="oryginalny-dodatek"></span>

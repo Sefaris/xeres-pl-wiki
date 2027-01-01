@@ -1,6 +1,6 @@
 ---
 title: "Trimedron - wyspa ceremonii"
-description: "Trimedron - wyspa ceremonii w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Trimedron - wyspa ceremonii w Powrocie Xeresa."
 slug: /atlas/trimedron-wyspa-ceremonii/
 ---
 
@@ -8,7 +8,7 @@ slug: /atlas/trimedron-wyspa-ceremonii/
 
 Galeria pokazuje wyspę ceremonii **Trimedron**, jej ruiny, zamknięte miejsca i białego tygrysa.
 
-:::info Ograniczenia źródła
+:::info Dostęp do runy i klucza
 
 Autor oznacza runę ze strony 1 jako osiągalną wyłącznie w trybie Marvin. Na stronie 2 zaznacza, że nie odnalazł klucza. Dodatek nie potwierdza zwykłej drogi zdobycia tych rzeczy.
 
@@ -16,7 +16,7 @@ Autor oznacza runę ze strony 1 jako osiągalną wyłącznie w trybie Marvin. Na
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -71,6 +71,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Trimedron - wyspa ceremonii — strona 4, ilustracja 1](/img/atlas/023-004-01.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/023-trimedron-wyspa-ceremonii.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Trimedron - wyspa ceremonii</a> (4 strony).
+<span id="oryginalny-dodatek"></span>

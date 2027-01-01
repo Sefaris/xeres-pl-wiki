@@ -1,6 +1,6 @@
 ---
 title: "Pulpity i pisma"
-description: "Pulpity i pisma w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Pulpity i pisma w Powrocie Xeresa."
 slug: /atlas/pulpity-i-pisma/
 ---
 
@@ -14,7 +14,7 @@ Treści ksiąg na obrazach pochodzą z niemieckiej wersji. Polskie nazwy ksiąg 
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -545,6 +545,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Pulpity i pisma — strona 106, ilustracja 1](/img/atlas/045-106-01.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/045-pulpity-i-pisma.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Pulpity i pisma</a> (106 stron).
+<span id="oryginalny-dodatek"></span>

@@ -1,18 +1,18 @@
 ---
 title: "Śmierć Deana i poszukiwanie roślin"
-description: "Śmierć Deana i poszukiwanie roślin w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Śmierć Deana i poszukiwanie roślin w Powrocie Xeresa."
 slug: /atlas/smierc-deana-i-poszukiwanie-roslin/
 ---
 
 <!-- source: appendix 063, Xeres PDFs/Zusatzarbeit von New Visitor/Verwandlungsmagier Quest Tod von Dean und Pflanzen.pdf; pages 1-43 -->
 
-Galeria uzupełnia wątek otrucia Faice: poszukiwanie roślin i śmierć Deana. Zachowano 43 strony kolejnych rozmów i miejsc. Na stronie 24 Albert ostrzega o zakłóceniach działania teleportu, a bohater deklaruje, że mimo tego spróbuje. Poszczególne ekrany należy czytać wraz z opisem zadania Druidów w solucji.
+Galeria uzupełnia wątek otrucia Faice'a: poszukiwanie roślin i śmierć Deana. Od [strony 24](#strona-24) możesz prześledzić zadanie [Teleportacja](/solucja/rozdzial-3/przemiana-lesnicy/#teleportacja). Sprawdź, [gdzie rosną wszystkie rośliny i jak znaleźć Deana](/solucja/rozdzial-3/przemiana-lesnicy/#trucizna).
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
-### Strona 1 {#strona-1}
+### Strona 1 — Turendil {#strona-1}
 
 ![Śmierć Deana i poszukiwanie roślin — strona 1, ilustracja 1](/img/atlas/063-001-01.webp)
 
@@ -52,7 +52,7 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 ![Śmierć Deana i poszukiwanie roślin — strona 2, ilustracja 9](/img/atlas/063-002-09.webp)
 
 
-### Strona 3 {#strona-3}
+### Strona 3 — Lista Genna {#strona-3}
 
 ![Śmierć Deana i poszukiwanie roślin — strona 3, ilustracja 1](/img/atlas/063-003-01.webp)
 
@@ -61,7 +61,7 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 ![Śmierć Deana i poszukiwanie roślin — strona 3, ilustracja 3](/img/atlas/063-003-03.webp)
 
 
-### Strona 4 {#strona-4}
+### Strona 4 — Miejsca zbioru roślin {#strona-4}
 
 ![Śmierć Deana i poszukiwanie roślin — strona 4, ilustracja 1](/img/atlas/063-004-01.webp)
 
@@ -110,7 +110,7 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 ![Śmierć Deana i poszukiwanie roślin — strona 10, ilustracja 2](/img/atlas/063-010-02.webp)
 
 
-### Strona 11 {#strona-11}
+### Strona 11 — Trador {#strona-11}
 
 ![Śmierć Deana i poszukiwanie roślin — strona 11, ilustracja 1](/img/atlas/063-011-01.webp)
 
@@ -205,7 +205,7 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 ![Śmierć Deana i poszukiwanie roślin — strona 15, ilustracja 9](/img/atlas/063-015-09.webp)
 
 
-### Strona 16 {#strona-16}
+### Strona 16 — Dever i Per {#strona-16}
 
 ![Śmierć Deana i poszukiwanie roślin — strona 16, ilustracja 1](/img/atlas/063-016-01.webp)
 
@@ -277,7 +277,7 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 ![Śmierć Deana i poszukiwanie roślin — strona 19, ilustracja 4](/img/atlas/063-019-04.webp)
 
 
-### Strona 20 {#strona-20}
+### Strona 20 — Powrót do Genna {#strona-20}
 
 ![Śmierć Deana i poszukiwanie roślin — strona 20, ilustracja 1](/img/atlas/063-020-01.webp)
 
@@ -359,7 +359,7 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 ![Śmierć Deana i poszukiwanie roślin — strona 23, ilustracja 9](/img/atlas/063-023-09.webp)
 
 
-### Strona 24 {#strona-24}
+### Strona 24 — Albert i zakłócenia teleportacji {#strona-24}
 
 ![Śmierć Deana i poszukiwanie roślin — strona 24, ilustracja 1](/img/atlas/063-024-01.webp)
 
@@ -427,7 +427,7 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 ![Śmierć Deana i poszukiwanie roślin — strona 27, ilustracja 5](/img/atlas/063-027-05.webp)
 
 
-### Strona 28 {#strona-28}
+### Strona 28 — Setta {#strona-28}
 
 ![Śmierć Deana i poszukiwanie roślin — strona 28, ilustracja 1](/img/atlas/063-028-01.webp)
 
@@ -474,7 +474,7 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 ![Śmierć Deana i poszukiwanie roślin — strona 30, ilustracja 5](/img/atlas/063-030-04.webp)
 
 
-### Strona 31 {#strona-31}
+### Strona 31 — Buff {#strona-31}
 
 ![Śmierć Deana i poszukiwanie roślin — strona 31, ilustracja 1](/img/atlas/063-031-01.webp)
 
@@ -512,7 +512,7 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 ![Śmierć Deana i poszukiwanie roślin — strona 32, ilustracja 8](/img/atlas/063-032-08.webp)
 
 
-### Strona 33 {#strona-33}
+### Strona 33 — Magiczne nasiona {#strona-33}
 
 ![Śmierć Deana i poszukiwanie roślin — strona 33, ilustracja 1](/img/atlas/063-033-01.webp)
 
@@ -530,7 +530,7 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 ![Śmierć Deana i poszukiwanie roślin — strona 34, ilustracja 2](/img/atlas/063-034-02.webp)
 
 
-### Strona 35 {#strona-35}
+### Strona 35 — Rozmowa z Tradorem {#strona-35}
 
 ![Śmierć Deana i poszukiwanie roślin — strona 35, ilustracja 1](/img/atlas/063-035-01.webp)
 
@@ -632,7 +632,7 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 ![Śmierć Deana i poszukiwanie roślin — strona 40, ilustracja 8](/img/atlas/063-040-08.webp)
 
 
-### Strona 41 {#strona-41}
+### Strona 41 — Raport {#strona-41}
 
 ![Śmierć Deana i poszukiwanie roślin — strona 41, ilustracja 1](/img/atlas/063-041-01.webp)
 
@@ -680,6 +680,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Śmierć Deana i poszukiwanie roślin — strona 43, ilustracja 3](/img/atlas/063-043-03.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/063-smierc-deana-i-poszukiwanie-roslin.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Śmierć Deana i poszukiwanie roślin</a> (43 strony).
+<span id="oryginalny-dodatek"></span>

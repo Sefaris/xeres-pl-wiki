@@ -1,6 +1,6 @@
 ---
 title: "Druidzi - ważne postacie"
-description: "Druidzi - ważne postacie w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Druidzi - ważne postacie w Powrocie Xeresa."
 slug: /atlas/magowie-przemiany-wazne-postacie/
 ---
 
@@ -12,7 +12,7 @@ slug: /atlas/magowie-przemiany-wazne-postacie/
 | Anor, Hermy | Handel |
 | Ferco, Ken | Strażnicy bramy |
 | Faice, Neol, Thorge, Turendil, Dean, Dever | Magowie |
-| Hurt, Struk | Wojownicy |
+| Furt, Struk | Wojownicy |
 | Asko | Mag; nauka siły |
 | Fore | Alchemia |
 | Genn | Mag, handel magicznym wyposażeniem |
@@ -20,6 +20,4 @@ slug: /atlas/magowie-przemiany-wazne-postacie/
 
 Dodatek wymienia także Lorforna, Soerena, Tradora i wojowników przemiany.
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/097-magowie-przemiany-wazne-postacie.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Druidzi - ważne postacie</a> (1 strona).
+<span id="oryginalny-dodatek"></span>

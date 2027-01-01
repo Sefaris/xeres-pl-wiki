@@ -1,6 +1,6 @@
 ---
 title: "Droga do portalu świątyni w Gelato"
-description: "Droga do portalu świątyni w Gelato w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Droga do portalu świątyni w Gelato w Powrocie Xeresa."
 slug: /atlas/droga-do-portalu-swiatyni-w-gelato/
 ---
 
@@ -14,11 +14,11 @@ To opis nietypowego wejścia na platformę świątyni w Gelato. Za świątynią 
 4. Naciśnij przełącznik otwierający dolne wejście.
 5. Zejdź w postaci krwiopijcy i wejdź przez otwartą bramę.
 
-Znaleziska z dodatku: **kusza łowcy trolli — 100 obrażeń, wymagane 75 siły; północny miecz dwuręczny — 105 obrażeń, wymagane 105 siły**. Znalezionej tam mapy lodowej krainy autor nie mógł obejrzeć. Teleport z tylnej jaskini wyrzuca około trzech metrów przed wejściem, które otwiera się automatycznie.
+**Kusza łowcy trolli** zadaje 100 obrażeń i wymaga 75 siły. Dwuręczny **Północny miecz** zadaje 105 obrażeń i wymaga 105 siły. Znalezionej tam mapy lodowej krainy autor nie mógł obejrzeć. Teleport z tylnej jaskini wyrzuca około trzech metrów przed wejściem, które otwiera się automatycznie.
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -84,6 +84,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Droga do portalu świątyni w Gelato — strona 13, ilustracja 1](/img/atlas/084-013-01.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/084-droga-do-portalu-swiatyni-w-gelato.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Droga do portalu świątyni w Gelato</a> (13 stron).
+<span id="oryginalny-dodatek"></span>

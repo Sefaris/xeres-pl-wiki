@@ -1,6 +1,6 @@
 ---
 title: "Twierdza Beliara - ważne postacie"
-description: "Twierdza Beliara - ważne postacie w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Twierdza Beliara - ważne postacie w Powrocie Xeresa."
 slug: /atlas/twierdza-beliara-wazne-postacie/
 ---
 
@@ -21,6 +21,4 @@ Inne wymienione postacie: Gomez, Abdi, Eduard oraz Bodo (w Khorinis).
 
 Runy według kręgów: **I** — przywołanie wilka, kradzież energii, lekkie leczenie, światło; **II** — przywołanie nieumarłego węża błotnego jako nagroda zadania, stworzenie goblina-szkieletu; **III** — Szał Beliara, strażnik, średnie leczenie, stworzenie szkieletu; **IV** — ożywienie golema, przywołanie zombie, zniszczenie ożywieńca; **V** — silne leczenie, tchnienie śmierci, przywołanie demona; **VI** — Armia Ciemności i Krzyk Umarłych.
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/093-twierdza-beliara-wazne-postacie.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Twierdza Beliara - ważne postacie</a> (1 strona).
+<span id="oryginalny-dodatek"></span>

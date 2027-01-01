@@ -1,16 +1,16 @@
 ---
 title: "Używanie pryzmatu"
-description: "Używanie pryzmatu w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Używanie pryzmatu w Powrocie Xeresa."
 slug: /atlas/uzywanie-pryzmatu/
 ---
 
 <!-- source: appendix 044, Xeres PDFs/Zusatzarbeit von New Visitor/Prismabenutzung bebildert.pdf; pages 1-2 -->
 
-**Załóż pryzmat tak jak amulet.** W wąwozie trolli użyj go klawiszem **Y**; dopiero po pojawieniu się komunikatu można podnieść kamień ogniskujący. Tę samą zasadę stosuje się przy skrzyni Alberta u Druidów. Podany klawisz pochodzi z konfiguracji opisanej w dodatku.
+**Załóż Pryzmat magii jak amulet.** W Kanionie Trolli użyj go klawiszem **Y**. Jeśli masz inne ustawienia sterowania, sprawdź przypisanie klawisza. Dopiero po pojawieniu się komunikatu możesz podnieść kamień ogniskujący. Tak samo postępuj przy skrzyni Alberta u Druidów.
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -25,6 +25,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Używanie pryzmatu — strona 2, ilustracja 2](/img/atlas/044-002-02.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/044-uzywanie-pryzmatu.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Używanie pryzmatu</a> (2 strony).
+<span id="oryginalny-dodatek"></span>

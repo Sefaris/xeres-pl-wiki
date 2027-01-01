@@ -1,6 +1,6 @@
 ---
 title: "Zwoje - galeria"
-description: "Zwoje - galeria w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Zwoje - galeria w Powrocie Xeresa."
 slug: /atlas/zwoje-galeria/
 ---
 
@@ -10,12 +10,10 @@ Dodatek pokazuje składniki używane do przygotowywania zwojów. Wskazany warune
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
 ![Zwoje - galeria — strona 1, ilustracja 1](/img/atlas/056-001-01.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/056-zwoje-galeria.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Zwoje - galeria</a> (2 strony).
+<span id="oryginalny-dodatek"></span>

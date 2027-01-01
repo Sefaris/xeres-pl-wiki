@@ -1,18 +1,18 @@
 ---
 title: "Broń w kopalni pod Gwardią Królewską"
-description: "Broń w kopalni pod Gwardią Królewską w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Broń w kopalni pod Gwardią Królewską w Powrocie Xeresa."
 slug: /atlas/bron-w-kopalni-pod-gwardia-krolewska/
 ---
 
 <!-- source: appendix 067, Xeres PDFs/Zusatzarbeit von New Visitor/Waffenfundorte im Minental, Mine unter der koeniglichen Garde.pdf; pages 1-8 -->
 
-W kopalni pod obozem Gwardii Królewskiej w Górniczej Dolinie leżą: toporek, sztylet, prosta siekiera bojowa, prosty topór bojowy, prosty miecz, młotek, siekiera drwala, nabijana kolcami maczuga, liczne zardzewiałe topory i miecze, pogrzebacz, ciężkie gałęzie oraz kilofy.
+W kopalni pod obozem Gwardii Królewskiej w Górniczej Dolinie znajdziesz m.in. topór, sztylet, kiepski topór bojowy, kiepski tasak, kiepski miecz, młotek, topór drwala, pałkę z kolcami, liczne zardzewiałe topory i krótkie miecze, pogrzebacz, lagi oraz kilofy.
 
 Galeria zachowuje osiem stron kolejnych miejsc. Autor zaznacza, że mógł przeoczyć pojedyncze znaleziska.
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -97,6 +97,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Broń w kopalni pod Gwardią Królewską — strona 8, ilustracja 3](/img/atlas/067-008-03.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/067-bron-w-kopalni-pod-gwardia-krolewska.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Broń w kopalni pod Gwardią Królewską</a> (8 stron).
+<span id="oryginalny-dodatek"></span>

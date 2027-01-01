@@ -63,7 +63,7 @@ Decyzję trzeba podjąć **przed przekazaniem Xardasowi informacji o znalezieniu
 | Wybór | Natychmiastowe skutki |
 | --- | --- |
 | Mag Mroku | Otrzymasz szatę maga Mroku. Od rozdziału 4 ulepsza ją Myxir. Karras uczy kolejnych kręgów, po jednym na rozdział, a Andokai odpowiednich run. Kruk i Fahim przestają uczyć. Xardas i Ajax nadal uczą alchemii. |
-| Wojownik Mroku | Otrzymasz zbroję wojownika Mroku. Od rozdziału 4 ulepsza ją Eduard. Nie nauczysz się już nowych kręgów ani nawet run wcześniej znanych kręgów u Andokai. Myxir również przestaje uczyć. Alchemia u Xardasa i Ajaxa pozostaje dostępna. |
+| Wojownik Mroku | Otrzymasz zbroję wojownika Mroku. Od rozdziału 4 ulepsza ją Eduard. Nie nauczysz się już nowych kręgów ani nawet run wcześniej znanych kręgów u Andokai. Myxir również przestaje uczyć. Alchemia u Xardasa i Alaxa pozostaje dostępna. |
 
 **Nagroda w obu wariantach:** 400 PD, +5 punktów Beliara.
 

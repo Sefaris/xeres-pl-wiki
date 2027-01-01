@@ -1,20 +1,20 @@
 ---
 title: "Broń w Relendel"
-description: "Broń w Relendel w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Broń w Relendel w Powrocie Xeresa."
 slug: /atlas/bron-w-relendel/
 ---
 
 <!-- source: appendix 075, Xeres PDFs/Zusatzarbeit von New Visitor/Waffenfundorte in Relendel.pdf; pages 1-10 -->
 
-Na drewnianych konstrukcjach koło kopalni, przy podejściu do Froppiego i orka, pokazano krótkie łuki, kuszę bojową i lekki miecz dwuręczny. Inne krótkie łuki leżą koło farmy. Wierzbowe łuki są przy murze Khoraty, koło Turgora (`rel_101`) i nad dużym jeziorem między Vincentem a kopaczami. Lekka kusza leży koło Turgora (`relwildnis_2`).
+Na drewnianych konstrukcjach koło kopalni, przy podejściu do Froppiego i orka, pokazano krótkie łuki, kuszę bojową i lekki miecz dwuręczny. Inne krótkie łuki leżą koło farmy. Łuki wierzbowe są przy murze Khoraty, koło Turgora i nad dużym jeziorem między Vincentem a kopaczami. Lekka kusza leży koło Turgora.
 
-Rębiczerep jest na prawo od bramy Khoraty przy cieniostworze. Buława drzewcowa leży nad kopaczami przy jeziorze, występuje również na trasie z Cirem i koło straży. Prosty topór bojowy znajduje się u Turgora. W kopalni pokazano dwa egzemplarze Sługa Wiatru, nabijaną maczugę, kilofy, młotki i zardzewiały miecz. Prosty miecz jest na lewo od mostu zwodzonego, a małe kosy na polu farmy.
+Rębiczerep jest na prawo od bramy Khoraty przy cieniostworze. Buława drzewcowa leży nad kopaczami przy jeziorze, występuje również na trasie z Cirio i koło straży. Kiepski tasak znajduje się u Turgora. W kopalni pokazano dwa egzemplarze broni o nazwie **Sługa Wiatru**, pałkę z kolcami, kilofy, młotki i zardzewiały krótki miecz. Kiepski miecz jest na lewo od mostu zwodzonego, a małe kosy na polu farmy.
 
-W jaskini z martwym mężczyzną leżą sierp, kilof i młotek. Przy przełęczy prowadzącej do dworu pokazano prostą siekierę bojową i maczugę bojową; na drodze do dworu kilof. W Khoracie są dwa sztylety i młotek. Na dworze młotek znajduje się w skrzyni w domu Psiej Karmy. Pozostałe ujęcia przedstawiają między innymi Krush Pach, prosty krótki miecz i prosty topór bojowy.
+W jaskini z martwym mężczyzną leżą sierp, kilof i młotek. Przy przełęczy prowadzącej do dworu pokazano kiepski topór bojowy i pałkę bojową; na drodze do dworu kilof. W Khoracie są dwa sztylety i młotek. Na dworze młotek znajduje się w skrzyni w domu Królewskiego Psiego Żera. Pozostałe ujęcia przedstawiają między innymi Krush Pach, kiepski krótki miecz i kiepski tasak.
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -145,6 +145,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Broń w Relendel — strona 10, ilustracja 2](/img/atlas/075-010-02.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/075-bron-w-relendel.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Broń w Relendel</a> (10 stron).
+<span id="oryginalny-dodatek"></span>

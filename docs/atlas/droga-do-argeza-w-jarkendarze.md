@@ -1,6 +1,6 @@
 ---
 title: "Droga do Argeza w Jarkendarze"
-description: "Droga do Argeza w Jarkendarze w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Droga do Argeza w Jarkendarze w Powrocie Xeresa."
 slug: /atlas/droga-do-argeza-w-jarkendarze/
 ---
 
@@ -20,7 +20,7 @@ Po wyjściu teleportuj się do Saturasa w Jarkendarze. Argez chce przez pewien c
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -64,6 +64,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Droga do Argeza w Jarkendarze — strona 3, ilustracja 6](/img/atlas/011-003-06.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/011-droga-do-argeza-w-jarkendarze.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Droga do Argeza w Jarkendarze</a> (3 strony).
+<span id="oryginalny-dodatek"></span>

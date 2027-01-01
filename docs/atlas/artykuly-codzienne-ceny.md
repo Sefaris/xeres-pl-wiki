@@ -1,12 +1,12 @@
 ---
 title: "Artykuły codzienne - ceny"
-description: "Artykuły codzienne - ceny w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Artykuły codzienne - ceny w Powrocie Xeresa."
 slug: /atlas/artykuly-codzienne-ceny/
 ---
 
 <!-- source: appendix 040, Xeres PDFs/Zusatzarbeit von New Visitor/Preise Kurz-und Alltagswaren.pdf; pages 1-1 -->
 
-Wartości zapisane przez autora niemieckiego dodatku. Pusta komórka źródła jest oznaczona kreską; nie oznacza zera. Ceny sprzedaży mogą zależeć od umiejętności handlowych i wersji gry.
+Kreska oznacza brak danych. Cena sprzedaży zależy m.in. od umiejętności handlowych i wersji gry.
 
 | Przedmiot | Wartość | Cena sprzedaży | Różnica |
 | --- | --- | --- | --- |
@@ -36,8 +36,4 @@ Wartości zapisane przez autora niemieckiego dodatku. Pusta komórka źródła j
 | Kosa | 500 | 225 | — |
 | Sierp | 10 | 2 | — |
 
-
-
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/040-artykuly-codzienne-ceny.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Artykuły codzienne - ceny</a> (1 strona).
+<span id="oryginalny-dodatek"></span>

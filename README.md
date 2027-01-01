@@ -6,7 +6,7 @@ Solucja i atlas do modyfikacji Gothic II: Noc Kruka, na wspólnym wzorze Sefaris
 
 Drobne poprawki możesz zgłosić bezpośrednio w przeglądarce:
 
-1. Na podstronie wiki kliknij **Materiał źródłowy**. Otworzy się plik tej strony na GitHubie.
+1. W [katalogu stron na GitHubie](https://github.com/Sefaris/xeres-pl-wiki/tree/main/docs) otwórz rozdział i wybierz artykuł.
 2. Zaloguj się na GitHubie i kliknij **ikonę ołówka**. Jeśli GitHub poprosi o utworzenie forka, utwórz własną kopię repozytorium.
 3. Popraw treść i zapisz zmiany z krótkim opisem na osobnej gałęzi.
 4. Utwórz **Pull Request** do repozytorium wiki. Napisz, co zmieniasz i dlaczego; opiekunowie sprawdzą zgłoszenie.
@@ -30,7 +30,7 @@ Podgląd działa pod adresem wskazanym w terminalu. Inny port można wskazać po
 pnpm check
 ```
 
-Polecenie sprawdza zachowanie spisu treści, buduje wiki i kontroluje linki, zasoby, kotwice, indeks wyszukiwarki, domenę oraz źródła stron.
+Polecenie sprawdza zachowanie spisu treści, buduje wiki i kontroluje linki, zasoby, kotwice, indeks wyszukiwarki, domenę oraz obecność informacji o pochodzeniu opracowania na stronie głównej.
 
 ## Pliki
 

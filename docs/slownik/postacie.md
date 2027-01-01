@@ -1,12 +1,11 @@
 ---
 title: "Nazwy postaci"
-description: "Nazwy postaci w polskich i niemieckich skryptach Powrotu Xeresa."
+description: "Nazwy postaci w polskiej i niemieckiej wersji Powrotu Xeresa."
 slug: /slownik/postacie/
 toc_max_heading_level: 2
 ---
 
-Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikator skryptu. Nazwy powtarzające się w wielu instancjach zebrano w jednym haśle. Identyfikator pomaga rozróżnić obiekty o podobnej nazwie.
-
+Szukaj po polsku lub po niemiecku. Przy identycznych nazwach pomocne są kody pod hasłem.
 
 ## A {#litera-a}
 
@@ -340,7 +339,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_7138_ASS_AZHAR_NW`.
 
-
 ## B {#litera-b}
 
 ### Baal Caine {#mod_1116_psinov_caine_mt}
@@ -515,7 +513,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Niemiecki:** Bandit.
 
-**Identyfikator:** `MOD_7736_BDT_BANDIT_EIS`, `MOD_7737_BDT_BANDIT_EIS`, `MOD_7738_BDT_BANDIT_EIS`, `MOD_7740_BDT_BANDIT_EIS`, `MOD_7741_BDT_BANDIT_EIS`, `MOD_7742_BDT_BANDIT_EIS`, `MOD_7743_BDT_BANDIT_EIS`.
+<details>
+<summary>Kody postaci (17)</summary>
+
+**Identyfikator:** `MOD_7736_BDT_BANDIT_EIS`, `MOD_7737_BDT_BANDIT_EIS`, `MOD_7738_BDT_BANDIT_EIS`, `MOD_7740_BDT_BANDIT_EIS`, `MOD_7741_BDT_BANDIT_EIS`, `MOD_7742_BDT_BANDIT_EIS`, `MOD_7743_BDT_BANDIT_EIS`, `MOD_4072_BDT_BANDIT_MT`, `MOD_4073_BDT_BANDIT_MT`, `MOD_4074_BDT_BANDIT_MT`, `MOD_4075_BDT_BANDIT_MT`, `MOD_7179_BDT_BANDIT_OC`, `MOD_7185_BDT_BANDIT_OC`, `MOD_7733_BDT_BANDIT_EIS`, `MOD_7734_BDT_BANDIT_EIS`, `MOD_7739_BDT_BANDIT_EIS`, `MOD_7753_BDT_SENDAK_EIS`.
+
+</details>
 
 ### Bandyta {#mod_7214_out_halunke_nw}
 
@@ -527,19 +530,34 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Niemiecki:** Räuber.
 
+<details>
+<summary>Kody postaci (24)</summary>
+
 **Identyfikator:** `MOD_1969_BDT_BANDIT_NW`, `MOD_1970_BDT_BANDIT_NW`, `MOD_1971_BDT_BANDIT_NW`, `MOD_7217_BDT_BANDIT_NW`, `MOD_7218_BDT_BANDIT_NW`, `MOD_7219_BDT_BANDIT_NW`, `MOD_7772_BDT_BANDIT_NW`, `MOD_7773_BDT_BANDIT_NW`, `MOD_7774_BDT_BANDIT_NW`, `MOD_7775_BDT_BANDIT_NW`, `MOD_7776_BDT_BANDIT_NW`, `MOD_7777_BDT_BANDIT_NW`, `MOD_7510_OUT_RAEUBER_REL`, `MOD_7511_OUT_RAEUBER_REL`, `MOD_7512_OUT_RAEUBER_REL`, `MOD_7427_BDT_BANDIT_MT`, `MOD_7428_BDT_BANDIT_MT`, `MOD_7429_BDT_BANDIT_MT`, `MOD_7430_BDT_BANDIT_MT`, `MOD_7472_BDT_BANDIT_NW`, `MOD_7473_BDT_BANDIT_NW`, `MOD_7474_BDT_BANDIT_NW`, `MOD_7748_OUT_RAEUBER_REL`, `MOD_7749_OUT_RAEUBER_MT`.
+
+</details>
 
 ### Bandzior {#mod_4028_schlaeger_01_nw}
 
 **Niemiecki:** Schläger.
 
-**Identyfikator:** `MOD_4028_SCHLAEGER_01_NW`, `MOD_4029_SCHLAEGER_02_NW`, `MOD_7211_NONE_SCHLAEGER_NW`, `MOD_7212_NONE_SCHLAEGER_NW`, `MOD_7213_NONE_SCHLAEGER_NW`, `MOD_7495_NONE_SCHLAEGER_NW`, `MOD_7496_NONE_SCHLAEGER_NW`.
+<details>
+<summary>Kody postaci (9)</summary>
+
+**Identyfikator:** `MOD_4028_SCHLAEGER_01_NW`, `MOD_4029_SCHLAEGER_02_NW`, `MOD_7211_NONE_SCHLAEGER_NW`, `MOD_7212_NONE_SCHLAEGER_NW`, `MOD_7213_NONE_SCHLAEGER_NW`, `MOD_7495_NONE_SCHLAEGER_NW`, `MOD_7496_NONE_SCHLAEGER_NW`, `MOD_1295_SLD_SCHLAEGER_MT`, `MOD_1296_SLD_SCHLAEGER_MT`.
+
+</details>
 
 ### Baran {#hammel}
 
 **Niemiecki:** Hammel.
 
+<details>
+<summary>Kody postaci (8)</summary>
+
 **Identyfikator:** `HAMMEL`, `HAMMEL_BENGAR_01`, `HAMMEL_LOBART_01`, `HAMMEL_LOBART_02`, `HAMMEL_LOBART_03`, `HAMMEL_LOBART_04`, `HAMMEL_EMMA_01`, `HAMMEL_EMMA_02`.
+
+</details>
 
 ### Bard {#mod_7269_hs_barde_rel}
 
@@ -853,7 +871,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_1288_SLD_BUTCH_MT`, `MOD_7298_DJG_BUTCH_NW`.
 
-
 ## C {#litera-c}
 
 ### Canthar {#mod_548_none_canthar_nw}
@@ -932,13 +949,29 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Niemiecki:** Schattenwarg.
 
+<details>
+<summary>Kody postaci (13)</summary>
+
 **Identyfikator:** `SCHATTENWARK`, `SCHATTENWARK_XW_01`, `SCHATTENWARK_XW_02`, `SCHATTENWARK_XW_03`, `SCHATTENWARK_XW_04`, `SCHATTENWARK_XW_05`, `SCHATTENWARK_XW_06`, `SCHATTENWARK_XW_07`, `SCHATTENWARK_XW_08`, `SCHATTENWARK_XW_09`, `SCHATTENWARK_XW_10`, `SCHATTENWARK_XW_11`, `SCHATTENWARK_XW_12`.
+
+</details>
 
 ### Cienisty zębacz {#schattensnapper}
 
 **Niemiecki:** Schattensnapper.
 
 **Identyfikator:** `SCHATTENSNAPPER`.
+
+### Cień {#mod_1160_stt_schatten_mt}
+
+**Niemiecki:** Schatten.
+
+<details>
+<summary>Kody postaci (19)</summary>
+
+**Identyfikator:** `MOD_1160_STT_SCHATTEN_MT`, `MOD_1162_STT_SCHATTEN_MT`, `MOD_1163_STT_SCHATTEN_MT`, `MOD_1164_STT_SCHATTEN_MT`, `MOD_1165_STT_SCHATTEN_MT`, `MOD_1166_STT_SCHATTEN_MT`, `MOD_1167_STT_SCHATTEN_MT`, `MOD_1168_STT_SCHATTEN_MT`, `MOD_1169_STT_SCHATTEN_MT`, `MOD_1170_STT_SCHATTEN_MT`, `MOD_7604_STT_SCHATTEN_NW`, `MOD_7605_STT_SCHATTEN_NW`, `MOD_7606_STT_SCHATTEN_NW`, `MOD_7607_STT_SCHATTEN_NW`, `MOD_7608_STT_SCHATTEN_NW`, `MOD_7609_STT_SCHATTEN_NW`, `MOD_7684_STT_SCHATTEN_NW`, `MOD_7688_STT_SCHATTEN_NW`, `MOD_7690_STT_SCHATTEN_NW`.
+
+</details>
 
 ### Cipher {#mod_781_sld_cipher_mt}
 
@@ -1066,7 +1099,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `BAU_989_RIDDLER`.
 
-
 ## D {#litera-d}
 
 ### Dalma {#dalma}
@@ -1139,7 +1171,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Niemiecki:** Dämonenschrat.
 
+<details>
+<summary>Kody postaci (8)</summary>
+
 **Identyfikator:** `MONSTER_11044_SCHRAT_EIS`, `MONSTER_11045_SCHRAT_EIS`, `MONSTER_11046_SCHRAT_EIS`, `SCHRAT_11011_NW`, `SCHRAT_11019_NW`, `SCHRAT_11020_NW`, `SCHRAT_11021_NW`, `SCHRAT_11022_NW`.
+
+</details>
 
 ### Demoniczny jaszczur {#demonechse_bk}
 
@@ -1151,7 +1188,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Niemiecki:** Dämonenritter.
 
+<details>
+<summary>Kody postaci (22)</summary>
+
 **Identyfikator:** `DEMONKNIGHT_01`, `DEMONKNIGHT_02`, `MOD_1935_DMR_DAEMONENRITTER_MT`, `MOD_1936_DMR_DAEMONENRITTER_MT`, `MOD_7051_DMR_DAEMONENRITTER_MT`, `MOD_7052_DMR_DAEMONENRITTER_MT`, `MOD_7053_DMR_DAEMONENRITTER_MT`, `MOD_7054_DMR_DAEMONENRITTER_MT`, `MOD_7055_DMR_DAEMONENRITTER_MT`, `MOD_7056_DMR_DAEMONENRITTER_MT`, `MOD_7057_DMR_DAEMONENRITTER_MT`, `MOD_7058_DMR_DAEMONENRITTER_MT`, `MOD_7059_DMR_DAEMONENRITTER_MT`, `MOD_7060_DMR_DAEMONENRITTER_MT`, `MOD_7061_DMR_DAEMONENRITTER_MT`, `MOD_7062_DMR_DAEMONENRITTER_MT`, `MOD_7063_DMR_DAEMONENRITTER_MT`, `MOD_7064_DMR_DAEMONENRITTER_MT`, `MOD_7065_DMR_DAEMONENRITTER_MT`, `MOD_7066_DMR_DAEMONENRITTER_MT`, `MOD_7399_DMR_DAEMONENRITTER_OM`, `MOD_7713_DMR_DAEMONENRITTER_MT`.
+
+</details>
 
 ### Demoniczny wilk {#mst_default_demonwolf}
 
@@ -1265,7 +1307,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Niemiecki:** Seelenpeiniger.
 
+<details>
+<summary>Kody postaci (51)</summary>
+
 **Identyfikator:** `MOD_13000_SP_SEELENPEINIGER_NW`, `MOD_13001_SP_SEELENPEINIGER_NW`, `MOD_13002_SP_SEELENPEINIGER_NW`, `MOD_13003_SP_SEELENPEINIGER_NW`, `MOD_13004_SP_SEELENPEINIGER_NW`, `MOD_13005_SP_SEELENPEINIGER_NW`, `MOD_13006_SP_SEELENPEINIGER_NW`, `MOD_13007_SP_SEELENPEINIGER_NW`, `MOD_13008_SP_SEELENPEINIGER_NW`, `MOD_13009_SP_SEELENPEINIGER_NW`, `MOD_13010_SP_SEELENPEINIGER_NW`, `MOD_13011_SP_SEELENPEINIGER_NW`, `MOD_13012_SP_SEELENPEINIGER_NW`, `MOD_13013_SP_SEELENPEINIGER_NW`, `MOD_13014_SP_SEELENPEINIGER_NW`, `MOD_13015_SP_SEELENPEINIGER_NW`, `MOD_13016_SP_SEELENPEINIGER_NW`, `MOD_13017_SP_SEELENPEINIGER_NW`, `MOD_13018_SP_SEELENPEINIGER_NW`, `MOD_13019_SP_SEELENPEINIGER_NW`, `MOD_13020_SP_SEELENPEINIGER_NW`, `MOD_13021_SP_SEELENPEINIGER_NW`, `MOD_13022_SP_SEELENPEINIGER_NW`, `MOD_13023_SP_SEELENPEINIGER_NW`, `MOD_13024_SP_SEELENPEINIGER_NW`, `MOD_13025_SP_SEELENPEINIGER_NW`, `MOD_13026_SP_SEELENPEINIGER_NW`, `MOD_13027_SP_SEELENPEINIGER_OM`, `MOD_13028_SP_SEELENPEINIGER_OM`, `MOD_13029_SP_SEELENPEINIGER_OM`, `MOD_13030_SP_SEELENPEINIGER_OM`, `MOD_13031_SP_SEELENPEINIGER_OM`, `MOD_13032_SP_SEELENPEINIGER_OM`, `MOD_13033_SP_SEELENPEINIGER_OM`, `MOD_13034_SP_SEELENPEINIGER_OM`, `MOD_13035_SP_SEELENPEINIGER_OM`, `MOD_13036_SP_SEELENPEINIGER_OM`, `MOD_13037_SP_SEELENPEINIGER_OM`, `MOD_13038_SP_SEELENPEINIGER_OM`, `MOD_13039_SP_SEELENPEINIGER_OM`, `MOD_13040_SP_SEELENPEINIGER_OM`, `MOD_13041_SP_SEELENPEINIGER_OM`, `MOD_13042_SP_SEELENPEINIGER_OM`, `MOD_13043_SP_SEELENPEINIGER_OM`, `MOD_13044_SP_SEELENPEINIGER_OM`, `MOD_13045_SP_SEELENPEINIGER_OM`, `MOD_13046_SP_SEELENPEINIGER_OM`, `MOD_13047_SP_SEELENPEINIGER_OM`, `MOD_13048_SP_SEELENPEINIGER_OM`, `MOD_13049_SP_SEELENPEINIGER_OM`, `MOD_13050_SP_SEELENPEINIGER_OM`.
+
+</details>
 
 ### Duch {#mod_7646_dmr_geist_eis}
 
@@ -1277,7 +1324,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Niemiecki:** Paladingeist.
 
+<details>
+<summary>Kody postaci (8)</summary>
+
 **Identyfikator:** `MOD_7323_PALADINGEIST_NW`, `MOD_7324_PALADINGEIST_NW`, `MOD_7325_PALADINGEIST_NW`, `MOD_7437_PALADINGEIST_NW`, `MOD_7438_PALADINGEIST_NW`, `MOD_7439_PALADINGEIST_NW`, `MOD_7440_PALADINGEIST_NW`, `MOD_7441_PALADINGEIST_NW`.
+
+</details>
 
 ### Duch Równowagi {#geistdesausgleichs_11070_eis}
 
@@ -1339,7 +1391,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `DSCHINN_11012_FM`, `DSCHINN_11013_OM`, `DSCHINN_11014_VM`.
 
-
 ## E {#litera-e}
 
 ### Edda {#mod_572_none_edda_nw}
@@ -1388,7 +1439,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Niemiecki:** Ork Elite.
 
+<details>
+<summary>Kody postaci (11)</summary>
+
 **Identyfikator:** `MOD_10014_ORC_ELITE_MT`, `MOD_10015_ORC_ELITE_MT`, `MOD_10017_ORC_ELITE_MT`, `MOD_10018_ORC_ELITE_MT`, `MOD_10019_ORC_ELITE_MT`, `MOD_10020_ORC_ELITE_MT`, `MOD_10021_ORC_ELITE_MT`, `MOD_10022_ORC_ELITE_MT`, `MOD_10050_ORC_ELITE_MT`, `MOD_10051_ORC_ELITE_MT`, `MST_DEFAULT_ORCELITE`.
+
+</details>
 
 ### Elsbeth {#mod_7524_jg_elsbeth_jl}
 
@@ -1504,7 +1560,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_1530_WKR_EVERALDO_NW`.
 
-
 ## F {#litera-f}
 
 ### Face Helper {#fh}
@@ -1559,7 +1614,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Niemiecki:** Fanatischer Templer.
 
+<details>
+<summary>Kody postaci (18)</summary>
+
 **Identyfikator:** `MOD_1728_PSINOV_NOVIZE_NW`, `MOD_1729_PSINOV_NOVIZE_NW`, `MOD_1741_PSITPL_TEMPLER_MT`, `MOD_1742_PSITPL_TEMPLER_MT`, `MOD_1743_PSITPL_TEMPLER_MT`, `MOD_1744_PSITPL_TEMPLER_MT`, `MOD_1975_PSITPL_TEMPLER_FI`, `MOD_1976_PSITPL_TEMPLER_FI`, `MOD_1977_PSITPL_TEMPLER_FI`, `MOD_1978_PSITPL_TEMPLER_FI`, `MOD_1982_PSITPL_TEMPLER_FI`, `MOD_1983_PSITPL_TEMPLER_FI`, `MOD_1984_PSITPL_TEMPLER_FI`, `MOD_1985_PSITPL_TEMPLER_FI`, `MOD_7392_PSITPL_TEMPLER_NW`, `MOD_7393_PSITPL_TEMPLER_NW`, `MOD_7394_PSINOV_NOVIZE_NW`, `MOD_7395_PSINOV_NOVIZE_NW`.
+
+</details>
 
 ### Fantrek {#gardebeliars_1991_fantrek}
 
@@ -1583,7 +1643,18 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Niemiecki:** Bauer.
 
-**Identyfikator:** `MOD_1417_BAU_BAUER_NW`, `MOD_545_NONE_GILDO_NW`, `MOD_7015_HS_BAUER_REL`, `MOD_7016_HS_BAUER_REL`, `MOD_7017_HS_BAUER_REL`, `MOD_7018_HS_BAUER_REL`, `MOD_7019_HS_BAUER_REL`.
+<details>
+<summary>Kody postaci (29)</summary>
+
+**Identyfikator:** `MOD_1417_BAU_BAUER_NW`, `MOD_545_NONE_GILDO_NW`, `MOD_7015_HS_BAUER_REL`, `MOD_7016_HS_BAUER_REL`, `MOD_7017_HS_BAUER_REL`, `MOD_7018_HS_BAUER_REL`, `MOD_7019_HS_BAUER_REL`, `MOD_1400_BAU_BAUER_NW`, `MOD_1401_BAU_BAUER_NW`, `MOD_1402_BAU_BAUER_NW`, `MOD_1405_BAU_BAUER_NW`, `MOD_1406_BAU_BAUER_NW`, `MOD_1407_BAU_BAUER_NW`, `MOD_1408_BAU_BAUER_NW`, `MOD_1409_BAU_BAUER_NW`, `MOD_1411_BAU_BAUER_NW`, `MOD_1412_BAU_BAUER_NW`, `MOD_1413_BAU_BAUER_NW`, `MOD_1414_BAU_BAUER_NW`, `MOD_1415_BAU_BAUER_NW`, `MOD_1416_BAU_BAUER_NW`, `MOD_1418_BAU_BAUER_NW`, `MOD_1419_BAU_BAUER_NW`, `MOD_1420_BAU_BAUER_NW`, `MOD_1421_BAU_BAUER_NW`, `MOD_1422_BAU_BAUER_NW`, `MOD_1423_BAU_BAUER_NW`, `MOD_1424_BAU_BAUER_NW`, `MOD_1425_BAU_BAUER_NW`.
+
+</details>
+
+### Farmerka {#mod_1404_bau_baeuerin_nw}
+
+**Niemiecki:** Bäuerin.
+
+**Identyfikator:** `MOD_1404_BAU_BAEUERIN_NW`.
 
 ### Faros {#mod_1770_kdf_faros_pat}
 
@@ -1783,7 +1854,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_1626_VMG_FURT_MT`.
 
-
 ## G {#litera-g}
 
 ### Gaan {#mod_763_none_gaan_nw}
@@ -1952,7 +2022,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Niemiecki:** Erzgolem.
 
+<details>
+<summary>Kody postaci (9)</summary>
+
 **Identyfikator:** `ERZGOLEM`, `ERZGOLEM_01`, `ERZGOLEM_02`, `ERZGOLEM_03`, `ERZGOLEM_04`, `ERZGOLEM_05`, `ERZGOLEM_06`, `ERZGOLEM_07`, `ERZGOLEM_08`.
+
+</details>
 
 ### Gomez {#mod_517_dmr_gomez_mt}
 
@@ -2146,7 +2221,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_7699_KGD_TYP_NW`.
 
-
 ## H {#litera-h}
 
 ### Hakon {#mod_581_none_hakon_nw}
@@ -2275,6 +2349,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_7778_BDT_BANDIT_NW`.
 
+### Herszt orków {#orcelite_antipaladin}
+
+**Niemiecki:** Orkischer Kriegsherr.
+
+**Identyfikator:** `ORCELITE_ANTIPALADIN`, `ORCELITE_ANTIPALADIN1`, `ORCELITE_ANTIPALADIN2`, `ORCELITE_ANTIPALADIN3`.
+
 ### Hilda {#mod_909_bau_hilda_nw}
 
 **Niemiecki:** Hilda.
@@ -2359,7 +2439,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_1016_KGD_HYMIR_MT`.
 
-
 ## I {#litera-i}
 
 ### Ian {#mod_1902_stt_ian_mt}
@@ -2414,7 +2493,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Niemiecki:** Wesen.
 
+<details>
+<summary>Kody postaci (13)</summary>
+
 **Identyfikator:** `MONSTER_11025_WESEN_HALU`, `MONSTER_11026_WESEN_HALU`, `MONSTER_11027_WESEN_HALU`, `MONSTER_11028_WESEN_HALU`, `MONSTER_11029_WESEN_HALU`, `MONSTER_11030_WESEN_HALU`, `MONSTER_11031_WESEN_HALU`, `MONSTER_11032_WESEN_HALU`, `MONSTER_11033_WESEN_HALU`, `MONSTER_11034_WESEN_HALU`, `MONSTER_11035_WESEN_HALU`, `MONSTER_11036_WESEN_HALU`, `MONSTER_11037_WESEN_HALU`.
+
+</details>
 
 ### Itembewahrer {#pc_itemholder}
 
@@ -2439,7 +2523,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Iwan.
 
 **Identyfikator:** `MOD_7206_NONE_IWAN_NW`.
-
 
 ## J {#litera-j}
 
@@ -2519,7 +2602,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Niemiecki:** Echsenmensch.
 
+<details>
+<summary>Kody postaci (14)</summary>
+
 **Identyfikator:** `MOD_12000_DRA_WACHE_AW`, `MOD_12001_DRA_WACHE_AW`, `MOD_12002_DRA_PATROULLIE_AW`, `MOD_12004_DRA_WACHE_AW`, `MOD_12005_DRA_WACHE_AW`, `MOD_12007_DRA_WACHE_AW`, `MOD_12008_DRA_WACHE_AW`, `MOD_12009_DRA_ECHSE_AW`, `MOD_12010_DRA_ECHSE_AW`, `MOD_12011_DRA_ECHSE_AW`, `MOD_12017_DRA_WACHE_AW`, `MOD_12018_DRA_ECHSE_AW`, `MOD_12019_DRA_ECHSE_AW`, `MOD_12020_DRA_WACHE_AW`.
+
+</details>
 
 ### Jaszczurzy handlarz {#mod_12016_dra_echsenhaendler_aw}
 
@@ -2647,7 +2735,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_7482_OUT_JULIANA_REL`.
 
-
 ## K {#litera-k}
 
 ### Kais {#mod_7164_ass_kais_nw}
@@ -2726,7 +2813,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Niemiecki:** Ordenspriester.
 
-**Identyfikator:** `MOD_1768_KDF_MAGIER_PAT`.
+<details>
+<summary>Kody postaci (13)</summary>
+
+**Identyfikator:** `MOD_1768_KDF_MAGIER_PAT`, `MOD_1740_KDF_ORDENSPRIESTER_PAT`, `MOD_1748_KDF_MAGIER_PAT`, `MOD_1749_KDF_MAGIER_PAT`, `MOD_1750_KDF_MAGIER_PAT`, `MOD_1751_KDF_MAGIER_PAT`, `MOD_1752_KDF_MAGIER_PAT`, `MOD_1753_KDF_MAGIER_PAT`, `MOD_1754_KDF_MAGIER_PAT`, `MOD_1755_KDF_MAGIER_PAT`, `MOD_1756_KDF_MAGIER_PAT`, `MOD_1757_KDF_MAGIER_PAT`, `MOD_1857_KDF_MAGIER_PAT`.
+
+</details>
 
 ### Kardif {#mod_590_none_kardif_nw}
 
@@ -2878,6 +2970,17 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_7728_OUT_WILLINGHAM_EIS`.
 
+### Kopacz {#iefan1}
+
+**Niemiecki:** Buddler.
+
+<details>
+<summary>Kody postaci (73)</summary>
+
+**Identyfikator:** `IEFAN1`, `IEFAN2`, `IEFAN3`, `IEFAN4`, `MOD_1431_BUD_BUDDLER_MT`, `MOD_1432_BUD_BUDDLER_MT`, `MOD_1434_BUD_BUDDLER_MT`, `MOD_1435_BUD_BUDDLER_MT`, `MOD_1437_BUD_BUDDLER_MT`, `MOD_1438_BUD_BUDDLER_MT`, `MOD_1439_BUD_BUDDLER_MT`, `MOD_1440_BUD_BUDDLER_MT`, `MOD_1441_BUD_BUDDLER_MT`, `MOD_1443_BUD_BUDDLER_MT`, `MOD_1444_BUD_BUDDLER_MT`, `MOD_1446_BUD_BUDDLER_MT`, `MOD_1447_BUD_BUDDLER_MT`, `MOD_1448_BUD_BUDDLER_MT`, `MOD_1449_BUD_BUDDLER_MT`, `MOD_1450_BUD_BUDDLER_MT`, `MOD_1451_BUD_BUDDLER_MT`, `MOD_1452_BUD_BUDDLER_MT`, `MOD_1453_BUD_BUDDLER_MT`, `MOD_1454_BUD_BUDDLER_MT`, `MOD_1455_BUD_BUDDLER_MT`, `MOD_1456_BUD_BUDDLER_MT`, `MOD_1459_BUD_BUDDLER_MT`, `MOD_1461_BUD_BUDDLER_MT`, `MOD_1462_BUD_BUDDLER_MT`, `MOD_1463_BUD_BUDDLER_MT`, `MOD_1464_BUD_BUDDLER_MT`, `MOD_1466_BUD_BUDDLER_MT`, `MOD_1467_BUD_BUDDLER_MT`, `MOD_1468_BUD_BUDDLER_MT`, `MOD_1471_BUD_BUDDLER_MT`, `MOD_1472_BUD_BUDDLER_MT`, `MOD_1473_BUD_BUDDLER_MT`, `MOD_1474_BUD_BUDDLER_OM`, `MOD_1475_BUD_BUDDLER_OM`, `MOD_1476_BUD_BUDDLER_OM`, `MOD_1477_BUD_BUDDLER_OM`, `MOD_1478_BUD_BUDDLER_OM`, `MOD_1479_BUD_BUDDLER_OM`, `MOD_1480_BUD_BUDDLER_OM`, `MOD_1481_BUD_BUDDLER_OM`, `MOD_1482_BUD_BUDDLER_OM`, `MOD_1483_BUD_BUDDLER_OM`, `MOD_1484_BUD_BUDDLER_OM`, `MOD_1485_BUD_BUDDLER_OM`, `MOD_1486_BUD_BUDDLER_OM`, `MOD_1487_BUD_BUDDLER_OM`, `MOD_1488_BUD_BUDDLER_OM`, `MOD_1489_BUD_BUDDLER_OM`, `MOD_1490_BUD_BUDDLER_OM`, `MOD_1491_BUD_BUDDLER_OM`, `MOD_1493_BUD_BUDDLER_OM`, `MOD_1494_BUD_BUDDLER_OM`, `MOD_1495_BUD_BUDDLER_OM`, `MOD_1500_BUD_BUDDLER_OM`, `MOD_1501_BUD_BUDDLER_OM`, `MOD_1502_BUD_BUDDLER_OM`, `MOD_1503_BUD_BUDDLER_OM`, `MOD_1504_BUD_BUDDLER_OM`, `MOD_1505_BUD_BUDDLER_OM`, `MOD_1507_BUD_BUDDLER_OM`, `MOD_1933_BUD_BUDDLER_NW`, `MOD_7582_OUT_BUDDLER_REL`, `MOD_7683_BUD_BUDDLER_NW`, `MOD_7685_BUD_BUDDLER_NW`, `MOD_7689_BUD_BUDDLER_NW`, `MOD_7691_BUD_BUDDLER_NW`, `MOD_7692_BUD_BUDDLER_NW`, `MOD_7693_BUD_BUDDLER_NW`.
+
+</details>
+
 ### Kopalniany krasnolud {#minenzwerg_01}
 
 **Niemiecki:** Minenzwerg.
@@ -2913,6 +3016,23 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Thomas the forger.
 
 **Identyfikator:** `PIR_1392_ADDON_INEXTREMO_THOMASTHEFORGER`.
+
+### Kret {#mod_7641_bud_buddler_mt}
+
+**Niemiecki:** Buddler.
+
+**Identyfikator:** `MOD_7641_BUD_BUDDLER_MT`.
+
+### Kret {#mod_1550_sfb_schuerfer_mt}
+
+**Niemiecki:** Schürfer.
+
+<details>
+<summary>Kody postaci (35)</summary>
+
+**Identyfikator:** `MOD_1550_SFB_SCHUERFER_MT`, `MOD_1551_SFB_SCHUERFER_MT`, `MOD_1553_SFB_SCHUERFER_MT`, `MOD_1554_SFB_SCHUERFER_MT`, `MOD_1555_SFB_SCHUERFER_MT`, `MOD_1556_SFB_SCHUERFER_MT`, `MOD_1557_SFB_SCHUERFER_MT`, `MOD_1558_SFB_SCHUERFER_MT`, `MOD_1559_SFB_SCHUERFER_MT`, `MOD_1560_SFB_SCHUERFER_MT`, `MOD_1561_SFB_SCHUERFER_MT`, `MOD_1562_SFB_SCHUERFER_MT`, `MOD_1563_SFB_SCHUERFER_MT`, `MOD_1564_SFB_SCHUERFER_MT`, `MOD_1568_SFB_SCHUERFER_MT`, `MOD_1583_SFB_SCHUERFER_FM`, `MOD_1584_SFB_SCHUERFER_FM`, `MOD_1585_SFB_SCHUERFER_FM`, `MOD_1586_SFB_SCHUERFER_FM`, `MOD_1587_SFB_SCHUERFER_FM`, `MOD_1588_SFB_SCHUERFER_FM`, `MOD_7484_OUT_SCHUERFER_REL`, `MOD_7485_OUT_SCHUERFER_REL`, `MOD_7486_OUT_SCHUERFER_REL`, `MOD_7487_OUT_SCHUERFER_REL`, `MOD_7488_OUT_SCHUERFER_REL`, `MOD_7613_OUT_SCHUERFER_REL`, `MOD_7614_OUT_SCHUERFER_REL`, `MOD_7615_OUT_SCHUERFER_REL`, `MOD_7616_OUT_SCHUERFER_REL`, `MOD_7617_OUT_SCHUERFER_REL`, `MOD_7787_SFB_SCHUERFER_PAT`, `MOD_7788_SFB_SCHUERFER_PAT`, `MOD_7789_SFB_SCHUERFER_PAT`, `MOD_7790_SFB_SCHUERFER_PAT`.
+
+</details>
 
 ### Kretoszczur {#mst_default_molerat}
 
@@ -3107,7 +3227,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Kyle.
 
 **Identyfikator:** `MOD_1428_BUD_KYLE_MT`.
-
 
 ## L {#litera-l}
 
@@ -3345,6 +3464,22 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `LURKER_WIESE`.
 
+### Łowca orków {#mod_1268_sld_soeldner_mt}
+
+**Niemiecki:** Orkjäger.
+
+<details>
+<summary>Kody postaci (14)</summary>
+
+**Identyfikator:** `MOD_1268_SLD_SOELDNER_MT`, `MOD_1271_SLD_SOELDNER_MT`, `MOD_1276_SLD_SOELDNER_MT`, `MOD_1278_SLD_SOELDNER_MT`, `MOD_7245_SLD_ORKJAEGER_MT`, `MOD_7246_SLD_ORKJAEGER_MT`, `MOD_7247_SLD_ORKJAEGER_MT`, `MOD_7248_SLD_ORKJAEGER_MT`, `MOD_7249_SLD_ORKJAEGER_MT`, `MOD_7250_SLD_ORKJAEGER_MT`, `MOD_7251_SLD_ORKJAEGER_MT`, `MOD_7252_SLD_ORKJAEGER_MT`, `MOD_7259_SLD_ORKJAEGER_OGY`, `MOD_7260_SLD_ORKJAEGER_OGY`.
+
+</details>
+
+### Łowca smoków {#mod_1306_sld_organisator_mt}
+
+**Niemiecki:** Drachenjäger.
+
+**Identyfikator:** `MOD_1306_SLD_ORGANISATOR_MT`, `MOD_1314_SLD_ORGANISATOR_MT`, `MOD_7296_DJG_DRACHENJAEGER_NW`, `MOD_7297_DJG_DRACHENJAEGER_NW`.
 
 ## M {#litera-m}
 
@@ -3365,6 +3500,23 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Schwarzmagier.
 
 **Identyfikator:** `MOD_1916_KDF_MAGIER_PAT_UG`, `MOD_7503_KDS_HINAX_MT`, `MOD_7504_KDS_TORRAN_MT`.
+
+### Mag Mroku {#mod_1703_kds_schwarzermagier_pat}
+
+**Niemiecki:** Schwarzer Magier.
+
+<details>
+<summary>Kody postaci (19)</summary>
+
+**Identyfikator:** `MOD_1703_KDS_SCHWARZERMAGIER_PAT`, `MOD_1704_KDS_SCHWARZERMAGIER_PAT`, `MOD_1711_KDS_SCHWARZERMAGIER_PAT`, `MOD_1712_KDS_SCHWARZERMAGIER_PAT`, `MOD_1713_KDS_SCHWARZERMAGIER_PAT`, `MOD_1714_KDS_SCHWARZERMAGIER_PAT`, `MOD_1715_KDS_SCHWARZERMAGIER_PAT`, `MOD_1716_KDS_SCHWARZERMAGIER_PAT`, `MOD_1717_KDS_SCHWARZERMAGIER_PAT`, `MOD_1719_KDS_SCHWARZERMAGIER_PAT`, `MOD_1720_KDS_SCHWARZERMAGIER_PAT`, `MOD_1721_KDS_SCHWARZERMAGIER_PAT`, `MOD_7333_KDS_SCHWARZERMAGIER_PAT`, `MOD_7755_KDS_SCHWARZERMAGIER_MT`, `MOD_7756_KDS_SCHWARZERMAGIER_MT`, `MOD_7757_KDS_SCHWARZERMAGIER_MT`, `MOD_7758_KDS_SCHWARZERMAGIER_MT`, `MOD_7759_KDS_SCHWARZERMAGIER_MT`, `MOD_7794_KDS_SCHWARZERMAGIER_PAT`.
+
+</details>
+
+### Mag Ognia {#mod_1737_kdf_feuermagier_pat}
+
+**Niemiecki:** Feuermagier.
+
+**Identyfikator:** `MOD_1737_KDF_FEUERMAGIER_PAT`.
 
 ### Mag uzdrowiciel {#mod_9999_hmg_heilungsmagier_mt}
 
@@ -3798,12 +3950,17 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_7146_ASS_MUSTAFA_NW`.
 
+### Myśliwy {#mod_1964_jg_jaeger_mt}
+
+**Niemiecki:** Jäger.
+
+**Identyfikator:** `MOD_1964_JG_JAEGER_MT`, `MOD_1965_JG_JAEGER_MT`, `MOD_7366_JG_JAEGER_NW`, `MOD_7367_JG_JAEGER_NW`, `MOD_7368_JG_JAEGER_NW`.
+
 ### Myxir {#mod_7448_kds_myxir_ir}
 
 **Niemiecki:** Myxir.
 
 **Identyfikator:** `MOD_7448_KDS_MYXIR_IR`, `MOD_515_KDS_MYXIR_MT`, `MOD_7000_KDS_MYXIR_AW`, `MOD_7447_KDS_MYXIR_NW`.
-
 
 ## N {#litera-n}
 
@@ -3854,6 +4011,17 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Nagur.
 
 **Identyfikator:** `MOD_743_NONE_NAGUR_NW`.
+
+### Najemnik {#mod_1201_sld_soeldner_nw}
+
+**Niemiecki:** Söldner.
+
+<details>
+<summary>Kody postaci (71)</summary>
+
+**Identyfikator:** `MOD_1201_SLD_SOELDNER_NW`, `MOD_1202_SLD_SOELDNER_NW`, `MOD_1203_SLD_SOELDNER_NW`, `MOD_1204_SLD_SOELDNER_NW`, `MOD_1205_SLD_SOELDNER_NW`, `MOD_1206_SLD_SOELDNER_NW`, `MOD_1207_SLD_SOELDNER_NW`, `MOD_1208_SLD_SOELDNER_NW`, `MOD_1209_SLD_SOELDNER_NW`, `MOD_1267_SLD_SOELDNER_MT`, `MOD_1270_SLD_SOELDNER_MT`, `MOD_1273_SLD_SOELDNER_MT`, `MOD_1274_SLD_SOELDNER_MT`, `MOD_1277_SLD_SOELDNER_MT`, `MOD_1279_SLD_SOELDNER_MT`, `MOD_1280_SLD_SOELDNER_MT`, `MOD_1281_SLD_SOELDNER_MT`, `MOD_1282_SLD_SOELDNER_MT`, `MOD_1283_SLD_SOELDNER_MT`, `MOD_1284_SLD_SOELDNER_MT`, `MOD_1298_SLD_ORGANISATOR_MT`, `MOD_1299_SLD_ORGANISATOR_MT`, `MOD_1300_SLD_ORGANISATOR_MT`, `MOD_1301_SLD_ORGANISATOR_MT`, `MOD_1302_SLD_ORGANISATOR_MT`, `MOD_1303_SLD_ORGANISATOR_MT`, `MOD_1304_SLD_ORGANISATOR_MT`, `MOD_1305_SLD_ORGANISATOR_MT`, `MOD_1307_SLD_ORGANISATOR_MT`, `MOD_1309_SLD_ORGANISATOR_MT`, `MOD_1310_SLD_ORGANISATOR_MT`, `MOD_1312_SLD_ORGANISATOR_MT`, `MOD_1313_SLD_ORGANISATOR_MT`, `MOD_1315_SLD_ORGANISATOR_MT`, `MOD_1316_SLD_ORGANISATOR_MT`, `MOD_1317_SLD_ORGANISATOR_MT`, `MOD_1320_SLD_ORGANISATOR_MT`, `MOD_1321_SLD_ORGANISATOR_MT`, `MOD_1508_SLD_SOELDNER_MT`, `MOD_1565_SLD_SOELDNER_FM`, `MOD_1566_SLD_SOELDNER_FM`, `MOD_1567_SLD_SOELDNER_FM`, `MOD_1569_SLD_SOELDNER_MT`, `MOD_1570_SLD_SOELDNER_MT`, `MOD_1571_SLD_SOELDNER_MT`, `MOD_1572_SLD_SOELDNER_MT`, `MOD_1573_SLD_SOELDNER_MT`, `MOD_1574_SLD_SOELDNER_MT`, `MOD_1575_SLD_SOELDNER_MT`, `MOD_1576_SLD_SOELDNER_MT`, `MOD_1577_SLD_SOELDNER_MT`, `MOD_1578_SLD_SOELDNER_MT`, `MOD_1580_SLD_SOELDNER_MT`, `MOD_1581_SLD_SOELDNER_MT`, `MOD_1589_SLD_SOELDNER_FM`, `MOD_1591_SLD_SOELDNER_FM`, `MOD_1592_SLD_SOELDNER_FM`, `MOD_1593_SLD_SOELDNER_FM`, `MOD_1594_SLD_SOELDNER_FM`, `MOD_1595_SLD_SOELDNER_FM`, `MOD_1596_SLD_SOELDNER_FM`, `MOD_1597_SLD_SOELDNER_FM`, `MOD_1598_SLD_SOELDNER_FM`, `MOD_1599_SLD_SOELDNER_FM`, `MOD_1600_SLD_SOELDNER_FM`, `MOD_1601_SLD_SOELDNER_FM`, `MOD_1602_SLD_SOELDNER_FM`, `MOD_1603_SLD_SOELDNER_FM`, `MOD_1604_SLD_SOELDNER_FM`, `MOD_7231_SLD_ORGANISATOR_MT`, `MOD_7232_SLD_ORGANISATOR_MT`.
+
+</details>
 
 ### Nandor {#mod_1937_jgr_nandor_nw}
 
@@ -3937,7 +4105,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Niemiecki:** Ruhelose Seele.
 
+<details>
+<summary>Kody postaci (9)</summary>
+
 **Identyfikator:** `RUHELOSESEELE_01`, `RUHELOSESEELE_02`, `RUHELOSESEELE_03`, `RUHELOSESEELE_04`, `RUHELOSESEELE_05`, `RUHELOSESEELE_06`, `RUHELOSESEELE_07`, `RUHELOSESEELE_08`, `RUHELOSESEELE_09`.
+
+</details>
 
 ### Nieumarły arcykapłan {#mod_7301_untotermagier_aw}
 
@@ -3949,25 +4122,45 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Niemiecki:** Hoher Untoter Magier.
 
+<details>
+<summary>Kody postaci (11)</summary>
+
 **Identyfikator:** `MOD_4085_HOHERUNTOTERMAGIER_NW`, `MOD_4088_HOHERUNTOTERMAGIER_NW`, `MOD_4091_HOHERUNTOTERMAGIER_NW`, `MOD_7001_HOHERUNTOTERMAGIER_AW`, `MOD_7002_HOHERUNTOTERMAGIER_AW`, `MOD_7003_HOHERUNTOTERMAGIER_AW`, `MOD_7004_HOHERUNTOTERMAGIER_AW`, `MOD_7005_HOHERUNTOTERMAGIER_AW`, `MOD_7304_HOHERUNTOTERMAGIER_NW`, `MOD_7313_HOHERUNTOTERMAGIER_AW`, `MOD_7321_HOHERUNTOTERMAGIER_AW`.
+
+</details>
 
 ### Nieumarły elitarny nowicjusz {#mod_4082_untoternovize_nw}
 
 **Niemiecki:** Untoter Elite-Novize.
 
+<details>
+<summary>Kody postaci (11)</summary>
+
 **Identyfikator:** `MOD_4082_UNTOTERNOVIZE_NW`, `MOD_4084_UNTOTERELITENOVIZE_NW`, `MOD_4087_UNTOTERELITENOVIZE_NW`, `MOD_4090_UNTOTERELITENOVIZE_NW`, `MOD_7006_UNTOTERELITENOVIZE_AW`, `MOD_7007_UNTOTERELITENOVIZE_AW`, `MOD_7008_UNTOTERELITENOVIZE_AW`, `MOD_7009_UNTOTERELITENOVIZE_AW`, `MOD_7305_UNTOTERELITENOVIZE_AW`, `MOD_7308_UNTOTERELITENOVIZE_AW`, `MOD_7322_UNTOTERELITENOVIZE_AW`.
+
+</details>
 
 ### Nieumarły mag {#mod_7659_out_magier_rel}
 
 **Niemiecki:** Untoter Magier.
 
+<details>
+<summary>Kody postaci (19)</summary>
+
 **Identyfikator:** `MOD_7659_OUT_MAGIER_REL`, `MOD_4006_UNTOTERMAGIER_01_MT`, `MOD_4007_UNTOTERMAGIER_02_MT`, `MOD_4008_UNTOTERMAGIER_03_MT`, `MOD_4035_UNTOTERMAGIER_04_MT`, `MOD_4036_UNTOTERMAGIER_05_MT`, `MOD_4047_UNTOTERMAGIER_06_MT`, `MOD_4048_UNTOTERMAGIER_07_MT`, `MOD_4049_UNTOTERMAGIER_08_MT`, `MOD_4061_UNTOTERMAGIER_09_MT`, `MOD_4062_UNTOTERMAGIER_10_MT`, `MOD_4063_UNTOTERMAGIER_11_MT`, `MOD_4064_UNTOTERMAGIER_12_MT`, `MOD_4065_UNTOTERMAGIER_13_MT`, `MOD_4066_UNTOTERMAGIER_14_MT`, `MOD_4067_UNTOTERMAGIER_15_MT`, `MOD_4068_UNTOTERMAGIER_16_MT`, `MOD_4069_UNTOTERMAGIER_17_MT`, `MOD_4070_UNTOTERMAGIER_18_MT`.
+
+</details>
 
 ### Nieumarły nowicjusz {#mod_1995_untoternovize_01_nw}
 
 **Niemiecki:** Untoter Novize.
 
+<details>
+<summary>Kody postaci (47)</summary>
+
 **Identyfikator:** `MOD_1995_UNTOTERNOVIZE_01_NW`, `MOD_1996_UNTOTERNOVIZE_02_NW`, `MOD_1997_UNTOTERNOVIZE_03_NW`, `MOD_1999_UNTOTERNOVIZE_04_MT`, `MOD_4000_UNTOTERNOVIZE_05_MT`, `MOD_4001_UNTOTERNOVIZE_05_MT`, `MOD_4002_UNTOTERNOVIZE_06_MT`, `MOD_4003_UNTOTERNOVIZE_07_MT`, `MOD_4004_UNTOTERNOVIZE_08_MT`, `MOD_4005_UNTOTERNOVIZE_09_MT`, `MOD_4009_UNTOTERNOVIZE_10_MT`, `MOD_4010_UNTOTERNOVIZE_11_MT`, `MOD_4011_UNTOTERNOVIZE_12_MT`, `MOD_4012_UNTOTERNOVIZE_13_MT`, `MOD_4013_UNTOTERNOVIZE_14_MT`, `MOD_4014_UNTOTERNOVIZE_15_MT`, `MOD_4031_UNTOTERNOVIZE_16_MT`, `MOD_4032_UNTOTERNOVIZE_17_MT`, `MOD_4033_UNTOTERNOVIZE_18_MT`, `MOD_4034_UNTOTERNOVIZE_19_MT`, `MOD_4037_UNTOTERNOVIZE_20_MT`, `MOD_4038_UNTOTERNOVIZE_21_MT`, `MOD_4039_UNTOTERNOVIZE_22_MT`, `MOD_4040_UNTOTERNOVIZE_23_MT`, `MOD_4041_UNTOTERNOVIZE_24_MT`, `MOD_4042_UNTOTERNOVIZE_25_MT`, `MOD_4043_UNTOTERNOVIZE_26_MT`, `MOD_4044_UNTOTERNOVIZE_27_MT`, `MOD_4045_UNTOTERNOVIZE_28_MT`, `MOD_4046_UNTOTERNOVIZE_29_MT`, `MOD_4051_UNTOTERNOVIZE_30_MT`, `MOD_4052_UNTOTERNOVIZE_31_MT`, `MOD_4053_UNTOTERNOVIZE_32_MT`, `MOD_4054_UNTOTERNOVIZE_33_MT`, `MOD_4055_UNTOTERNOVIZE_34_MT`, `MOD_4056_UNTOTERNOVIZE_35_MT`, `MOD_4057_UNTOTERNOVIZE_36_MT`, `MOD_4058_UNTOTERNOVIZE_37_MT`, `MOD_4059_UNTOTERNOVIZE_38_MT`, `MOD_4060_UNTOTERNOVIZE_39_MT`, `MOD_7307_UNTOTERNOVIZE_AW`, `MOD_7310_UNTOTERNOVIZE_AW`, `MOD_7311_UNTOTERNOVIZE_AW`, `MOD_7312_UNTOTERNOVIZE_AW`, `MOD_7317_UNTOTERNOVIZE_AW`, `MOD_7318_UNTOTERNOVIZE_AW`, `MOD_7319_UNTOTERNOVIZE_AW`.
+
+</details>
 
 ### Nieumarły ork szaman {#mod_10032_orc_undeadshamane_mt}
 
@@ -3986,6 +4179,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Untoter Krieger.
 
 **Identyfikator:** `MOD_4083_UNTOTERKRIEGER_NW`, `MOD_4086_UNTOTERKRIEGER_NW`, `MOD_4089_UNTOTERKRIEGER_NW`, `MOD_7306_UNTOTERKRIEGER_AW`, `MOD_7309_UNTOTERKRIEGER_AW`, `MOD_7320_UNTOTERKRIEGER_AW`.
+
+### Nieumarły Wrzód {#undead_mud}
+
+**Niemiecki:** Untoter Mud.
+
+**Identyfikator:** `UNDEAD_MUD`.
 
 ### Nieznany wojownik {#mod_1872_none_unbekannt_mt}
 
@@ -4033,7 +4232,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Niemiecki:** Novize.
 
-**Identyfikator:** `MOD_7158_ASS_NOVIZE_NW`, `MOD_7159_ASS_NOVIZE_NW`, `MOD_7160_ASS_NOVIZE_NW`, `MOD_7161_ASS_NOVIZE_NW`, `MOD_7166_ASS_NOVIZE_NW`, `MOD_556_NOV_THEODOR_NW`.
+<details>
+<summary>Kody postaci (78)</summary>
+
+**Identyfikator:** `MOD_7158_ASS_NOVIZE_NW`, `MOD_7159_ASS_NOVIZE_NW`, `MOD_7160_ASS_NOVIZE_NW`, `MOD_7161_ASS_NOVIZE_NW`, `MOD_7166_ASS_NOVIZE_NW`, `MOD_556_NOV_THEODOR_NW`, `MOD_1191_NOV_NOVIZE_NW`, `MOD_1192_NOV_NOVIZE_NW`, `MOD_1193_NOV_NOVIZE_NW`, `MOD_1194_NOV_NOVIZE_NW`, `MOD_1195_NOV_NOVIZE_NW`, `MOD_1322_PSINOV_NOVIZE_MT`, `MOD_1324_PSINOV_NOVIZE_MT`, `MOD_1325_PSINOV_NOVIZE_MT`, `MOD_1326_PSINOV_NOVIZE_MT`, `MOD_1327_PSINOV_NOVIZE_MT`, `MOD_1328_PSINOV_NOVIZE_MT`, `MOD_1329_PSINOV_NOVIZE_MT`, `MOD_1330_PSINOV_NOVIZE_MT`, `MOD_1331_PSINOV_NOVIZE_MT`, `MOD_1332_PSINOV_NOVIZE_MT`, `MOD_1333_PSINOV_NOVIZE_MT`, `MOD_1334_PSINOV_NOVIZE_MT`, `MOD_1335_PSINOV_NOVIZE_MT`, `MOD_1336_PSINOV_NOVIZE_MT`, `MOD_1337_PSINOV_NOVIZE_MT`, `MOD_1338_PSINOV_NOVIZE_MT`, `MOD_1339_PSINOV_NOVIZE_MT`, `MOD_1340_PSINOV_NOVIZE_MT`, `MOD_1342_PSINOV_NOVIZE_MT`, `MOD_1343_PSINOV_NOVIZE_MT`, `MOD_1344_PSINOV_NOVIZE_MT`, `MOD_1345_PSINOV_NOVIZE_MT`, `MOD_1346_PSINOV_NOVIZE_MT`, `MOD_1347_PSINOV_NOVIZE_MT`, `MOD_1348_PSINOV_NOVIZE_MT`, `MOD_1349_PSINOV_NOVIZE_MT`, `MOD_1350_PSINOV_NOVIZE_MT`, `MOD_1351_PSINOV_NOVIZE_MT`, `MOD_1352_PSINOV_NOVIZE_MT`, `MOD_1353_PSINOV_NOVIZE_MT`, `MOD_1354_PSINOV_NOVIZE_MT`, `MOD_1355_PSINOV_NOVIZE_MT`, `MOD_1356_PSINOV_NOVIZE_MT`, `MOD_1357_PSINOV_NOVIZE_MT`, `MOD_1358_PSINOV_NOVIZE_MT`, `MOD_1359_PSINOV_NOVIZE_MT`, `MOD_1360_PSINOV_NOVIZE_MT`, `MOD_1361_PSINOV_NOVIZE_MT`, `MOD_1362_PSINOV_NOVIZE_MT`, `MOD_1363_PSINOV_NOVIZE_MT`, `MOD_1364_PSINOV_NOVIZE_MT`, `MOD_1365_PSINOV_NOVIZE_MT`, `MOD_1514_SNOV_NOVIZE_MT`, `MOD_1515_SNOV_NOVIZE_MT`, `MOD_1517_SNOV_NOVIZE_MT`, `MOD_1518_SNOV_NOVIZE_MT`, `MOD_1519_SNOV_NOVIZE_MT`, `MOD_1998_SNOV_NOVIZE_NW`, `MOD_7193_NOV_NOVIZE_NW`, `MOD_7261_PSINOV_NOVIZE_OGY`, `MOD_7262_PSINOV_NOVIZE_OGY`, `MOD_7263_PSINOV_NOVIZE_OGY`, `MOD_7264_PSINOV_NOVIZE_OGY`, `MOD_7412_SNOV_NOVIZE_REL`, `MOD_7426_NOV_NOVIZE_MT`, `MOD_7435_NOV_NOVIZE_MT`, `MOD_7470_NOV_NOVIZE_NW`, `MOD_7471_NOV_NOVIZE_NW`, `MOD_7761_SNOV_NOVIZE_NW`, `MOD_7780_SNOV_NOVIZE_NW`, `MOD_7781_SNOV_NOVIZE_NW`, `MOD_7784_SNOV_NOVIZE_MT`, `MOD_7785_SNOV_NOVIZE_MT`, `MOD_7786_NOV_NOVIZE_NW`, `MOD_7795_SNOV_NOVIZE_PAT`, `MOD_7797_PSINOV_NOVIZE_OT`, `MOD_913_NOV_AGON_NW`.
+
+</details>
 
 ### Nowicjusz Ognia {#mod_915_nov_dyrian_nw}
 
@@ -4047,7 +4251,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_7770_PSINOV_NYRAS_OGY`.
 
-
 ## O {#litera-o}
 
 ### Obcy {#mod_7570_out_bandit_eis}
@@ -4060,7 +4263,23 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Niemiecki:** Bürger.
 
-**Identyfikator:** `MOD_7275_OUT_BUERGER_REL`, `MOD_7277_OUT_BUERGER_REL`, `MOD_7279_OUT_BUERGER_REL`, `MOD_7280_OUT_BUERGER_REL`, `MOD_7282_OUT_BUERGER_REL`, `MOD_7344_OUT_BUERGER_REL`, `MOD_7345_OUT_BUERGER_REL`, `MOD_7347_OUT_BUERGER_REL`, `MOD_7348_OUT_BUERGER_REL`, `MOD_7349_OUT_BUERGER_REL`, `MOD_7350_OUT_BUERGER_REL`.
+<details>
+<summary>Kody postaci (28)</summary>
+
+**Identyfikator:** `MOD_7275_OUT_BUERGER_REL`, `MOD_7277_OUT_BUERGER_REL`, `MOD_7279_OUT_BUERGER_REL`, `MOD_7280_OUT_BUERGER_REL`, `MOD_7282_OUT_BUERGER_REL`, `MOD_7344_OUT_BUERGER_REL`, `MOD_7345_OUT_BUERGER_REL`, `MOD_7347_OUT_BUERGER_REL`, `MOD_7348_OUT_BUERGER_REL`, `MOD_7349_OUT_BUERGER_REL`, `MOD_7350_OUT_BUERGER_REL`, `MOD_1036_VLK_BUERGER_NW`, `MOD_1044_VLK_BUERGER_NW`, `MOD_1045_VLK_BUERGER_NW`, `MOD_1046_VLK_BUERGER_NW`, `MOD_1048_VLK_BUERGER_NW`, `MOD_1049_VLK_BUERGER_NW`, `MOD_1050_VLK_BUERGER_NW`, `MOD_1051_VLK_BUERGER_NW`, `MOD_1052_VLK_BUERGER_NW`, `MOD_1053_VLK_BUERGER_NW`, `MOD_1055_VLK_BUERGER_NW`, `MOD_1058_VLK_BUERGER_NW`, `MOD_1059_VLK_BUERGER_NW`, `MOD_1069_VLK_BUERGER_NW`, `MOD_1074_VLK_BUERGER_NW`, `MOD_1196_VLK_BUERGER_NW`, `MOD_7648_VLK_BUERGER_NW`.
+
+</details>
+
+### Obywatelka {#mod_1037_vlk_buergerin_nw}
+
+**Niemiecki:** Bürgerin.
+
+<details>
+<summary>Kody postaci (25)</summary>
+
+**Identyfikator:** `MOD_1037_VLK_BUERGERIN_NW`, `MOD_1038_VLK_BUERGERIN_NW`, `MOD_1039_VLK_BUERGERIN_NW`, `MOD_1040_VLK_BUERGERIN_NW`, `MOD_1041_VLK_BUERGERIN_NW`, `MOD_1056_VLK_BUERGERIN_NW`, `MOD_1057_VLK_BUERGERIN_NW`, `MOD_1060_VLK_BUERGERIN_NW`, `MOD_1061_VLK_BUERGERIN_NW`, `MOD_1063_VLK_BUERGERIN_NW`, `MOD_1065_VLK_BUERGERIN_NW`, `MOD_1066_VLK_BUERGERIN_NW`, `MOD_1067_VLK_BUERGERIN_NW`, `MOD_1068_VLK_BUERGERIN_NW`, `MOD_1070_VLK_BUERGERIN_NW`, `MOD_1072_VLK_BUERGERIN_NW`, `MOD_1073_VLK_BUERGERIN_NW`, `MOD_1075_VLK_BUERGERIN_NW`, `MOD_1198_VLK_BUERGERIN_NW`, `MOD_1199_VLK_BUERGERIN_NW`, `MOD_7340_OUT_BUERGERIN_REL`, `MOD_7341_OUT_BUERGERIN_REL`, `MOD_7342_OUT_BUERGERIN_REL`, `MOD_7343_OUT_BUERGERIN_REL`, `MOD_7513_OUT_BUERGERIN_REL`.
+
+</details>
 
 ### Ochroniarz {#mod_7711_out_leibwache_rel}
 
@@ -4270,7 +4489,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Niemiecki:** Ork Späher.
 
+<details>
+<summary>Kody postaci (26)</summary>
+
 **Identyfikator:** `MOD_10012_ORC_SCOUT_MT`, `MOD_10013_ORC_SCOUT_MT`, `MOD_10037_ORC_SCOUT_AW`, `MOD_10038_ORC_SCOUT_AW`, `MOD_10052_ORC_SCOUT_MT`, `MOD_10053_ORC_SCOUT_MT`, `ORKSCOUT_BDTPATROULLIE_01`, `ORKSCOUT_BDTPATROULLIE_02`, `ORKSCOUT_BDTPATROULLIE_03`, `MST_DEFAULT_ORCSCOUT`, `ORCWARRIOR_HARAD`, `ORCSCOUT`, `ORCSCOUT_OSCHUST_01`, `ORCSCOUT_OSCHUST_02`, `ORCSCOUT_GAROND_01`, `ORCSCOUT_GAROND_02`, `ORCSCOUT_GAROND_03`, `ORCSCOUT_GAROND_04`, `ORCSCOUT_GAROND_05`, `ORCSCOUT_GAROND_06`, `ORCSCOUT_GAROND_07`, `ORCSCOUT_GAROND_08`, `ORCSCOUT_GAROND_09`, `ORCSCOUT_GAROND_10`, `ORCSCOUT_GAROND_11`, `ORCSCOUT_BANDITENANGRIFF`.
+
+</details>
 
 ### Ork-kapitan {#schiffork_berserker}
 
@@ -4312,7 +4536,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Niemiecki:** Ork Krieger.
 
+<details>
+<summary>Kody postaci (17)</summary>
+
 **Identyfikator:** `MOD_10023_ORC_WARRIOR_MT`, `MOD_10024_ORC_WARRIOR_MT`, `MOD_10025_ORC_WARRIOR_MT`, `MOD_10026_ORC_WARRIOR_MT`, `MOD_10027_ORC_WARRIOR_MT`, `MOD_10028_ORC_WARRIOR_MT`, `MOD_10029_ORC_WARRIOR_MT`, `MOD_10030_ORC_WARRIOR_MT`, `MOD_10031_ORC_WARRIOR_MT`, `MOD_10035_ORC_WARRIOR_AW`, `MOD_10036_ORC_WARRIOR_AW`, `MOD_10054_ORC_WARRIOR_MT`, `MOD_10056_ORC_WARRIOR_MT`, `MOD_10057_ORC_WARRIOR_MT`, `ORKWARRIOR_BDTPATROULLIE`, `MST_DEFAULT_ORCWARRIOR`, `SCHIFFORK`.
+
+</details>
 
 ### Orkowy pies {#mst_default_orcdog}
 
@@ -4356,7 +4585,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ZOMBIE_ADDON_BLOODWYN`.
 
-
 ## P {#litera-p}
 
 ### Pablo {#mod_744_mil_pablo_nw}
@@ -4381,7 +4609,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Niemiecki:** Paladin.
 
-**Identyfikator:** `MOD_7700_PAL_PALADIN_MT`, `MOD_7701_PAL_PALADIN_MT`.
+<details>
+<summary>Kody postaci (15)</summary>
+
+**Identyfikator:** `MOD_7700_PAL_PALADIN_MT`, `MOD_7701_PAL_PALADIN_MT`, `MOD_1257_PAL_RITTER_NW`, `MOD_1758_PAL_PALADIN_PAT`, `MOD_1759_PAL_PALADIN_PAT`, `MOD_1760_PAL_PALADIN_PAT`, `MOD_1761_PAL_PALADIN_PAT`, `MOD_1762_PAL_PALADIN_PAT`, `MOD_1763_PAL_PALADIN_PAT`, `MOD_1764_PAL_PALADIN_PAT`, `MOD_1765_PAL_PALADIN_PAT`, `MOD_1766_PAL_PALADIN_PAT`, `MOD_1767_PAL_PALADIN_PAT`, `MOD_1769_PAL_PALADIN_PAT`, `MOD_1856_PAL_PALADIN_PAT`.
+
+</details>
 
 ### Pan cienia Inubis {#crypt_skeleton_lord}
 
@@ -4545,6 +4778,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_7566_OUT_PILAR_EIS`.
 
+### Pirat {#mod_1077_pir_pirat_aw}
+
+**Niemiecki:** Pirat.
+
+**Identyfikator:** `MOD_1077_PIR_PIRAT_AW`, `MOD_1078_PIR_PIRAT_AW`, `MOD_1079_PIR_PIRAT_AW`, `MOD_7585_PIR_PIRAT_NW`.
+
 ### Piwowar {#mod_7578_out_brauer_rel}
 
 **Niemiecki:** Brauer.
@@ -4627,7 +4866,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Niemiecki:** Entführer.
 
+<details>
+<summary>Kody postaci (7)</summary>
+
 **Identyfikator:** `MOD_7026_OUT_ENTFUEHRER_NW`, `MOD_7027_OUT_ENTFUEHRER_NW`, `MOD_7028_OUT_ENTFUEHRER_NW`, `MOD_7029_OUT_ENTFUEHRER_NW`, `MOD_7030_OUT_ENTFUEHRER_NW`, `MOD_7031_OUT_ENTFUEHRER_NW`, `MOD_7032_OUT_ENTFUEHRER_NW`.
+
+</details>
 
 ### Poszukiwacz {#mod_7434_dmt_suchender_mt}
 
@@ -4695,11 +4939,23 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_7783_OUT_SCHMUGGLER_NW`.
 
+### Przywołany kamienny strażnik {#summoned_guardian}
+
+**Niemiecki:** Beschworener Steinwächter.
+
+**Identyfikator:** `SUMMONED_GUARDIAN`.
+
+### Przywołany zombie {#summoned_zombie}
+
+**Niemiecki:** Beschworener Zombie.
+
+**Identyfikator:** `SUMMONED_ZOMBIE`.
+
 ### Przywoływacz demonów {#mod_7500_dmb_olof_mt}
 
 **Niemiecki:** Dämonenbeschwörer.
 
-**Identyfikator:** `MOD_7500_DMB_OLOF_MT`, `MOD_7501_DMB_NETUX_MT`, `GOBBO_EIS_BESCHWOERER`.
+**Identyfikator:** `MOD_7500_DMB_OLOF_MT`, `MOD_7501_DMB_NETUX_MT`, `GOBBO_EIS_BESCHWOERER`, `MOD_1775_DMB_BESCHWOERER_PAT`.
 
 ### Przywódca owiec {#hammel_ww}
 
@@ -4839,6 +5095,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `SUMMONED_WOLF`, `BEGLEITERWOLF`.
 
+### Przyzwany Wrzód {#summoned_mud}
+
+**Niemiecki:** Beschworener Mud.
+
+**Identyfikator:** `SUMMONED_MUD`.
+
 ### Puma {#mst_default_stonepuma}
 
 **Niemiecki:** Puma.
@@ -4863,7 +5125,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_551_KDF_PYROKAR_NW`, `MOD_6002_KDF_PYROKAR_GDG`.
 
-
 ## Q {#litera-q}
 
 ### Quentin {#mod_7023_bdt_quentin_mt}
@@ -4871,7 +5132,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Quentin.
 
 **Identyfikator:** `MOD_7023_BDT_QUENTIN_MT`.
-
 
 ## R {#litera-r}
 
@@ -5017,7 +5277,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Niemiecki:** Arbeiter.
 
-**Identyfikator:** `MOD_1042_VLK_ARBEITER_NW`, `MOD_1043_VLK_ARBEITER_NW`.
+**Identyfikator:** `MOD_1042_VLK_ARBEITER_NW`, `MOD_1043_VLK_ARBEITER_NW`, `MOD_1032_VLK_ARBEITER_NW`, `MOD_1033_VLK_ARBEITER_NW`.
 
 ### Rod {#mod_7533_sld_rod_ogy}
 
@@ -5127,6 +5387,17 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_1942_RYAN_NW`.
 
+### Rycerz {#mod_1238_rit_ritter_nw}
+
+**Niemiecki:** Ritter.
+
+<details>
+<summary>Kody postaci (41)</summary>
+
+**Identyfikator:** `MOD_1238_RIT_RITTER_NW`, `MOD_1239_RIT_PALADIN_NW`, `MOD_1240_RIT_PALADIN_NW`, `MOD_1241_RIT_TORWACHE_NW`, `MOD_1242_RIT_TORWACHE_NW`, `MOD_1243_RIT_RITTER_NW`, `MOD_1244_RIT_RITTER_NW`, `MOD_1245_RIT_RITTER_NW`, `MOD_1246_RIT_RITTER_NW`, `MOD_1247_RIT_RITTER_NW`, `MOD_1248_RIT_RITTER_NW`, `MOD_1249_RIT_RITTER_NW`, `MOD_1250_RIT_RITTER_NW`, `MOD_1251_RIT_RITTER_NW`, `MOD_1252_RIT_RITTER_NW`, `MOD_1253_RIT_RITTER_NW`, `MOD_1254_RIT_RITTER_NW`, `MOD_1255_RIT_RITTER_NW`, `MOD_1256_RIT_RITTER_NW`, `MOD_1258_RIT_RITTER_NW`, `MOD_1259_RIT_RITTER_NW`, `MOD_1261_RIT_RITTER_NW`, `MOD_1262_RIT_RITTER_NW`, `MOD_1264_RIT_RITTER_NW`, `MOD_1265_RIT_RITTER_NW`, `MOD_1287_RIT_RITTER_NW`, `MOD_1731_RIT_RITTER_MT`, `MOD_1732_RIT_RITTER_MT`, `MOD_7040_RIT_RITTER_MT`, `MOD_7041_RIT_RITTER_MT`, `MOD_7042_RIT_RITTER_MT`, `MOD_7043_RIT_RITTER_MT`, `MOD_7044_RIT_RITTER_MT`, `MOD_7045_RIT_RITTER_MT`, `MOD_7046_RIT_RITTER_OM`, `MOD_7047_RIT_RITTER_OM`, `MOD_7048_RIT_RITTER_OM`, `MOD_7049_RIT_RITTER_OM`, `MOD_7675_RIT_RITTER_NW`, `MOD_7676_RIT_RITTER_NW`, `MOD_7677_RIT_RITTER_NW`.
+
+</details>
+
 ### Ryżowy Książę {#mod_2002_bau_ricelord_mt}
 
 **Niemiecki:** Reislord.
@@ -5144,7 +5415,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Metzger.
 
 **Identyfikator:** `MOD_7576_OUT_METZGER_REL`.
-
 
 ## S {#litera-s}
 
@@ -5326,7 +5596,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Niemiecki:** Sträfling.
 
-**Identyfikator:** `MOD_7557_STRF_STRAEFLING_NW`, `MOD_7558_STRF_STRAEFLING_NW`.
+**Identyfikator:** `MOD_7557_STRF_STRAEFLING_NW`, `MOD_7558_STRF_STRAEFLING_NW`, `MOD_1733_STRF_STRAEFLING_MT`, `MOD_1734_STRF_STRAEFLING_MT`, `MOD_1735_STRF_STRAEFLING_MT`, `MOD_1736_STRF_STRAEFLING_MT`.
 
 ### Skinner {#mod_7180_bdt_skinner_oc}
 
@@ -5380,7 +5650,7 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Niemiecki:** Magd.
 
-**Identyfikator:** `SCHATTENWOLF_MAGD`.
+**Identyfikator:** `SCHATTENWOLF_MAGD`, `MOD_1071_VLK_BUERGERIN_NW`, `MOD_1403_BAU_BAEUERIN_NW`.
 
 ### Smoczy zębacz {#mst_default_dragonsnapper}
 
@@ -5500,25 +5770,45 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Niemiecki:** Gardist.
 
-**Identyfikator:** `MOD_1124_GRD_GARDIST_MT`, `MOD_1125_GRD_GARDIST_MT`, `MOD_4078_GRD_GARDIST_MT`, `MOD_4079_GRD_GARDIST_MT`, `MOD_4080_GRD_GARDIST_MT`, `MOD_4081_GRD_GARDIST_MT`.
+<details>
+<summary>Kody postaci (61)</summary>
+
+**Identyfikator:** `MOD_1124_GRD_GARDIST_MT`, `MOD_1125_GRD_GARDIST_MT`, `MOD_4078_GRD_GARDIST_MT`, `MOD_4079_GRD_GARDIST_MT`, `MOD_4080_GRD_GARDIST_MT`, `MOD_4081_GRD_GARDIST_MT`, `MOD_1132_GRD_GARDIST_MT`, `MOD_1135_GRD_GARDIST_MT`, `MOD_1136_GRD_GARDIST_MT`, `MOD_1137_GRD_GARDIST_MT`, `MOD_1138_GRD_GARDIST_MT`, `MOD_1139_GRD_GARDIST_MT`, `MOD_1140_GRD_GARDIST_MT`, `MOD_1141_GRD_GARDIST_MT`, `MOD_1142_GRD_GARDIST_MT`, `MOD_1143_GRD_GARDIST_MT`, `MOD_1145_GRD_GARDIST_MT`, `MOD_1146_GRD_GARDIST_MT`, `MOD_1147_GRD_GARDIST_MT`, `MOD_1153_GRD_GARDIST_MT`, `MOD_1156_GRD_GARDIST_MT`, `MOD_1157_GRD_GARDIST_MT`, `MOD_1877_GRD_GARDIST_MT`, `MOD_1878_GRD_GARDIST_MT`, `MOD_1879_GRD_GARDIST_MT`, `MOD_1880_GRD_GARDIST_MT`, `MOD_1881_GRD_GARDIST_MT`, `MOD_1882_GRD_GARDIST_MT`, `MOD_1883_GRD_GARDIST_MT`, `MOD_1884_GRD_GARDIST_MT`, `MOD_1885_GRD_GARDIST_MT`, `MOD_1886_GRD_GARDIST_MT`, `MOD_1887_GRD_GARDIST_MT`, `MOD_1888_GRD_GARDIST_MT`, `MOD_1889_GRD_GARDIST_MT`, `MOD_1890_GRD_GARDIST_MT`, `MOD_1895_GRD_GARDIST_MT`, `MOD_1917_GRD_GARDIST_MT`, `MOD_1918_GRD_GARDIST_MT`, `MOD_1919_GRD_GARDIST_MT`, `MOD_1920_GRD_GARDIST_MT`, `MOD_1921_GRD_GARDIST_MT`, `MOD_1922_GRD_GARDIST_MT`, `MOD_1923_GRD_GARDIST_MT`, `MOD_1929_GRD_GARDIST_NW`, `MOD_1930_GRD_GARDIST_NW`, `MOD_1966_GRD_GARDIST_MT`, `MOD_7221_GRD_GARDIST_MT`, `MOD_7222_GRD_GARDIST_MT`, `MOD_7223_GRD_GARDIST_MT`, `MOD_7224_GRD_GARDIST_MT`, `MOD_7225_GRD_GARDIST_MT`, `MOD_7226_GRD_GARDIST_MT`, `MOD_7227_GRD_GARDIST_MT`, `MOD_7228_GRD_GARDIST_MT`, `MOD_7229_GRD_GARDIST_MT`, `MOD_7230_GRD_GARDIST_MT`, `MOD_7601_GRD_GARDIST_NW`, `MOD_7602_GRD_GARDIST_NW`, `MOD_7603_GRD_GARDIST_NW`, `MOD_7687_GRD_GARDIST_NW`.
+
+</details>
 
 ### Strażnik {#mod_7727_out_wache_eis}
 
 **Niemiecki:** Wache.
 
+<details>
+<summary>Kody postaci (18)</summary>
+
 **Identyfikator:** `MOD_7727_OUT_WACHE_EIS`, `MOD_7731_OUT_WACHE_EIS`, `MOD_7732_OUT_WACHE_EIS`, `MOD_7014_HS_WACHE_REL`, `MOD_7583_OUT_WACHE_REL`, `MOD_7584_OUT_WACHE_REL`, `MOD_7620_OUT_WACHE_REL`, `MOD_7621_OUT_WACHE_REL`, `MOD_7544_OUT_WACHE_DT`, `MOD_7545_OUT_WACHE_DT`, `MOD_7546_OUT_WACHE_DT`, `MOD_7547_OUT_WACHE_DT`, `MOD_7548_OUT_WACHE_DT`, `MOD_7549_OUT_WACHE_DT`, `MOD_7550_OUT_WACHE_DT`, `MOD_7551_OUT_WACHE_DT`, `MOD_7552_OUT_WACHE_DT`, `MOD_7553_OUT_WACHE_DT`.
+
+</details>
 
 ### Strażnik {#mod_1943_waechter_01_nw}
 
 **Niemiecki:** Wächter.
 
+<details>
+<summary>Kody postaci (8)</summary>
+
 **Identyfikator:** `MOD_1943_WAECHTER_01_NW`, `MOD_1944_WAECHTER_02_NW`, `MOD_1945_WAECHTER_03_NW`, `MOD_1946_WAECHTER_04_NW`, `MOD_1947_WAECHTER_05_NW`, `MOD_1948_WAECHTER_06_NW`, `MOD_1949_WAECHTER_07_NW`, `MOD_1952_WAECHTER_08_NW`.
+
+</details>
 
 ### Strażnik bramy {#mil_304_torwache}
 
 **Niemiecki:** Torwache.
 
-**Identyfikator:** `MIL_304_TORWACHE`, `MOD_1579_SLD_SOELDNER_MT`.
+<details>
+<summary>Kody postaci (11)</summary>
+
+**Identyfikator:** `MIL_304_TORWACHE`, `MOD_1579_SLD_SOELDNER_MT`, `MOD_1126_GRD_TORWACHE_MT`, `MOD_1127_GRD_TORWACHE_MT`, `MOD_1128_GRD_TORWACHE_MT`, `MOD_1129_GRD_TORWACHE_MT`, `MOD_1130_GRD_TORWACHE_MT`, `MOD_1131_GRD_TORWACHE_MT`, `MOD_1179_MIL_TORWACHE_NW`, `MOD_1318_SLD_ORGANISATOR_MT`, `MOD_1319_SLD_ORGANISATOR_MT`.
+
+</details>
 
 ### Strażnik domu sędziego {#mod_1181_mil_tuerwache_nw}
 
@@ -5556,6 +5846,29 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_7668_MIL_MILIZ_REL`, `MOD_7669_MIL_MILIZ_REL`.
 
+### Strażnik miejski {#mil_310_stadtwache}
+
+**Niemiecki:** Stadtwache.
+
+<details>
+<summary>Kody postaci (16)</summary>
+
+**Identyfikator:** `MIL_310_STADTWACHE`, `MIL_332_STADTWACHE`, `MIL_333_STADTWACHE`, `MOD_1175_MIL_MILIZ_NW`, `MOD_1176_MIL_MILIZ_NW`, `MOD_1177_MIL_MILIZ_NW`, `MOD_1182_MIL_TUERWACHE_NW`, `MOD_1183_MIL_KASERNENWACHE_NW`, `MOD_1184_MIL_MILIZ_NW`, `MOD_1185_MIL_MILIZ_NW`, `MOD_1186_MIL_MILIZ_NW`, `MOD_1189_MIL_MILIZ_NW`, `MOD_1893_MIL_MILIZ_NW`, `MOD_1894_MIL_MILIZ_NW`, `MOD_7635_MIL_MILIZ_MT`, `MOD_7636_MIL_MILIZ_MT`.
+
+</details>
+
+### Strażnik okrętu {#pal_212_schiffswache}
+
+**Niemiecki:** Schiffswache.
+
+**Identyfikator:** `PAL_212_SCHIFFSWACHE`, `PAL_213_SCHIFFSWACHE`.
+
+### Strażnik ratusza {#mod_1236_rit_torwache_nw}
+
+**Niemiecki:** Torwache.
+
+**Identyfikator:** `MOD_1236_RIT_TORWACHE_NW`, `MOD_1237_RIT_TORWACHE_NW`.
+
 ### Strażnik rudy {#erzguardian}
 
 **Niemiecki:** Erzwächter.
@@ -5567,6 +5880,17 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Gerichtswache.
 
 **Identyfikator:** `MOD_7374_OUT_GERICHTSWACHE_01`, `MOD_7375_OUT_GERICHTSWACHE_02`.
+
+### Strażnik Świątynny {#mod_1210_tpl_templer_mt}
+
+**Niemiecki:** Templer.
+
+<details>
+<summary>Kody postaci (33)</summary>
+
+**Identyfikator:** `MOD_1210_TPL_TEMPLER_MT`, `MOD_1211_TPL_TEMPLER_MT`, `MOD_1212_TPL_TEMPLER_MT`, `MOD_1214_TPL_TEMPLER_MT`, `MOD_1215_TPL_TEMPLER_MT`, `MOD_1216_TPL_TEMPLER_MT`, `MOD_1217_TPL_TEMPLER_MT`, `MOD_1218_TPL_TEMPLER_MT`, `MOD_1219_TPL_TEMPLER_MT`, `MOD_1220_TPL_TEMPLER_MT`, `MOD_1221_TPL_TEMPLER_MT`, `MOD_1222_TPL_TEMPLER_MT`, `MOD_1223_TPL_TEMPLER_MT`, `MOD_1224_TPL_TEMPLER_MT`, `MOD_1225_TPL_TEMPLER_MT`, `MOD_1226_TPL_TEMPLER_MT`, `MOD_1227_TPL_TEMPLER_MT`, `MOD_1228_TPL_TEMPLER_MT`, `MOD_1229_TPL_TEMPLER_MT`, `MOD_1230_TPL_TEMPLER_MT`, `MOD_1231_TPL_TEMPLER_MT`, `MOD_1232_TPL_TEMPLER_MT`, `MOD_1233_TPL_TEMPLER_MT`, `MOD_1235_TPL_TEMPLER_MT`, `MOD_1286_TPL_TEMPLER_MT`, `MOD_70000_TPL_TEMPLER_MT`, `MOD_7253_TPL_TEMPLER_MT`, `MOD_7254_TPL_TEMPLER_MT`, `MOD_7255_TPL_TEMPLER_MT`, `MOD_7256_TPL_TEMPLER_MT`, `MOD_7257_TPL_TEMPLER_MT`, `MOD_7258_TPL_TEMPLER_OGY`, `MOD_7802_TPL_TEMPLER_OM`.
+
+</details>
 
 ### Strażnik wieży {#mod_7469_out_turmwache_mt}
 
@@ -5705,7 +6029,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Whistler.
 
 **Identyfikator:** `MOD_1161_STT_WHISTLER_MT`, `MOD_1927_STT_WHISTLER_NW`.
-
 
 ## T {#litera-t}
 
@@ -5901,7 +6224,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_7519_OUT_TYRUS_REL`.
 
-
 ## U {#litera-u}
 
 ### Uczeń {#mod_7509_out_lehrling_rel}
@@ -5993,7 +6315,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Heiler.
 
 **Identyfikator:** `MOD_7476_OUT_ARZT_REL`.
-
 
 ## V {#litera-v}
 
@@ -6111,7 +6432,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_3002_PSINOV_VIRAN_REL`.
 
-
 ## W {#litera-w}
 
 ### Wally {#wally}
@@ -6160,7 +6480,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Niemiecki:** Hexe.
 
-**Identyfikator:** `MOD_7565_HEX_HEXE_EIS`.
+<details>
+<summary>Kody postaci (81)</summary>
+
+**Identyfikator:** `MOD_7565_HEX_HEXE_EIS`, `MOD_1776_HEX_HEXE_PAT`, `MOD_1777_HEX_HEXE_PAT`, `MOD_1778_HEX_HEXE_PAT`, `MOD_1779_HEX_HEXE_PAT`, `MOD_1780_HEX_HEXE_PAT`, `MOD_1781_HEX_HEXE_PAT`, `MOD_1782_HEX_HEXE_PAT`, `MOD_1783_HEX_HEXE_PAT`, `MOD_1784_HEX_HEXE_PAT`, `MOD_1785_HEX_HEXE_PAT`, `MOD_1786_HEX_HEXE_PAT`, `MOD_1787_HEX_HEXE_PAT`, `MOD_1788_HEX_HEXE_PAT`, `MOD_1789_HEX_HEXE_PAT`, `MOD_1790_HEX_HEXE_PAT`, `MOD_1791_HEX_HEXE_PAT`, `MOD_1792_HEX_HEXE_PAT`, `MOD_1793_HEX_HEXE_PAT`, `MOD_1794_HEX_HEXE_PAT`, `MOD_1795_HEX_HEXE_PAT`, `MOD_1796_HEX_HEXE_PAT`, `MOD_1797_HEX_HEXE_PAT`, `MOD_1798_HEX_HEXE_PAT`, `MOD_1799_HEX_HEXE_PAT`, `MOD_1800_HEX_HEXE_PAT`, `MOD_1801_HEX_HEXE_PAT`, `MOD_1802_HEX_HEXE_PAT`, `MOD_1803_HEX_HEXE_PAT`, `MOD_1804_HEX_HEXE_PAT`, `MOD_1805_HEX_HEXE_PAT`, `MOD_1806_HEX_HEXE_PAT`, `MOD_1807_HEX_HEXE_PAT`, `MOD_1808_HEX_HEXE_PAT`, `MOD_1809_HEX_HEXE_PAT`, `MOD_1810_HEX_HEXE_PAT`, `MOD_1811_HEX_HEXE_PAT`, `MOD_1812_HEX_HEXE_PAT`, `MOD_1813_HEX_HEXE_PAT`, `MOD_1814_HEX_HEXE_PAT`, `MOD_1815_HEX_HEXE_PAT`, `MOD_1816_HEX_HEXE_PAT`, `MOD_1817_HEX_HEXE_PAT`, `MOD_1818_HEX_HEXE_PAT`, `MOD_1819_HEX_HEXE_PAT`, `MOD_1820_HEX_HEXE_PAT`, `MOD_1821_HEX_HEXE_PAT`, `MOD_1822_HEX_HEXE_PAT`, `MOD_1823_HEX_HEXE_PAT`, `MOD_1824_HEX_HEXE_PAT`, `MOD_1825_HEX_HEXE_PAT`, `MOD_1826_HEX_HEXE_PAT`, `MOD_1827_HEX_HEXE_PAT`, `MOD_1828_HEX_HEXE_PAT`, `MOD_1829_HEX_HEXE_PAT`, `MOD_1830_HEX_HEXE_PAT`, `MOD_1831_HEX_HEXE_PAT`, `MOD_1832_HEX_HEXE_PAT`, `MOD_1833_HEX_HEXE_PAT`, `MOD_1834_HEX_HEXE_PAT`, `MOD_1835_HEX_HEXE_PAT`, `MOD_1836_HEX_HEXE_PAT`, `MOD_1837_HEX_HEXE_PAT`, `MOD_1838_HEX_HEXE_PAT`, `MOD_1839_HEX_HEXE_PAT`, `MOD_1840_HEX_HEXE_PAT`, `MOD_1841_HEX_HEXE_PAT`, `MOD_1842_HEX_HEXE_PAT`, `MOD_1844_HEX_HEXE_PAT`, `MOD_1845_HEX_HEXE_PAT`, `MOD_1846_HEX_HEXE_PAT`, `MOD_1847_HEX_HEXE_PAT`, `MOD_1848_HEX_HEXE_PAT`, `MOD_1849_HEX_HEXE_PAT`, `MOD_1850_HEX_HEXE_PAT`, `MOD_1851_HEX_HEXE_PAT`, `MOD_1852_HEX_HEXE_PAT`, `MOD_1853_HEX_HEXE_PAT`, `MOD_1854_HEX_HEXE_PAT`, `MOD_7168_HEX_HEXE_NW`, `MOD_7796_HEX_HEXE_PAT`.
+
+</details>
 
 ### Wielki orkowy pies {#orcdog_big}
 
@@ -6190,7 +6515,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Niemiecki:** Wolf.
 
+<details>
+<summary>Kody postaci (7)</summary>
+
 **Identyfikator:** `MST_DEFAULT_WOLF`, `MONSTER_11061_WOLF_TUG`, `MONSTER_11062_WOLF_TUG`, `MONSTER_11063_WOLF_TUG`, `MONSTER_11064_WOLF_TUG`, `MONSTER_11065_WOLF_TUG`, `MOD_798_SLD_WOLF_NW`.
+
+</details>
 
 ### Will {#mod_7589_out_will_rel}
 
@@ -6264,11 +6594,28 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `MOD_4092_BLUTKULTKRIEGER_NW`, `MOD_4093_BLUTKULTKRIEGER_NW`, `MOD_4094_BLUTKULTKRIEGER_NW`, `MOD_4095_BLUTKULTKRIEGER_NW`, `MOD_4096_BLUTKULTKRIEGER_NW`.
 
+### Wojownik Mroku {#mod_1600_smk_schwarzerkrieger_pat}
+
+**Niemiecki:** Schwarzer Krieger.
+
+<details>
+<summary>Kody postaci (27)</summary>
+
+**Identyfikator:** `MOD_1600_SMK_SCHWARZERKRIEGER_PAT`, `MOD_1601_SMK_BLACKKNIGHT_PAT`, `MOD_1602_SMK_BLACKKNIGHT_PAT`, `MOD_1603_SMK_SCHWARZERKRIEGER_PAT`, `MOD_1604_SMK_SCHWARZERKRIEGER_PAT`, `MOD_1700_SMK_SCHWARZERKRIEGER_PAT`, `MOD_1701_SMK_SCHWARZERKRIEGER_PAT`, `MOD_1705_SMK_SCHWARZERKRIEGER_PAT`, `MOD_1706_SMK_BLACKKNIGHT_PAT`, `MOD_1707_SMK_BLACKKNIGHT_PAT`, `MOD_1708_SMK_SCHWARZERKRIEGER_PAT`, `MOD_1709_SMK_SCHWARZERKRIEGER_PAT`, `MOD_1710_SMK_SCHWARZERKRIEGER_PAT`, `MOD_1903_SMK_SCHWARZERKRIEGER_OM`, `MOD_1904_SMK_SCHWARZERKRIEGER_OM`, `MOD_1905_SMK_SCHWARZERKRIEGER_OM`, `MOD_1906_SMK_SCHWARZERKRIEGER_OM`, `MOD_1907_SMK_SCHWARZERKRIEGER_OM`, `MOD_1908_SMK_SCHWARZERKRIEGER_OM`, `MOD_1909_SMK_SCHWARZERKRIEGER_OM`, `MOD_1910_SMK_SCHWARZERKRIEGER_OM`, `MOD_1911_SMK_SCHWARZERKRIEGER_OM`, `MOD_1912_SMK_SCHWARZERKRIEGER_OM`, `MOD_1913_SMK_SCHWARZERKRIEGER_OM`, `MOD_1914_SMK_SCHWARZERKRIEGER_OM`, `MOD_7332_SMK_SCHWARZERKRIEGER_PAT`, `MOD_7403_SMK_SCHWARZERKRIEGER_MT`.
+
+</details>
+
 ### Wojownik przemian {#mod_7595_out_verwandlungskrieger_tug}
 
 **Niemiecki:** Verwandlungskrieger.
 
 **Identyfikator:** `MOD_7595_OUT_VERWANDLUNGSKRIEGER_TUG`.
+
+### Wojownik Wody {#mod_1534_wkr_wasserkrieger_nw}
+
+**Niemiecki:** Wasserkrieger.
+
+**Identyfikator:** `MOD_1534_WKR_WASSERKRIEGER_NW`, `MOD_1535_WKR_WASSERKRIEGER_NW`, `MOD_1538_WKR_WASSERKRIEGER_NW`, `MOD_1539_WKR_WASSERKRIEGER_NW`.
 
 ### Woron {#mod_7521_jg_woron_jl}
 
@@ -6352,8 +6699,12 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Niemiecki:** aufgebrachte Miliz.
 
+<details>
+<summary>Kody postaci (8)</summary>
+
 **Identyfikator:** `MOD_7660_MIL_MILIZ_NW`, `MOD_7661_MIL_MILIZ_NW`, `MOD_7662_MIL_MILIZ_NW`, `MOD_7663_MIL_MILIZ_NW`, `MOD_7664_MIL_MILIZ_NW`, `MOD_7665_MIL_MILIZ_NW`, `MOD_7666_MIL_MILIZ_NW`, `MOD_7667_MIL_MILIZ_NW`.
 
+</details>
 
 ## X {#litera-x}
 
@@ -6369,7 +6720,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `BALROG_XERES`, `DEMONLORD_XERES`, `MINOTAURUS_XERES`, `XERES_01`, `XERES_02`, `XERES_03`.
 
-
 ## Y {#litera-y}
 
 ### Yasin {#mod_7111_ass_yasin_nw}
@@ -6383,7 +6733,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Yussuf.
 
 **Identyfikator:** `MOD_7113_ASS_YUSSUF_NW`.
-
 
 ## Z {#litera-z}
 
@@ -6404,6 +6753,17 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** gefrorener Leichnam.
 
 **Identyfikator:** `MOD_7647_OUT_STREWAK_EIS`.
+
+### Zbieracz {#mod_1083_bau_bauer_mt}
+
+**Niemiecki:** Bauer.
+
+<details>
+<summary>Kody postaci (20)</summary>
+
+**Identyfikator:** `MOD_1083_BAU_BAUER_MT`, `MOD_1084_BAU_BAUER_MT`, `MOD_1085_BAU_BAUER_MT`, `MOD_1086_BAU_BAUER_MT`, `MOD_1088_BAU_BAUER_MT`, `MOD_1089_BAU_BAUER_MT`, `MOD_1090_BAU_BAUER_MT`, `MOD_1091_BAU_BAUER_MT`, `MOD_1092_BAU_BAUER_MT`, `MOD_1093_BAU_BAUER_MT`, `MOD_1094_BAU_BAUER_MT`, `MOD_1095_BAU_BAUER_MT`, `MOD_1096_BAU_BAUER_MT`, `MOD_1097_BAU_BAUER_MT`, `MOD_1098_BAU_BAUER_MT`, `MOD_1099_BAU_BAUER_MT`, `MOD_1100_BAU_BAUER_MT`, `MOD_1101_BAU_BAUER_MT`, `MOD_1102_BAU_BAUER_MT`, `MOD_1103_BAU_BAUER_MT`.
+
+</details>
 
 ### Zeki {#mod_7102_ass_zeki_nw}
 

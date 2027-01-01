@@ -96,6 +96,6 @@ Henry chce się napić grogu, ale Samuel zaginął. Przeszukaj jaskinię Samuela
 
 Po ukończeniu **Skarbów Grega** zgłoś kapitanowi, że chcesz zostać piratem. Jeśli masz wolne miejsce wśród gildii pobocznych, Greg przyjmie cię i da ci **Pirackie ubranie, 400 PD oraz 2 punkty Adanosa**.
 
-Teraz wybierz grupę Morgana, Francisa albo Henry'ego. Musisz zdobyć zgodę **wybranego dowódcy i co najmniej jednego z pozostałych dwóch**. Jeśli chcesz zebrać wszystkie nagrody, wykonaj trzy próby przed wyborem oddziału.
+Teraz wybierz grupę Morgana, Francisa albo Henry'ego. Musisz zdobyć zgodę **wybranego dowódcy i co najmniej jednego z pozostałych dwóch**. Jeśli chcesz zebrać wszystkie nagrody, wykonaj trzy próby przed wyborem oddziału. Gdy dołączysz do Morgana po rozpoczęciu próby Francisa, ale przed zgłoszeniem mu sprawy Skipa, zadanie Francisa zakończy się porażką.
 
 **Nagroda za dołączenie do grupy:** 400 PD i 1 punkt Adanosa.

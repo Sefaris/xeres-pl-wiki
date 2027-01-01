@@ -22,7 +22,7 @@ Wybierz **„Może jednak cię stąd wyciągnę”**. Jeśli powiesz Haradowi, �
 
 Porozmawiaj z Boltanem, a potem idź do Lorda Andre. Tengrona możesz pominąć, bo i tak odeśle cię do Lorda Andre. Paladyni wypuszczą kowala pod warunkiem, że znów zacznie dla nich pracować. Wróć do celi i przekaż Haradowi tę propozycję. Kiedy odmówi, sam zaoferuj swoje usługi Lordowi Andre. Najemnicy po kłopotach z Haradem nie chcą dalszych interesów.
 
-Wykuj dla Lorda Andre **7 dobrych mieczy, 5 dobrych długich mieczy i 3 rubinowe ostrza**. Oddaj mu cały komplet, żeby zakończyć zadanie.
+Wykuj dla Lorda Andre **7 dobrych mieczy, 5 dobrych długich mieczy i 3 rubinowe ostrza**. Możesz łączyć zwykłe egzemplarze z mocniejszymi i tymi z premią. Gdy masz komplet, wybierz „Proszę, dostawa broni.” **Nie ostrz broni przed oddaniem.** Lord Andre liczy każdy rodzaj osobno i zabiera tylko wymaganą liczbę sztuk.
 
 **Nagroda:** 1000 PD.
 
@@ -211,11 +211,11 @@ Po decyzji Andre dostaniesz **400 PD**. Odczekaj **2 dni**, aż Tom wróci na ł
 
 **Warunek:** odczekaj co najmniej **6 dni** od rozmowy z Xardasem kończącej zadanie „Demoniczne”.
 
-Xardas poinformuje, że demoniczni rycerze w Starej Kopalni oszaleli. Udaj się przez Twierdzę Beliara do kopalni, zejdź do Kurgi, porozmawiaj z nim i go zabij. Przeczytaj notatkę wskazującą na Urnola. Głębiej w kopalni siedzi ork Bollok. Zapytaj go o zło czające się na dole.
+Xardas poinformuje, że demoniczni rycerze w Starej Kopalni oszaleli. Udaj się przez Twierdzę Beliara do kopalni, zejdź do Kurgana, porozmawiaj z nim i go zabij. Przeczytaj notatkę wskazującą na Urnola. Głębiej w kopalni siedzi ork Bollok. Zapytaj go o zło czające się na dole.
 
 Zejdź dalej i zabij dręczycieli dusz przy użyciu światła lub świętego światła, ze zwoju albo runy. Jeśli przeciwnicy pozostają przy życiu z zerowym zdrowiem, zapisz i wczytaj grę albo rzuć ponownie światło lub inne zaklęcie.
 
-Na samym końcu spotkasz Vipera. Porozmawiaj z nim, zabij go i zdaj relację Xardasowi. Otrzymasz **500 PD**. Odwiedź też Bliznę po **100 PD i rzadkie trofea**.
+Na samym końcu spotkasz Węża. Porozmawiaj z nim, zabij go i zdaj relację Xardasowi. Otrzymasz **500 PD**. Odwiedź też Bliznę po **100 PD i rzadkie trofea**.
 
 **Nagroda od Eduarda:** po rozmowie z Xardasem odwiedź kowala w Twierdzy Beliara. Gdy poprosi o czas na dokończenie pracy, wróć do niego później. Otrzymasz jeszcze **100 PD** i jeden z dwóch przedmiotów. O rodzaju nagrody decyduje główna gildia.
 

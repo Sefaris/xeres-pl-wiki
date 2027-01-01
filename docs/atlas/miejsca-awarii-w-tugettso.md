@@ -1,6 +1,6 @@
 ---
 title: "Miejsca awarii w Tugettso"
-description: "Miejsca awarii w Tugettso w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Miejsca awarii w Tugettso w Powrocie Xeresa."
 slug: /atlas/miejsca-awarii-w-tugettso/
 ---
 
@@ -14,12 +14,10 @@ W drodze do osady w Tugettso omiń widoczne beczki szerokim łukiem po prawej st
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
 ![Miejsca awarii w Tugettso — strona 1, ilustracja 1](/img/atlas/001-001-01.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/001-miejsca-awarii-w-tugettso.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Miejsca awarii w Tugettso</a> (1 strona).
+<span id="oryginalny-dodatek"></span>

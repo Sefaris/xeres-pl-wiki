@@ -1,6 +1,6 @@
 ---
 title: "Najemnicy — rozdział 3"
-description: "Cmentarzysko orków, uwolnione smoki, licz i czarownica z moczarów w wątku najemników Powrotu Xeresa."
+description: "Cmentarzysko Orków, uwolnione smoki, licz i czarownica z moczarów w wątku najemników Powrotu Xeresa."
 slug: /solucja/rozdzial-3/najemnicy
 ---
 
@@ -54,7 +54,7 @@ Xardas wyjawi, że uwolniłeś smoki i inne magiczne istoty. Teleportuje cię po
 
 Po teleportacji pod tawernę okradnie cię kobold, a bohater zemdleje. Porozmawiaj z Orlanem, potem z pobliskim pijanym gnomem. Za skręty bagiennego ziela odda sznaps Orlana. Zwróć alkohol. Lee udzieli zgody na wejście do Wolnej Kopalni, gdzie ma przebywać znajomy gnoma, przy okazji zlecając rozwiązanie problemu pełzaczy. Złodziejskiego kobolda znajdziesz w jaskini goblinów przy tawernie.
 
-Przy paladyńskim grobie za cmentarzem koło Orlana porozmawiaj z paladynami o rabunku. Drugi grób leży w jaskini bardzo krótko na północ od Słonecznego Kręgu, wcześniej zamkniętej. Teraz wejście jest otwarte. Znajdujący się wewnątrz paladyni to nieumarłe sługi licza. Porozmawiaj z nim, zabij jego sługi, ponownie zagadnij i pokonaj przyzwanego krwawego golema. Kolejna próba zaatakowania licza kończy się automatyczną ucieczką.
+Przy paladyńskim grobie za cmentarzem koło Orlana porozmawiaj z paladynami o rabunku. Drugi grób leży w jaskini nieco na północ od Słonecznego Kręgu, wcześniej zamkniętej. Teraz wejście jest otwarte. Znajdujący się wewnątrz paladyni to nieumarłe sługi licza. Porozmawiaj z nim, zabij jego sługi, ponownie zagadnij i pokonaj przyzwanego krwawego golema. Kolejna próba zaatakowania licza kończy się automatyczną ucieczką.
 
 Xardas poleci bibliotekę w Twierdzy Beliara. Na najniższym poziomie, przy pulpicie lub na nim, leży stara księga. Przeczytaj ją: nieśmiertelne istoty przeniosły siłę życiową do przedmiotów.
 
@@ -68,7 +68,7 @@ Podczas tego wątku można awansować na łowcę smoków. Thofeistos wspomina o 
 
 <!-- source: main-pdf p.145–147; topic: TOPIC_MOD_NL_DRAGON -->
 
-W Wolnej Kopalni zejdź na sam dół, wejdź na drewnianą platformę i przeskocz przez uszkodzony płot, ewentualnie używając przemiany. Wyżej spotkasz Gormgnieza. Powie, że wielki smok mówi przez sen. Xardas wyczuje moc na zachód od klasztoru ognia, Daron w mieście wspomni o nocnym blasku, a Isgaroth przed klasztorem o dziwnym ogniu i odgłosach nad sobą.
+W Wolnej Kopalni zejdź na sam dół, wejdź na drewnianą platformę i przeskocz przez uszkodzony płot, ewentualnie używając przemiany. Wyżej spotkasz Gormgnieza. Powie, że wielki smok mówi przez sen. Xardas wyczuje moc na zachód od klasztoru Magów Ognia, Daron w mieście wspomni o nocnym blasku, a Isgaroth przed klasztorem o dziwnym ogniu i odgłosach nad sobą.
 
 Dragon znajduje się pod Słonecznym Kręgiem, koło namiotu myśliwych. Powiedz mu o skarbach klasztoru. Nocą obrabuje magów. Rano wróć po nagrodę. Kiedy Dragon zaśnie, usłyszysz potrzebne wskazówki.
 

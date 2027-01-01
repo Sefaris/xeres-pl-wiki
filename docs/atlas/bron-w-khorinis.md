@@ -1,6 +1,6 @@
 ---
 title: "Broń w Khorinis"
-description: "Broń w Khorinis w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Broń w Khorinis w Powrocie Xeresa."
 slug: /atlas/bron-w-khorinis/
 ---
 
@@ -10,7 +10,7 @@ slug: /atlas/bron-w-khorinis/
 
 Krótkie łuki leżą nad jeziorem przy wieży Xardasa, w jaskini Lestera, w obozie myśliwych koło gospody, jaskini polnych bestii na farmie Onara, lesie przy farmie Lobarta, krypcie koło Onara, w obozie Nandora i jego otoczeniu oraz nad doliną wieży Xardasa. Kolejny pokazano pod klasztorem, w miejscu związanym z pobłogosławionym ostrzem.
 
-Wierzbowe łuki są przy wykopaliskach, w obozie myśliwych koło farmy Onara i u Nandora. Zwykłe łuki pokazano przy dwóch trollach w dolinie i przy Senyanie w obozie rabusiów poniżej myśliwych. Łuk myśliwski jest w dawnej wieży Dextera; drugi w jaskini nad jeziorem koło przejścia do Relendel wymaga otwierania zamków. Jesionowy łuk ma bandyta w dolinie wieży Xardasa — **przeciwnicy są tam bardzo silni**.
+Łuki wierzbowe są przy wykopaliskach, w obozie myśliwych koło farmy Onara i u Nandora. Zwykłe łuki pokazano przy dwóch trollach w dolinie i przy Senyanie w obozie rabusiów poniżej myśliwych. Łuk myśliwski jest w dawnej wieży Dextera; drugi w jaskini nad jeziorem koło przejścia do Relendel wymaga otwierania zamków. Łuk jesionowy ma bandyta w dolinie wieży Xardasa — **przeciwnicy są tam bardzo silni**.
 
 Lekkie kusze: góra przy latarni oraz zagłębienie po prawej przed jaskinią w stronę gospody. Kusza myśliwska leży przed obozem Nandora.
 
@@ -18,40 +18,40 @@ Lekkie kusze: góra przy latarni oraz zagłębienie po prawej przed jaskinią w 
 
 | Obszar | Znaleziska |
 | --- | --- |
-| Wieża Xardasa i droga do Lobarta | Ciężka gałąź, sztylety; zardzewiały topór przy Cavalornie; sztylet w skrzyni Cavalorna |
+| Wieża Xardasa i droga do Lobarta | Laga, sztylety; zardzewiały topór przy Cavalornie; sztylet w skrzyni Cavalorna |
 | Wiatrak Lobarta | Kilof |
-| Mury Khorinis i okoliczne jaskinie | Zardzewiałe topory i miecze |
-| Latarnia Jacka | Szpada, także w skrzyni |
+| Mury Khorinis i okoliczne jaskinie | Zardzewiałe topory i krótkie miecze |
+| Latarnia Jacka | Miecz, także w skrzyni |
 | Jaskinia z teleportem przy Khorinis | Między innymi miecz straży miejskiej |
-| Farma Onara | Prosty pałasz i topór bojowy; wyżej ciężka gałąź, prosta siekiera bojowa i prosty miecz dwuręczny |
-| Jaskinia czarnego trolla i dojście | Katowski topór, maczuga bojowa |
-| Jaskinia pełzaczy koło czarnego trolla | Lekki miecz dwuręczny, prosta siekiera bojowa, prosty miecz |
-| Jaskinia goblinów przy Onarze | Szpada, wymagane otwieranie zamków |
-| Obóz myśliwych przy Onarze | Kilof i zardzewiały miecz |
+| Farma Onara | Kiepski szeroki miecz i kiepski tasak. Wyżej znajdziesz lagę, kiepski topór bojowy i kiepski miecz dwuręczny |
+| Jaskinia czarnego trolla i dojście | Katowski topór, pałka bojowa |
+| Jaskinia pełzaczy koło czarnego trolla | Lekki miecz dwuręczny, kiepski topór bojowy, kiepski miecz |
+| Jaskinia goblinów przy Onarze | Miecz, wymagane otwieranie zamków |
+| Obóz myśliwych przy Onarze | Kilof i zardzewiały krótki miecz |
 | Minotaur przy drewnianym moście ku wykopaliskom | Orkowy miecz wojenny; część znalezisk wymaga nurkowania |
 | Troll w stronę mostu przy wykopaliskach | Długi miecz |
-| Cmentarz koło Sekoba | Nabijany gwoździami kij, krótki miecz straży, zardzewiały miecz i topór |
+| Cmentarz koło Sekoba | Maczuga z kolcami, krótki miecz straży, zardzewiały krótki miecz i topór |
 | Jaskinia koło Akila | Miecz bandyty |
-| Jaskinia przy wykopaliskach | Miecz i prosty topór bojowy |
-| Krypta koło Onara | Miecz i zardzewiały miecz; na bagnie przy krypcie ciężka gałąź |
-| Bimbrownia | Zardzewiały miecz; przy dojściu od Nandora zardzewiały topór |
+| Jaskinia przy wykopaliskach | Miecz i kiepski tasak |
+| Krypta koło Onara | Miecz i zardzewiały krótki miecz; na bagnie przy krypcie laga |
+| Bimbrownia | Zardzewiały krótki miecz; przy dojściu od Nandora zardzewiały topór |
 | Jaskinia cieniostwora pod latarnią | Miecz |
 | Mortis | Młotek i zardzewiały topór |
 | Przednia plaża Khorinis | Młotek i zardzewiały topór |
 | Góry nad farmą Onara | Dwa młotki |
-| Dom Diego w Górnym Mieście | Szpada |
-| Gospoda „Pod Martwą Harpią” | Szpada, prosty topór bojowy; w pobliżu zardzewiały miecz |
+| Dom Diego w Górnym Mieście | Miecz |
+| Gospoda „Pod Martwą Harpią” | Miecz, kiepski tasak; w pobliżu zardzewiały krótki miecz |
 | Jaskinia na wyspie Canthara | Rapier |
-| Obóz Nandora | Pogrzebacz i kilka zardzewiałych mieczy |
+| Obóz Nandora | Pogrzebacz i kilka zardzewiałych krótkich mieczy |
 | Statek w porcie | Młot kowalski |
-| Jaskinia pod Słonecznym Kręgiem | Zardzewiały topór i miecze |
-| Koszary, molo, okolice latarni, jaskinia przy drewnianym moście i polne bestie Onara | Zardzewiałe miecze |
+| Jaskinia pod Słonecznym Kręgiem | Zardzewiały topór i krótkie miecze |
+| Koszary, molo, okolice latarni, jaskinia przy drewnianym moście i polne bestie Onara | Zardzewiałe krótkie miecze |
 
-Dodatkowe zdjęcia pokazują toporki, proste topory bojowe, sztylety i morgenstern bez dokładniejszego podpisu miejsca. Autor pominął jaskinię asasynów, ponieważ nie każda postać ma do niej dostęp, a kradzież podczas ich zadania jest utrudniona.
+Dodatkowe zdjęcia pokazują topory, kiepskie tasaki, sztylety oraz broń o nazwie **Buława i łańcuch** bez dokładniejszego podpisu miejsca. Autor pominął jaskinię asasynów, ponieważ nie każda postać ma do niej dostęp, a kradzież podczas ich zadania jest utrudniona.
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -312,6 +312,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Broń w Khorinis — strona 18, ilustracja 5](/img/atlas/073-018-05.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/073-bron-w-khorinis.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Broń w Khorinis</a> (18 stron).
+<span id="oryginalny-dodatek"></span>

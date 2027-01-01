@@ -68,7 +68,7 @@ Na trzecim piętrze członek grupy przedstawi inną wersję wydarzeń i poprosi 
 
 <!-- source: main-pdf p.135–136; topic: TOPIC_MOD_EIS_FRIEDHOF -->
 
-Po sprawie wieży Luis chce odnaleźć brata i pokazać cmentarz goblinów. Idź z nim, zabij gobliny na cmentarzu i podążaj dalej, mimo okrężnej trasy, do Pilara. Gobliny zajęły jego chatę. Odeślij Luisa do domu i oczyść budynek z Pilarem. Powiadom go o powodzeniu.
+Po sprawie wieży Luis chce pokazać ci cmentarz goblinów i sprawdzić, co u Pilara, który schronił się u swojego brata. Idź z nim, zabij gobliny na cmentarzu i podążaj dalej, mimo okrężnej trasy, do Pilara. Gobliny zajęły jego chatę. Odeślij Luisa do domu i oczyść budynek z Pilarem. Powiadom go o powodzeniu.
 
 Wróć na cmentarz goblinów. Pokonaj tym razem nieumarłych, porozmawiaj z Luisem i znów idź za nim. Przy opuszczonej wieży zabij wszystkich wrogów. Na koniec odwiedź wiejskiego szamana Thysa.
 
@@ -94,7 +94,9 @@ Prostsza trasa prowadzi od chaty orka Garunha z „Orkowych przysług”: idź d
 
 Zanim podejdziesz do olbrzyma, załóż **Pas Próby**. Bez niego będziesz co chwilę zamarzać. Pas ma Talos na sąsiedniej polanie, nieco na południowy zachód. Żeby trafić do niego z kopalni ducha, idź wzdłuż ściany na północ. Na dużej polanie z lodowymi zębaczami trzymaj się lewej strony. Po drodze do lodowego olbrzyma spotkasz Talosa.
 
-Atakuj lodowego olbrzyma z dystansu, na przykład Deszczem ognia. W walce przydadzą się też dodatkowe obrażenia Szponu Beliara lub [Pierścień ciepła](./gildie-glowne.md#zbiegly-chlop). Pierścień dostaniesz, jeśli pomożesz Rufusowi w ucieczce. Po zwycięstwie przeszukaj zwłoki Stakova, przeczytaj notatki i wróć do ducha.
+Atakuj lodowego olbrzyma z dystansu, na przykład Deszczem ognia. W walce przydadzą się też dodatkowe obrażenia Szponu Beliara lub [Pierścień ciepła](./gildie-glowne.md#zbiegly-chlop). Pierścień dostaniesz, jeśli pomożesz Rufusowi w ucieczce. Po zwycięstwie odblokujesz osiągnięcie [Rozmrożony](/poradnik/osiagniecia/#wyprawy).
+
+Przeszukaj **Zamarznięte zwłoki**. To Strewak, brat ducha. Zabierz wszystkie trzy kartki z opisami „Notatka Strewaka 1”, „Notatka Strewaka 2” i „Notatka Strewaka 3”. Gdy w dzienniku pojawi się wpis o losie Strewaka, wróć do ducha w kopalni.
 
 **Nagroda:** 2000 PD, 4000 PD za Talosa, 3000 PD za lodowego olbrzyma, Pas Próby i stałe **+10 many**.
 

@@ -26,7 +26,7 @@ const pages = new Map(await Promise.all(htmlFiles.map(async file => {
 const errors = [];
 const origin = new URL(profile.url).origin;
 let internalLinks = 0;
-let sourceLinks = 0;
+const attribution = 'Wiki zostało utworzone na podstawie niemieckojęzycznej solucji w formacie PDF, z uwzględnieniem polskiej wersji modyfikacji.';
 let externalLinks = 0;
 
 function checkLocalUrl(value, from) {
@@ -55,14 +55,8 @@ for (const [file, {html}] of pages) {
     if (/^(mailto:|tel:|data:)/.test(value)) continue;
     checkLocalUrl(value, file);
     const sourcePrefix = `${profile.repository}/blob/${profile.branch}/docs/`;
-    if (value.startsWith(sourcePrefix)) {
-      const relative = decodeURIComponent(value.slice(sourcePrefix.length));
-      const source = path.resolve(siteDir, 'docs', relative);
-      if (!source.startsWith(path.join(siteDir, 'docs') + path.sep)) errors.push(`${file}: nieprawidłowa ścieżka źródła`);
-      else {
-        try { if (!profile.prototype) await fs.access(source); sourceLinks++; }
-        catch { errors.push(`${file}: nie istnieje plik źródłowy docs/${relative}`); }
-      }
+    if (!profile.prototype && value.startsWith(sourcePrefix)) {
+      errors.push(file + ': odnośnik do pliku źródłowego artykułu');
     }
   }
   for (const [tag] of markup.matchAll(/<a\b[^>]*>/gi)) {
@@ -78,7 +72,16 @@ for (const [file, {html}] of pages) {
     errors.push(`${file}: nieaktualny element szablonu`);
   }
   if (/<footer\b[^>]*class="[^"]*\bfooter\b/.test(markup)) errors.push(`${file}: zbędna stopka strony`);
-  if (!profile.prototype && file !== '404.html' && !html.includes('Materiał źródłowy')) errors.push(`${file}: brak odnośnika do źródła`);
+  if (!profile.prototype) {
+    const visible = decode(markup.replace(/<style\b[^>]*>[\s\S]*?<\/style>|<[^>]+>/gi, ' ')).replace(/\s+/g, ' ');
+    if (visible.includes('Materiał źródłowy') || /\b(?:main-pdf|provenance|Xeres PDFs|Content\/Story|Story\/Text\.d)\b/i.test(visible)) {
+      errors.push(file + ': widoczne odwołanie techniczne');
+    }
+    const home = file === 'index.html';
+    if (visible.split(attribution).length - 1 !== Number(home) || (!home && /\bPDF\b/i.test(visible))) {
+      errors.push(file + ': nieprawidłowa informacja o pochodzeniu solucji');
+    }
+  }
 }
 
 const globalData = JSON.parse(await fs.readFile(path.join(siteDir, '.docusaurus/globalData.json'), 'utf8'));
@@ -96,7 +99,6 @@ for (const file of documents) {
   const route = '/' + file.replace(/index\.html$/, '');
   if (!indexedDocuments.has(route)) errors.push(`${file}: dokument nie występuje w wyszukiwarce.`);
 }
-if (!profile.prototype && sourceLinks !== documents.length) errors.push(`Oczekiwano ${documents.length} źródeł dokumentów, znaleziono ${sourceLinks}.`);
 if (!files.has('index.html')) errors.push('Brak index.html w katalogu build/.');
 if ((await fs.readFile(path.join(buildDir, 'CNAME'), 'utf8')).trim() !== new URL(profile.url).hostname) {
   errors.push('CNAME i domena w profilu nie są zgodne.');
@@ -106,5 +108,5 @@ if (errors.length) {
   console.error(errors.join('\n'));
   process.exitCode = 1;
 } else {
-  console.log(`OK: ${pages.size} stron HTML, ${internalLinks} lokalnych odnośników, ${externalLinks} zewnętrznych, ${sourceLinks} źródeł GitHub i ${searchEntries.length} pozycji wyszukiwania.`);
+  console.log(`OK: ${pages.size} stron HTML, ${internalLinks} lokalnych odnośników, ${externalLinks} zewnętrznych i ${searchEntries.length} pozycji wyszukiwania.`);
 }

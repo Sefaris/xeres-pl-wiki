@@ -1,6 +1,6 @@
 ---
 title: "Zdolności handlowe - dodatkowe premie"
-description: "Zdolności handlowe - dodatkowe premie w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Zdolności handlowe - dodatkowe premie w Powrocie Xeresa."
 slug: /atlas/zdolnosci-handlowe-dodatkowe-premie/
 ---
 
@@ -26,7 +26,7 @@ Wartości progów w tym dodatku są przybliżone i mogą nieznacznie różnić s
 | Fisk: powodzenie zadania „Cicha nadzieja” | — | +10 |
 | Piraci: szkorbut i witamina C | około 45 | +2 |
 | Ten sam wątek piratów przy wyższej umiejętności | ponad 50 | możliwe dwa razy +2 |
-| Dwór: kupno stanowiska handlowego | około 30–33 | źródło nie podaje |
+| Dwór: kupno stanowiska handlowego | około 30–33 | brak danych |
 
 :::warning Wieża Olava
 
@@ -36,6 +36,4 @@ Próba targowania przy umiejętności poniżej 45 może trwale zepsuć zadanie. 
 
 Przy wzmiance o Brahimie autor zaznacza, że w opisanym stanie gry zadanie Canthara nie było już możliwe. Nie traktuj wszystkich pozycji tabeli jako premii dostępnych jednocześnie w każdym wariancie.
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/015-zdolnosci-handlowe-dodatkowe-premie.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Zdolności handlowe - dodatkowe premie</a> (1 strona).
+<span id="oryginalny-dodatek"></span>

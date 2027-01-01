@@ -1,6 +1,6 @@
 ---
 title: "Miejsca znalezienia run"
-description: "Miejsca znalezienia run w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Miejsca znalezienia run w Powrocie Xeresa."
 slug: /atlas/miejsca-znalezienia-run/
 ---
 
@@ -25,18 +25,18 @@ slug: /atlas/miejsca-znalezienia-run/
 | Bagna Relendel | Ruina z ogniskiem, w rogu |
 | Duże jezioro Relendel | Na kamieniu przy brzegu koło namiotu Vincenta |
 | Górska Twierdza | Na samej górze |
-| Leśny Obóz | Za stosem drewna przed wejściem do jaskini |
+| Obóz Gońców Leśnych | Za stosem drewna przed wejściem do jaskini |
 | Khorata | Daniel na rynku |
 | Rabusie w Relendel | Na ziemi za namiotem |
 | Dwór | W zamku, na piętrze przy ścianie, w sypialni króla |
 | Wioska Gelato | Gestath, po dostarczeniu trofeów |
 | Farma Relendel | Miejsce pokazane w galerii |
 
-Runa **Wodnej pięści (IV krąg)** jest przy Stonehenge w Górniczej Dolinie. Dalsze zrzuty pokazują runę Leczenia lekkich ran (I krąg) razem z pierścieniem dającym +3 ochrony przed bronią oraz runę Ognistej strzały (I krąg), z widokiem w stronę Starego Obozu.
+Runa **Wodnej pięści (IV krąg)** jest przy Kamiennym Kręgu w Górniczej Dolinie. Dalsze zrzuty pokazują runę Leczenia lekkich ran (I krąg) razem z pierścieniem dającym +3 ochrony przed bronią oraz runę Ognistej strzały (I krąg), z widokiem w stronę Starego Obozu.
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -95,6 +95,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Miejsca znalezienia run — strona 6, ilustracja 4](/img/atlas/055-006-04.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/055-miejsca-znalezienia-run.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Miejsca znalezienia run</a> (7 stron).
+<span id="oryginalny-dodatek"></span>

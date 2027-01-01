@@ -1,6 +1,6 @@
 ---
 title: "Bandyci - ważne postacie"
-description: "Bandyci - ważne postacie w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Bandyci - ważne postacie w Powrocie Xeresa."
 slug: /atlas/bandyci-wazne-postacie/
 ---
 
@@ -14,8 +14,6 @@ slug: /atlas/bandyci-wazne-postacie/
 | Sancho | Strażnik |
 | Skinner | Broń jednoręczna |
 
-W spisie są także Dexter, Edgor, Franko, Juan, Logan, Oschust, Quentin, Senyan i Tom. Oryginał ma omyłkowy nagłówek „Asasyni”, ale nazwa pliku i lista dotyczą bandytów.
+W spisie są także Dexter, Edgor, Franko, Juan, Logan, Oschust, Quentin, Senyan i Tom.
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/092-bandyci-wazne-postacie.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Bandyci - ważne postacie</a> (1 strona).
+<span id="oryginalny-dodatek"></span>

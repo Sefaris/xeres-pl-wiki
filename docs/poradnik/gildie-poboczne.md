@@ -14,9 +14,9 @@ Od **rozdziału II** możesz dołączyć do **maksymalnie czterech gildii pobocz
 | --- | --- | --- |
 | Stary Obóz | Thorus | Nie należysz do bandytów, Gwardii Królewskiej ani najemników. |
 | Asasyni | Amir, słuchacz Vatrasa, **22:00–08:00** | Nie należysz do straży miejskiej; popełniłeś przynajmniej jedno dowolne przestępstwo i zostałeś przy tym zauważony. |
-| Bandyci | Tom, zazwyczaj na ławce przed hotelem Hanny | Nie należysz do straży miejskiej; popełniłeś przynajmniej jedno wykryte przestępstwo. |
+| Bandyci | Tom, zazwyczaj na ławce przed gospodą Hanny | Nie należysz do straży miejskiej; popełniłeś przynajmniej jedno wykryte przestępstwo. |
 | Złodzieje | Meldor | Nie należysz do straży miejskiej. |
-| Myśliwi | Dragomir | — |
+| [Gońcy Leśni](/solucja/rozdzial-2/lesnicy/#lowiska-dragomira) | Dragomir | — |
 | Gwardia Królewska | Ole | Nie należysz do Starego Obozu ani najemników. |
 | Piraci | Greg | — |
 | Obóz na Bagnie | Baal Namib | Wcześniej porozmawiaj z Lesterem. |

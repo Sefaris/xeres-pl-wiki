@@ -125,7 +125,7 @@ Grzyby, potrawy z grzybów i grzybowy tytoń dają wspólną premię. Za każde 
 | Grzybowy tytoń | 20 punktów za porcję przy fajce wodnej u Abuyina. |
 | Wydzielina pełzacza | +1 many. Przy stole alchemicznym powstaje z 3 żuwaczek; ich wyjmowania uczy Gor Na Drak. Gotowa wydzielina jest też w chacie Baala Caine'a. |
 | Silna wydzielina pełzacza | +3 many za napój. Z 1 jaja pełzacza można uwarzyć 2 porcje. Jaja: 2 przy królowej pełzaczy w kopalni Dextera, 1 w jaskini prób ognia, 1 do kupienia u Miguela. Gotowy napój znajduje się również w chacie Baala Caine'a. |
-| Specjalne piwo Coragona | 3 butelki po +1 many z kradzieży kieszonkowej u Coragona oraz 3 butelki po +1 many za oddanie 40 butelek ginu w zadaniu „Skradziony gin”. |
+| Piwo (od Coragona) | 3 butelki po +1 many z kradzieży kieszonkowej u Coragona oraz 3 butelki po +1 many za oddanie 40 butelek ginu w zadaniu „Skradziony gin”. |
 | Młot Lou | Jednorazowo +1 many; dostępny u Samuela w obozie piratów. |
 | Boska moc gwiazd | Jednorazowo +2 many za przeczytanie książki. |
 | Orkowe piwo | +5 many; obóz Nandora. |
@@ -134,7 +134,7 @@ Grzyby, potrawy z grzybów i grzybowy tytoń dają wspólną premię. Za każde 
 
 <!-- source: main-pdf p.241; topic: konsumierbare Leben -->
 
-- **Specjalne piwo Coragona:** każda butelka daje również **+3 maksymalnego życia**. Możesz ukraść Coragonowi 3 butelki i dostać kolejne 3 za zwrot 40 butelek ginu w zadaniu „Skradziony gin”. Każda zwiększa także manę.
+- **Piwo (od Coragona):** każda butelka daje również **+3 maksymalnego życia**. Możesz ukraść Coragonowi 3 butelki i dostać kolejne 3 za zwrot 40 butelek ginu w zadaniu „Skradziony gin”. Każda zwiększa także manę.
 - **Orkowe piwo:** +5 maksymalnego życia. Znajdziesz je w obozie myśliwego Nandora, w lesie poniżej Słonecznego Kręgu.
 
 ## Ochrona przed magią {#ochrona-przed-magia}

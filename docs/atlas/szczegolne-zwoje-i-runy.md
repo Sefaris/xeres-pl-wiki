@@ -1,6 +1,6 @@
 ---
 title: "Szczególne zwoje i runy"
-description: "Szczególne zwoje i runy w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Szczególne zwoje i runy w Powrocie Xeresa."
 slug: /atlas/szczegolne-zwoje-i-runy/
 ---
 
@@ -8,7 +8,7 @@ slug: /atlas/szczegolne-zwoje-i-runy/
 
 Serca golemów działają jak czary:
 
-| Serce | Działanie opisane w dodatku |
+| Serce | Działanie |
 | --- | --- |
 | Bagiennego golema | Gejzer |
 | Lodowego golema | Bryła lodu |
@@ -17,13 +17,13 @@ Serca golemów działają jak czary:
 
 Zwoje łączone w wątku cmentarzyska orków u Xardasa to **Święta fala** (Lodowa fala + Zniszczenie ożywieńca) i **Święty deszcz** (Deszcz lodu + Zniszczenie ożywieńca). Baal Namib wiąże ten sam wątek z przywołaniem bagiennego golema.
 
-Zwój teleportacji do Leśnego Obozu trzeba odczytać w Górniczej Dolinie. Zwój do Gelato należy odczytać w Obozie na Bagnie, przy Baalu Tondralu. Zwój do Starego Obozu otrzymujesz od Xardasa. Teleport do wynalazcy jest jednorazowy, nawet jeżeli w ekwipunku widzisz dwa egzemplarze.
+Zwój teleportacji do obozu Gońców Leśnych trzeba odczytać w Górniczej Dolinie. Zwój do Gelato należy odczytać w Obozie na Bagnie, przy Baalu Tondralu. Zwój do Starego Obozu otrzymujesz od Xardasa. Teleport do wynalazcy jest jednorazowy, nawet jeżeli w ekwipunku widzisz dwa egzemplarze.
 
 Galeria obejmuje także aury płomieni, leczenia i berserkera, Szał Beliara wykorzystywany do ładowania pryzmatu, Mgłę, przywołanie zajęcy, klątwę, przemianę w kobietę i mężczyznę. Zmieniona przez Andokai runa przemiany w zająca pochodzi z wymiany kostura na zwój i wymaga kręgu magii 0.
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 2 {#strona-2}
 
@@ -73,6 +73,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Szczególne zwoje i runy — strona 6, ilustracja 1](/img/atlas/006-006-01.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/006-szczegolne-zwoje-i-runy.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Szczególne zwoje i runy</a> (6 stron).
+<span id="oryginalny-dodatek"></span>

@@ -58,7 +58,7 @@ Thorben potrzebuje rysunku. Zamów go u Brahima i odbierz następnego dnia. Po p
 
 <!-- source: main-pdf p.120–121; topic: TOPIC_MOD_LEHRLING_MATTEO_TWO -->
 
-Matteo daje **5 zgniłych jabłek**, które należy podrzucić konkurentom: Jorze, Fenii, Baltramowi, Koragonowi i Rupertowi przy stoisku tuż obok domu Matteo. Każdy ma trzy odpowiedzi pozwalające wcisnąć mu jabłko. Po wszystkich dostawach wróć do mistrza.
+Matteo daje **5 zgniłych jabłek**, które należy podrzucić konkurentom: Jorze, Fenii, Baltramowi, Coragonowi i Rupertowi przy stoisku tuż obok domu Matteo. Każdy ma trzy odpowiedzi pozwalające wcisnąć mu jabłko. Po wszystkich dostawach wróć do mistrza.
 
 :::warning Nie przewijaj szybko rozmowy
 
@@ -105,7 +105,7 @@ Jeśli skrzynia jest pusta, uzupełnij zapasy na własną rękę. Onar sprawdza 
 
 <!-- source: main-pdf p.122; topic: TOPIC_MOD_NAGUR_GESCHAEFT -->
 
-**Warunek:** zabicie Akasha dla Nagura w rozdziale 1 podczas sprawy zaginionego nowicjusza.
+**Warunek:** zabicie Akahascha dla Nagura w rozdziale 1 podczas sprawy zaginionego nowicjusza.
 
 Wyjdź z tawerny, skręć w prawo ku dźwigowi i podejdź do skrzyń na początku po lewej. Kliknij je jak skrzynię i włóż paczkę Nagura. Wejdź drogą do drzewa. Scena pokaże nowicjusza Mroku zabierającego paczkę do magazynu. Śledź go do ostatnich drzwi na piętrze.
 

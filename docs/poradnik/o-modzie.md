@@ -12,7 +12,7 @@ Solucja obejmuje sześć rozdziałów, pięć głównych ścieżek gildii oraz g
 
 [Instrukcja instalacji polskiej wersji na Sefaris](http://sefaris.eu/powrot-xeresa/installation) jest docelowym miejscem publikacji poradnika. Do czasu jej udostępnienia informacje o paczce uzyskasz na [Discordzie Sefaris](https://discord.gg/9EVFJv5Uyf).
 
-Główna solucja opisuje wersję **1.06**; poszczególne dodatki powstawały osobno. Przy różnicach w dialogach, nagrodach lub przedmiotach sprawdź wersję własnej gry oraz uwagi przy zadaniu.
+Solucja opisuje wersję **1.06**; poszczególne dodatki powstawały osobno. Przy różnicach w dialogach, nagrodach lub przedmiotach sprawdź wersję własnej gry oraz uwagi przy zadaniu.
 
 ## Zanim zaczniesz {#zanim-zaczniesz}
 

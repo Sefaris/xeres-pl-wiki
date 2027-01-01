@@ -130,6 +130,7 @@ module.exports = {
           "items": [
             "poradnik/gildie-poboczne",
             "poradnik/nauczyciele",
+            "poradnik/osiagniecia",
             "poradnik/podstawy",
             "poradnik/stale-bonusy-rosliny",
             "poradnik/stale-bonusy-tablice",

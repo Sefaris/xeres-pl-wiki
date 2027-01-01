@@ -1,14 +1,14 @@
 ---
 title: "Kody przywoływania - zestaw z lutego 2021"
-description: "Kody przywoływania - zestaw z lutego 2021 w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Kody przywoływania - zestaw z lutego 2021 w Powrocie Xeresa."
 slug: /atlas/kody-przywolywania-zestaw-z-lutego-2021/
 ---
 
 <!-- source: appendix 025, Xeres PDFs/Zusatzarbeit von New Visitor/Insert Codes Xeres11022021.pdf; pages 1-4 -->
 
-Zestaw poleceń z dodatku, z nazwami odczytanymi z polskich skryptów. `insert` tworzy nowy obiekt; `goto vob` przenosi do istniejącego obiektu. Używaj ich wyłącznie jako pomocy przy zablokowanym zadaniu i zachowaj osobny zapis gry. Przywołanie przedmiotu nie zastępuje warunków rozmów ani ukończenia etapu zadania.
+`insert` tworzy nowy obiekt, a `goto vob` przenosi do istniejącego obiektu. Używaj ich wyłącznie jako pomocy przy zablokowanym zadaniu i zachowaj osobny zapis gry. Przywołanie przedmiotu nie zastępuje warunków rozmów ani ukończenia etapu zadania.
 
-| Polecenie | Nazwa w polskich skryptach |
+| Polecenie | Nazwa w grze |
 | --- | --- |
 | `goto vob itmi_traenenkristall` | Kryształ łez |
 | `goto vob itmi_ornament_Krieger` | Ornament |
@@ -106,7 +106,7 @@ Zestaw poleceń z dodatku, z nazwami odczytanymi z polskich skryptów. `insert` 
 | `insert ItMw_Piratensaebel_Greg` | Stary piracki kordelas Grega |
 | `insert ItMi_Darkpearl_Greg` | Czarna perła Grega |
 | `insert ItMi_Jewelerychest_Greg` | Szkatułka Grega z klejnotami |
-| `insert ItMi_Sextant_Greg` | Sekstant Grega |
+| `insert ItMi_Sextant_Greg` | Sekstans Grega |
 | `insert ItAm_Geisteramulett` | Amulet Jima |
 | `insert ItMi_Magieprisma` | Pryzmat magii |
 | `insert ItMi_Trollholz` | Trollowiec |
@@ -156,14 +156,38 @@ Zestaw poleceń z dodatku, z nazwami odczytanymi z polskich skryptów. `insert` 
 | `insert Itru_teleportwaldiplattform` | Teleportacja |
 | `insert Itru_teleportGDG` | Teleportacja do zamku |
 
-## Niepełne zapisy w oryginale {#niepelne-zapisy}
+## Runy i pozostałe przedmioty {#runy-i-zwoj}
 
-Niektóre identyfikatory w PDF są skrócone, błędne lub należą do innej wersji. Nie przedstawiamy ich jako sprawdzonych poleceń: `insert Codes`, `goto itat_lurkeregg_mis`, `insert mod_7697`, `insert itri_Trollfaust`, `insert itmw_beliarweapon_1H_19`, `insert ItFo_Mutteronraw_Scar`, `insert ItMi_Focus_Stonhenge`, `insert ItRu_TelePortObelisk`, `insert ItMi_Stuff_Barknife`, `insert ItSc_Sleep`, `insert Itmw_ritualdolch`, `insert s`, `insert itru_teleportsonnenkreis`, `insert itru_teleportpassnw`, `insert itru_teleportseaport`, `insert itru_teleportfarm`, `insert itru_teleporttaverne`, `insert itru_teleportmonastery`, `insert itru_teleportxardas`, `insert Itru_teleportklosterruine`, `insert Itru`, `insert itru_teleport`, `insert itru_teleportklosterruine`, `insert itru_teleportoldcamp`, `insert itru_teleportbeliarfestung`, `insert itru_teleportrelbauernhof`, `insert itru_teleportrelsee`, `insert itru_teleportrelraeuber`, `insert itru_teleportrelmoor`, `insert itru_teleportrelpass`, `insert itru_teleportrelkhorata`, `insert itru_teleportrel`, `insert itru_teleportgelato`. Pełne brzmienie oraz uwagi autora zachowuje oryginalny PDF.
+| Polecenie | Nazwa w grze |
+| --- | --- |
+| `insert ITRU_TELEPORTOBELISK` | Obelisk teleportacyjny |
+| `insert ITSC_SLEEP` | Sen |
+| `insert ITRU_TELEPORTSONNENKREIS` | Teleportacja do Słonecznego Kręgu |
+| `insert ITRU_TELEPORTPASSNW` | Teleportacja do przełęczy Khorinis |
+| `insert ITRU_TELEPORTSEAPORT` | Teleportacja do miasta portowego |
+| `insert ITRU_TELEPORTFARM` | Teleportacja do majątku ziemskiego |
+| `insert ITRU_TELEPORTTAVERNE` | Teleportacja do tawerny |
+| `insert ITRU_TELEPORTMONASTERY` | Teleportacja do klasztoru |
+| `insert ITRU_TELEPORTXARDAS` | Teleportacja do Xardasa |
+| `insert ITRU_TELEPORTKLOSTERRUINE` | Teleportacja do ruin klasztoru |
+| `insert ITRU_TELEPORTOLDCAMP` | Teleportacja do Starego Obozu |
+| `insert ITRU_TELEPORTBELIARFESTUNG` | Teleportacja do Twierdzy Beliara |
+| `insert ITRU_TELEPORTRELBAUERNHOF` | Teleportacja do farmy w Relendel |
+| `insert ITRU_TELEPORTRELSEE` | Teleportacja nad wielkie jezioro |
+| `insert ITRU_TELEPORTRELRAEUBER` | Teleportacja do obozu rabusiów |
+| `insert ITRU_TELEPORTRELMOOR` | Teleportacja na bagno |
+| `insert ITRU_TELEPORTRELPASS` | Teleportacja do przełęczy w Relendel |
+| `insert ITRU_TELEPORTGELATO` | Teleportacja do wioski w Gelato |
+| `insert ITRU_TELEPORTKHORATA` | Teleportacja na rynek w Khoracie |
+| `insert ITRI_TROLL` | Kastet Trollowej Pięści |
+| `insert ITMI_FOCUS_STONEHENGE` | Kamień z Kamiennego Kręgu |
 
-W zapisie `itmi_jackaltabak_01 bis 13` chodzi o zakres numerów 01–13. Powtórzone słowo `insert` w kilku wierszach PDF jest błędem składu. Lista teleportów podaje też sprzedawców: Jora w porcie, Bennet na farmie Onara, Orlan w gospodzie, Gorax w klasztorze, Fortuno w Obozie na Bagnie, Thofeistos w Nowym Obozie, Fisk w Starym Obozie, Myxir w Twierdzy Beliara, Daniel w Khoracie i Gestath w Gelato.
+## Na co uważać przy wpisywaniu kodów {#niepelne-zapisy}
 
-Podane w dodatku ochrony przed bronią / pociskami / ogniem / magią: hełm bitewny 50/50/30/20, wełniana czapka 50/50/30/20, kapelusz Blackbarta 6/6/0/0. Są to zapisy autora dodatku, zależne od wersji gry.
+Wpisz pełną nazwę z tabeli. Do przeniesienia się na rynek w Khoracie służy runa `ITRU_TELEPORTKHORATA`. Sam początek nazwy nie wystarczy do przywołania przedmiotu.
 
-## Oryginalny dodatek {#oryginalny-dodatek}
+W kodach przedmiotu **Varancki tytoń** wpisz na końcu numer od 01 do 13, np. `itmi_jackaltabak_01`. Runy teleportacji sprzedają m.in. Jora w porcie, Bennet na farmie Onara, Orlan w gospodzie, Gorax w klasztorze, Fortuno w Obozie na Bagnie, Thofeistos w Nowym Obozie, Fisk w Starym Obozie, Myxir w Twierdzy Beliara, Daniel w Khoracie i Gestath w Gelato.
 
-<a href="pathname:///materialy/025-kody-przywolywania-zestaw-z-lutego-2021.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Kody przywoływania - zestaw z lutego 2021</a> (4 strony).
+Ochrona przed bronią / pociskami / ogniem / magią: hełm bitewny 50/50/30/20, wełniana czapka 50/50/30/20, piracki kapelusz Blackbarta 6/6/0/0. Wartości mogą się różnić zależnie od wersji gry.
+
+<span id="oryginalny-dodatek"></span>

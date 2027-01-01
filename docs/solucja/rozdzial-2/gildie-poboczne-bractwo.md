@@ -127,9 +127,9 @@ Po zabiciu trzeciego golema wrócisz teleportem do Baala Joru. Guru pozwoli łag
 
 **Tylko dla świątynnego strażnika. Zleca:** Cor Angar.
 
-Do wykucia ostrza potrzebujesz specjalnych składników. Wypytaj świątynnych strażników. Gor Na Ran użył zwykłych materiałów, ale Gor Na Kar odeśle cię do Baala Yrdana. Gor Na Kar zwykle stoi przy lewych schodach do świątyni, lecz po wyzwoleniu Starego Obozu w jego wątku gildyjnym przebywa w sali tronowej zamku.
+Do wykucia ostrza potrzebujesz specjalnych składników. Wypytaj świątynnych strażników. Gor Na Ran użył zwykłych materiałów, ale Gor Na Kar odeśle cię do Baala Ydrana. Gor Na Kar zwykle stoi przy lewych schodach do świątyni, lecz po wyzwoleniu Starego Obozu w jego wątku gildyjnym przebywa w sali tronowej zamku.
 
-Namib powie, że Yrdan jest na cmentarzu przy morzu. Za kuźnią znajdziesz jego grób. Wróć do Namiba i zapytaj o innego strażnika potrzebującego podobnej broni. Jego chata stoi tuż za drzewem Namiba. Przeczytaj książkę z chaty: wskazuje pustelnika koło Górskiej Twierdzy.
+Namib powie, że Ydran jest na cmentarzu przy morzu. Za kuźnią znajdziesz jego grób. Wróć do Namiba i zapytaj o innego strażnika potrzebującego podobnej broni. Jego chata stoi tuż za drzewem Namiba. Przeczytaj książkę z chaty: wskazuje pustelnika koło Górskiej Twierdzy.
 
 Wyjdź z Obozu na Bagnie na piasek z jaszczurami, idź prosto obok zębaczy i dalej w wąski przesmyk. Znajdziesz grób pustelnika i kolejną książkę. Dalsze możliwości:
 

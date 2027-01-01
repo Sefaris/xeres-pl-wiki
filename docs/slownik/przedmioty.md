@@ -1,12 +1,11 @@
 ---
 title: "Nazwy przedmiotów"
-description: "Nazwy przedmiotów w polskich i niemieckich skryptach Powrotu Xeresa."
+description: "Nazwy przedmiotów w polskiej i niemieckiej wersji Powrotu Xeresa."
 slug: /slownik/przedmioty/
 toc_max_heading_level: 2
 ---
 
-Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikator skryptu. Nazwy powtarzające się w wielu instancjach zebrano w jednym haśle. Identyfikator pomaga rozróżnić obiekty o podobnej nazwie.
-
+Szukaj po polsku lub po niemiecku. Przy identycznych nazwach pomocne są kody pod hasłem.
 
 ## A {#litera-a}
 
@@ -394,7 +393,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `KRISTALLSCHWERT`.
 
-
 ## B {#litera-b}
 
 ### Bagienna jagoda {#itpl_sumpfbeeren_xr}
@@ -678,7 +676,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Morgenstern.
 
 **Identyfikator:** `ITMW_MORGENSTERN`.
-
 
 ## C {#litera-c}
 
@@ -1036,7 +1033,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMW_1H_MACE_02`.
 
-
 ## D {#litera-d}
 
 ### Dar Adanosa {#itpo_adanoswohltat}
@@ -1381,7 +1377,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMI_MERKWUERDIGEDINGER`.
 
-
 ## E {#litera-e}
 
 ### Egzekutor Beliara {#itmw_xrschwert_04}
@@ -1497,7 +1492,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Mana Essenz.
 
 **Identyfikator:** `ITPO_MANA_01`.
-
 
 ## F {#litera-f}
 
@@ -1644,7 +1638,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Fellrüstung.
 
 **Identyfikator:** `ITAR_EISGEBIET_01`, `ITAR_EISGEBIET_02`, `ITAR_EISGEBIET_03`, `ITAR_EISGEBIET_04`.
-
 
 ## G {#litera-g}
 
@@ -1906,7 +1899,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITFO_XPSTEW`.
 
-
 ## H {#litera-h}
 
 ### Habit Kultu Krwi {#ritual_magier}
@@ -1981,7 +1973,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITWR_HOFSTAATGESCHICHTE03`.
 
-
 ## I {#litera-i}
 
 ### Inkwizytor {#itmw_inquisitor}
@@ -1989,7 +1980,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Inquisitor.
 
 **Identyfikator:** `ITMW_INQUISITOR`.
-
 
 ## J {#litera-j}
 
@@ -2088,7 +2078,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Flammenzunge.
 
 **Identyfikator:** `ITAT_WARANFIRETONGUE`.
-
 
 ## K {#litera-k}
 
@@ -3562,7 +3551,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMI_QUARTZ`.
 
-
 ## L {#litera-l}
 
 ### Laga {#itmw_1h_bau_mace}
@@ -4266,7 +4254,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Die Tränen Innos.
 
 **Identyfikator:** `ITPO_POTIONOFDEATH_01_MIS`, `ITPO_POTIONOFDEATH_02_MIS`.
-
 
 ## M {#litera-m}
 
@@ -5440,7 +5427,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITPL_MUSHROOM_03`.
 
-
 ## N {#litera-n}
 
 ### Nalewka odwrócenia przemiany {#itmi_rueckverwandlungstinktur}
@@ -5455,7 +5441,9 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITFO_RUMTOPF`.
 
-### NAME_SPL_TELEPORT_3 {#itru_teleport_3}
+### Nieustalona nazwa runy {#itru_teleport_3}
+
+Brak polskiej nazwy.
 
 **Niemiecki:** Rune.
 
@@ -5730,7 +5718,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Wolfsmesser (geschärft).
 
 **Identyfikator:** `ITMW_ADDON_KNIFE01_GESCHAERFT`.
-
 
 ## O {#litera-o}
 
@@ -6213,7 +6200,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Dieser Ring öffnet das Portal.
 
 **Identyfikator:** `ITMI_PORTALRING_ADDON`.
-
 
 ## P {#litera-p}
 
@@ -8485,7 +8471,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITWR_FRAGEBOGEN`.
 
-
 ## R {#litera-r}
 
 ### Rapier {#itmw_rapier}
@@ -8751,7 +8736,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Feldrübe.
 
 **Identyfikator:** `ITPL_BEET_LOBART_01`, `ITPL_BEET_LOBART_02`, `ITPL_BEET_LOBART_03`, `ITPL_BEET_LOBART_04`, `ITPL_BEET_LOBART_05`, `ITPL_BEET_LOBART_06`, `ITPL_BEET_LOBART_07`, `ITPL_BEET_LOBART_08`, `ITPL_BEET_LOBART_09`, `ITPL_BEET_LOBART_10`, `ITPL_BEET_LOBART_11`, `ITPL_BEET_LOBART_12`, `ITPL_BEET_LOBART_13`, `ITPL_BEET_LOBART_14`, `ITPL_BEET_LOBART_15`, `ITPL_BEET_LOBART_16`, `ITPL_BEET_LOBART_17`, `ITPL_BEET_LOBART_18`, `ITPL_BEET_LOBART_19`, `ITPL_BEET_LOBART_20`, `ITPL_BEET`.
-
 
 ## S {#litera-s}
 
@@ -10447,7 +10431,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITRU_MASTEROFDISASTER`.
 
-
 ## T {#litera-t}
 
 ### Tajemnice czarodziejstwa V {#itwr_magicsecretsband5}
@@ -11056,7 +11039,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITMI_SUMPFTABAK`.
 
-
 ## U {#litera-u}
 
 ### Ubranie kapitana {#itar_pir_h_addon}
@@ -11227,7 +11209,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 
 **Identyfikator:** `ITPO_HEALHILDA_MIS`.
 
-
 ## V {#litera-v}
 
 ### Varancki tytoń {#itmi_jackaltabak}
@@ -11241,7 +11222,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Venena.
 
 **Identyfikator:** `ITPL_VENENA`.
-
 
 ## W {#litera-w}
 
@@ -11658,7 +11638,6 @@ Zestawienie polskich i niemieckich nazw połączonych przez wspólny identyfikat
 **Niemiecki:** Heiliges Wasser.
 
 **Identyfikator:** `ITMI_HOLYWATER2`.
-
 
 ## Z {#litera-z}
 

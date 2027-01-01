@@ -1,18 +1,18 @@
 ---
 title: "Broń i rośliny na wyspie piratów"
-description: "Broń i rośliny na wyspie piratów w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Broń i rośliny na wyspie piratów w Powrocie Xeresa."
 slug: /atlas/bron-i-rosliny-na-wyspie-piratow/
 ---
 
 <!-- source: appendix 079, Xeres PDFs/Zusatzarbeit von New Visitor/Waffenstand- und Pflanzenstandorte Pirateninsel.pdf; pages 1-3 -->
 
-Na wyspie piratów pokazano lekki miecz dwuręczny, broń podpisaną w dodatku „Avatier” i kryształowy topór, a także dwa egzemplarze Czerwonego Barona, melony i Żółtego Scherlinga.
+Na wyspie piratów znajdziesz lekki miecz dwuręczny, **Avatier** i kryształowy topór. Rosną tu też dwa okazy Czerwonego Barona, melony i **zasłonak żółtozłoty**.
 
-Druga strona przedstawia amulet ze sztolni oraz jego objaśnienie przez Brunhild. Trzecia prowadzi do najniższej jaskini ze skarbem i pokazuje nieumarłego orkowego kapłana **Darmona Ur**. Nazwa **Avatier** jest potwierdzona w polskich skryptach dla instancji `Kristallschwert`.
+W drugiej części galerii Brunhild wyjaśnia działanie amuletu ze sztolni. Trzecia pokazuje drogę do najniżej położonej jaskini ze skarbem. Strzeże jej nieumarły orkowy kapłan **Darmon Ur**.
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -54,6 +54,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Broń i rośliny na wyspie piratów — strona 3, ilustracja 4](/img/atlas/079-003-04.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/079-bron-i-rosliny-na-wyspie-piratow.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Broń i rośliny na wyspie piratów</a> (3 strony).
+<span id="oryginalny-dodatek"></span>

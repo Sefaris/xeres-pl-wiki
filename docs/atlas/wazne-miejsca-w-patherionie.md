@@ -1,6 +1,6 @@
 ---
 title: "Ważne miejsca w Patherionie"
-description: "Ważne miejsca w Patherionie w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Ważne miejsca w Patherionie w Powrocie Xeresa."
 slug: /atlas/wazne-miejsca-w-patherionie/
 ---
 
@@ -12,7 +12,7 @@ Przy poszukiwaniu kamieni ogniskujących oznaczono miejsca Wiary, Przebiegłośc
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -103,6 +103,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Ważne miejsca w Patherionie — strona 6, ilustracja 6](/img/atlas/090-006-06.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/090-wazne-miejsca-w-patherionie.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Ważne miejsca w Patherionie</a> (6 stron).
+<span id="oryginalny-dodatek"></span>

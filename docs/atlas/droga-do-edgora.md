@@ -1,6 +1,6 @@
 ---
 title: "Droga do Edgora"
-description: "Droga do Edgora w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Droga do Edgora w Powrocie Xeresa."
 slug: /atlas/droga-do-edgora/
 ---
 
@@ -10,7 +10,7 @@ Pierwsza droga do Edgora prowadzi **na lewo od przełęczy w Khorinis**; późni
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -25,6 +25,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Droga do Edgora — strona 2, ilustracja 2](/img/atlas/082-002-02.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/082-droga-do-edgora.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Droga do Edgora</a> (2 strony).
+<span id="oryginalny-dodatek"></span>

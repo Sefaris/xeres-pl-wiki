@@ -1,0 +1,169 @@
+﻿Plik;Slug;Tytuł przed;Tytuł po;Zmiana;Znaki przed;Nagłówki przed;Linki w treści przed;Obrazy przed;Znaki po;Nagłówki po;Linki w treści po;Obrazy po;Kotwice jawne przed;Brak w HTML;Trafienia w tekście HTML;Zmiana listy obrazów
+docs/atlas/alchemia-ceny.md;/atlas/alchemia-ceny/;Alchemia - ceny;Alchemia - ceny;tak;1474;1;1;0;1174;0;0;0;1;;;nie
+docs/atlas/artykuly-codzienne-ceny.md;/atlas/artykuly-codzienne-ceny/;Artykuły codzienne - ceny;Artykuły codzienne - ceny;tak;1413;1;1;0;1093;0;0;0;1;;;nie
+docs/atlas/asasyni-wazne-postacie.md;/atlas/asasyni-wazne-postacie/;Asasyni - ważne postacie;Asasyni - ważne postacie;tak;1051;1;1;0;821;0;0;0;1;;;nie
+docs/atlas/bandyci-wazne-postacie.md;/atlas/bandyci-wazne-postacie/;Bandyci - ważne postacie;Bandyci - ważne postacie;tak;868;1;1;0;556;0;0;0;1;;;nie
+docs/atlas/bezglowy-nick-ilustracje-zadania.md;/atlas/bezglowy-nick-ilustracje-zadania/;Bezgłowy Nick - ilustracje zadania;Bezgłowy Nick - ilustracje zadania;tak;2267;6;12;11;2116;5;12;11;6;;;nie
+docs/atlas/bezglowy-nick-rozmowa-z-bradem.md;/atlas/bezglowy-nick-rozmowa-z-bradem/;Bezgłowy Nick - rozmowa z Bradem;Bezgłowy Nick - rozmowa z Bradem;tak;3053;12;22;20;2714;11;22;20;12;;;nie
+docs/atlas/bron-ceny.md;/atlas/bron-ceny/;Broń - ceny;Broń - ceny;tak;9737;9;12;11;9311;8;11;11;9;;;nie
+docs/atlas/bron-i-rosliny-na-wyspie-piratow.md;/atlas/bron-i-rosliny-na-wyspie-piratow/;Broń i rośliny na wyspie piratów;Broń i rośliny na wyspie piratów;tak;2730;5;17;16;2285;4;16;16;5;;;nie
+docs/atlas/bron-na-irdorath.md;/atlas/bron-na-irdorath/;Broń na Irdorath;Broń na Irdorath;tak;1582;4;10;9;1162;3;9;9;4;;;nie
+docs/atlas/bron-na-trimedronie.md;/atlas/bron-na-trimedronie/;Broń na Trimedronie;Broń na Trimedronie;tak;943;3;3;2;629;2;2;2;3;;;nie
+docs/atlas/bron-na-wyspie-robotow.md;/atlas/bron-na-wyspie-robotow/;Broń na wyspie robotów;Broń na wyspie robotów;tak;958;3;3;2;638;2;2;2;3;;;nie
+docs/atlas/bron-w-dolinie-wodnego-smoka.md;/atlas/bron-w-dolinie-wodnego-smoka/;Broń w Dolinie Wodnego Smoka;Broń w Dolinie Wodnego Smoka;tak;1065;4;3;2;727;3;2;2;4;;;nie
+docs/atlas/bron-w-gelato.md;/atlas/bron-w-gelato/;Broń w Gelato;Broń w Gelato;tak;2493;5;18;17;2269;4;18;17;5;;;nie
+docs/atlas/bron-w-gorniczej-dolinie.md;/atlas/bron-w-gorniczej-dolinie/;Broń w Górniczej Dolinie;Broń w Górniczej Dolinie;tak;7128;9;60;59;6818;8;60;59;9;;;nie
+docs/atlas/bron-w-jarkendarze.md;/atlas/bron-w-jarkendarze/;Broń w Jarkendarze;Broń w Jarkendarze;tak;7424;13;66;65;7112;12;65;65;13;;;nie
+docs/atlas/bron-w-khoracie.md;/atlas/bron-w-khoracie/;Broń w Khoracie;Broń w Khoracie;tak;2159;5;13;12;1813;4;12;12;5;;;nie
+docs/atlas/bron-w-khorinis.md;/atlas/bron-w-khorinis/;Broń w Khorinis;Broń w Khorinis;tak;11887;22;104;103;11639;21;103;103;22;;;nie
+docs/atlas/bron-w-kopalni-pod-gwardia-krolewska.md;/atlas/bron-w-kopalni-pod-gwardia-krolewska/;Broń w kopalni pod Gwardią Królewską;Broń w kopalni pod Gwardią Królewską;tak;4200;10;31;30;3840;9;30;30;10;;;nie
+docs/atlas/bron-w-patherionie.md;/atlas/bron-w-patherionie/;Broń w Patherionie;Broń w Patherionie;tak;1052;3;4;3;739;2;3;3;3;;;nie
+docs/atlas/bron-w-relendel.md;/atlas/bron-w-relendel/;Broń w Relendel;Broń w Relendel;tak;5663;12;51;50;5352;11;50;50;12;;;nie
+docs/atlas/bron-w-tugettso.md;/atlas/bron-w-tugettso/;Broń w Tugettso;Broń w Tugettso;tak;1573;4;7;6;1261;3;6;6;4;;;nie
+docs/atlas/cztery-czesci-ornamentu.md;/atlas/cztery-czesci-ornamentu/;Cztery części ornamentu;Cztery części ornamentu;tak;1521;5;6;5;1198;4;6;5;5;;;nie
+docs/atlas/cztery-ognie-sygnalowe.md;/atlas/cztery-ognie-sygnalowe/;Cztery ognie sygnałowe;Cztery ognie sygnałowe;tak;1390;5;6;5;1070;4;5;5;5;;;nie
+docs/atlas/czyste-prety-rudy-w-starej-kopalni.md;/atlas/czyste-prety-rudy-w-starej-kopalni/;Czyste pręty rudy w Starej Kopalni;Czyste pręty rudy w Starej Kopalni;tak;1775;5;7;6;1431;4;6;6;5;;;nie
+docs/atlas/droga-do-argeza-w-jarkendarze.md;/atlas/droga-do-argeza-w-jarkendarze/;Droga do Argeza w Jarkendarze;Droga do Argeza w Jarkendarze;tak;2874;5;18;17;2540;4;17;17;5;;;nie
+docs/atlas/droga-do-edgora.md;/atlas/droga-do-edgora/;Droga do Edgora;Droga do Edgora;tak;1154;4;5;4;848;3;4;4;4;;;nie
+docs/atlas/droga-do-jaj-topielcow-w-relendel.md;/atlas/droga-do-jaj-topielcow-w-relendel/;Droga do jaj topielców w Relendel;Droga do jaj topielców w Relendel;tak;1615;8;7;6;1274;7;6;6;8;;;nie
+docs/atlas/droga-do-portalu-swiatyni-w-gelato.md;/atlas/droga-do-portalu-swiatyni-w-gelato/;Droga do portalu świątyni w Gelato;Droga do portalu świątyni w Gelato;tak;3220;15;14;13;2866;14;13;13;15;;;nie
+docs/atlas/droga-do-skrzyni-nad-nowym-obozem.md;/atlas/droga-do-skrzyni-nad-nowym-obozem/;Droga do skrzyni nad Nowym Obozem;Droga do skrzyni nad Nowym Obozem;tak;2017;7;11;10;1676;6;10;10;7;;;nie
+docs/atlas/droga-do-starego-obozu-w-khorinis.md;/atlas/droga-do-starego-obozu-w-khorinis/;Droga do Starego Obozu w Khorinis;Droga do Starego Obozu w Khorinis;tak;1574;5;7;6;1232;4;6;6;5;;;nie
+docs/atlas/drogi-do-uzdrowiciela-w-khoracie.md;/atlas/drogi-do-uzdrowiciela-w-khoracie/;Drogi do uzdrowiciela w Khoracie;Drogi do uzdrowiciela w Khoracie;tak;1917;6;9;8;1577;5;8;8;6;;;nie
+docs/atlas/dwor-w-relendel.md;/atlas/dwor-w-relendel/;Dwór w Relendel;Dwór w Relendel;tak;2975;8;24;23;2786;7;23;23;8;;;nie
+docs/atlas/gelato-mapa-lodowej-krainy.md;/atlas/gelato-mapa-lodowej-krainy/;Gelato - mapa lodowej krainy;Gelato - mapa lodowej krainy;tak;2046;4;3;2;2506;4;6;2;4;;;nie
+docs/atlas/gelato-wazne-postacie.md;/atlas/gelato-wazne-postacie/;Gelato - ważne postacie;Gelato - ważne postacie;tak;866;1;1;0;649;0;0;0;1;;;nie
+docs/atlas/index.md;/atlas/;Atlas i dodatki;Atlas i dodatki;tak;7324;10;101;0;7360;10;102;0;10;;;nie
+docs/atlas/jak-doprowadzic-do-rozmowy-z-dragonem.md;/atlas/jak-doprowadzic-do-rozmowy-z-dragonem/;Jak doprowadzić do rozmowy ze Smokiem (Dragon);Jak doprowadzić do rozmowy z Dragonem;tak;2276;7;10;9;2088;6;10;9;7;;;nie
+docs/atlas/jaskinia-szczurow-w-relendel.md;/atlas/jaskinia-szczurow-w-relendel/;Jaskinia szczurów w Relendel;Jaskinia szczurów w Relendel;tak;1420;4;5;4;1088;3;4;4;4;;;nie
+docs/atlas/jaskinie-pod-plaskowyzem.md;/atlas/jaskinie-pod-plaskowyzem/;Jaskinie pod płaskowyżem;Jaskinie pod płaskowyżem;tak;2789;5;18;17;2465;4;17;17;5;;;nie
+docs/atlas/jaszczury-na-bagnach-poczatek-zadania.md;/atlas/jaszczury-na-bagnach-poczatek-zadania/;Jaszczuroludzie na bagnach - początek zadania;Jaszczuroludzie na bagnach - początek zadania;tak;4420;16;23;22;4062;15;22;22;16;;;nie
+docs/atlas/klasztor-w-khorinis-wazne-postacie.md;/atlas/klasztor-w-khorinis-wazne-postacie/;Klasztor w Khorinis - ważne postacie;Klasztor w Khorinis - ważne postacie;tak;1319;1;1;0;954;0;1;0;1;;;nie
+docs/atlas/kody-przywolywania-zestaw-z-lutego-2021.md;/atlas/kody-przywolywania-zestaw-z-lutego-2021/;Kody przywoływania - zestaw z lutego 2021;Kody przywoływania - zestaw z lutego 2021;tak;9756;2;1;0;9832;2;0;0;2;;;nie
+docs/atlas/kody-przywolywania-zestaw-z-marca-2021.md;/atlas/kody-przywolywania-zestaw-z-marca-2021/;Kody przywoływania - zestaw z marca 2021;Kody przywoływania - zestaw z marca 2021;tak;9955;2;1;0;10033;2;0;0;2;;;nie
+docs/atlas/kult-krwi.md;/atlas/kult-krwi/;Kult Krwi;Kult Krwi;tak;2619;1;1;0;2464;0;1;0;1;;;nie
+docs/atlas/lesny-oboz-wazne-postacie.md;/atlas/lesny-oboz-wazne-postacie/;Leśny Obóz - ważne postacie;Obóz Gońców Leśnych - ważne postacie;tak;1094;1;1;0;877;0;0;0;1;;;nie
+docs/atlas/listy-notatki-i-szczegolne-pisma.md;/atlas/listy-notatki-i-szczegolne-pisma/;Listy, notatki i szczególne pisma;Listy, notatki i szczególne pisma;tak;8135;53;52;51;7731;52;51;51;53;;;nie
+docs/atlas/magowie-przemiany-wazne-postacie.md;/atlas/magowie-przemiany-wazne-postacie/;Druidzi - ważne postacie;Druidzi - ważne postacie;tak;948;1;1;0;709;0;0;0;1;;;nie
+docs/atlas/magowie-wody-wazne-postacie.md;/atlas/magowie-wody-wazne-postacie/;Magowie Wody - ważne postacie;Magowie Wody - ważne postacie;tak;1911;1;1;0;1653;0;0;0;1;;;nie
+docs/atlas/materialy-kowalskie-ceny.md;/atlas/materialy-kowalskie-ceny/;Materiały kowalskie - ceny;Materiały kowalskie - ceny;tak;2373;4;13;12;1960;3;12;12;4;;;nie
+docs/atlas/miejsca-awarii-w-tugettso.md;/atlas/miejsca-awarii-w-tugettso/;Miejsca awarii w Tugettso;Miejsca awarii w Tugettso;tak;1065;3;2;1;739;2;1;1;3;;;nie
+docs/atlas/miejsca-znalezienia-run.md;/atlas/miejsca-znalezienia-run/;Miejsca znalezienia run;Miejsca znalezienia run;tak;3806;8;21;20;3499;7;20;20;8;;;nie
+docs/atlas/miejsca-zwiazane-z-zadaniami-w-gelato.md;/atlas/miejsca-zwiazane-z-zadaniami-w-gelato/;Miejsca związane z zadaniami w Gelato;Miejsca związane z zadaniami w Gelato;tak;8085;16;60;59;7733;15;59;59;16;;;nie
+docs/atlas/miejsca-zwiazane-z-zadaniami-w-khorinis.md;/atlas/miejsca-zwiazane-z-zadaniami-w-khorinis/;Miejsca związane z zadaniami w Khorinis;Miejsca związane z zadaniami w Khorinis;tak;6528;10;46;45;6174;9;45;45;10;;;nie
+docs/atlas/mikstury-i-ich-zastosowanie.md;/atlas/mikstury-i-ich-zastosowanie/;Mikstury i ich zastosowanie;Mikstury i ich zastosowanie;tak;7376;15;45;44;6988;14;44;44;15;;;nie
+docs/atlas/napad-na-zurisa.md;/atlas/napad-na-zurisa/;Napad na Zurisa;Napad na Zurisa;tak;1318;4;4;3;1017;3;3;3;4;;;nie
+docs/atlas/nedzarz-i-obywatelstwo-khoraty.md;/atlas/nedzarz-i-obywatelstwo-khoraty/;Nędzarz i obywatelstwo Khoraty;Nędzarz i obywatelstwo Khoraty;tak;1446;3;7;6;1051;2;7;6;3;;;nie
+docs/atlas/oboz-na-bagnie-wazne-postacie.md;/atlas/oboz-na-bagnie-wazne-postacie/;Obóz na Bagnie - ważne postacie;Obóz na Bagnie - ważne postacie;tak;1885;7;10;9;1550;6;9;9;7;;;nie
+docs/atlas/ognisty-pierscien-parlana-galeria.md;/atlas/ognisty-pierscien-parlana-galeria/;Pierścień ognia Parlana - galeria;Ognisty pierścień Parlana - galeria;tak;4681;20;37;35;4482;19;36;35;20;;;nie
+docs/atlas/ognisty-pierscien-parlana-przebieg-i-obejscie-bledu.md;/atlas/ognisty-pierscien-parlana-przebieg-i-obejscie-bledu/;Pierścień ognia Parlana - przebieg i obejście błędu;Ognisty pierścień Parlana - przebieg i obejście błędu;tak;6066;19;35;34;5975;18;35;34;19;;;nie
+docs/atlas/ojciec-nedzarza-galeria-zadania.md;/atlas/ojciec-nedzarza-galeria-zadania/;Ojciec nędzarza - galeria zadania;Ojciec nędzarza - galeria zadania;tak;15046;49;135;133;14770;48;134;133;49;;;nie
+docs/atlas/otrucie-faice.md;/atlas/otrucie-faice/;Otrucie Faice;Otrucie Faice'a;tak;4224;10;45;44;4573;9;46;44;10;;;nie
+docs/atlas/palenie-u-abuyina.md;/atlas/palenie-u-abuyina/;Palenie u Abuyina;Palenie u Abuyina;tak;1292;1;1;0;1075;0;0;0;1;;;nie
+docs/atlas/pasy-i-magiczne-wyposazenie.md;/atlas/pasy-i-magiczne-wyposazenie/;Pasy i magiczne wyposażenie;Pasy i magiczne wyposażenie;tak;1902;4;5;4;1588;3;4;4;4;;;nie
+docs/atlas/pierscienie-i-amulety.md;/atlas/pierscienie-i-amulety/;Pierścienie i amulety;Pierścienie i amulety;tak;4623;3;1;0;4355;2;0;0;3;;;nie
+docs/atlas/piesc-trolla-i-kastet.md;/atlas/piesc-trolla-i-kastet/;Pięść trolla i kastet;Kastet Trollowej Pięści;tak;1043;1;1;0;829;0;0;0;1;;;nie
+docs/atlas/plaga-goblinow-w-tugettso.md;/atlas/plaga-goblinow-w-tugettso/;Plaga goblinów w Tugettso;Plaga goblinów w Tugettso;tak;6826;27;52;50;6512;26;51;50;27;;;nie
+docs/atlas/platforma-teleportacyjna-w-gelato.md;/atlas/platforma-teleportacyjna-w-gelato/;Platforma teleportacyjna w Gelato;Platforma teleportacyjna w Gelato;tak;2481;12;11;10;2559;11;17;10;12;;;nie
+docs/atlas/porady-dla-maga-bojowego.md;/atlas/porady-dla-maga-bojowego/;Porady dla maga bojowego;Porady dla maga bojowego;tak;10789;15;31;28;10545;14;31;28;15;;;nie
+docs/atlas/przedmioty-specjalne.md;/atlas/przedmioty-specjalne/;Przedmioty specjalne;Przedmioty specjalne;tak;18323;42;146;144;18016;41;145;144;42;;;nie
+docs/atlas/przywolywacz-demonow-w-gelato.md;/atlas/przywolywacz-demonow-w-gelato/;Przywoływacz demonów w Gelato;Przywoływacz demonów w Gelato;tak;2954;7;22;21;2647;6;22;21;7;;;nie
+docs/atlas/pulpity-i-pisma.md;/atlas/pulpity-i-pisma/;Pulpity i pisma;Pulpity i pisma;tak;12329;108;108;106;12022;107;107;106;108;;;nie
+docs/atlas/receptury.md;/atlas/receptury/;Receptury;Receptury;tak;15721;43;25;24;15292;42;24;24;43;;;nie
+docs/atlas/rosliny-i-zywnosc-ceny.md;/atlas/rosliny-i-zywnosc-ceny/;Rośliny i żywność - ceny;Rośliny i żywność - ceny;tak;4696;1;1;0;4373;0;0;0;1;;;nie
+docs/atlas/rosliny-w-khorinis.md;/atlas/rosliny-w-khorinis/;Rośliny w Khorinis;Rośliny w Khorinis;tak;4763;8;33;32;4452;7;32;32;8;;;nie
+docs/atlas/schagby.md;/atlas/schagby/;Schagby;Schagby;tak;8499;12;38;37;7634;11;37;37;12;;;nie
+docs/atlas/schematy-i-ulepszanie-wyposazenia.md;/atlas/schematy-i-ulepszanie-wyposazenia/;Schematy i ulepszanie wyposażenia;Schematy i ulepszanie wyposażenia;tak;11609;27;20;19;11171;26;19;19;27;;;nie
+docs/atlas/smierc-deana-i-poszukiwanie-roslin.md;/atlas/smierc-deana-i-poszukiwanie-roslin/;Śmierć Deana i poszukiwanie roślin;Śmierć Deana i poszukiwanie roślin;tak;27382;45;271;270;27230;44;273;270;45;;;nie
+docs/atlas/stary-oboz-ogloszenia.md;/atlas/stary-oboz-ogloszenia/;Stary Obóz - ogłoszenia;Stary Obóz - ogłoszenia;tak;1991;12;11;10;1671;11;10;10;12;;;nie
+docs/atlas/starzec-z-lasu.md;/atlas/starzec-z-lasu/;Starzec z Lasu;Starzec z Lasu;tak;3811;15;23;22;3341;14;24;22;15;;;nie
+docs/atlas/strategia-na-poczatek-gry.md;/atlas/strategia-na-poczatek-gry/;Strategia na początek gry;Strategia na początek gry;tak;5666;9;9;8;5296;8;8;8;9;;;nie
+docs/atlas/straznik-stworzenia-zadanie-joego.md;/atlas/straznik-stworzenia-zadanie-joego/;Strażnik Stworzenia - zadanie Joego;Strażnik Stworzenia - zadanie Joego;tak;2047;7;11;10;1704;6;10;10;7;;;nie
+docs/atlas/szczegolne-zwoje-i-runy.md;/atlas/szczegolne-zwoje-i-runy/;Szczególne zwoje i runy;Szczególne zwoje i runy;tak;3224;7;18;17;2892;6;17;17;7;;;nie
+docs/atlas/teleport-do-kapliczki-beliara-w-gelato.md;/atlas/teleport-do-kapliczki-beliara-w-gelato/;Teleport do kapliczki Beliara w Gelato;Teleport do kapliczki Beliara w Gelato;tak;2067;6;9;8;1715;5;8;8;6;;;nie
+docs/atlas/trimedron-wyspa-ceremonii.md;/atlas/trimedron-wyspa-ceremonii/;Trimedron - wyspa ceremonii;Trimedron - wyspa ceremonii;tak;2919;6;22;21;2595;5;21;21;6;;;nie
+docs/atlas/trofea-mysliwskie-ceny.md;/atlas/trofea-mysliwskie-ceny/;Trofea myśliwskie - ceny;Trofea myśliwskie - ceny;tak;3696;1;1;0;3370;0;0;0;1;;;nie
+docs/atlas/tugettso-proba.md;/atlas/tugettso-proba/;Tugettso - Próba;Tugettso - Próba;tak;5012;9;50;49;4921;8;50;49;9;;;nie
+docs/atlas/twierdza-beliara-wazne-postacie.md;/atlas/twierdza-beliara-wazne-postacie/;Twierdza Beliara - ważne postacie;Twierdza Beliara - ważne postacie;tak;1512;1;1;0;1265;0;0;0;1;;;nie
+docs/atlas/uzywanie-pryzmatu.md;/atlas/uzywanie-pryzmatu/;Używanie pryzmatu;Używanie pryzmatu;tak;1276;4;5;4;971;3;4;4;4;;;nie
+docs/atlas/wazne-miejsca-i-rosliny-w-gorniczej-dolinie.md;/atlas/wazne-miejsca-i-rosliny-w-gorniczej-dolinie/;Ważne miejsca i rośliny w Górniczej Dolinie;Ważne miejsca i rośliny w Górniczej Dolinie;tak;11737;17;89;88;11393;16;88;88;17;;;nie
+docs/atlas/wazne-miejsca-i-rosliny-w-jarkendarze.md;/atlas/wazne-miejsca-i-rosliny-w-jarkendarze/;Ważne miejsca i rośliny w Jarkendarze;Ważne miejsca i rośliny w Jarkendarze;tak;2292;4;11;10;1942;3;10;10;4;;;nie
+docs/atlas/wazne-miejsca-i-rosliny-w-relendel.md;/atlas/wazne-miejsca-i-rosliny-w-relendel/;Ważne miejsca i rośliny w Relendel;Ważne miejsca i rośliny w Relendel;tak;8327;13;64;63;7982;12;63;63;13;;;nie
+docs/atlas/wazne-miejsca-w-gelato.md;/atlas/wazne-miejsca-w-gelato/;Ważne miejsca w Gelato;Ważne miejsca w Gelato;tak;9890;17;90;87;9545;16;89;87;17;;;nie
+docs/atlas/wazne-miejsca-w-patherionie.md;/atlas/wazne-miejsca-w-patherionie/;Ważne miejsca w Patherionie;Ważne miejsca w Patherionie;tak;4506;8;37;36;4177;7;36;36;8;;;nie
+docs/atlas/wedkowanie.md;/atlas/wedkowanie/;Wędkowanie;Wędkowanie;tak;2518;11;18;17;2221;10;17;17;11;;;nie
+docs/atlas/wlasciwosci-roslin-i-zywnosci.md;/atlas/wlasciwosci-roslin-i-zywnosci/;Właściwości roślin i żywności;Właściwości roślin i żywności;tak;13169;26;93;91;12797;25;92;91;26;;;nie
+docs/atlas/wyspa-wynalazcy.md;/atlas/wyspa-wynalazcy/;Wyspa wynalazcy;Wyspa wynalazcy;tak;2134;5;14;13;1828;4;13;13;5;;;nie
+docs/atlas/zadania-w-patherionie.md;/atlas/zadania-w-patherionie/;Zadania w Patherionie;Zadania w Patherionie;tak;22700;43;259;258;22678;42;261;258;43;;;nie
+docs/atlas/zadania-z-tablicy-ogloszen.md;/atlas/zadania-z-tablicy-ogloszen/;Zadania z tablicy ogłoszeń;Zadania z tablicy ogłoszeń;tak;6969;29;53;52;6619;28;53;52;29;;;nie
+docs/atlas/zaklecia-runiczne-galeria-zadania.md;/atlas/zaklecia-runiczne-galeria-zadania/;Zaklęcia runiczne - galeria zadania;Zaklęcia runiczne - galeria zadania;tak;9923;44;84;83;9623;43;84;83;44;;;nie
+docs/atlas/zdolnosci-handlowe-dodatkowe-premie.md;/atlas/zdolnosci-handlowe-dodatkowe-premie/;Zdolności handlowe - dodatkowe premie;Zdolności handlowe - dodatkowe premie;tak;2105;1;1;0;1844;0;0;0;1;;;nie
+docs/atlas/znikniecie-endresa-i-juliana.md;/atlas/znikniecie-endresa-i-juliana/;Zniknięcie Endresa i Juliana;Tajemnicze zniknięcie – rozmowa z Julianą;tak;2861;5;23;22;2901;4;23;22;5;;;nie
+docs/atlas/zupa-grzybowa-i-potrawka-z-chrzaszcza.md;/atlas/zupa-grzybowa-i-potrawka-z-chrzaszcza/;Zupa grzybowa i potrawka z chrząszcza;Zupa grzybowa i potrawka z chrząszcza;tak;2796;10;16;15;2447;9;15;15;10;;;nie
+docs/atlas/zwoje-galeria.md;/atlas/zwoje-galeria/;Zwoje - galeria;Zwoje - galeria;tak;914;3;2;1;610;2;1;1;3;;;nie
+docs/poradnik/gildie-poboczne.md;/poradnik/gildie-poboczne;Gildie poboczne — warunki przyjęcia;Gildie poboczne — warunki przyjęcia;tak;1406;1;0;0;1460;1;1;0;1;;;nie
+docs/poradnik/nauczyciele.md;/poradnik/nauczyciele;Nauczyciele i umiejętności;Nauczyciele i umiejętności;tak;7097;9;2;0;7096;9;2;0;9;;;nie
+docs/poradnik/o-modzie.md;/poradnik/o-modzie/;O modyfikacji;O modyfikacji;tak;1281;2;5;0;1274;2;5;0;2;;;nie
+docs/poradnik/o-wiki.md;/poradnik/o-wiki/;O wiki i źródłach;O wiki i źródłach;tak;2513;4;5;0;16088;4;106;0;4;;;nie
+docs/poradnik/osiagniecia.md;/poradnik/osiagniecia/;;Osiągnięcia;nowa;0;0;0;0;9493;8;2;0;0;;;nie
+docs/poradnik/podstawy.md;/poradnik/podstawy;Podstawy gry i rozwój postaci;Podstawy gry i rozwój postaci;tak;6531;11;0;0;7137;11;2;0;11;;;nie
+docs/poradnik/stale-bonusy-rosliny.md;/poradnik/stale-bonusy/rosliny;Stałe bonusy — rośliny;Stałe bonusy — rośliny;tak;10983;16;2;0;10986;16;2;0;16;;;nie
+docs/poradnik/stale-bonusy-tablice.md;/poradnik/stale-bonusy/tablice;Stałe bonusy — kamienne tablice;Stałe bonusy — kamienne tablice;nie;6215;4;2;0;6215;4;2;0;4;;;nie
+docs/poradnik/stale-bonusy.md;/poradnik/stale-bonusy;Stałe bonusy — mikstury i inne źródła;Stałe bonusy — mikstury i inne źródła;tak;7548;13;2;0;7538;13;2;0;13;;;nie
+docs/poradnik/wyposazenie.md;/poradnik/wyposazenie;Wyposażenie, teleporty i ważne znaleziska;Wyposażenie, teleporty i ważne znaleziska;tak;14556;20;7;0;14556;20;7;0;21;;;nie
+docs/README.mdx;/;Powrót Xeresa — polska wiki;Powrót Xeresa — polska wiki;tak;3001;4;4;0;2530;4;6;0;4;;PDF;nie
+docs/slownik/index.md;/slownik/;Słownik nazw niemieckich i polskich;Słownik nazw niemieckich i polskich;tak;1356;1;3;0;745;1;4;0;1;;;nie
+docs/slownik/postacie.md;/slownik/postacie/;Nazwy postaci;Nazwy postaci;tak;142611;1098;0;0;167661;1124;0;0;1099;;;nie
+docs/slownik/przedmioty.md;/slownik/przedmioty/;Nazwy przedmiotów;Nazwy przedmiotów;tak;269400;2078;0;0;269274;2078;0;0;2078;;;nie
+docs/slownik/zadania.md;/slownik/zadania/;Nazwy zadań;Nazwy zadań;tak;130325;748;454;0;97034;748;456;0;749;;;nie
+docs/solucja/index.md;/solucja/;Solucja — wszystkie rozdziały;Solucja — wszystkie rozdziały;nie;448;0;6;0;448;0;6;0;0;;;nie
+docs/solucja/rozdzial-1/gildie.md;/solucja/rozdzial-1/gildie;Rozdział I — gildie główne;Rozdział I — gildie główne;tak;23294;32;12;0;23300;32;12;0;40;;;nie
+docs/solucja/rozdzial-1/glowne.md;/solucja/rozdzial-1/glowne;Rozdział I — główny wątek;Rozdział I — główny wątek;nie;10521;17;7;0;10521;17;7;0;20;;;nie
+docs/solucja/rozdzial-1/gornicza-dolina.md;/solucja/rozdzial-1/gornicza-dolina;Rozdział I — Twierdza Beliara i Stara Kopalnia;Rozdział I — Twierdza Beliara i Stara Kopalnia;nie;2534;3;0;0;2534;3;0;0;4;;;nie
+docs/solucja/rozdzial-1/index.md;/solucja/rozdzial-1/;Rozdział I;Rozdział I;nie;701;0;6;0;701;0;6;0;0;;;nie
+docs/solucja/rozdzial-1/khorinis.md;/solucja/rozdzial-1/khorinis;Rozdział I — zadania Khorinis;Rozdział I — zadania Khorinis;nie;24102;40;7;0;24102;40;7;0;43;;;nie
+docs/solucja/rozdzial-1/praktyki.md;/solucja/rozdzial-1/praktyki;Rozdział I — praktyki u mistrzów;Rozdział I — praktyki u mistrzów;nie;3564;5;0;0;3564;5;0;0;10;;;nie
+docs/solucja/rozdzial-1/relendel.md;/solucja/rozdzial-1/relendel;Rozdział I — Khorata i Relendel;Rozdział I — Khorata i Relendel;tak;16732;33;6;0;16737;33;6;0;35;;;nie
+docs/solucja/rozdzial-2/gildie-glowne.md;/solucja/rozdzial-2/gildie-glowne;Rozdział II — gildie główne;Rozdział II — gildie główne;tak;23009;30;7;0;23011;30;7;0;34;;;nie
+docs/solucja/rozdzial-2/gildie-poboczne-asasyni-bandyci.md;/solucja/rozdzial-2/asasyni-bandyci;Asasyni i bandyci — rozdział 2;Asasyni i bandyci — rozdział 2;nie;10486;19;3;0;10486;19;3;0;21;;;nie
+docs/solucja/rozdzial-2/gildie-poboczne-bractwo.md;/solucja/rozdzial-2/bractwo;Bractwo — rozdział 2;Bractwo — rozdział 2;tak;10815;5;2;2;10815;5;2;2;7;;;nie
+docs/solucja/rozdzial-2/gildie-poboczne-gwardia-piraci.md;/solucja/rozdzial-2/gwardia-piraci;Spis zadań Gwardii Królewskiej i piratów — rozdział 2;Spis zadań Gwardii Królewskiej i piratów — rozdział 2;nie;2143;2;14;0;2143;2;14;0;18;;;nie
+docs/solucja/rozdzial-2/gildie-poboczne-lesnicy.md;/solucja/rozdzial-2/lesnicy;Gońcy Leśni — rozdział 2;Gońcy Leśni — rozdział 2;nie;4136;8;2;0;4136;8;2;0;8;;;nie
+docs/solucja/rozdzial-2/gildie-poboczne-przemiana.md;/solucja/rozdzial-2/magowie-przemiany;Druidzi — rozdział 2;Druidzi — rozdział 2;tak;8665;9;3;0;9058;9;5;0;11;;;nie
+docs/solucja/rozdzial-2/gildie-poboczne-stary-oboz.md;/solucja/rozdzial-2/stary-oboz;Stary Obóz — rozdział 2;Stary Obóz — rozdział 2;nie;13918;12;0;0;13918;12;0;0;12;;;nie
+docs/solucja/rozdzial-2/gildie-poboczne-zlodzieje.md;/solucja/rozdzial-2/zlodzieje;Gildia Złodziei — rozdział 2;Gildia Złodziei — rozdział 2;nie;6034;10;0;0;6034;10;0;0;13;;;nie
+docs/solucja/rozdzial-2/glowne.md;/solucja/rozdzial-2/glowne;Rozdział II — główny wątek;Rozdział II — główny wątek;nie;13500;19;1;0;13500;19;1;0;24;;;nie
+docs/solucja/rozdzial-2/gwardia-krolewska.md;/solucja/rozdzial-2/gwardia-krolewska;Gwardia Królewska — rozdział 2;Gwardia Królewska — rozdział 2;nie;3195;6;0;0;3195;6;0;0;8;;;nie
+docs/solucja/rozdzial-2/index.md;/solucja/rozdzial-2/;Rozdział II;Rozdział II;nie;1240;0;14;0;1240;0;14;0;0;;;nie
+docs/solucja/rozdzial-2/piraci.md;/solucja/rozdzial-2/piraci;Piraci — rozdział 2;Piraci — rozdział 2;tak;4494;10;0;0;4628;10;0;0;13;;;nie
+docs/solucja/rozdzial-2/poboczne-gelato.md;/solucja/rozdzial-2/poboczne-gelato;Gelato — zadania poboczne rozdziału 2;Gelato — zadania poboczne rozdziału 2;tak;9812;11;3;0;10108;11;4;0;13;;;nie
+docs/solucja/rozdzial-2/poboczne-gornicza-dolina.md;/solucja/rozdzial-2/poboczne-gornicza-dolina;Górnicza Dolina — zadania poboczne rozdziału 2;Górnicza Dolina — zadania poboczne rozdziału 2;tak;11987;20;1;0;12782;20;1;0;24;;;nie
+docs/solucja/rozdzial-2/poboczne-jarkendar-khorata.md;/solucja/rozdzial-2/poboczne-jarkendar-khorata;Jarkendar, Khorata i Relendel — rozdział 2;Jarkendar, Khorata i Relendel — rozdział 2;tak;6875;11;1;0;7359;11;1;0;15;;;nie
+docs/solucja/rozdzial-2/poboczne-khorinis.md;/solucja/rozdzial-2/poboczne-khorinis;Khorinis i praktyka rzemieślnicza — rozdział 2;Khorinis i praktyka rzemieślnicza — rozdział 2;tak;12346;21;1;0;12349;21;1;0;24;;;nie
+docs/solucja/rozdzial-3/asasyni-bandyci.md;/solucja/rozdzial-3/asasyni-bandyci;Asasyni i bandyci — rozdział 3;Asasyni i bandyci — rozdział 3;nie;9080;15;0;0;9080;15;0;0;19;;;nie
+docs/solucja/rozdzial-3/bractwo.md;/solucja/rozdzial-3/bractwo;Bractwo i dwór Rozweselacza — rozdział 3;Bractwo i dwór Rozweselacza — rozdział 3;nie;9230;15;0;0;9230;15;0;0;20;;;nie
+docs/solucja/rozdzial-3/gildie-glowne.md;/solucja/rozdzial-3/gildie-glowne;Straż miejska i ścieżka Beliara — rozdział 3;Straż miejska i ścieżka Beliara — rozdział 3;tak;4583;7;1;0;4583;7;1;0;10;;;nie
+docs/solucja/rozdzial-3/glowny-watek.md;/solucja/rozdzial-3/glowny-watek;Xeres i magiczna broń — rozdział 3;Xeres i magiczna broń — rozdział 3;nie;4225;3;0;0;4225;3;0;0;3;;;nie
+docs/solucja/rozdzial-3/gwardia-krolewska.md;/solucja/rozdzial-3/gwardia-krolewska;Gwardia Królewska — rozdział 3;Gwardia Królewska — rozdział 3;nie;2833;3;0;0;2833;3;0;0;5;;;nie
+docs/solucja/rozdzial-3/gwardia-piraci.md;/solucja/rozdzial-3/gwardia-piraci;Spis zadań Gwardii Królewskiej i piratów — rozdział 3;Spis zadań Gwardii Królewskiej i piratów — rozdział 3;nie;1423;2;10;0;1423;2;10;0;13;;;nie
+docs/solucja/rozdzial-3/index.md;/solucja/rozdzial-3/;Rozdział III;Rozdział III;nie;1243;0;13;0;1243;0;13;0;0;;;nie
+docs/solucja/rozdzial-3/magowie-wody.md;/solucja/rozdzial-3/magowie-wody;Magowie Wody — rozdział 3;Magowie Wody — rozdział 3;nie;7341;5;0;0;7341;5;0;0;8;;;nie
+docs/solucja/rozdzial-3/najemnicy.md;/solucja/rozdzial-3/najemnicy;Najemnicy — rozdział 3;Najemnicy — rozdział 3;tak;9452;11;0;0;9450;11;0;0;12;;;nie
+docs/solucja/rozdzial-3/piraci.md;/solucja/rozdzial-3/piraci;Piraci — rozdział 3;Piraci — rozdział 3;nie;3483;9;0;0;3483;9;0;0;11;;;nie
+docs/solucja/rozdzial-3/poboczne-gelato.md;/solucja/rozdzial-3/poboczne-gelato;Gelato — zadania poboczne rozdziału 3;Gelato — zadania poboczne rozdziału 3;nie;3630;2;0;0;3630;2;0;0;2;;;nie
+docs/solucja/rozdzial-3/poboczne-khorinis.md;/solucja/rozdzial-3/poboczne-khorinis;Khorinis i rzemiosło — zadania poboczne rozdziału 3;Khorinis i rzemiosło — zadania poboczne rozdziału 3;nie;8401;13;0;0;8401;13;0;0;17;;;nie
+docs/solucja/rozdzial-3/poboczne-regiony.md;/solucja/rozdzial-3/poboczne-regiony;Jarkendar, Khorata i Górnicza Dolina — rozdział 3;Jarkendar, Khorata i Górnicza Dolina — rozdział 3;nie;7046;11;2;0;7046;11;2;0;15;;;nie
+docs/solucja/rozdzial-3/przemiana-lesnicy.md;/solucja/rozdzial-3/przemiana-lesnicy;Druidzi i Gońcy Leśni — rozdział 3;Druidzi i Gońcy Leśni — rozdział 3;tak;6707;14;0;0;6864;14;0;0;18;;;nie
+docs/solucja/rozdzial-3/stary-oboz.md;/solucja/rozdzial-3/stary-oboz;Stary Obóz — rozdział 3;Stary Obóz — rozdział 3;tak;5510;4;0;0;5518;4;0;0;5;;;nie
+docs/solucja/rozdzial-4/czarni-magowie.md;/solucja/rozdzial-4/czarni-magowie;Rozdział IV — Magowie Mroku i Wojownicy Mroku;Rozdział IV — Magowie Mroku i Wojownicy Mroku;nie;17152;24;11;0;17152;24;11;0;24;;;nie
+docs/solucja/rozdzial-4/gildie.md;/solucja/rozdzial-4/gildie;Rozdział IV — pozostałe gildie;Rozdział IV — pozostałe gildie;tak;16012;19;3;1;16333;19;3;1;24;;;nie
+docs/solucja/rozdzial-4/glowny-watek.md;/solucja/rozdzial-4/glowny-watek;Rozdział IV — główny wątek;Rozdział IV — główny wątek;nie;8979;9;4;0;8979;9;4;0;14;;;nie
+docs/solucja/rozdzial-4/index.md;/solucja/rozdzial-4/;Rozdział IV;Rozdział IV;nie;555;0;4;0;555;0;4;0;0;;;nie
+docs/solucja/rozdzial-4/zadania-poboczne.md;/solucja/rozdzial-4/zadania-poboczne;Rozdział IV — zadania poboczne;Rozdział IV — zadania poboczne;tak;13683;17;2;2;13864;17;2;2;21;;;nie
+docs/solucja/rozdzial-5/asasyni.md;/solucja/rozdzial-5/asasyni;Rozdział V — asasyni;Rozdział V — asasyni;nie;12768;13;9;0;12768;13;9;0;13;;;nie
+docs/solucja/rozdzial-5/gildie-glowne.md;/solucja/rozdzial-5/gildie-glowne;Rozdział V — gildie główne;Rozdział V — gildie główne;nie;13541;15;0;0;13541;15;0;0;17;;;nie
+docs/solucja/rozdzial-5/glowny-watek.md;/solucja/rozdzial-5/glowny-watek;Rozdział V — Uriziel i Irdorath;Rozdział V — Uriziel i Irdorath;tak;6663;5;2;0;6663;5;2;0;6;;;nie
+docs/solucja/rozdzial-5/index.md;/solucja/rozdzial-5/;Rozdział V;Rozdział V;nie;552;0;4;0;552;0;4;0;0;;;nie
+docs/solucja/rozdzial-5/zadania-poboczne.md;/solucja/rozdzial-5/zadania-poboczne;Rozdział V — Gońcy Leśni i zadania poboczne;Rozdział V — Gońcy Leśni i zadania poboczne;nie;13955;21;10;0;13955;21;10;0;23;;;nie
+docs/solucja/rozdzial-6/final.md;/solucja/rozdzial-6/final;Rozdział VI — finał;Rozdział VI — finał;nie;731;1;0;0;731;1;0;0;1;;;nie
+docs/solucja/rozdzial-6/index.md;/solucja/rozdzial-6/;Rozdział VI;Rozdział VI;nie;300;0;1;0;300;0;1;0;0;;;nie

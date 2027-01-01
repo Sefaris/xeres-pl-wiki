@@ -4,6 +4,8 @@ description: "Koszty nauki, usposobienie, modlitwy, handel, choroby, trucizny i 
 slug: /poradnik/podstawy
 ---
 
+Jeśli planujesz zdobyć [wszystkie osiągnięcia](./osiagniecia.md), sprawdź przed wyborem mistrza i gildii, które wymagają osobnych rozgrywek.
+
 ## Koszt punktów nauki {#koszt-punktow-nauki}
 
 <!-- source: main-pdf p.18 -->
@@ -59,21 +61,27 @@ Dar **100 sztuk złota**, raz dziennie, daje **+1 siły albo zręczności** do o
 
 <!-- source: main-pdf p.20 -->
 
-Za codzienny dar **100 sztuk złota** otrzymujesz **200 PD i +3 punkty Adanosa**. Można modlić się raz dziennie. Łączna suma darowizn zapewnia dalsze nagrody. Liczba wpłat w tabeli oznacza wpłaty **od poprzedniej nagrody**, nie od początku:
+Przy kapliczce Adanosa wybierz **Modlitwę**. Pierwsza modlitwa danego dnia daje dodatkowe PD zależne od ofiary. Jeśli modliłeś się już dziś, nadal możesz wpłacać złoto. Kolejne wpłaty zwiększają przychylność i liczą się do progów nagród, ale nie dostaniesz za nie ponownie dziennej premii PD.
 
-| Kolejne wpłaty po 100 złota | Premia |
+| Ofiara | PD przy pierwszej modlitwie | Przychylność Adanosa za każdą wpłatę |
+| --- | --- | --- |
+| 50 sztuk złota | 120 PD | +2 |
+| 100 sztuk złota | 200 PD | +3 |
+| 1000 sztuk złota | 500 PD | +5 |
+
+Jeśli chcesz szybko odebrać wszystkie premie, wystarczy **14 wpłat po 1000 sztuk złota**. Jeśli zależy ci też na dziennej premii PD, rozłóż wpłaty na kolejne dni.
+
+| Suma wpłat od początku gry | Jednorazowa premia |
 | --- | --- |
-| 10 | 1 PN |
-| 10 | 10 many |
-| 10 | 2000 PD |
-| 10 | 5 PN |
-| 10 | +2 punkty procentowe wszystkich umiejętności walki |
-| 15 | 15 many |
-| 15 | 10 PN |
-| 20 | 15 000 PD |
-| 40 | +5 punktów procentowych wszystkich umiejętności walki |
-
-Liczbę wpłat w tabeli traktuj orientacyjnie. Jeśli wpłacasz po **50 sztuk złota**, na każdą nagrodę potrzebujesz dwa razy więcej wpłat.
+| 1000 | 1 PN |
+| 2000 | 10 many |
+| 3000 | 2000 PD |
+| 4000 | 5 PN |
+| 5000 | +2 punkty procentowe do wszystkich umiejętności walki |
+| 6500 | 15 many |
+| 8000 | 10 PN |
+| 10 000 | 15 000 PD |
+| 14 000 | +5 punktów procentowych do wszystkich umiejętności walki |
 
 ### Beliar {#beliar}
 
@@ -116,4 +124,4 @@ Po przejściu do następnego rozdziału w części miejsc pojawiają się nowi, 
 
 <!-- source: main-pdf p.37 -->
 
-Jako druid możesz porozmawiać z **Wielkim Złym Wilkiem** w zadaniu **Czerwony Kapturek** w Relendel. Zostaw przy życiu Kapturka i wilka, dopóki nie nauczysz się rozmawiać ze zwierzętami.
+Po zaliczeniu co najmniej jednej [próby w Tugettso](/solucja/rozdzial-4/gildie/#proba) Faice nauczy cię rozmawiać ze zwierzętami za **5 PN**. Jako druid możesz porozmawiać z **Wielkim Złym Wilkiem** w zadaniu **Czerwony Kapturek** w Relendel. Zostaw przy życiu Kapturka i wilka, dopóki nie nauczysz się rozmawiać ze zwierzętami.

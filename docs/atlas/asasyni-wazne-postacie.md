@@ -1,6 +1,6 @@
 ---
 title: "Asasyni - ważne postacie"
-description: "Asasyni - ważne postacie w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Asasyni - ważne postacie w Powrocie Xeresa."
 slug: /atlas/asasyni-wazne-postacie/
 ---
 
@@ -16,8 +16,6 @@ slug: /atlas/asasyni-wazne-postacie/
 | Kamal | Alchemia: mieszana trucizna i Mikstura odporności na trucizny |
 | Mufid | Handlarz |
 
-Pozostali rozbójnicy: Ramsi, Yasin, Yussuf. Wojownicy: Malik, Masuf i Sindbad. Do grupy magów/elity dodatek zalicza Mustafę, Na'ima, Noreka, Aadela, Adila, Aimana, Azhara, Kaisa, Mahamada, Maleka, Mirzę i Mourada.
+Pozostali rozbójnicy: Ramsi, Yasin, Yussuf. Wojownicy: Malik, Masut i Sinbad. Do grupy magów/elity dodatek zalicza Mustafę, Na'ima, Noreka, Aadela, Adila, Aimana, Azhara, Kaisa, Mahamada, Maleka, Mirzę i Mourada.
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/091-asasyni-wazne-postacie.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Asasyni - ważne postacie</a> (1 strona).
+<span id="oryginalny-dodatek"></span>

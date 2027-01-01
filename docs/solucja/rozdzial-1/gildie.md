@@ -166,7 +166,7 @@ Przed oddaniem młota odbierz od Goraxa wino do zadania [Dostawa wina](#dostawa-
 
 Przed jaskinią udawaj przed strażnikiem chęć dołączenia do Ryana albo pobij go. Kapłana wewnątrz również możesz pobić lub zagrozić mu, aby uciekł i zostawił kostur. Przejdź przez kamienną bramę po prawej. W korytarzu po lewej czekają jedynie pełzacze. Ryan stoi na podwyższeniu. Zabij go kosturem, zabierz klucz i wyjmij almanach ze skrzyni. Zanieś go Xardasowi. Jeśli oddasz Xardasowi almanach, otrzymasz **400 PD**, bez niego **300 PD**. W obu wariantach otrzymasz też **200 sztuk złota**.
 
-Za przyjęcie otrzymasz **400 PD, +5 punktów Beliara, szatę nowicjusza Mroku i kostur nowicjuszy Mroku**. Kruk uczy siły i walki bronią dwuręczną, Fahrim walki bronią jednoręczną, a Xardas many i alchemii. Karras uczy pierwszych dwóch kręgów, potem kolejnego na rozdział. Od III rozdziału dalsza nauka wymaga zostania magiem Mroku. Odpowiednich run uczy Andokai po poznaniu kręgu.
+Za przyjęcie otrzymasz **400 PD, +5 punktów Beliara, szatę nowicjusza Mroku i kostur nowicjuszy Mroku**. Kruk uczy siły i walki bronią dwuręczną, Fahim walki bronią jednoręczną, a Xardas many i alchemii. Karras uczy pierwszych dwóch kręgów, potem kolejnego na rozdział. Od III rozdziału dalsza nauka wymaga zostania magiem Mroku. Odpowiednich run uczy Andokai po poznaniu kręgu.
 
 ### Dostawa wina {#dostawa-wina}
 
@@ -184,13 +184,13 @@ Jako nowicjusz Mroku porozmawiaj z Myxirem. Zanim zacznie handlować, każe ci o
 
 <!-- source: main-pdf p.48-49; topic: TOPIC_MOD_FAULERJAEGER -->
 
-Po wykonaniu Roślin dla Myxira mag powie, że Scar sprzedaje trofea. Porozmawiaj ze Scarem, a ten wyśle cię po Bartoka, który przesiaduje w porcie w burdelu zamiast pracować. Masz trzy rozwiązania:
+Po wykonaniu Roślin dla Myxira mag powie, że Blizna sprzedaje trofea. Porozmawiaj z Blizną. Wyśle cię po Bartoka, który zamiast polować, przesiaduje w Czerwonej Latarni w porcie. Masz trzy rozwiązania:
 
 - **Zapłać Bartokowi** co najmniej **200 sztuk złota**, aby zgodził się wrócić do pracy. Możesz potem otrzymać zadanie [Wiele dymu o zbroję](#wiele-dymu-o-zbroje).
-- **Pokonaj Bartoka** i zgłoś sukces Scarowi. Otworzysz [Wiele dymu o zbroję](#wiele-dymu-o-zbroje).
+- **Pokonaj Bartoka** i powiedz o tym Bliźnie. Otworzysz [Wiele dymu o zbroję](#wiele-dymu-o-zbroje).
 - **Przegraj z Bartokiem**, a Sonja zaproponuje pomoc w zamian za przyszłą przysługę. Jeśli się zgodzisz, następnego dnia porozmawiaj z Bartokiem. Później Sonja zleci ci zadanie [Dostojny klient](../rozdzial-3/gildie-glowne.md#dostojny-klient).
 
-Gdy Bartok zgodzi się wrócić do pracy, porozmawiaj z nim jeszcze raz (**50 PD**), a następnie zgłoś się do Scara po **50 PD i 100 sztuk złota**.
+Gdy Bartok zgodzi się wrócić do pracy, porozmawiaj z nim jeszcze raz (**50 PD**), a następnie zgłoś się do Blizny po **50 PD i 100 sztuk złota**.
 
 <span id="mnostwo-dymu-o-pancerz"></span>
 

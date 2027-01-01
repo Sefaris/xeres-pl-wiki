@@ -1,12 +1,12 @@
 ---
 title: "Właściwości roślin i żywności"
-description: "Właściwości roślin i żywności w Powrocie Xeresa. Polski opis, dane i ilustracje z dodatku do solucji."
+description: "Właściwości roślin i żywności w Powrocie Xeresa."
 slug: /atlas/wlasciwosci-roslin-i-zywnosci/
 ---
 
 <!-- source: appendix 086, Xeres PDFs/Zusatzarbeit von New Visitor/Werte fuer Pflanzen und Nahrungsmittel.pdf; pages 1-23 -->
 
-Wartości zapisane w dodatku New Visitora. Odzyskiwanie życia i many odróżniaj od stałych premii. Kreska oznacza brak wartości w tabeli źródłowej.
+Odróżniaj odzyskiwanie życia i many od stałych premii. Kreska oznacza brak danych.
 
 | Przedmiot | Życie | Mana | Zręczność | Siła |
 | --- | --- | --- | --- | --- |
@@ -17,7 +17,7 @@ Wartości zapisane w dodatku New Visitora. Odzyskiwanie życia i many odróżnia
 | Niebieski bez | +5 | +5 | — | — |
 | Chleb | +10 | — | — | — |
 | Mięso kopacza | +15 | +1 za 100 sztuk | — | — |
-| Specjalne piwo Coragona | +3 | +1 | — | — |
+| Piwo (od Coragona) | +3 | +1 | — | — |
 | Gulasz | — | — | — | +1 |
 | Smoczy korzeń | — | — | — | +1 |
 | Ciemne piwo | +3 | +1 | — | — |
@@ -65,7 +65,7 @@ Wartości zapisane w dodatku New Visitora. Odzyskiwanie życia i many odróżnia
 | Czerwony Baron | +30 | — | — | — |
 | Barania kiełbasa | +12 | — | — | — |
 | Szynka | +20 | — | — | — |
-| Szynka — pieprzona | +30 | — | — | — |
+| Szynka w pieprzu | +30 | — | — | — |
 | Grog — „Ten grog uwarzyłem sam” | +2 | — | — | — |
 | Gulasz Thekli | — | — | — | +1 |
 | Trolest | -20 | — | — | — |
@@ -86,7 +86,7 @@ Wartości zapisane w dodatku New Visitora. Odzyskiwanie życia i many odróżnia
 
 Jabłka dają +1 siły po zjedzeniu 25 sztuk; ciemne grzyby i mięso kopacza po 100 sztuk dają +1 many. Informacje o gotowaniu i premiach z gotowych dań opisuje [zupa grzybowa i potrawka z chrząszcza](/atlas/zupa-grzybowa-i-potrawka-z-chrzaszcza/).
 
-Mięso niewyklutego ścierwojada, ma znaczenie zadaniowe. Fungo, Menduluskraut, Mithrida, Piante, Ponzola i Venena są roślinami z zadań w Tugettso. Słonowodny pęd wiąże się z zadaniem Sagitty na Irdorath. Chwasty pochodzą z farmy Lobarta.
+Mięso niewyklutego ścierwojada ma znaczenie zadaniowe. Fungo, ziele Mendulusa, Mitrida, Piante, Ponzola i Venena są roślinami z zadań w Tugettso. Słonowodny pęd wiąże się z zadaniem Sagitty na Irdorath. Chwasty pochodzą z farmy Lobarta.
 
 Przy szponie harpii i zielu Herkulesa autor zapisał brak działania. Działania księżycowego oka i bagiennych jagód nie ustalił. Jabłko many, Purpurowy Księżyc, słona woda, bagienne ziele i magiczna woda występują bez liczbowych danych. Takie zapisy nie oznaczają, że przedmiot nie ma żadnego zastosowania.
 
@@ -98,7 +98,7 @@ Dodatek z cenami podaje przy części produktów inne wartości niż ten katalog
 
 ## Ilustracje z gry {#ilustracje}
 
-Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powiększyć. Numer strony pozwala porównać opis z oryginałem.
+Kliknij ilustrację, aby ją powiększyć.
 
 ### Strona 1 {#strona-1}
 
@@ -333,7 +333,9 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ### Strona 22 {#strona-22}
 
-![Właściwości roślin i żywności — strona 22, ilustracja 1](/img/atlas/086-022-01.webp)
+Na pierwszej ilustracji **Wurst** to **kiełbasa**.
+
+![Kiełbasa z niemieckim podpisem Wurst](/img/atlas/086-022-01.webp)
 
 ![Właściwości roślin i żywności — strona 22, ilustracja 2](/img/atlas/086-022-02.webp)
 
@@ -350,6 +352,4 @@ Zrzuty pochodzą z niemieckiego wydania gry. Kliknij ilustrację, aby ją powię
 
 ![Właściwości roślin i żywności — strona 23, ilustracja 3](/img/atlas/086-023-03.webp)
 
-## Oryginalny dodatek {#oryginalny-dodatek}
-
-<a href="pathname:///materialy/086-wlasciwosci-roslin-i-zywnosci.pdf" target="_blank" rel="noopener noreferrer">Otwórz niemiecki PDF — Właściwości roślin i żywności</a> (23 strony).
+<span id="oryginalny-dodatek"></span>

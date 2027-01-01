@@ -67,7 +67,7 @@ def extract(base, lang):
     names, entries, diagnostics = {}, defaultdict(list), []
     if not (base / 'Content').is_dir():
         raise FileNotFoundError(f'Missing script directory: {base / "Content"}')
-    # Some inventory titles are string constants, e.g. NAME_SPL_TeleportSektis.
+    # Inventory titles and NPC roles can point at constants declared in Text.d.
     constants = {}
     text_path = base / 'Content/Story/Text.d'
     if text_path.exists():
@@ -87,13 +87,14 @@ def extract(base, lang):
             m = re.search(r'\bdescription\s*=\s*("(?:[^"\\]|\\.)+")\s*;', body, re.I) if is_item else None
             if not m:
                 m = re.search(r'\bname(?:\s*\[\s*0\s*\])?\s*=\s*(' + STR + r')\s*;', body, re.I)
-            if not m and is_item and symbol.upper() in parents:
-                ref = re.search(r'\bname\s*=\s*(\w+)\s*;', body, re.I)
+            is_npc = '/npc/' in ('/'+rel.lower()) or (symbol.upper() in parents and re.search(r'\battribute\s*\[',body,re.I))
+            if not m and (is_item or is_npc) and symbol.upper() in parents:
+                ref = re.search(r'\bname(?:\s*\[\s*0\s*\])?\s*=\s*(\w+)\s*;', body, re.I)
                 if ref and ref[1].upper() in constants:
-                    names[symbol.upper()] = dict(kind='item', name=constants[ref[1].upper()],
+                    names[symbol.upper()] = dict(kind='item' if is_item else 'npc', name=constants[ref[1].upper()],
                                                  file=rel, line=text.count('\n', 0, offset+ref.start())+1)
             if m:
-                kind = 'item' if is_item else 'npc' if '/npc/' in ('/'+rel.lower()) or (symbol.upper() in parents and re.search(r'\battribute\s*\[',body,re.I)) else 'other'
+                kind = 'item' if is_item else 'npc' if is_npc else 'other'
                 if kind != 'other':
                     names[symbol.upper()] = dict(kind=kind, name=val(m[1]), file=rel,line=text.count('\n',0,offset+m.start())+1)
             for call, pos, args in calls(body, r'B_LogEntry(?:_More|_NS)?|Log_AddEntry'):
